@@ -11,6 +11,11 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 - `rakip-buyume-analizi` ve diğer skill'ler Türkiye'ye uyarlandı; 31 sektör rehberi Türkiye pazarına göre yazıldı.
 - Düzenlenmiş sektörlerde reklam ve içerik önerileri temkinli tutuldu; ilgili mevzuat için `pazarlama-mevzuati` skill'ine yönlendirilir.
 
+### Düzeltilenler
+- Türkiye'deki kitle için rakip adı geçen karşılaştırma sayfaları artık önerilmiyor: kendi sitendeki tanıtım sayfası da ticari reklam sayılıyor ve karşılaştırmalı reklamda rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına yer verilmiyor (resmî yönetmelik metninden doğrulandı).
+- `rakip-buyume-analizi` içindeki betiğin güvenlik riskleri ve güvenli kullanım yolu yazıldı; `pazarlama-mevzuati` teyit listesine 22 yeni açık soru eklendi ve skill'ler bu sorulara bağlandı.
+- Doğrulayıcı, birden çok skill'in paylaştığı "henüz yayımlanmadıysa" notunu da yakalıyor; "ünvan" yazımı ve küçük düzeltmeler yapıldı.
+
 ## [0.2.0] - 2026-11-30
 
 ### Eklenenler

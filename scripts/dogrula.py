@@ -39,8 +39,12 @@ ABD_DESENLERI = [
 ]
 
 EPOSTA_REGEX = re.compile(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
-# you@company.com: orijinal paketin teardown.mjs dosyasındaki yer tutucu (kod dosyaları değiştirilmeden kopyalanır)
-IZINLI_EPOSTALAR = {"noreply@anthropic.com", "you@company.com"}
+IZINLI_EPOSTALAR = {"noreply@anthropic.com"}
+# you@company.com: orijinal paketin teardown.mjs dosyasındaki yer tutucu (kod dosyaları değiştirilmeden
+# kopyalanır). Yalnız kod kopyalarında (scripts/ altında) ve testlerde serbesttir; düzyazıda gerçek
+# görünümlü bir company.com adresi kullanılmasın diye her yerde izinli değildir.
+KOD_KOPYASI_EPOSTALARI = {"you@company.com"}
+KOD_KOPYASI_YOLU_REGEX = re.compile(r"^(?:skills/[^/]+/)?scripts/|^tests/")
 IZINLI_ALANLAR = {"users.noreply.github.com", "example.com", "example.org", "example.net"}
 
 # Dosya adı gibi görünen "alan adı" sonekleri (logo@2x.png), git adresleri ve sürüm numaraları
@@ -366,6 +370,8 @@ def kisisel_bilgi_tara(metin: str, dosya: str, desenler: list) -> list:
     bulgular = []
     for no, satir in enumerate(metin.splitlines(), start=1):
         for m in EPOSTA_REGEX.finditer(satir):
+            if m.group(0).lower() in KOD_KOPYASI_EPOSTALARI and KOD_KOPYASI_YOLU_REGEX.match(dosya):
+                continue
             if not _eposta_izinli(m.group(0), m.group(1)):
                 bulgular.append(_hata(dosya, no, "izin listesi dışında e-posta adresi (değer gizlendi)"))
         if YEREL_YOL_REGEX.search(satir):

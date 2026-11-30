@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.1.1
+  version: 1.1.2
   upstream_skill: null
   upstream_version: null
   upstream_commit: null

@@ -2,7 +2,7 @@
 name: baglanti-kazanma
 description: "Bağlantı kazanma (link building): sıralamayı ve yapay zekâ cevaplarında kaynak gösterilmeyi artıran geri bağlantılar (backlink) ve anılmalar, bir taktiğin güvenli olup olmadığı, ücretli yerleşim satın almak. Bağlantı açığı (link gap), bağlantısız anılmaları geri kazanma, kırık bağlantılar, konuk yazı (guest post), 'en iyi X' listeleri. Ücretli bağlantıda Google'ın kuralını ve riski bir kez söyler, kararı kullanıcıya bırakır. Türkiye'ye göre: Türk haber siteleri ve sektör yayınları, oda ve dernekler, üniversite ve belediyelerle etik iş birlikleri, yerel rehberler, haber sitelerinde tanıtım yazısı ve sponsorlu içerik, Türkçe erişim e-postaları. 'Backlink nasıl alırım', 'sitemize link lazım', 'tanıtım yazısı almalı mıyım', 'haber sitesinden link satın almak', 'bu backlink paketi güvenli mi', 'rakiplere link veren siteler', 'link building' gibi isteklerde tetiklenir. Denetim için pazarlama:seo-denetimi, yapay zekâ kaynakları için pazarlama:yapay-zeka-seo, basın için pazarlama:halkla-iliskiler."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: link-building
   upstream_version: 1.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

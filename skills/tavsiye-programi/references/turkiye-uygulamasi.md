@@ -60,7 +60,7 @@ Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` (
 | İndirim kodu | E-ticaret, yerel hizmet | Kişiye özel ve tek kullanımlık kod sahteciliği azaltır; asgari sepet şartı varsa açıkça yaz |
 | Hediye çeki (kendi veya anlaşmalı marka) | Her kitle | Geçerlilik süresi, kullanım yeri; üçüncü taraf hediye çekinde tedarikçi şartları |
 | Ürün, promosyon hediye | Marka odaklı | Kargo, stok; hediyenin vergi ve belge tarafı |
-| Havale/EFT | Satış ortaklığı, B2B tavsiye | Ad-soyad/unvan, IBAN, vergi bilgisi; hangi belgeyle ödeneceği mali müşavirle |
+| Havale/EFT | Satış ortaklığı, B2B tavsiye | Ad-soyad veya ticaret unvanı, IBAN, vergi bilgisi; hangi belgeyle ödeneceği mali müşavirle |
 
 Banka, ödeme kuruluşu ve hediye çeki sağlayıcılarının ücretleri değişir ve sözleşmeye bağlıdır; burada tutar veya oran verilmez. Kendi sözleşmene bak.
 

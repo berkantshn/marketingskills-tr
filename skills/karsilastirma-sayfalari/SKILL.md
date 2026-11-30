@@ -2,7 +2,7 @@
 name: karsilastirma-sayfalari
 description: "Karşılaştırma ve alternatif sayfaları oluşturma ve denetleme: 'X alternatifi', 'en iyi X alternatifleri', 'Biz vs X', 'X mi Y mi' sayfaları; herkese açık bir sayfada rakip hakkında ne söylenebileceği, adil, kaynaklı ve tarihli iddialar, eskimiş karşılaştırma sayfaları. Türkiye'ye göre: karşılaştırmalı reklamda rakip adı ve markası kuralı, rakip markasıyla arama reklamı, Türkçe arama kalıpları ('X yerine ne kullanılır', 'X gibi', 'X'e benzer', 'X ile Y farkı') ve karaktersiz yazımlar, TL ve KDV dâhil fiyat karşılaştırması. 'Rakip karşılaştırma sayfası yaz', 'X alternatifi sayfası hazırla', 'biz mi onlar mı sayfası', 'sitemizde rakibin adını kullanabilir miyiz', 'karşılaştırma sayfamız güncel mi', 'rakip hakkında yazdıklarımız doğru mu', 'comparison page', 'alternative page', 'vs page' gibi isteklerde tetiklenir. Rakip araştırması için pazarlama:rakip-profili, sayfa metni için pazarlama:metin-yazarligi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: competitors
   upstream_version: 2.3.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

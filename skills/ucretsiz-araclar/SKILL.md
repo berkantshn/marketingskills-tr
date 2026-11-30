@@ -2,7 +2,7 @@
 name: ucretsiz-araclar
 description: "Pazarlama aracı olarak ücretsiz araç planlama ve kurma (engineering as marketing): hesaplayıcı, puanlayıcı ve denetleyici, üretici (generator), test aracı, şablon kütüphanesi, etkileşimli test; aday (lead), organik trafik ve bağlantı için. Bir araç fikrinin yapmaya değip değmediği, hangisinin seçileceği, MVP kapsamı, kapı (gating) kararı, puan kartı. Türkiye'ye göre: KDV, taksit ve vade farkı, kargo desi, brüt-net maaş, kira artışı, döviz ve enflasyon etkisi, pazaryeri marj hesaplayıcıları, e-fatura kontrol listesi; vergi oranı, asgari ücret gibi resmî rakamları koda gömmeden kaynaklı ve tarihli parametre dosyasından okuma, 'son güncelleme' ve 'bilgilendirme amaçlıdır' notu, KVKK. 'Sitemize hesaplama aracı koyalım', 'KDV hesaplayıcı yapalım', 'ücretsiz araçla müşteri çekmek', 'bu araç fikri değer mi', 'maaş hesaplama sayfası', 'free tool', 'calculator', 'grader' gibi isteklerde tetiklenir. İndirilebilir içerik için pazarlama:lead-miknatisi, bağlantı için pazarlama:baglanti-kazanma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: free-tools
   upstream_version: 2.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -187,7 +187,7 @@ Türkiye notu: Herkesin her gün kullandığı basit hesaplayıcılarda (KDV, de
 ### Aday toplamada iyi uygulamalar
 
 - Değer alışverişi açık olsun: "Ayrıntılı raporunu e-postana gönderelim."
-- Sürtünme az olsun: Çoğu zaman e-posta yeterli. Telefon, unvan, şirket adı gibi alanları yalnız gerçekten gerekiyorsa sor.
+- Sürtünme az olsun: Çoğu zaman e-posta yeterli. Telefon, ünvan, şirket adı gibi alanları yalnız gerçekten gerekiyorsa sor.
 - Ne alacağını önceden göster: Raporun bir önizlemesi.
 - İsteğe bağlı: Kitleyi ayırmak için tek bir niteleyici soru.
 - Form tasarımı ve metni için `pazarlama:donusum-optimizasyonu`, indirilebilir içerik karşılığı form için `pazarlama:lead-miknatisi`, sonraki besleme e-postaları için `pazarlama:eposta-akislari`.

@@ -2,7 +2,7 @@
 name: sosyal-medya
 description: "Organik sosyal medya içeriği: Instagram, TikTok, YouTube, LinkedIn, X ve Facebook'ta ne paylaşılacağı, hangi biçimin (Reels, carousel, Shorts, dizi) ve hangi hesabın (marka mı, kurucu mu) seçileceği; gönderi, X dizisi (thread), carousel, kısa video senaryosu, içerik takvimi, uzun içeriği parçalayıp yeniden kullanma, commit geçmişinden geliştirme paylaşımı. Türkiye'ye göre: Instagram ve WhatsApp ağırlığı, WhatsApp Kanalları ve Durum, sen/siz hitabıyla Türkçe kanca ve şablonlar, bayram ve kampanya dönemleri, resmî sayfalara dayanan karakter, hashtag ve süre sınırları, iş birliği paylaşımında 'Reklam' etiketi, Instagram çekilişleri. 'Instagram'da ne paylaşalım', 'LinkedIn gönderisi yaz', 'Reels senaryosu', 'TikTok hesabı nasıl büyür', 'carousel hazırla', 'sosyal medya takvimi çıkar', 'podcast'i kısa videolara böl', 'social media', 'content calendar' gibi isteklerde tetiklenir. 'X değil, Y' gibi yapay zekâ kokusu yok. İçerik planı için pazarlama:icerik-stratejisi, ücretli reklam için pazarlama:reklam-kreatifi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: social
   upstream_version: 2.6.1
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -309,7 +309,7 @@ Profildeki ve gönderideki bağlantılara UTM ekle (`pazarlama:analitik`). Whats
 
 Yukarıdaki her şey taslak ve takvim üretir; gönderileri hesaplara çıkarmak için yine bir zamanlama aracı gerekir. Kullanıcının MCP sunucusu veya API'si olan bir aracı varsa planı doğrudan uygulayabilirsin:
 
-1. **Neyin bağlı olduğunu sor.** Typefully, Buffer, Post Bridge, Marky, Magister ve başka araçlar taslak ve zamanlamayı MCP sunucusu veya API üzerinden açar (orijinal pakete göre). Magister'i orijinal paketin geliştiricisi yapıyor; adını anarsan bunu söyle. Rehberler için [araç kaydı](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) (İngilizce). Yalnız Facebook ve Instagram kullanılıyorsa Meta Business Suite ile gönderi ve hikâye zamanlanabilir ([Meta Business Suite'te zamanlama](https://www.facebook.com/business/help/609176706604372), İngilizce).
+1. **Neyin bağlı olduğunu sor.** Typefully, Buffer, Post Bridge, Marky, Magister ve başka araçlar taslak ve zamanlamayı MCP sunucusu veya API üzerinden açar (orijinal pakete göre). Magister'i orijinal paketin geliştiricisi yapıyor; adını anarsan bunu söyle. Rehberler için [araç kaydı](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) (İngilizce). Yalnız Facebook ve Instagram kullanılıyorsa Meta Business Suite'in mobil uygulamasıyla içerik zamanlanabilir ([Meta Business Suite mobil uygulamasında içerik planlama](https://www.facebook.com/business/help/609176706604372)); hangi içerik türlerinin zamanlanabildiğini sayfada kontrol et.
 2. **Önce taslak oluştur.** Kullanıcı onaylamadan hiçbir şey zamanlanmaz. Açık onay olmadan asla otomatik yayımlama.
 3. **Kurduğun takvime göre zamanla** (bu skill'deki aralık ve platform kuralları geçerli), sonra kuyruğu inceleme bağlantılarıyla raporla.
 4. **Döngüyü kapat.** Araç gönderi bazında istatistik veriyorsa bir sonraki oturumda çek ve tahmin yerine gerçek veriyle saatleri ayarla.

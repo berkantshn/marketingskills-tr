@@ -2,7 +2,7 @@
 name: ab-testi
 description: "A/B testi ve deney planlama, yürütme ve sonuç okuma: hipotez, örneklem büyüklüğü, test süresi, istatistiksel anlamlılık, p-değeri, güven aralığı, en küçük saptanabilir etki (MDE), birincil ve korkuluk metrikleri, A/B/n ve çok değişkenli test, deney listesi (backlog) ve ICE önceliklendirmesi. 'Sonuç gerçek mi', 'testi erken durdurabilir miyim', 'hangi versiyon kazandı', 'bu test yapılmaya değer mi', 'trafiğim az, A/B testi yapabilir miyim', 'kaç ziyaretçi lazım', 'test ne kadar sürmeli', 'split test', 'experiment' gibi isteklerde tetiklenir. Türkiye'ye göre: düşük trafikli KOBİ siteleri için ne zaman test yapılmayacağı ve alternatifler, taksit gösterimi, ücretsiz kargo eşiği, ödeme sayfası ve Türkçe başlık örnekleri, KVKK çerez onayının ölçülen örneklemi küçültmesi, kampanya takvimi, tüketiciye farklı fiyat gösteren testlerde dikkat. Test fikirleri için pazarlama:donusum-optimizasyonu, ölçüm kurulumu için pazarlama:analitik."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: ab-testing
   upstream_version: 2.0.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

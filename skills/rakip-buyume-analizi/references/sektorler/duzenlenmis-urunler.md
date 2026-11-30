@@ -13,7 +13,7 @@ Sağlık beyanı taşıyan ürünler ve takviyeler için [saglik.md](saglik.md),
 > - **Ateşli silahlar:** Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun ateşli silahların ve mermilerin yurda sokulmasını, yapılmasını, satılmasını, satın alınmasını, taşınmasını ve bulundurulmasını kendi hükümlerine bağlar; av ve sporda kullanılan ateşli yivli silahlar ruhsata tabidir.
 > - **Takviye edici gıdalar:** Takviye ve sağlık beyanı kuralları ayrı mevzuatla düzenlenir; bu çalışmada resmî metin açılmadı ([saglik.md](saglik.md), [hizli-tuketim-gida-icecek.md](hizli-tuketim-gida-icecek.md)).
 >
-> Bunlar özettir; kanun numarası, madde, ceza ve tarih ayrıntısı burada yazılmaz. Her adımdan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; bu ürün kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Türkiye'ye yönelik yasa dışı satış veya tanıtım yapan bir rakibi model alma; yasal olmayan bir ürünün Türkiye'de pazarlanması için taktik önerme. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> Bunlar özettir; madde, ceza ve tarih ayrıntısı burada yazılmaz. Her adımdan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; bu ürün kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Türkiye'ye yönelik yasa dışı satış veya tanıtım yapan bir rakibi model alma; yasal olmayan bir ürünün Türkiye'de pazarlanması için taktik önerme. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır

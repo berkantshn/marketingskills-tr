@@ -2,7 +2,7 @@
 name: lead-miknatisi
 description: "Lead magnet (e-posta karşılığı verilen ücretsiz içerik) planlama ve iyileştirme: ne verileceği, karşılığında ne isteneceği (içeriği formun arkasına koymak, form alanları), kontrol listesi, şablon, hesap tablosu, e-kitap, rehber, mini kurs, webinar, test, içerik yükseltmesi (content upgrade); açılış sayfası, teslim ve ölçüm. Türkiye'ye göre: formda KVKK aydınlatma bağlantısı, ticari ileti (İYS) onayı için ayrı ve işaretsiz kutu, onay oranı; e-ticaret (beden ve ölçü rehberi, bakım kılavuzu), SaaS (şablon, hesap tablosu), mobil uygulama ve yerel hizmet örnekleri. 'E-posta toplamak için ne verelim', 'ücretsiz rehber hazırlayalım', 'e-kitap indirme sayfası', 'PDF karşılığı form', 'formda kaç alan soralım', 'içerik yükseltmesi', 'lead magnet', 'gated content', 'opt-in bonus' gibi isteklerde tetiklenir; kursu ajan skill'i olarak paketlemek için de. Etkileşimli araçlar için pazarlama:ucretsiz-araclar, teslim ve besleme e-postaları için pazarlama:eposta-akislari, açılır pencere için pazarlama:acilir-pencereler."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: lead-magnets
   upstream_version: 2.1.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

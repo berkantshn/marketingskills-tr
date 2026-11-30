@@ -2,7 +2,7 @@
 name: programatik-seo
 description: "Programatik SEO: şablon ve veriyle çok sayıda SEO sayfası üretmek ya da bir sayfa setinin sıralama alıp almayacağını, ince (thin) içerik sayılıp sayılmayacağını değerlendirmek; il/ilçe sayfaları, 'X için Y' (sektöre veya kitleye özel) sayfalar, entegrasyon, karşılaştırma, dizin, şablon, sözlük ve dönüştürücü sayfaları. Türkiye'ye göre: 81 il ve ilçe sayfalarında kapı sayfası riski, şablon başlıklarda Türkçe ekler ve kesme işareti ('İstanbul'da', 'İzmir'de', 'Muş'ta'), Türkçe slug, ince ve yinelenen içerik, Google'ın ölçekli içerik kötüye kullanımı politikası. 'Her il için sayfa açalım', 'ilçe sayfaları üret', 'şehir şehir landing page', 'her sektör için ayrı sayfa', 'entegrasyon sayfaları', 'yüzlerce sayfayı otomatik üret', 'bu sayfalar ince içerik sayılır mı', 'programmatic SEO', 'pSEO' gibi isteklerde tetiklenir. SEO denetimi için pazarlama:seo-denetimi, içerik planı için pazarlama:icerik-stratejisi, rakip adı geçen sayfalar için pazarlama:karsilastirma-sayfalari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: programmatic-seo
   upstream_version: 2.1.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -191,7 +191,7 @@ Ayrıntılı hiyerarşi, menü ve URL kararları: `pazarlama:site-mimarisi`.
 - Önce hacmi yüksek ve verisi en güçlü kalıpları yayımla.
 - Çok ince varyasyonları `noindex` yap. Google'ın [dizine eklemeyi engelleme belgesine](https://developers.google.com/search/docs/crawling-indexing/block-indexing) (İngilizce) göre `noindex` yalnız sayfa robots.txt ile engellenmemişse görülür; robots.txt ile engellersen tarayıcı kuralı hiç göremez ve sayfa başka sayfalardan bağlantı alıyorsa sonuçlarda yine çıkabilir.
 - Site haritalarını sayfa türüne göre ayır. Google'ın [site haritası belgesine](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) (İngilizce) göre tek bir site haritası en fazla 50.000 URL veya sıkıştırılmamış 50 MB olabilir; daha büyük setlerde birden çok site haritası ve isteğe bağlı bir site haritası dizin dosyası kullanılır.
-- Tarama bütçesini düşün ama abartma. Google'ın [tarama bütçesi rehberi](https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) (İngilizce) kaba bir tahmin olarak 1 milyondan fazla benzersiz sayfası olan veya 10.000'den fazla sayfası her gün değişen siteleri ve Search Console'da çok sayıda "Discovered - currently not indexed" URL'si olan siteleri hedefler. Aynı rehber yinelenen ve değersiz URL'lerin tarama süresini boşa harcadığını, soft 404 sayfalarının taranmaya devam ettiğini söyler.
+- Tarama bütçesini düşün ama abartma. Google'ın [tarama bütçesi rehberi](https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) (İngilizce) kaba bir tahmin olarak 1 milyondan fazla benzersiz sayfası olup içeriği haftada bir gibi orta sıklıkta değişen veya 10.000'den fazla benzersiz sayfası olup içeriği her gün değişen siteleri ve Search Console'da çok sayıda "Discovered - currently not indexed" URL'si olan siteleri hedefler. Aynı rehber yinelenen ve değersiz URL'lerin tarama süresini boşa harcadığını, soft 404 sayfalarının taranmaya devam ettiğini söyler.
 
 ### 6. Altyapıyı seç
 

@@ -2,7 +2,7 @@
 name: gorsel
 description: "Pazarlama görseli üretmek, düzenlemek ve web için optimize etmek; hangi yolun seçileceği (yapay zekâ ile üretim, tasarım aracı, gerçek çekim, ekran görüntüsü, stok fotoğraf): blog kapak görseli, sosyal medya grafiği, ürün maketi, profil bannerı, OG (paylaşım önizleme) görseli, marka varlıkları. Gemini/Nano Banana, Flux, Ideogram, GPT Image, Midjourney, Canva ve Figma seçimi, istem yazımı. Türkiye'ye göre: görsel içinde Türkçe yazı (ğ, ş, ı, İ bozulması; yazıyı tasarım aracında katman olarak ekleme), araçların Türkçe desteği yalnız resmî belgeyle, Türkçe alt metin, stok fotoğraf lisansı, gerçek kişi, telif ve marka için temkinli notlar. 'blog için kapak görseli', 'yapay zekâ ile görsel üret', 'Instagram görseli hazırla', 'OG image', 'ürün mockup', 'LinkedIn kapak fotoğrafı', 'görsele Türkçe yazı', 'görselleri sıkıştır', 'Nano Banana' gibi isteklerde tetiklenir. Reklam görseli için pazarlama:reklam-kreatifi, video için pazarlama:video, pazaryeri ürün görseli kuralları için pazarlama:pazaryeri-listeleme."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: image
   upstream_version: 2.0.8
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

@@ -2,7 +2,7 @@
 name: pazarlama-psikolojisi
 description: "Pazarlamaya psikoloji uygulama: alıcıların neden böyle davrandığı ve neye neden değer biçtiği, bilişsel yanlılıklar (bias), zihinsel modeller, çapalama (anchoring), sosyal kanıt, kıtlık, kayıptan kaçınma, çerçeveleme (framing), varsayılan etkisi ve bir ikna taktiğinin dürüst olup olmadığı. Türkiye'ye göre: taksit, ücretsiz kargo eşiği, 'son 3 ürün', 'şu an 12 kişi bakıyor', üstü çizili önceki fiyat, geri sayım, yorumlar ve 'en çok satan' rozeti; karanlık desenler (dark pattern) ve sahte aciliyet için mevzuat bağlantısı. 'Müşteri neden almıyor', 'hangi psikolojik ilke işe yarar', 'sosyal kanıt nasıl kullanılır', 'son 3 ürün yazmak doğru mu', 'bu taktik etik mi', 'geri sayım koyalım mı', 'fiyatı nasıl daha ucuz gösteririm', 'marketing psychology', 'cognitive bias', 'mental models' gibi isteklerde tetiklenir. Sayfa için pazarlama:donusum-optimizasyonu, fiyat için pazarlama:fiyatlandirma, metin için pazarlama:metin-yazarligi, teklif ve aciliyet için pazarlama:teklif-tasarimi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: marketing-psychology
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

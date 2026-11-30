@@ -42,7 +42,7 @@ Türk hedeflerde ABD'ye özgü `filings` komutunun yerine geçen tarihli kaynakl
 
 | Sinyal | Kaynak | Ne gösterir |
 |---|---|---|
-| **Şirket ilanları** | Türkiye Ticaret Sicili Gazetesi | Kuruluş, unvan ve adres değişiklikleri, sermaye değişiklikleri, birleşme ve bölünmeler; her biri tarihli. Sermaye artırımı tek başına yatırım haberi değildir (Çıkarım) |
+| **Şirket ilanları** | Türkiye Ticaret Sicili Gazetesi | Kuruluş, ticaret unvanı ve adres değişiklikleri, sermaye değişiklikleri, birleşme ve bölünmeler; her biri tarihli. Sermaye artırımı tek başına yatırım haberi değildir (Çıkarım) |
 | **Halka açık şirket bildirimleri** | KAP | Özel durum açıklamaları (yeni iş birlikleri, satın almalar, yeni iş kolları) ve çeyreklik finansal raporlar; ölçek için en güvenilir kaynak |
 | **Marka başvuruları** | Türk Patent ve Marka Kurumu'nun marka araştırma sayfası; marka adına, başvuru sahibine, bülten numarasına veya Nice sınıflarına göre arama yapılır (https://www.turkpatent.gov.tr/arastirma-yap) | Yeni ürün veya alt marka adları ve başvuru tarihleri; lansman radarının bir sinyali. Başvuru sahibi gerçek kişiyse adını kaydetme |
 

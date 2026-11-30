@@ -63,7 +63,7 @@ Yöntem notlarına yazılacak sınırlar:
 
 | ABD komutu | Ne soruyor | Türkiye'deki yöntem |
 |---|---|---|
-| `filings` | Şirketin resmî bildirimleri, yatırım turları | Halka açık şirketlerde **KAP** bildirimleri (finansal raporlar, özel durum açıklamaları); her şirket için **Türkiye Ticaret Sicili Gazetesi** ilanları (kuruluş, unvan, adres, sermaye değişiklikleri). Yatırım turları için girişim medyası ve Startups.watch ikincil kaynaktır |
+| `filings` | Şirketin resmî bildirimleri, yatırım turları | Halka açık şirketlerde **KAP** bildirimleri (finansal raporlar, özel durum açıklamaları); her şirket için **Türkiye Ticaret Sicili Gazetesi** ilanları (kuruluş, ticaret unvanı, adres, sermaye değişiklikleri). Yatırım turları için girişim medyası ve Startups.watch ikincil kaynaktır |
 | `cfpb` | Tüketici şikâyetlerinin aylık seyri | **Şikayetvar** marka sayfasında aya ve konuya göre şikâyet sayımı; pazaryeri ve uygulama mağazası yorumlarında 1-2 yıldızlı yorumlar |
 | `fdic` | Bankanın çeyreklik büyüklüğü | Halka açık bankalarda KAP'taki çeyreklik finansal raporlar; diğerlerinde bankanın kendi yatırımcı ilişkileri sayfası |
 
@@ -102,7 +102,7 @@ Türk hedeflerde yukarıdakilerin yanına şunlar eklenir. Her birinin resmî ta
 | Kaynak | Büyüme analizinde ne verir |
 |---|---|
 | KAP (halka açık şirketler) | Çeyreklik gelir ve bölüm bilgisi: trafik eğrisinin yanına konacak gerçek bir ölçek eğrisi; özel durum açıklamalarının tarihleri hamle olur |
-| Türkiye Ticaret Sicili Gazetesi | Kuruluş, unvan, adres ve sermaye değişikliklerinin tarihleri (Çıkarım düzeyinde hamle) |
+| Türkiye Ticaret Sicili Gazetesi | Kuruluş, ticaret unvanı, adres ve sermaye değişikliklerinin tarihleri (Çıkarım düzeyinde hamle) |
 | Şikayetvar | Aylık şikâyet sayısı ve konuları; zayıf noktalar ve kaba bir büyüme sayacı |
 | Pazaryeri mağaza sayfaları (Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti, Pazarama gibi) | Mağazanın açılışı, değerlendirme ve ürün sayısının seyri (eski hâlleri Wayback'te varsa), kampanya ve kupon katılımı |
 | Uygulama mağazası sayfaları (Türkiye vitrini) | Yorum hacmi ve puanı aya göre (`reviews --country tr`), sürüm geçmişi |

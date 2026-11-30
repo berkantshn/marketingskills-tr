@@ -189,10 +189,19 @@ class TaramaTest(unittest.TestCase):
         b = dogrula.kisisel_bilgi_tara(f"yaz: {gercek}\n", "a.md", desen)
         self.assertEqual([x.seviye for x in b], ["hata"])
         ok = ["noreply@anthropic.com", "ali@example.com", "x@test.example",
-              "1234+kisi@users.noreply.github.com", "a@example.org", "a@example.net",
-              "you@company.com"]
+              "1234+kisi@users.noreply.github.com", "a@example.org", "a@example.net"]
         for e in ok:
             self.assertEqual(dogrula.kisisel_bilgi_tara(f"{e}\n", "a.md", desen), [], e)
+
+    def test_kod_kopyasi_yer_tutucusu_yalniz_scripts_altinda_serbest(self):
+        # Orijinal paketin teardown.mjs yer tutucusu yalnız kod kopyalarında (scripts/) ve
+        # testlerde serbesttir; düzyazıda gerçek görünümlü company.com adresi hata verir.
+        yer_tutucu = "you" + "@" + "company.com"
+        for dosya in ("skills/x/scripts/teardown.mjs", "scripts/dogrula.py", "tests/test_dogrula.py"):
+            self.assertEqual(dogrula.kisisel_bilgi_tara(f"{yer_tutucu}\n", dosya, []), [], dosya)
+        for dosya in ("skills/x/SKILL.md", "skills/x/references/a.md", "README.md"):
+            b = dogrula.kisisel_bilgi_tara(f"{yer_tutucu}\n", dosya, [])
+            self.assertEqual([x.seviye for x in b], ["hata"], dosya)
 
 
     def test_eposta_yanlis_pozitifler_hata_vermez(self):

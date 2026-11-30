@@ -2,7 +2,7 @@
 name: tavsiye-programi
 description: "Tavsiye (referral), satış ortaklığı (affiliate) ve ağızdan ağıza yayılma programları: neyin ödüllendirileceği, ne kadar ödeneceği, hangi döngüyle başlanacağı; 'arkadaşını davet et' ödülleri, tek ve çift taraflı ödül, komisyon oranı ve hakediş, ortak programı, 'ile yapıldı' rozetleri, yorum toplama programları. Türkiye'ye göre: davet SMS ve e-postalarında İYS, ödülü kurayla dağıtan kurgularda çekiliş izni, ortak ve etkileyici paylaşımlarında reklam etiketi, kişilere ödenen ödül ve komisyonda vergi ve belge (mali müşavir), havale/EFT, hediye çeki, puan ve cüzdan ile ödeme; e-ticaret, SaaS, mobil uygulama ve yerel hizmet örnekleri. 'Arkadaşını getirene indirim', 'davet kodu', 'referans programı', 'affiliate programı kurmak', 'satış ortaklığı komisyonu ne olmalı', 'blogculara komisyon', 'kupon sitesi', 'müşteriler bizi önersin', 'yorum toplamak' gibi isteklerde tetiklenir. Teklifin kendisi için pazarlama:teklif-tasarimi, davet e-postaları için pazarlama:eposta-akislari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: referrals
   upstream_version: 2.2.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

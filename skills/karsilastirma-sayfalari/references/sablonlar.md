@@ -186,7 +186,7 @@ Yorum temalarını sayfada tema düzeyinde ve tarih aralığıyla anlat; tek tek
 ### Geçen müşteriler ne diyor
 
 > "[Geçen bir müşterinin alıntısı]"
-> — [Ad Soyad], [Unvan], [Şirket]
+> — [Ad Soyad], [Ünvan], [Şirket]
 ```
 
 Veri aktarımında kişisel veri taşınıyorsa (müşteri listesi, randevu geçmişi) aktarımın KVKK açısından nasıl yapılacağını belirsiz bırakma: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir).
@@ -203,10 +203,10 @@ Rakipten geçenlere odaklan:
 ### [Rakip]'ten geçenler
 
 > "[Neden geçtiklerini ve sonucu anlatan belirli alıntı]"
-> — [Ad Soyad], [Unvan], [Şirket]
+> — [Ad Soyad], [Ünvan], [Şirket]
 
 > "[Başka bir alıntı]"
-> — [Ad Soyad], [Unvan], [Şirket]
+> — [Ad Soyad], [Ünvan], [Şirket]
 
 ### Geçişten sonraki sonuçlar
 - [Şirket], [belirli sonuç] elde etti
@@ -215,7 +215,7 @@ Rakipten geçenlere odaklan:
 
 Türkiye notları:
 
-- Ad, unvan, şirket ve fotoğrafla verilen alıntı kişisel veridir. Kullanım için aydınlatma yap ve ayrı, ispatlanabilir izin al; hukuki sebep teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
+- Ad, ünvan, şirket ve fotoğrafla verilen alıntı kişisel veridir. Kullanım için aydınlatma yap ve ayrı, ispatlanabilir izin al; hukuki sebep teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
 - Yorumlar satın alması doğrulanmış müşterilerden gelmeli ve kaynaktaki genel tabloyu yansıtmalı (`references/reklam-ve-etkileyici.md`, tüketici yorumları bölümü).
 - Sonuç rakamları ("%40 daha az zaman") müşterinin kendi verisine dayanmalı; müşteriden onaylı yazılı bir kaynak sakla.
 - İzin yoksa alıntıyı rol ve sektörle anonimleştir ("İzmir'de üç şubeli bir kuaför salonu"), ama sonucu yine uydurma.

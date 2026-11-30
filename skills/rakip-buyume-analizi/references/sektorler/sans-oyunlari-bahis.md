@@ -24,15 +24,15 @@ Yasal durum ülkeye, eyalete ve ürüne göre değişir ve sık değişir. Bu re
 
 ## Nasıl tanınır
 
-- Ana çağrı olarak oranlar, "bahis yap", "çevirme hakkı", "promosyon kodu" veya "kayıt bonusu"; çoğu zaman bir eyalet seçici veya konum kontrolüyle.
+- Ana çağrı olarak oranlar, "bahis yap", "çevirme hakkı", "promosyon kodu" veya "kayıt bonusu"; çoğu zaman bir eyalet (ABD) seçici veya konum kontrolüyle.
 - Sorumlu oyun alt bilgileri: yaş sınırı, yardım hattı, lisans numaraları ve düzenleyici adları.
-- Sayfada veya uygulama akışında konum ve yaş doğrulama araçları; eyalete veya ülkeye özel alt alan adları veya yollar.
+- Sayfada veya uygulama akışında konum ve yaş doğrulama araçları; eyalete (ABD) veya ülkeye özel alt alan adları veya yollar.
 - Çekiliş ve sosyal casinolarda "satın alma gerekmez" dili ve iki ayrı sanal para birimi (biri oyun için, biri ödüle çevrilebilir).
 - `teardown.mjs detect <alan-adı>` bahis ve oran dilini, yatırım eşleme tekliflerini, sorunlu oyun yardım hatlarını ve çekiliş şartlarını işaretler. Sektörü kullanıcıyla doğrula ve hedefin hangi pazarda hangi izinle çalıştığını en başta belirle.
 
 ## Burada büyümeyi ne sürükler
 
-- **Büyüme, açılışlardır.** Her yeni eyalet, il veya ülke izni bir pazarı bir anda açar; genellikle açılış günü bir bonus savaşıyla. Eğriyi önce açılış tarihleriyle hizala.
+- **Büyüme, açılışlardır.** Her yeni eyalet (ABD), il veya ülke izni bir pazarı bir anda açar; genellikle açılış günü bir bonus savaşıyla. Eğriyi önce açılış tarihleriyle hizala.
 - **Edinme bonusla yürür ve pahalıdır.** Yeni müşteri teklifleri, oran artırımları ve yatırım eşlemeleri kaydı sürükler; bu yüzden müşteri edinme maliyeti ve bonus istismarı ekonomiyi belirler. Pazar olgunlaştıkça tekliflerin nasıl küçüldüğüne bak.
 - **Ortaklık siteleri ana kanaldır.** İnceleme, oran karşılaştırma ve tahmin siteleri yatıran oyuncu başına veya gelir payıyla komisyon alır. Bu sitelerdeki yer çoğu zaman satın alınır; ortakların kendi izni veya kaydı gerekebilir.
 - **Elde tutma ürün ve promosyondur.** Aynı maçta kombine bahis, canlı bahis, sadakat kademeleri ve kişiselleştirilmiş promosyonlar oyuncuyu tutar. Casinonun yasal olduğu yerde bahisten casinoya çapraz satış büyük bir kaldıraçtır.
@@ -49,7 +49,7 @@ Yasal durum ülkeye, eyalete ve ürüne göre değişir ve sık değişir. Bu re
 | Promosyon kodu kampanyaları | Reklamlarındaki, sponsorluklarındaki ve içerik üreticisi içeriklerindeki kodlar | Hangi ortakların izlenebilir kod aldığı; ölçtükleri kanalları gösterir |
 | Sponsorluklar ve iş ortaklıkları | Takım, lig, medya ve mekân ortaklığı duyuruları | Pazara göre marka harcaması; çoğu zaman açılışlara denk gelir |
 | Ücretli reklamlar | `teardown.mjs sc-ads <ad> --domain <alan-adı>` ve reklam kütüphaneleri | Kreatif, teklifler ve hedefledikleri pazarlar; orijinal pakete göre reklam platformları şans oyunu reklamına yalnız sertifikalı reklam verenlere izin verir |
-| Uygulama mağazası varlığı | Ülkeye göre mağaza sayfaları ve eyalet uygunluk notları | Gerçek paralı uygulamanın nerede yayında olduğu ve puan eğilimi |
+| Uygulama mağazası varlığı | Ülkeye göre mağaza sayfaları ve eyalet (ABD) uygunluk notları | Gerçek paralı uygulamanın nerede yayında olduğu ve puan eğilimi |
 | Ürün lansmanları | Değişiklik günlükleri, uygulama sürüm notları, basın | Kombine bahis, canlı bahis, casino eklentileri ve yeni sporlar; tarihli hamleler |
 | Sorumlu oyun özellikleri | Yatırım limitleri, mola ve kendini dışlama sayfaları | Düzenleyicilerin ve ortakların denetlediği uyum duruşu |
 | Halka açık şirket bildirimleri | ABD'de listelenmiş operatörler için `teardown.mjs filings <şirket>` (yalnız ABD şirketleri); başka borsalarda o ülkenin bildirim sistemi | Müşteri sayıları, promosyon harcaması ve pazar pazar sonuçlar |

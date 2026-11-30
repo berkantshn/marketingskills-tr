@@ -62,7 +62,7 @@ Bir Türk şirketinin büyüme hikâyesini yalnız bir röportaja veya habere da
 
 ## Strateji belgesi olarak iş ilanları
 
-Güncel ve geçmiş iş ilanlarının yalnız unvanlarını değil tam metnini oku. Şirket herkese açık bir Greenhouse, Lever veya Ashby panosu kullanıyorsa `teardown.mjs jobs <alan-adı> --out buyume-analizleri/<rakip-kisa-ad>/ilanlar.csv` ile başla: işleve göre roller, eleman aranan pazarlama kanalları, anılan araçlar, istenen diller ve "ilk pazarlama çalışanı" ifadesi. Türk şirketlerinde ilanlar çoğu zaman LinkedIn, Kariyer.net gibi iş ilanı sitelerinde ve şirketin kariyer sayfasındadır; bunları tarayıcıda oku ve `ilanlar.csv`'ye elle gir. Geçmiş ilanlar Wayback'tedir (`web.archive.org/web/*/hedef.example/kariyer*`). `ilanlar.csv`'yi her ay kaydetmek İzleme modunun yeni rolleri kimliğe göre yakalamasını sağlar.
+Güncel ve geçmiş iş ilanlarının yalnız ünvanlarını değil tam metnini oku. Şirket herkese açık bir Greenhouse, Lever veya Ashby panosu kullanıyorsa `teardown.mjs jobs <alan-adı> --out buyume-analizleri/<rakip-kisa-ad>/ilanlar.csv` ile başla: işleve göre roller, eleman aranan pazarlama kanalları, anılan araçlar, istenen diller ve "ilk pazarlama çalışanı" ifadesi. Türk şirketlerinde ilanlar çoğu zaman LinkedIn, Kariyer.net gibi iş ilanı sitelerinde ve şirketin kariyer sayfasındadır; bunları tarayıcıda oku ve `ilanlar.csv`'ye elle gir. Geçmiş ilanlar Wayback'tedir (`web.archive.org/web/*/hedef.example/kariyer*`). `ilanlar.csv`'yi her ay kaydetmek İzleme modunun yeni rolleri kimliğe göre yakalamasını sağlar.
 
 Her ilandan çıkarılacaklar:
 - **Görev tanımı:** "ürün odaklı büyüme hareketimizi sahiplen", "programatik SEO'yu 10.000 sayfaya ölçekle", "iş ortaklığı programımızı başlat", "ilk dış satış ekibimizi kur", "pazaryeri operasyonlarını yönet". Yazılı hâle gelmiş plan budur.
@@ -71,4 +71,4 @@ Her ilandan çıkarılacaklar:
 - **Kime bağlı:** işlevin nerede durduğu.
 - **İlk görülme:** ilanın ilk göründüğü tarih; atağı tarihler.
 
-Her görev tanımını ilan tarihiyle `hamleler.csv`'ye `kind: hire` olarak ekle. İlanı açan kişinin veya işe alım sorumlusunun adını kaydetme; yalnız unvanı yaz. Kullanıcıda [TheirStack](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) (İngilizce) varsa iş ilanlarını şirkete göre arar (Türk iş ilanı sitelerini kapsayıp kapsamadığı doğrulanmadı).
+Her görev tanımını ilan tarihiyle `hamleler.csv`'ye `kind: hire` olarak ekle. İlanı açan kişinin veya işe alım sorumlusunun adını kaydetme; yalnız ünvanı yaz. Kullanıcıda [TheirStack](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) (İngilizce) varsa iş ilanlarını şirkete göre arar (Türk iş ilanı sitelerini kapsayıp kapsamadığı doğrulanmadı).

@@ -2,7 +2,7 @@
 name: atif-modeli
 description: "Hangi pazarlama çalışmasının satış ve gelir getirdiğini bulma (attribution): atıf modelleri, kendini fazla sahiplenen reklam platformları, MMM, artımsallık (incrementality) ve kontrol grubu testleri, beyana dayalı atıf, hangi rakama güvenileceği. 'Bu kanal gerçekten işe yarıyor mu', 'Meta 40 diyor GA4 60 diyor hangisi doğru', 'reklamı kapatsam satış düşer mi', 'podcast veya etkileyiciye nasıl kredi veririm', 'satışların çoğu doğrudan görünüyor' gibi isteklerde tetiklenir. Türkiye'ye göre: WhatsApp, telefon, fiziksel mağaza ve pazaryeri (Trendyol, Hepsiburada) satışlarına kupon, kaynak kodu ve 'bizi nereden duydunuz' ile kredi verme, karanlık sosyal (WhatsApp paylaşımları), KVKK çerez onayının veri kaybı ve Consent Mode modellemesi, KOBİ bütçesiyle MMM ve bölge testinin sınırları, enflasyonlu ciro. İzleme ve UTM için pazarlama:analitik, piksel, CAPI ve çevrimdışı aktarım için pazarlama:donusum-takibi, deneyler için pazarlama:ab-testi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: attribution
   upstream_version: 1.1.10
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -77,7 +77,7 @@ Klasik kurala dayalı modeller ve veriye dayalı model; her birinin nerede yanı
 
 **Pratik kurallar:**
 - Uzun bir satış döngüsünde tek bir modeli asla tek başına raporlama. **İlk temas ve son temas yan yana** göster; gerçek ikisinin arasındadır ve aradaki fark *asıl içgörüdür*.
-- Veriye dayalı atıf hacim ister. Google Ads'te her dönüşüm işlemi hacimden bağımsız olarak veriye dayalı atfa uygundur ve çoğu işlemde varsayılandır; ama Google kalite için 30 günde **en az 200 dönüşüm ve 2.000 reklam etkileşimi** öneriyor ([Google Ads veriye dayalı atıf](https://support.google.com/google-ads/answer/6394265), İngilizce). Bunun altında veriye dayalı model çoğu zaman son tıklamaya yakın davranır: bilim kılığında gürültü. Çoğu Türk KOBİ'si bu düzeyin altındadır. Google/GA4'te veri azsa: son tıklamayı tercih et (veya DDA ≈ son tıklama olduğunu kabul et). Başka yerde (birinci taraf, CRM, veri ambarı): pozisyona dayalı modeli veya ilk ve son temas yan yana gösterimi hesapla.
+- Veriye dayalı atıf hacim ister. Google Ads'te her dönüşüm işlemi hacimden bağımsız olarak veriye dayalı atfa uygundur ve çoğu işlemde varsayılandır; ama Google kalite için 30 günde **en az 200 dönüşüm ve 2.000 reklam etkileşimi** öneriyor ([Google Ads veriye dayalı atıf](https://support.google.com/google-ads/answer/6394265), İngilizce). Orijinal pakete göre bunun altında veriye dayalı model çoğu zaman son tıklamaya yakın davranır: bilim kılığında gürültü (Google ise modelin daha çok veriyle iyileştiğini söyler). Çoğu Türk KOBİ'si bu düzeyin altındadır. Google/GA4'te veri azsa: son tıklamayı tercih et (veya DDA ≈ son tıklama olduğunu kabul et). Başka yerde (birinci taraf, CRM, veri ambarı): pozisyona dayalı modeli veya ilk ve son temas yan yana gösterimi hesapla.
 - Model, **tutarlı** olmaktan ve model dışı bir sağlamayla (4. bölüm, beyana dayalı atıf) eşleştirilmekten çok daha az önemlidir.
 
 Model hesapları, tek bir yolculuğun kurala dayalı altı modelle puanlandığı çalışılmış örnek (TL) ve Shapley'in sade anlatımı için [references/atif-modelleri.md](references/atif-modelleri.md).
