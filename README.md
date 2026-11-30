@@ -6,7 +6,7 @@ Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge 
 
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Şu an Faz 0-2 hazır: 24 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO ve reklam skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
+> **Yapım aşamasında.** Şu an Faz 0-3 hazır: 41 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO, reklam, içerik, büyüme ve araştırma skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
 
 ## Kimler için
 
@@ -122,6 +122,23 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 - "Aylık 20.000 TL bütçeyle Google ve Meta reklamı nasıl yönetmeliyim?" (`reklam-yonetimi`)
 - "Meta reklamı için 5 farklı görsel ve metin varyasyonu hazırla" (`reklam-kreatifi`)
 - "Trendyol'daki ürün sayfamı başlık, görsel ve açıklama açısından iyileştir" (`pazaryeri-listeleme`)
+- "Mevcut müşterilerime ne sormalıyım, ürünümü neden aldıklarını nasıl öğrenirim?" (`musteri-arastirmasi`)
+- "Ana rakibimin güçlü ve zayıf yanlarını çıkarmak istiyorum" (`rakip-profili`)
+- "Rakibime alternatif arayanlar için bir karşılaştırma sayfası hazırla" (`karsilastirma-sayfalari`)
+- "Müşterilerin satın alma kararını etkileyen psikolojik ilkeler neler, mağazamda nasıl kullanırım?" (`pazarlama-psikolojisi`)
+- "Butik otelim için üç aylık bir blog içerik planı çıkar" (`icerik-stratejisi`)
+- "Her şehir için ayrı sayfa üreterek aramada yer almak istiyorum" (`programatik-seo`)
+- "Sitem için başka sitelerden nasıl bağlantı alabilirim?" (`baglanti-kazanma`)
+- "E-posta listem için indirilebilir bir rehber hazırlamak istiyorum" (`lead-miknatisi`)
+- "Sitemde ziyaretçi çekecek ücretsiz bir hesaplama aracı yapmak istiyorum" (`ucretsiz-araclar`)
+- "Müşterilerim arkadaşlarını getirsin, tavsiye programı nasıl kurarım?" (`tavsiye-programi`)
+- "Ana sayfadaki düğme renginin satışa etkisini A/B testiyle ölçmek istiyorum" (`ab-testi`)
+- "Satışlarım hangi reklamdan ya da kanaldan geliyor, nasıl anlarım?" (`atif-modeli`)
+- "Instagram ve TikTok için haftalık içerik takvimi hazırla" (`sosyal-medya`)
+- "Ürün tanıtımı için 30 saniyelik kısa bir video senaryosu yaz" (`video`)
+- "Ürünlerim için pazarlama görseli hazırlatmak istiyorum, nasıl tarif ederim?" (`gorsel`)
+- "Mikro influencer'larla işbirliği yapmak istiyorum, nasıl ilerlemeliyim?" (`etkileyici-pazarlama`)
+- "Rakibimin neden hızlı büyüdüğünü çözümlemek istiyorum" (`rakip-buyume-analizi`)
 
 ## Skill listesi
 
@@ -156,23 +173,23 @@ Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://gith
 | `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` | ✅ Hazır |
 | `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` | ✅ Hazır |
 | `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
-| `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` | ⏳ Faz 3 |
-| `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` | ⏳ Faz 3 |
-| `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` | ⏳ Faz 3 |
-| `sosyal-medya` | Sosyal medya içerik ve paylaşım planı | `social` | ⏳ Faz 3 |
-| `video` | Pazarlama videosu fikri ve senaryosu | `video` | ⏳ Faz 3 |
-| `gorsel` | Pazarlama görselleri üretimi | `image` | ⏳ Faz 3 |
-| `etkileyici-pazarlama` | Influencer işbirlikleri | `influencer-marketing` | ⏳ Faz 3 |
-| `musteri-arastirmasi` | Müşteriyi dinleme ve araştırma | `customer-research` | ⏳ Faz 3 |
-| `rakip-profili` | Rakip profili çıkarma | `competitor-profiling` | ⏳ Faz 3 |
-| `karsilastirma-sayfalari` | Rakiple karşılaştırma ve alternatif sayfaları | `competitors` | ⏳ Faz 3 |
-| `rakip-buyume-analizi` | Rakibin büyüme yöntemlerini çözümleme | `reverse-engineer-marketing` | ⏳ Faz 3 |
-| `pazarlama-psikolojisi` | Satın alma davranışını etkileyen ilkeler | `marketing-psychology` | ⏳ Faz 3 |
-| `ab-testi` | A/B testi tasarlama ve sonuç okuma | `ab-testing` | ⏳ Faz 3 |
-| `atif-modeli` | Satışın hangi kanaldan geldiğini belirleme | `attribution` | ⏳ Faz 3 |
-| `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` | ⏳ Faz 3 |
-| `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` | ⏳ Faz 3 |
-| `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` | ⏳ Faz 3 |
+| `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` | ✅ Hazır |
+| `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` | ✅ Hazır |
+| `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` | ✅ Hazır |
+| `sosyal-medya` | Sosyal medya içerik ve paylaşım planı | `social` | ✅ Hazır |
+| `video` | Pazarlama videosu fikri ve senaryosu | `video` | ✅ Hazır |
+| `gorsel` | Pazarlama görselleri üretimi | `image` | ✅ Hazır |
+| `etkileyici-pazarlama` | Influencer işbirlikleri | `influencer-marketing` | ✅ Hazır |
+| `musteri-arastirmasi` | Müşteriyi dinleme ve araştırma | `customer-research` | ✅ Hazır |
+| `rakip-profili` | Rakip profili çıkarma | `competitor-profiling` | ✅ Hazır |
+| `karsilastirma-sayfalari` | Rakiple karşılaştırma ve alternatif sayfaları | `competitors` | ✅ Hazır |
+| `rakip-buyume-analizi` | Rakibin büyüme yöntemlerini çözümleme | `reverse-engineer-marketing` | ✅ Hazır |
+| `pazarlama-psikolojisi` | Satın alma davranışını etkileyen ilkeler | `marketing-psychology` | ✅ Hazır |
+| `ab-testi` | A/B testi tasarlama ve sonuç okuma | `ab-testing` | ✅ Hazır |
+| `atif-modeli` | Satışın hangi kanaldan geldiğini belirleme | `attribution` | ✅ Hazır |
+| `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` | ✅ Hazır |
+| `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` | ✅ Hazır |
+| `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` | ✅ Hazır |
 | `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` | ⏳ Faz 4 |
 | `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` | ⏳ Faz 4 |
 | `pazarlama-donguleri` | Kendini besleyen büyüme döngüleri | `marketing-loops` | ⏳ Faz 4 |
@@ -214,6 +231,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-2 are ready (24 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, and the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`); the remaining skills follow in phases. The repo is private for now; the date it goes public is not set yet.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-3 are ready (41 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`, and the growth, content and research skills); the remaining skills follow in phases. The repo is private for now; the date it goes public is not set yet.
 
 Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.

@@ -1,5 +1,12 @@
 # PROGRESS
 
+### [2026-12-01 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 3 (17 skill: musteri-arastirmasi, rakip-profili, karsilastirma-sayfalari, pazarlama-psikolojisi, icerik-stratejisi, programatik-seo, baglanti-kazanma, lead-miknatisi, ucretsiz-araclar, tavsiye-programi, ab-testi, atif-modeli, sosyal-medya, video, gorsel, etkileyici-pazarlama, rakip-buyume-analizi) içerik olarak tamamlandı. README durum tablosu (41 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.3.0] - 2026-12-01` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.3.0. Gerçek oturum denemesi sonuçları `.superpowers/sdd/2026-11-30-marketingskills-tr-faz3/task-22-report.md` içinde.
+- **Son Commit:** 1f5c3b5 feat: complete rakip-buyume-analizi industry guides
+- **Aktif Branch:** feature/faz-3
+- **Sıradaki İlk İş (Next Action):** Faz 3 bağımsız incelemesi ve düzeltme dalgası; ardından PR/merge, kullanıcı onayıyla `v0.3.0` (repo private kalır) ve Faz 4 planı.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 3 incelemesi henüz yapılmadı (en az 20 olgu iddiası resmî kaynakla doğrulanacak). Düzenlenmiş sektörlerde temkin ve mevzuat atıf kuralı incelemede ayrıca kontrol edilecek.
+
 ### [2026-11-30 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 2 (14 skill: donusum-optimizasyonu, metin-yazarligi, metin-duzeltme, teklif-tasarimi, acilir-pencereler, yapisal-veri, seo-denetimi, site-mimarisi, analitik, donusum-takibi, yapay-zeka-seo, reklam-yonetimi, reklam-kreatifi, pazaryeri-listeleme) tamamlandı. README durum tablosu (24 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.2.0] - 2026-11-30` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.2.0. Gerçek oturum denemesi (4 cümle: dönüşüm, yapısal veri, reklam, pazaryeri): dördünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (Trendyol, TL, taksit, KVKK/çerez onayı).
 - **Son Commit:** 709aff0 chore: address minor phase 2 review findings

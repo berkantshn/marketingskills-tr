@@ -4,6 +4,13 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-01
+
+### Eklenenler
+- Faz 3: büyüme, içerik ve araştırma için 17 skill: `musteri-arastirmasi`, `rakip-profili`, `karsilastirma-sayfalari`, `pazarlama-psikolojisi`, `icerik-stratejisi`, `programatik-seo`, `baglanti-kazanma`, `lead-miknatisi`, `ucretsiz-araclar`, `tavsiye-programi`, `ab-testi`, `atif-modeli`, `sosyal-medya`, `video`, `gorsel`, `etkileyici-pazarlama`, `rakip-buyume-analizi`.
+- `rakip-buyume-analizi` ve diğer skill'ler Türkiye'ye uyarlandı; 31 sektör rehberi Türkiye pazarına göre yazıldı.
+- Düzenlenmiş sektörlerde reklam ve içerik önerileri temkinli tutuldu; ilgili mevzuat için `pazarlama-mevzuati` skill'ine yönlendirilir.
+
 ## [0.2.0] - 2026-11-30
 
 ### Eklenenler
