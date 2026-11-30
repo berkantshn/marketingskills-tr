@@ -72,7 +72,7 @@ Her türün yanında **ileti türü** satırı var. Bilgilendirme iletisi onay g
 **Tetikleyici**: Mevcut kullanıcı bir ekip arkadaşını davet eder
 **Amaç**: Davet edilen kişiyi etkinleştirmek
 **Alıcı**: Davet edilen kişi
-**İleti türü**: Davet, mevcut bir kullanıcının talebiyle gider; tanıtım eklenmemeli. Davet edilenin henüz seninle bir ilişkisi olmadığı için sınır durumdur; hatırlatma sayısını az tut.
+**İleti türü**: Davet, mevcut bir kullanıcının talebiyle gider; tanıtım eklenmemeli. Davet edilenin henüz seninle bir ilişkisi olmadığı için sınır durumdur; hatırlatma sayısını az tut. Teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 
 - E-posta 1: Davet edildin (hemen)
 - E-posta 2: Kabul edilmediyse hatırlatma (2. gün)
@@ -134,7 +134,7 @@ Uygulama içi yükseltme ekranları için `pazarlama:odeme-duvari`.
 **Tetikleyici**: Müşteri kilometre taşı (30/60/90. gün, önemli bir başarı, çözülmüş destek talebi)
 **Amaç**: G2, Capterra, App Store, Google Play, Google İşletme Profili veya pazaryeri yorumlarında sosyal kanıt üretmek
 **Biçim**: Tek e-posta
-**İleti türü**: Belirsiz; tanıtım içermese de güvenli yol onaylı listeye göndermek
+**İleti türü**: Belirsiz; tanıtım içermese de güvenli yol onaylı listeye göndermek. Teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 
 **En iyi zamanlama**:
 - Olumlu bir destek deneyiminden sonra
@@ -202,7 +202,7 @@ Risk sinyalleri ve elde tutma stratejisi için `pazarlama:abone-kaybi`.
 **Tetikleyici**: Zamana bağlı (çeyreklik) veya olaya bağlı (kilometre taşı sonrası)
 **Amaç**: Memnuniyeti ölçmek, tavsiye edenleri ve kötüleyenleri belirlemek
 **Biçim**: Tek e-posta
-**İleti türü**: Belirsiz; anket tanıtım içermiyorsa bilgilendirmeye yakındır, sınır durumda hukukçuna sor
+**İleti türü**: Belirsiz; anket tanıtım içermiyorsa bilgilendirmeye yakındır, sınır durumda hukukçuna sor. Teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 
 NPS (Net Promoter Score, tavsiye puanı): "Bizi bir arkadaşına tavsiye etme olasılığın 0-10 arası kaç?" sorusuna dayanan ölçüt.
 

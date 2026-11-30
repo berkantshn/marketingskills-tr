@@ -2,7 +2,7 @@
 name: eposta-akislari
 description: "Otomatik e-posta akışları: hoş geldin, ilk kullanım (onboarding), besleme (nurture), yeniden etkileşim ve geri kazanım (win-back); ne zaman ne gönderilir, konu satırı ve önizleme metni, akış işe yarıyor mu. Türkiye'ye göre: her akışın bilgilendirme mi ticari elektronik ileti mi olduğu, ticari iletide İYS onayı ve kolay ret, sen/siz hitabıyla yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok, sahte 'Ynt:' yok), bayram, Efsane Cuma, 11.11 ve yılbaşı akışları, SPF/DKIM/DMARC ve Gmail/Yahoo toplu gönderici kuralları. 'Hoş geldin e-postası yaz', 'kayıt olanlara hangi e-postaları gönderelim', 'e-posta dizisi kur', 'sepeti terk edene e-posta', 'e-postalarımız açılmıyor', 'bülten', 'email sequence', 'drip campaign', 'nurture', 'lifecycle email', 'win-back email' gibi isteklerde tetiklenir. Soğuk e-posta için pazarlama:soguk-eposta, uygulama içi ilk kullanım için pazarlama:ilk-kullanim, SMS için pazarlama:sms-ve-whatsapp."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: emails
   upstream_version: 2.1.9
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -112,7 +112,7 @@ Türkiye'de bir akışı tasarlarken ilk karar budur, çünkü kime gönderebile
 | Bülten, ürün haberleri, sezon kampanyası | Ticari | Konu satırı ve içerik onaya uygun olsun |
 | Tavsiye programı, çapraz satış, yorum isteği | Ticari veya belirsiz | Belirsizse onaylı listeye gönder |
 
-Tablo genel eğilimdir; sınır durumlarda hukukçuna danış. Belirsiz kaldığında güvenli yol, e-postayı ticari sayıp yalnız onaylı alıcılara göndermektir.
+Tablo genel eğilimdir; sınır durumlarda hukukçuna danış. Henüz satın alma yapmamış ücretsiz veya deneme kullanıcısına giden kurulum ve kullanım e-postaları, yorum isteği, ekip daveti ve iptal sonrası anket gibi sınır durumlar teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Belirsiz kaldığında güvenli yol, e-postayı ticari sayıp yalnız onaylı alıcılara göndermektir.
 
 **Uygulamaya çevirisi:**
 
@@ -189,7 +189,7 @@ Ana e-postalar:
 6. Ana özellik (9-11. gün)
 7. Dönüşüm (12-14. gün)
 
-1. e-posta dışındakiler çoğunlukla ticari iletidir; onayı olmayan alıcıda dizi 1. e-postada biter veya yalnız ürün kullanımına dair bilgilendirme e-postalarıyla sürer.
+1. e-posta dışındakiler çoğunlukla ticari iletidir. Ürün kullanımına dair e-postalar da alıcı henüz satın alma yapmamışsa sınır durumdur (bkz. "Önce ileti türünü belirle"). Onayı olmayan alıcıda dizi 1. e-postada biter; satın almış müşteride yalnız ürün kullanımına dair bilgilendirme e-postalarıyla sürebilir.
 
 ### Lead besleme dizisi (satış öncesi)
 **Uzunluk**: 2-3 haftada 6-8 e-posta

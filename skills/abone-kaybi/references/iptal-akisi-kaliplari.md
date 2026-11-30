@@ -253,7 +253,7 @@ Geri bildirimin için teşekkürler. Seni yeniden görmek isteriz.
 |--------|--------|--------|
 | Hemen | Erişimin bitiş tarihini içeren onay e-postası | Bilgilendirme |
 | 1. gün | (Hiçbir şey; ısrarcı görünme) | — |
-| 7. gün | Genel deneyim hakkında kısa memnuniyet anketi | Tanıtım içermesin; abonelik bittiği için güvenli yol yalnız onayı olanlara göndermek |
+| 7. gün | Genel deneyim hakkında kısa memnuniyet anketi | Tanıtım içermesin; abonelik bittiği için güvenli yol yalnız onayı olanlara göndermek (sınır durum: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları")) |
 | 30. gün | Son yenilikleri anlatan "neler değişti" iletisi | Ticari ileti |
 | 60. gün | İptal nedeni çözüldüyse o nedene özel ileti | Ticari ileti |
 | 90. gün | Özel teklifle son geri kazanım denemesi | Ticari ileti |

@@ -2,7 +2,7 @@
 name: ilk-kullanim
 description: "Yeni kullanıcının ilk kullanım deneyimi (onboarding) ve aktivasyon: kayıttan sonraki ilk oturumda ne olmalı, aha anı (ürünün işe yaradığının hissedildiği an) nasıl bulunur ve öne çekilir, değere ulaşma süresi, kurulum kontrol listesi, boş ekranlar, ürün turu, bildirim izninin ne zaman isteneceği, takılıp kalan kullanıcıyı geri kazanma. Türkiye'ye göre: hoş geldin formunda KVKK aydınlatması ile açık rızanın ayrı tutulması, ilk kullanım e-postasında bilgilendirme ve ticari ileti ayrımı, sen/siz hitabıyla Türkçe boş ekran, kontrol listesi ve hata metinleri. 'Kullanıcılar kayıt olup bir daha girmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük', 'kurulum adımlarını sadeleştir', 'boş ekran metni yaz', 'onboarding', 'activation', 'aha moment', 'time to value', 'empty state', 'onboarding checklist', 'product tour' gibi isteklerde tetiklenir. Kayıt formunun kendisi için pazarlama:kayit-akisi, ilk kullanım e-postaları için pazarlama:eposta-akislari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: onboarding
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -227,7 +227,7 @@ Bildirim izninde platformların resmî belgelerinde yazanlar:
 
 Bu yüzden iki platformda da sistem penceresinden önce kendi **ön izin ekranını** göster: ne tür bildirim geleceğini ve kullanıcının ne kazanacağını söyle ("Siparişin kargoya verilince haber verelim mi?"). Kullanıcı "Şimdi değil" derse sistem penceresini hiç açma, hakkını sonraki uygun ana sakla.
 
-**Bildirim içeriği ve mevzuat:** İYS onayları arama, SMS ve e-posta kanalları için tutulur; uygulama bildiriminin (push) tanıtım amaçlı kullanımının bu kurallar karşısındaki durumu `pazarlama:pazarlama-mevzuati` referanslarında henüz netleşmiş değil. Güvenli yol: hizmetle ilgili bildirimleri (sipariş, hatırlatma, güvenlik) tanıtım bildirimlerinden ayır, kullanıcıya bildirim türlerini ayrı ayrı kapatma imkânı ver ve tanıtım bildirimini ayrı bir izinle gönder. SMS ve e-posta için kurallar: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
+**Bildirim içeriği ve mevzuat:** İYS onayları arama, SMS ve e-posta kanalları için tutulur; uygulama bildiriminin (push) tanıtım amaçlı kullanımının bu kurallar karşısındaki durumu `pazarlama:pazarlama-mevzuati` referanslarında henüz netleşmiş değil (teyit bekliyor: `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). Güvenli yol: hizmetle ilgili bildirimleri (sipariş, hatırlatma, güvenlik) tanıtım bildirimlerinden ayır, kullanıcıya bildirim türlerini ayrı ayrı kapatma imkânı ver ve tanıtım bildirimini ayrı bir izinle gönder. SMS ve e-posta için kurallar: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
 
 ---
 
@@ -258,7 +258,7 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `reference
 - Belirli bir eylem çağrısıyla (CTA) ürüne geri getirmeli
 - Kullanıcının yaptıklarına göre kişiselleşmeli
 
-**Bilgilendirme mi, ticari ileti mi?** Kurulumu tamamlatmaya, ürünün kullanımına ve hesabın durumuna dair e-posta ve SMS'ler genel olarak bilgilendirme iletisidir. İçine indirim, yükseltme teklifi veya başka bir ürünün tanıtımını koyduğunda ticari iletiye dönüşür; önceden onay ve İYS kontrolü gerekir. Sınır durumlar (ör. hiç satın almamış deneme kullanıcısına gönderilen kullanım ipuçları) için bkz. `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve gerekirse hukukçuya danış. Hukuki tavsiye değildir.
+**Bilgilendirme mi, ticari ileti mi?** Satın alınan hizmetin kurulumuna, kullanımına ve hesabın durumuna dair e-posta ve SMS'ler genel olarak bilgilendirme iletisidir. İçine indirim, yükseltme teklifi veya başka bir ürünün tanıtımını koyduğunda ticari iletiye dönüşür; önceden onay ve İYS kontrolü gerekir. Henüz satın alma yapmamış ücretsiz plan veya deneme kullanıcısına giden kurulum ve kullanım ipuçları ise sınır durumdur; hangi gruba girdiği doğrulanmadı, güvenli yol bunları yalnız onaylı alıcılara göndermektir. Kural: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; sınır durum: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir.
 
 E-posta dizisinin yazımı ve zamanlaması için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
 

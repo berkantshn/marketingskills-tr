@@ -2,7 +2,7 @@
 name: sms-ve-whatsapp
 description: "SMS, MMS ve WhatsApp pazarlaması: terk edilen sepet, sipariş sonrası, geri kazanım (win-back) ve kampanya mesajları, WhatsApp şablonları ve 24 saatlik pencere, SMS mi e-posta mı, bu mesajı göndermek serbest mi. Türkiye'ye göre: ticari SMS'te İYS onayı, ret yolu ve MERSİS'li alt bilgi, bilgilendirme ile ticari ileti ayrımı, başlık (gönderici adı) onayı, Türkçe karakterin SMS'i pahalılaştırması (UCS-2, parça sayısı), Netgsm, İleti Merkezi, Verimor, Mutlucell gibi sağlayıcılar, WhatsApp'ın İYS karşısındaki belirsiz durumu, WhatsApp'tan satış ve WhatsApp'a tıklatan reklamlar. 'Kampanya SMS'i yaz', 'sepeti terk edene SMS', 'toplu SMS atmak istiyorum', 'SMS başlığı nasıl alınır', 'WhatsApp'tan kampanya gönderebilir miyim', 'WhatsApp Business API', 'WhatsApp şablonu reddedildi', 'İYS onayı olmadan SMS', 'SMS marketing', 'text message marketing', 'WhatsApp marketing' gibi isteklerde tetiklenir. E-posta için pazarlama:eposta-akislari, telefonla kayıt ve doğrulama kodu ekranı için pazarlama:kayit-akisi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: sms
   upstream_version: 1.1.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -109,7 +109,7 @@ Türkiye'de her akışta ilk karar budur, çünkü kime gönderebileceğini beli
 | Geri kazanım, yeniden sipariş, çapraz satış | Ticari |
 | Yorum isteği | Belirsiz; ödül varsa ticari |
 
-Belirsiz kaldığında mesajı ticari say ve yalnız onaylı alıcıya gönder. Örnek onay metinleri, ret yönetimi ve kayıt tutma: [references/onay-ve-ret.md](references/onay-ve-ret.md).
+Belirsiz kaldığında mesajı ticari say ve yalnız onaylı alıcıya gönder; sınır durumlar (yorum isteği, doğrulama kodu, ret numarası ve ret kelimesi, onay karşılığı indirim) teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Örnek onay metinleri, ret yönetimi ve kayıt tutma: [references/onay-ve-ret.md](references/onay-ve-ret.md).
 
 ---
 

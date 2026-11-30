@@ -175,4 +175,4 @@ Yurt dışına satış yapıyorsan:
 - **Tahsilat**: Yurt dışı tahsilatta Stripe, Paddle gibi servisler kullanılır; Türkiye'deki satışlar için iyzico, PayTR gibi yerel altyapılarla karşılaştır. Yurt dışından gelen ödemelerin vergi ve döviz tarafını mali müşavirle netleştir.
 - **Fiyat arbitrajı**: Türkiye fiyatı çok düşükse yurt dışındaki kullanıcıların Türkiye fiyatından almaya çalışması (ör. mağaza ülkesini değiştirerek) bir risk olarak hesaba katılır.
 
-Türkiye'deki müşterilere döviz cinsinden veya dövize endeksli fiyat sunmayı düşünüyorsan uygunluğunu önce mali müşavir veya hukukçuyla teyit et; bu konu `pazarlama:pazarlama-mevzuati` içinde henüz yer almıyor. Tüketiciye gösterilen fiyatın TL olması için bkz. `references/reklam-ve-etkileyici.md`.
+Türkiye'deki müşterilere döviz cinsinden veya dövize endeksli fiyat sunmayı düşünüyorsan uygunluğunu önce mali müşavir veya hukukçuyla teyit et; bu konu doğrulanmadı ve teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Tüketiciye gösterilen fiyatın TL olması için bkz. `references/reklam-ve-etkileyici.md`.

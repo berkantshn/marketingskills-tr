@@ -143,7 +143,7 @@ Türkiye'de telefonla kayıt, özellikle mobil uygulamalarda, yemek ve market si
 
 **SMS sağlayıcısı ve maliyet:** Türkiye'de doğrulama SMS'i için Netgsm, İleti Merkezi, Verimor, Mutlucell gibi yerel sağlayıcılar kullanılır (liste: `tools/TURKIYE.md`, "SMS ve WhatsApp" bölümü). Gönderici adı (başlık) onayını ve fiyatlandırmayı sağlayıcıdan teyit et. Her SMS para demektir: kötü niyetli toplu kod istekleri (SMS pompalama) faturayı şişirebilir. Numara, cihaz ve IP başına gönderim sınırı koy ve olağandışı artışı izle.
 
-**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`).
+**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; doğrulama kodu SMS'i mevzuatta ayrıca sayılmadığından teyit bekleyen sınır durumlar arasında: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`).
 
 ### e-Devlet ile giriş
 

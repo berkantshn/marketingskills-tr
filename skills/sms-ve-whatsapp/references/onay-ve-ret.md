@@ -48,7 +48,7 @@ Bu çerçeve, orijinal paketteki ABD telefon pazarlaması yasasının, ABD opera
 | Yorum isteği | Belirsiz | Yorum karşılığı indirim varsa ticari; belirsizse onaylı listeye gönder |
 | Geri kazanım, yeniden sipariş hatırlatması | Ticari | |
 
-Belirsiz kaldığında güvenli yol, mesajı ticari sayıp yalnız onaylı alıcıya göndermektir. Ret eden müşteri bilgilendirme mesajlarını almaya devam eder.
+Belirsiz kaldığında güvenli yol, mesajı ticari sayıp yalnız onaylı alıcıya göndermektir. Sınır durumların listesi: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Ret eden müşteri bilgilendirme mesajlarını almaya devam eder.
 
 ---
 

@@ -2,7 +2,7 @@
 name: abone-kaybi
 description: "Abone kaybını (churn) azaltma: müşteriler neden iptal ediyor, indirim mi dondurma mı sunmalı; iptal akışı, çıkış anketi, elde tutma teklifleri, abonelik dondurma, paket düşürme, başarısız ödeme kurtarma (dunning) ve risk sinyalleri. Türkiye'ye göre: iptalin kayıttan zor olamayacağı kuralı ve teklifin iptali engellememesi, kart son kullanma tarihi, limit yetersizliği, 3D Secure ve banka retlerinde iyzico/PayTR ile yeniden deneme ve kart güncelleme, App Store / Google Play ek süre (grace period) ve hesap bekletme, bilgilendirme ile ticari ileti farkı. 'Müşteriler aboneliği iptal ediyor', 'iptal akışı nasıl olmalı', 'giden müşteriye indirim vereyim mi', 'ödeme alınamadı e-postası', 'kart limiti yetersiz', 'abonelik dondurma', 'churn', 'cancel flow', 'save offer', 'dunning', 'failed payment', 'involuntary churn' gibi isteklerde tetiklenir. Geri kazanım e-postaları için pazarlama:eposta-akislari, uygulama içi yükseltme ekranları için pazarlama:odeme-duvari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: churn-prevention
   upstream_version: 2.0.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -113,7 +113,7 @@ Bunun iptal akışına çevirisi:
 - Teklif ekranı hata verirse iptal yine gerçekleşmeli. Akışın bozulması müşterinin iptal hakkını ortadan kaldırmaz.
 - İptal onayı ekranda kalmasın, e-postayla da gitsin.
 - Yıllık planda iptal eden tüketiciye ödediği tutarın kalan kısmının iadesi ve iptalin ne zaman uygulanacağı mevzuatta ayrıca düzenlenmiş; "dönem sonuna kadar kullan, iade yok" kurgusunu hukukçuna danışmadan kullanma (`references/tuketici-ve-abonelik.md`). Tüketicinin yasal hakkı olan iptali veya iadeyi "bize özel güvence" gibi sunma (`references/reklam-ve-etkileyici.md`).
-- Kurumsal (B2B) müşteride hangi kuralların uygulanacağı sözleşmeye ve müşterinin tüketici sayılıp sayılmadığına bağlıdır; bunu hukukçuna sor. Güvenli yol her durumda iptali engellememektir.
+- Kurumsal (B2B) müşteride hangi kuralların uygulanacağı sözleşmeye ve müşterinin tüketici sayılıp sayılmadığına bağlıdır; bunu hukukçuna sor (teyit bekleyen konu: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Tüketici mevzuatının kurumsal (B2B) aboneliklere uygulanması"). Güvenli yol her durumda iptali engellememektir.
 
 Gizlenmiş iptal düğmesi Türkiye'de hızla Şikayetvar şikâyetine, mağaza yorumuna ve sosyal medya paylaşımına dönüşür. Kısa vadede kurtardığın abone, uzun vadede kaybettiğin yeni müşteriden pahalıya gelir.
 
