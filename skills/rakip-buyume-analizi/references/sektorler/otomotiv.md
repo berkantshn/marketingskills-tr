@@ -76,7 +76,7 @@ Bu rehberi bayiler ve bayi grupları, otomobil üreticileri ve distribütörler,
 | Sahipleri geri getiren servis hatırlatmaları ve kampanyaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Satış ve servis sonrası yorum isteği | `pazarlama:tavsiye-programi` |
 | Araç sahibi tavsiye programı | `pazarlama:tavsiye-programi` |
-| Test sürüşü ve sahip etkinlikleri | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Test sürüşü ve sahip etkinlikleri | `pazarlama:etkinlikler` |
 | Canlı stoğa bağlı stok ve servis reklamları | `pazarlama:reklam-yonetimi` |
 
 ## Sorulacak ölçütler

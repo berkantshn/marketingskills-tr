@@ -85,7 +85,7 @@ Bu tablo yalnız ürünün ve tanıtımın yasal olduğu pazarlar içindir; Tür
 | Üyelik kulübü veya sadakat programı (yasal pazarlarda) | `pazarlama:tavsiye-programi`, `pazarlama:teklif-tasarimi` |
 | Perakendeci ve basınla yeni pazar lansmanı (yasal pazarlarda) | `pazarlama:lansman`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Sağlık iddiası taşımadan sıralanan eğitici içerik (ürün tanıtımı olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:seo-denetimi` |
-| Sektör fuarları ve B2B etkinlikler | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Sektör fuarları ve B2B etkinlikler | `pazarlama:etkinlikler` |
 | Uyumlu içerik üreticisi ve elçi programları (yalnız tanıtımın yasal olduğu pazarlarda) | `pazarlama:etkileyici-pazarlama` |
 
 ## Sorulacak ölçütler

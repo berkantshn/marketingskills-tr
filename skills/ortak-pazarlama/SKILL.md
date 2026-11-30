@@ -158,7 +158,7 @@ Tam sınıflandırma, kurulum biçimleri, ekonomi, örnekler ve nereden başlana
 | **Fuarda stant paylaşımı** | Orta | Maliyet bölüşümü, kitle örtüşmesi |
 | **Ortak kahvaltı veya akşam yemeği** | Düşük | Etkinlik sırasında ilişki kurma |
 
-Etkinliğin kendisini (kayıt, tanıtım, akış, sonrası) planlamak için `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`).
+Etkinliğin kendisini (kayıt, tanıtım, akış, sonrası) planlamak için `pazarlama:etkinlikler`.
 
 ### Ürün ve entegrasyon pazarlaması
 
@@ -394,7 +394,7 @@ Uygulama için orijinalin [araç kaydı](https://github.com/coreyhaines31/market
 |---|---|
 | Müşteri tavsiye programı, satış ortaklığı (affiliate) işleyişi | `pazarlama:tavsiye-programi` |
 | Ortaklarla ürün lansmanı, "ödünç kanal" olarak ortak pazarlama | `pazarlama:lansman` |
-| Ortak webinar, fuar, buluşma | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Ortak webinar, fuar, buluşma | `pazarlama:etkinlikler` |
 | Ortak içerikten ve iş ortaklarından bağlantı kazanmak | `pazarlama:baglanti-kazanma` |
 | Ortak içerik planı | `pazarlama:icerik-stratejisi` |
 | Ortak e-kitap veya rehberle lead toplama | `pazarlama:lead-miknatisi` |

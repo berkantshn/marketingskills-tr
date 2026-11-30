@@ -77,7 +77,7 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (aydınlatma,
 - **Kayıt ve görüntü:** Webinar kaydını yayımlayacaksan katılımcıların görüntü ve sesine dikkat et; konuşmacılarla kayıt ve yeniden kullanım iznini yazılı olarak al (`references/telif-ve-marka.md`).
 - **Takvim:** Bayram arifelerinden, uzun tatillerden ve kitlenin yoğun dönemlerinden (ör. mali müşavirler için beyanname dönemleri, e-ticarette Efsane Cuma haftası) kaçın; en uygun gün ve saati kendi kitlenle sına.
 
-Etkinliğin planlanması ve tanıtımı için `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`).
+Etkinliğin planlanması ve tanıtımı için `pazarlama:etkinlikler`.
 
 ---
 

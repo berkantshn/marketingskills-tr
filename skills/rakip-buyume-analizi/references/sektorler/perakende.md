@@ -80,7 +80,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 | Lokasyon başına yerel yorum programı | `pazarlama:tavsiye-programi` |
 | Sadakat programı ve e-posta akışları | `pazarlama:eposta-akislari`, `pazarlama:teklif-tasarimi` |
 | Uygulama yükleme ve ilk kullanım atağı | `pazarlama:uygulama-magazasi`, `pazarlama:ilk-kullanim` |
-| Kampanya ve etkinlik takvimi | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Kampanya ve etkinlik takvimi | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:etkinlikler` |
 | Her mağaza için açılış lansmanları | `pazarlama:lansman`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Uyumlu onayla SMS teklifleri | `pazarlama:sms-ve-whatsapp` |
 | Pazaryeri mağazasını mağaza zincirinin yanında yönetmek | `pazarlama:pazaryeri-listeleme` |

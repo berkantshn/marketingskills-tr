@@ -108,7 +108,7 @@ Cevaplar zayıfsa önce daha hafif bir yol öner: WhatsApp kanalı veya e-posta 
 1. **Üyelerin nerede koptuğunu bul:** Katılıp hiç yazmıyorlar mı? Bir kez yazıp kayboluyorlar mı? Sızıntının olduğu aşamayı belirle.
 2. **Yeni üye yolculuğu kur:** Sabitlenmiş karşılama mesajı, bir "kendini tanıt" kanalı veya konusu, topluluk yöneticisinden kısa bir karşılama mesajı, açık bir "buradan başla" yolu. Şablonlar: [references/moderasyon-ve-kurallar.md](references/moderasyon-ve-kurallar.md).
 3. **Üyelerin başarılarını görünür kıl:** Üye projelerini, yorumlarını, dönüm noktalarını öne çıkar. Bu kimliği güçlendirir ve katılmanın karşılığı olduğunu gösterir. Üyenin adını, fotoğrafını veya paylaşımını topluluk dışında (site, reklam, sosyal medya) kullanacaksan önce izin al: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (reklamda müşteri adı ve yorumu), `references/reklam-ve-etkileyici.md` (yorumların reklamda kullanımı) (hukuki tavsiye değildir).
-4. **Düzenli ritüeller kur:** Haftalık konular ("Bu hafta ne üzerinde çalışıyorsun?"), aylık soru-cevap (AMA), sezonluk meydan okumalar. Ritüel alışkanlık yaratır. Türkiye takviminden örnekler: Ramazan'da iftar sonrası canlı yayın, yaz sezonu öncesi satıcı hazırlık haftası, Efsane Cuma / Black Friday öncesi kampanya hazırlık oturumu. Etkinliğin kendisini planlamak için `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`).
+4. **Düzenli ritüeller kur:** Haftalık konular ("Bu hafta ne üzerinde çalışıyorsun?"), aylık soru-cevap (AMA), sezonluk meydan okumalar. Ritüel alışkanlık yaratır. Türkiye takviminden örnekler: Ramazan'da iftar sonrası canlı yayın, yaz sezonu öncesi satıcı hazırlık haftası, Efsane Cuma / Black Friday öncesi kampanya hazırlık oturumu. Etkinliğin kendisini planlamak için `pazarlama:etkinlikler`.
 5. **Güç kullanıcılarını bul ve onlara yatırım yap:** Orijinal pakete göre üyelerin yaklaşık %1'i değerin büyük kısmını üretir. Onlara tanınma, erken erişim, moderatör rolü veya ürüne doğrudan geri bildirim yolu ver.
 
 ### Marka elçisi ve savunucu programı kurmak
@@ -263,7 +263,7 @@ Her zaman somut ol. "Tutarlı ol", "değer kat" gibi genel tavsiyeler işe yaram
 | Ücretli içerik üreticisi ve etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
 | Sosyal medya içeriği, WhatsApp kanalı paylaşımları | `pazarlama:sosyal-medya` |
 | WhatsApp Business, toplu mesaj, SMS | `pazarlama:sms-ve-whatsapp` |
-| Topluluk etkinliği, webinar, buluşma | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Topluluk etkinliği, webinar, buluşma | `pazarlama:etkinlikler` |
 | Üyelerin ihtiyaçlarını ve dilini anlamak | `pazarlama:musteri-arastirmasi` |
 | Topluluğu elde tutma ile birlikte kullanmak | `pazarlama:abone-kaybi` |
 | İlk kullanım ve aktivasyona topluluk adımı eklemek | `pazarlama:ilk-kullanim` |

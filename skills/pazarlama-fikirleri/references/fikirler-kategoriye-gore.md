@@ -326,35 +326,35 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 65. **Canlı webinar** (Live Webinars): Uzmanlığını gösteren ve aday getiren eğitici webinarlar düzenle.
     - Durum: **Uyarlanarak uygulanabilir.** Türkçe webinar az olduğu için katılım şansı yüksektir; saat seçiminde iş saatleri ve Ramazan gibi dönemleri hesaba kat. Kayıt formunda yukarıdaki kurallar.
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 66. **Sanal zirveler** (Virtual Summits): Çok konuşmacılı çevrim içi etkinliklerle farklı bakış açılarıyla kitle çek.
     - Durum: **Türkiye'de uygulanabilir.**
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 67. **Yol gösterileri** (Roadshows): Ürünü şehir şehir gezdirerek müşteriyle yüz yüze buluş.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de büyük şehirler ve sanayi bölgeleri doğal duraklardır; sektör odaları ve dernekler ev sahibi olabilir.
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 68. **Yerel buluşmalar** (Local Meetups): Önemli pazarlarda yerel buluşmalar düzenle veya katıl.
     - Durum: **Türkiye'de uygulanabilir.**
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 69. **Buluşma sponsorluğu** (Meetup Sponsorship): İlgili buluşmalara sponsor olarak yerel kitleye ulaş.
     - Durum: **Türkiye'de uygulanabilir.**
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 70. **Konferansta konuşma** (Conference Speaking): Sektör konferanslarında konuşarak ilgili kitleye ulaş.
     - Durum: **Türkiye'de uygulanabilir.**
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 71. **Kendi konferansın** (Conferences): Kendi konferansını düzenleyerek sektörün merkezine yerleş.
     - Durum: **Türkiye'de uygulanabilir.** Etkinlikte çekiliş veya kurayla hediye dağıtılacaksa izin kuralı (84. fikir).
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 72. **Konferans sponsorluğu** (Conference Sponsorship): Görünürlük için ilgili konferanslara sponsor ol.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de B2B'de sektör fuarları konferanslardan çoğu zaman daha belirleyicidir; fuar takvimini resmî fuar organizatörü sayfalarından kontrol et.
-    - Skill: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+    - Skill: `pazarlama:etkinlikler`
 
 ---
 
@@ -518,7 +518,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 109. **Herkese açık demolar** (Public Demos): Gerçek kullanımı gösteren canlı ürün demoları.
      - Durum: **Türkiye'de uygulanabilir.**
-     - Skill: `pazarlama:video`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+     - Skill: `pazarlama:video`, `pazarlama:etkinlikler`
 
 ---
 
@@ -609,7 +609,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 130. **Canlı sesli yayın** (Live Audio): Orijinal pakete göre Twitter Spaces, Clubhouse veya LinkedIn sesli etkinlikleri düzenle.
      - Durum: **Uyarlanarak uygulanabilir.** Orijinalde anılan bazı canlı ses platformlarının güncel durumunu kontrol et; Türkiye'de Instagram ve YouTube canlı yayınları, X Spaces ve LinkedIn etkinlikleri daha olası seçeneklerdir.
-     - Skill: `pazarlama:sosyal-medya`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`)
+     - Skill: `pazarlama:sosyal-medya`, `pazarlama:etkinlikler`
 
 ---
 

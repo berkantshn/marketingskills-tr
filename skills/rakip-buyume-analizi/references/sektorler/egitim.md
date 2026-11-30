@@ -71,7 +71,7 @@ Bu rehberi eğitim teknolojisi ürünleri, çevrim içi kurslar ve dönemli (koh
 
 | Taktik | Hangi skill'le |
 |---|---|
-| Ana dönüşüm adımı olarak düzenli tanıtım toplantısı veya canlı atölye | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Ana dönüşüm adımı olarak düzenli tanıtım toplantısı veya canlı atölye | `pazarlama:etkinlikler` |
 | Ücretli programa götüren ücretsiz mini kurs veya meydan okuma | `pazarlama:lead-miknatisi` |
 | Son tarihli ve burslu, döneme bağlı lansman | `pazarlama:lansman`, `pazarlama:teklif-tasarimi` |
 | Yöntemi açık ve dürüst bir sonuçlar sayfası | `pazarlama:metin-yazarligi`, `pazarlama:urun-pazarlama` |

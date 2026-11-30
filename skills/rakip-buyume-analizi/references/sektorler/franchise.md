@@ -69,7 +69,7 @@ Bu rehberi hedef franchise satarak büyüyorsa yükle: franchise şubeleri olan 
 | Taktik | Hangi skill'le |
 |---|---|
 | Şube başına içerik ve yorumlarla şube sayfası sistemi | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
-| Yatırımcı web semineri ve tanışma günü programı | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:eposta-akislari` |
+| Yatırımcı web semineri ve tanışma günü programı | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
 | Şube ekonomisi etrafında kurulan franchise geliştirme sitesi (kanıtlı iddialarla) | `pazarlama:metin-yazarligi`, `pazarlama:donusum-optimizasyonu` |
 | Franchise alanlar için yerel pazarlama el kitabı ve şablonlar | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:reklam-kreatifi` |
 | Satış başına maliyeti izlenen aracı ve portal kanalı | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:atif-modeli` |

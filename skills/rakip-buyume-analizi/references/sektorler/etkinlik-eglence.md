@@ -2,7 +2,7 @@
 
 Bu rehberi biletli etkinlikler, mekânlar, festivaller, iş olarak yürütülen konferanslar, spor kulüpleri, canlı eğlence ve eğlence merkezleri için yükle. Her etkinlik kesin bir son tarihi olan bir lansmandır: talep bir dizi duyuru ve satış aşamasıyla birikir, stok etkinlik günü sona erer. Büyüme hikâyesi, duyuruları ve fiyat aşamalarını nasıl sıraladıkları ve son koltukları nasıl doldurduklarıdır.
 
-Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir şirket için bunun yerine `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) skill'ini kullan.
+Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir şirket için bunun yerine `pazarlama:etkinlikler` skill'ini kullan.
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
@@ -79,7 +79,7 @@ Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir ş
 | Kadro veya konuşmacılar için ortak tanıtım kitleri | `pazarlama:ortak-pazarlama`, `pazarlama:etkileyici-pazarlama` |
 | Grup ve elçi bilet kodları | `pazarlama:tavsiye-programi` |
 | Paketleri ve kitle kanıtıyla sponsor sayfası | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
-| Eski katılımcıları ilgili tutan yıl boyu içerik | `pazarlama:icerik-stratejisi`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
+| Eski katılımcıları ilgili tutan yıl boyu içerik | `pazarlama:icerik-stratejisi`, `pazarlama:etkinlikler` |
 
 ## Sorulacak ölçütler
 

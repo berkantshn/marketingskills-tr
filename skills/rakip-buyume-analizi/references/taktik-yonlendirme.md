@@ -4,7 +4,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 
 **Döngüler hakkında:** Üçüncü sütundaki döngüler `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki döngülerdir. Türkçe adlar bu uyarlamanın çalışma adlarıdır; parantezdeki İngilizce ad orijinal paketteki karşılığıdır. Türkçe skill yayımlandığında oradaki adı esas al.
 
-**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`, `pazarlama:etkinlikler` → `events`.
+**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`.
 
 ## İçindekiler
 - Yönlendirme tablosu
@@ -51,12 +51,12 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Büyümeden önce gelen bir konumlandırma kayması (5. aşama) | Konumlandırma için `pazarlama:urun-pazarlama`, ana sayfa için `pazarlama:metin-yazarligi` | İddia kayması döngüsü (claim-drift loop) |
 | Bülten, podcast veya YouTube sponsorlukları (5. aşama) | `pazarlama:etkileyici-pazarlama` | Üretici keşif döngüsü (creator-scouting loop) |
 | Kupon veya ömür boyu anlaşma dağıtımı (5. aşama) | `pazarlama:teklif-tasarimi` | (yok; tek seferlik test) |
-| Etkinlikler, çevrim içi etkinlikler veya konferans sponsorlukları (5. aşama) | `pazarlama:etkinlikler`* | (yok; etkinlik başına) |
+| Etkinlikler, çevrim içi etkinlikler veya konferans sponsorlukları (5. aşama) | `pazarlama:etkinlikler` | (yok; etkinlik başına) |
 | Bir yorum kampanyası (5. aşamadaki yorum sıçraması) | `pazarlama:tavsiye-programi` (yorum programları) | Yorum sitesi yönetimi döngüsü (review-site-management loop) |
 | Bir pazaryeri veya entegrasyon listesi (5. aşama) | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari`* | İş ortağı hattı döngüsü (partner-pipeline loop) |
 | Sepet ekleme, üst satış veya alt satış dizisi (Huni çözümleme) | `pazarlama:teklif-tasarimi`, `pazarlama:donusum-optimizasyonu` | Fiyat sayfası deney döngüsü (pricing-page-experiment loop) |
 | Terk edilen sepet veya terk edilen kayıt akışı (Huni çözümleme) | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
-| Test (quiz) veya webinar hunisi (Huni çözümleme) | `pazarlama:lead-miknatisi`, `pazarlama:etkinlikler`* | Lead toplama varlığı döngüsü (lead-capture-asset loop) |
+| Test (quiz) veya webinar hunisi (Huni çözümleme) | `pazarlama:lead-miknatisi`, `pazarlama:etkinlikler` | Lead toplama varlığı döngüsü (lead-capture-asset loop) |
 | Rakip adlarına verilen reklamlar (Huni çözümleme) | `pazarlama:reklam-yonetimi`, `pazarlama:karsilastirma-sayfalari` | Ücretli arama sorgusu kazıma döngüsü (paid-search query-mining loop) |
 | Bir sektör rehberinden ([sektorler/](sektorler/), eşleme tablosu SKILL.md 1. aşamada) gelen sektöre özgü taktik | Rehberin adını verdiği skill; düzenlenmiş sektörlerde önce rehberin başındaki uyarı | Rehberin taktiğinin gerektirdiği döngü, varsa |
 

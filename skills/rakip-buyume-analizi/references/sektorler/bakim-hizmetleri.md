@@ -72,7 +72,7 @@ Bu rehberi hedef insanlara bakım hizmeti veriyorsa yükle: yaşlı bakım ve hu
 |---|---|
 | Karar veren aileler için rehberler (bakımın nasıl ödeneceği, bakım seçimi) | `pazarlama:icerik-stratejisi`, `pazarlama:lead-miknatisi` |
 | İzin bilgisi ve gerçek personelle lokasyon sayfaları | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
-| Takipli ziyaret ve açık gün programı | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:eposta-akislari` |
+| Takipli ziyaret ve açık gün programı | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
 | Profesyonel yönlendirme ortağı programı (ödemesiz; hukukçu onayıyla) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Taşınma veya kayıttan sonra ailelere yorum programı | `pazarlama:tavsiye-programi` |
 | Dolu lokasyonlar için bekleme listesi ve kapasite mesajı | `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi` |

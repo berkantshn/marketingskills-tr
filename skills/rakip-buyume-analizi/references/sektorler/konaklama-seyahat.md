@@ -76,7 +76,7 @@ Bu rehberi oteller, apart ve günlük kiralık evler, restoranlar ve restoran zi
 | Tekrar ziyaret üzerine kurulu sadakat programı | `pazarlama:tavsiye-programi`, `pazarlama:eposta-akislari` |
 | Yerel içerik, menü ve yapısal veri içeren lokasyon sayfaları | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
 | Yerel yemek veya seyahat içerik üreticileriyle program | `pazarlama:etkileyici-pazarlama` |
-| Ölü dönemleri dolduran sezon ve etkinlik kampanyaları | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:eposta-akislari` |
+| Ölü dönemleri dolduran sezon ve etkinlik kampanyaları | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
 | Sitede e-posta ve SMS toplama teklifi | `pazarlama:acilir-pencereler`, `pazarlama:sms-ve-whatsapp` |
 | Her konaklamadan veya yemekten sonra yorum isteme akışı | `pazarlama:tavsiye-programi` |
 
