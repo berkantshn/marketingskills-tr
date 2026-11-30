@@ -388,7 +388,7 @@ Araçlar: CapCut, Descript, Captions, Premiere Pro. Otomatik Türkçe altyazıy�
 
 Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. Hukuki tavsiye değildir.
 
-- **İş birliği, hediye ürün ve etkileyici paylaşımı:** Marka para, ücretsiz veya indirimli ürün ya da başka bir fayda verdiyse paylaşım reklamdır ve bu, paylaşımda ilk bakışta görülecek biçimde belirtilmelidir ("Reklam" veya "Tanıtım" gibi). Etiket her biçimde (gönderi, hikâye, Reels) ayrı ayrı gerekir. Kural ve örnek ifadeler: `references/reklam-ve-etkileyici.md`. Platformun kendi "ücretli ortaklık" etiketinin bu yükümlülüğü tek başına karşılayıp karşılamadığı netleşmediyse ikisini birlikte kullan. Etkileyici seçimi ve anlaşmalar: `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+- **İş birliği, hediye ürün ve etkileyici paylaşımı:** Marka para, ücretsiz veya indirimli ürün ya da başka bir fayda verdiyse paylaşım reklamdır ve bu, paylaşımda ilk bakışta görülecek biçimde belirtilmelidir ("Reklam" veya "Tanıtım" gibi). Etiket her biçimde (gönderi, hikâye, Reels) ayrı ayrı gerekir. Kural ve örnek ifadeler: `references/reklam-ve-etkileyici.md`. Platformun kendi "ücretli ortaklık" etiketinin bu yükümlülüğü tek başına karşılayıp karşılamadığı netleşmediyse ikisini birlikte kullan. Etkileyici seçimi ve anlaşmalar: `pazarlama:etkileyici-pazarlama`.
 - **Örtülü reklam:** Marka hesabının kendi tanıtımı zaten reklamdır; sorun, reklam olduğu belli olmayan içeriktir (çalışana veya müşteriye "kendiliğinden" gibi gösterilen paylaşım yaptırmak). Aynı dosya.
 - **Çekiliş ve "takip et, etiketle, kazan":** Instagram çekilişleri Türkiye'de yaygındır ama izin ve şartlar mevzuata bağlıdır; kurgudan önce `references/cekilis-ve-kampanya.md`. Platformun kendi kampanya kurallarını da kontrol et.
 - **Fiyat ve indirim:** Gönderide fiyat varsa vergiler dâhil toplam fiyat; indirim ve "ücretsiz" iddiaları için `references/reklam-ve-etkileyici.md` ve `references/indirim-ve-fiyat.md`.
@@ -420,7 +420,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Reklam kreatifi, reklam kancaları, dikey video ölçüleri | `pazarlama:reklam-kreatifi` |
 | Video üretimi | `pazarlama:video` |
 | Görsel ve carousel tasarımı | `pazarlama:gorsel` |
-| Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`) |
+| Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
 | Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | Lansman gününde sosyal medya | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
 | Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` (henüz yayımlanmadıysa orijinal paketteki `reverse-engineer-marketing`) |

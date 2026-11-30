@@ -256,7 +256,7 @@ Bu modeller müşterinin kararını dürüst yollarla etkilemeye yardım eder.
 ### Sevme ve benzerlik (Liking / Similarity Bias)
 İnsanlar sevdikleri ve kendilerine benzeyen kişilere "evet" der.
 
-**Pazarlamada:** Kitlenin kendini bulduğu yüzler, kurucu hikâyeleri ve topluluk dili kullan. "Pazarlamacılar tarafından, pazarlamacılar için" benzerlik işareti verir. Etkileyici (influencer) iş birliğinde reklam olduğu açıkça belirtilir: `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+**Pazarlamada:** Kitlenin kendini bulduğu yüzler, kurucu hikâyeleri ve topluluk dili kullan. "Pazarlamacılar tarafından, pazarlamacılar için" benzerlik işareti verir. Etkileyici (influencer) iş birliğinde reklam olduğu açıkça belirtilir: `pazarlama:etkileyici-pazarlama`.
 
 ### Birlik ilkesi (Unity)
 Ortak kimlik etki yaratır. "Bizden biri" güçlü bir histir.

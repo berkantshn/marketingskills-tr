@@ -433,7 +433,7 @@ Ajan son kurguyu birleştirir
 | `pazarlama:pazarlama-psikolojisi` | Videoda kanca ve ikna |
 | `pazarlama:gorsel` | Küçük resim, afiş ve görsel üretimi |
 | `pazarlama:uygulama-magazasi` | App Store ve Google Play önizleme videoları |
-| `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`) | İçerik üreticileriyle video iş birlikleri |
+| `pazarlama:etkileyici-pazarlama` | İçerik üreticileriyle video iş birlikleri |
 | `pazarlama:yapay-zeka-seo` | YouTube videolarının yapay zekâ yanıtlarında kaynak gösterilmesi |
 | `pazarlama:ab-testi` | Video kesitlerini karşılaştırma |
 | `pazarlama:pazarlama-mevzuati` | Görüntü, ses, ses klonlama, iddia ve müzik konularında hukuki çerçeve |

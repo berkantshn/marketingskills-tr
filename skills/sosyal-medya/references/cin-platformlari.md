@@ -65,7 +65,7 @@ Her platformun ücretli üretici iş birlikleri için kendi pazarı ve kendi rek
 | WeChat | 互选 (Resmî Hesaplar ve Channels için karşılıklı seçim pazarı) | WeChat reklamları (朋友圈 Anlar reklamı, makale reklamı) |
 | Kuaishou | 磁力聚星 | 磁力金牛 (e-ticaret reklamı) |
 
-Üretici kısa listesi için önce herkese açık profillerden ve son gönderilerden uyumu değerlendir, teklif vermeden önce ücret ve kitleyi pazarda doğrula. Üretici seçimi ve brif için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+Üretici kısa listesi için önce herkese açık profillerden ve son gönderilerden uyumu değerlendir, teklif vermeden önce ücret ve kitleyi pazarda doğrula. Üretici seçimi ve brif için `pazarlama:etkileyici-pazarlama`.
 
 ---
 

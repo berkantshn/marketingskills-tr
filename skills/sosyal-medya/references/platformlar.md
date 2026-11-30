@@ -239,4 +239,4 @@ Türkiye'de WhatsApp müşteriyle konuşmanın varsayılan yeridir. Mesajla sat�
 - İlk satır başlıktır: sohbet listesi önizlemesinde görünen odur.
 - Konuları kendi tabanlarıyla karşılaştır: savaş ve haber kanalları en çok (medyan %9-14), alışveriş, fırsat ve bahis kanalları en az (%3-4) erişim alır (orijinal pakete göre).
 
-**Başka kanallarda gönderi satın almak** (kanal seçimi, reklam ağları, görüntülenme başına fiyat): `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`; orijinaldeki [Telegram kanalları rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/skills/influencer-marketing/references/telegram-channels.md), İngilizce). Ücretli gönderide de reklam etiketi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+**Başka kanallarda gönderi satın almak** (kanal seçimi, reklam ağları, görüntülenme başına fiyat): `pazarlama:etkileyici-pazarlama` (Telegram kanalları için `references/telegram-kanallari.md`). Ücretli gönderide de reklam etiketi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).

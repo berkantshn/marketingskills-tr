@@ -304,7 +304,7 @@ Ortak linkleri en sık bozulan linklerdir, çünkü her anlaşma o an adlandır�
 - **Ücretli içerik üreticisi anlaşmalarında ortam olarak `creator` kullan**; `social` (organik gönderilerinle karışır) veya `video` (ücretli video reklamlarla karışır) değil. Platform `utm_source`'a gider.
 - **Her yerleşim için bir link.** Seni iki ayrı tarihte yayınlayan bir bülten iki link alır; her tarihin tıklamaları ayrı kalır. Aylık `utm_campaign` bunları toplar.
 - **GA4'te özel kanal grubu ekle.** Varsayılan grup `newsletter`, `creator`, `podcast` ve `community` gibi ortamları Unassigned'a gönderir (bu ortak türlerinden varsayılan bir kanala yalnız `affiliate` ve `email` eşlenir). Her ortam için bir kural içeren bir kanal grubu oluştur ki ortak trafiği kendi kanalı olarak görünsün.
-- Podcast ve video linkleri çoğu zaman tıklanamaz; UTM linkini bir indirim koduyla veya kısa bir özel adresle eşleştir. Ortak ölçümünün geri kalanı için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`). Etkileyici iş birliklerinde reklam olduğunun belirtilmesi ayrı bir konudur: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- Podcast ve video linkleri çoğu zaman tıklanamaz; UTM linkini bir indirim koduyla veya kısa bir özel adresle eşleştir. Ortak ölçümünün geri kalanı için `pazarlama:etkileyici-pazarlama`. Etkileyici iş birliklerinde reklam olduğunun belirtilmesi ayrı bir konudur: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 *Ortak türüne göre kalıp, Wispr Flow'un link-creator skill'inden (MIT) uyarlanmıştır; skills.marketing kütüphanesinde yayımlanmıştır.*
 

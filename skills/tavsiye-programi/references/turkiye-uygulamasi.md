@@ -105,7 +105,7 @@ Cevapları ortaklık koşullarındaki "vergi ve belge" maddesine işle ve ortakl
 | Davet koduyla ödül kazanan sıradan müşteri, kodunu herkese açık paylaşıyor | Kapsama girip girmediği teyit gerektirir | Ödül aldığını belirtmesini öner; kampanya koşullarına yaz |
 | Müşteri kodunu yalnız arkadaşına özelden gönderiyor | Kişisel ileti | Ek bir şey gerekmez |
 
-Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (etkileyici kuralları, örtülü reklam, ortak sorumluluk), `references/teyit-gerekenler.md` (kılavuzun güncel hâli, başka etiketlerin yeterliliği). Hukuki tavsiye değildir. Etkileyici sözleşmeleri ve denetimi için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (etkileyici kuralları, örtülü reklam, ortak sorumluluk), `references/teyit-gerekenler.md` (kılavuzun güncel hâli, başka etiketlerin yeterliliği). Hukuki tavsiye değildir. Etkileyici sözleşmeleri ve denetimi için `pazarlama:etkileyici-pazarlama`.
 
 Ortaklara verilecek malzemedeki iddialar da reklamdır: doğrulanabilir iddiaların kanıtı reklam verende olmalı, rakip adı ve logosu karşılaştırmada kullanılmamalı, "son gün" gibi aciliyet ifadeleri gerçek olmalı.
 

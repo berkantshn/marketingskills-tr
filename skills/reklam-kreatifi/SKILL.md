@@ -286,7 +286,7 @@ Kısa özet; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-
 - **"Ücretsiz", "bedava":** teslimat masrafı dışında bir ödeme gerektiriyorsa kullanılmaz; ücretsiz deneme veya kargo bir şarta bağlıysa şart ana mesajda yazılır.
 - **Fiyat, taksit, indirim:** fiyat KDV dâhil TL; taksit tutarı veriliyorsa toplam fiyat ve taksit sayısı da okunur olmalı; üstü çizili "önceki fiyat" için indirim kuralı (`indirim-ve-fiyat.md`). Sahte aciliyet ("son 2 ürün", "bugün bitiyor" gerçek değilse) yazma.
 - **Önce/sonra:** gerçek ve tipik sonucu göstermeli, rötuşla abartılmamalı; sağlık, kilo ve kozmetikte Meta ve Google'ın kendi politikaları da uygulanır ([Meta Reklam Standartları](https://transparency.meta.com/policies/ad-standards/), İngilizce).
-- **Etkileyici, ortaklık ve üretici içerikleri:** paylaşımın reklam olduğu ilk bakışta anlaşılmalı; "Reklam" veya "Tanıtım" ibaresi diğer etiketlerden önce gelir. Etkileyici programı için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+- **Etkileyici, ortaklık ve üretici içerikleri:** paylaşımın reklam olduğu ilk bakışta anlaşılmalı; "Reklam" veya "Tanıtım" ibaresi diğer etiketlerden önce gelir. Etkileyici programı için `pazarlama:etkileyici-pazarlama`.
 - **Canlandırmalar:** uydurma diyalog, sokak röportajı canlandırması, yapay zekâ avatarı veya sohbet görünümlü video gerçek bir müşteri deneyimi gibi sunulmaz; canlandırma olduğu belli edilir.
 - **Sağlık hizmetleri ve hassas sektörler:** sağlık hizmeti tanıtımında üstünlük, sonuç vaadi ve önce/sonra kullanma, uzmanı reklamda öne çıkarmadan önce hukukçuya danış; güvenli varsayılan: `pazarlama:reklam-yonetimi` → `references/rsa-cikti-kurallari.md`.
 
@@ -434,7 +434,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 - **`pazarlama:pazarlama-psikolojisi`**: yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
 - **`pazarlama:gorsel`** ve **`pazarlama:video`**: reklam görseli ve videosu üretimi
 - **`pazarlama:sosyal-medya`**: organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
-- **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
+- **`pazarlama:etkileyici-pazarlama`**: ortaklık reklamları için üretici programı
 - **`pazarlama:donusum-optimizasyonu`**: reklamın vaadini sürdüren açılış sayfası
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamdan sonraki mesajlaşma
 - **`pazarlama:pazarlama-mevzuati`**: reklam, karşılaştırma, etkileyici, indirim ve KVKK kuralları

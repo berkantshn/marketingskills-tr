@@ -253,7 +253,7 @@ Yeni bir hesabın kitle sinyali yoktur. İlk gönderiden önce platforma hesabı
 3. Ürünün için yeniden yapabileceğin her videoyu kaydet. İlk gönderilerin için fikir dosyan budur.
 4. Akış çoğunlukla nişini göstermeye başlayınca paylaşmaya başla.
 
-Cihaz ve platform başına aynı anda tek yeni hesap ısıt. Yaşlandırılmış hesap satın alma, etkileşimi otomatikleştirme ve her hesabı platformun sahte etkileşim ve koordineli hesap kurallarının içinde tut. Senin adına paylaşım yapan ücretli üreticiler bunun reklam olduğunu belirtir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir); üretici hesap programları için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`). Çalışanların marka adına açtığı hesaplarda da marka bağlantısı biyografide açık olmalı.
+Cihaz ve platform başına aynı anda tek yeni hesap ısıt. Yaşlandırılmış hesap satın alma, etkileşimi otomatikleştirme ve her hesabı platformun sahte etkileşim ve koordineli hesap kurallarının içinde tut. Senin adına paylaşım yapan ücretli üreticiler bunun reklam olduğunu belirtir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir); üretici hesap programları için `pazarlama:etkileyici-pazarlama`. Çalışanların marka adına açtığı hesaplarda da marka bağlantısı biyografide açık olmalı.
 
 ### Kazanan biçimi bulmak
 
