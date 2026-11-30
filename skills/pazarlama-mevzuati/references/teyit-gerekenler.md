@@ -2,7 +2,7 @@
 
 > Bu bilgiler hukuki tavsiye değildir; uygulamadan önce bir hukukçuya veya mali müşavire danış.
 
-Bu listedeki konular, 2026-11-30 tarihli çalışmada resmî kaynaktan **doğrulanamadı** veya mevzuat metni yoruma açık bırakıyor. Skill'ler bu konularda kesin hüküm vermez; kullanıcıya "bu konu teyit gerektiriyor" der ve nereye bakılacağını söyler. Bir madde doğrulandığında ilgili referans dosyasına kaynak ve doğrulama tarihiyle taşınır, buradan silinir.
+Bu listedeki konular, 2026-11-30 tarihli çalışmada resmî kaynaktan **doğrulanamadı** veya mevzuat metni yoruma açık bırakıyor. Skill'ler bu konularda kesin hüküm vermez; kullanıcıya "bu konu teyit gerektiriyor" der ve nereye bakılacağını söyler. Bir madde doğrulandığında ilgili referans dosyasına kaynak ve doğrulama tarihiyle taşınır; numaralar değişmesin ve diğer skill'lerdeki bağlantılar bozulmasın diye madde burada silinmez, "Çözüldü" olarak işaretlenir.
 
 Her madde: belirsiz olan nokta, neden belirsiz olduğu, nereden teyit edileceği.
 
