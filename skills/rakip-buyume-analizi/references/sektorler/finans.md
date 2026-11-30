@@ -2,7 +2,7 @@
 
 Bu rehberi finansal teknoloji uygulamaları, bankalar ve katılım bankaları, kredi verenler, kart çıkaranlar, ödeme ve elektronik para kuruluşları, sigorta şirketleri ile varlık yönetimi ve aracı kurumlar için yükle. Finansta büyüme güvene, düzenlenmiş tekliflere ve karşılaştırma siteleri üzerinden ücretli dağıtıma dayanır; düzenleyiciler bu şirketler hakkında neredeyse her sektörden daha çok sağlam veri yayımlar.
 
-Sigorta şirketleri ve acenteleri `sigorta.md` rehberini de yüklemeli (rehber eklenene kadar bu dosyadaki genel kurallarla ilerle).
+Sigorta şirketleri ve acenteleri [sigorta.md](sigorta.md) rehberini de yüklemeli.
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 

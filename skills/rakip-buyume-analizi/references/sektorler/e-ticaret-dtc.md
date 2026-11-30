@@ -50,7 +50,7 @@ Bu rehberi hedef fiziksel ürünleri internetten doğrudan tüketiciye satıyors
 | Ortaklık ve içerik üreticisi kodları | "[marka] indirim kodu" aramaları, kupon siteleri, içerik üreticisi bağlantı sayfaları | Satışı hangi üreticilerin ve sitelerin getirdiği ve standart indirim |
 | Alışveriş reklamları | Kategori aramalarında Google Alışveriş sonuçları | Google'da yarışıp yarışmadıkları ve hangi ürünlerde |
 | ★ Zaman içinde indirim derinliği | `shopify` karşılaştırma fiyatları ve kampanya takvimi | Büyümenin indirimle satın alınıp alınmadığı; artan indirimli satış payı çoğu zaman marj sorununun habercisidir |
-| ★ Toptan ve perakendeye kayış | `/toptan` sayfası, bayi veya satış noktası sayfası ve perakendeci duyuruları | Yalnız doğrudan satıştan perakendeye geçiş; büyüme hikâyesini değiştirir ([hizli-tuketim-gida-icecek.md](hizli-tuketim-gida-icecek.md) rehberini, perakende ağırlıklıysa `perakende.md` rehberini de yükle) |
+| ★ Toptan ve perakendeye kayış | `/toptan` sayfası, bayi veya satış noktası sayfası ve perakendeci duyuruları | Yalnız doğrudan satıştan perakendeye geçiş; büyüme hikâyesini değiştirir ([hizli-tuketim-gida-icecek.md](hizli-tuketim-gida-icecek.md) rehberini, perakende ağırlıklıysa [perakende.md](perakende.md) rehberini de yükle) |
 
 ## İçeriden bakmak
 

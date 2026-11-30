@@ -1,6 +1,6 @@
 # PC ve Konsol Oyunları: Çözümleme Rehberi
 
-Bu rehberi PC ve konsol oyunları ile arkalarındaki stüdyolar ve yayıncılar için yükle. Büyüme birkaç tarihli anın etrafında yoğunlaşır (mağaza sayfasının yayına girmesi, festivaller, demo, çıkış, güncellemeler, indirimler) ve mağazanın kendi algoritması, oyunun o anlara taşıdığı ivmeyi büyütür. Mobil oyunlar için `mobil-uygulama-oyun.md` rehberi kullanılır (rehber eklenene kadar bu dosyadaki genel yöntemle ilerle).
+Bu rehberi PC ve konsol oyunları ile arkalarındaki stüdyolar ve yayıncılar için yükle. Büyüme birkaç tarihli anın etrafında yoğunlaşır (mağaza sayfasının yayına girmesi, festivaller, demo, çıkış, güncellemeler, indirimler) ve mağazanın kendi algoritması, oyunun o anlara taşıdığı ivmeyi büyütür. Mobil oyunlar için bunun yerine [mobil-uygulama-oyun.md](mobil-uygulama-oyun.md) rehberini yükle.
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
