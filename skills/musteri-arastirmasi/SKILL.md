@@ -161,7 +161,7 @@ Kaynakları ideal müşteri profiline (ICP) göre seç; ayrıntılı yöntemler,
 - Ham dil mi lazım? → Ekşi Sözlük, Şikayetvar başlıkları, YouTube ve TikTok yorumları
 - Tetikleyici olaylar mı lazım? → LinkedIn gönderileri, iş ilanları, forumlardaki "kullanan var mı" başlıkları
 - Satın alma öncesi itirazlar mı lazım? → Pazaryeri soru-cevap bölümleri, WhatsApp soruları, inceleme videosu yorumları
-- Rakip bilgisi mi lazım? → Rakiplerin 3-4 yıldızlı yorumları, Şikayetvar'daki rakip şikâyetleri; ayrıntılı rakip dosyası için `pazarlama:rakip-profili` (henüz yayımlanmadıysa orijinal paketteki `competitor-profiling`)
+- Rakip bilgisi mi lazım? → Rakiplerin 3-4 yıldızlı yorumları, Şikayetvar'daki rakip şikâyetleri; ayrıntılı rakip dosyası için `pazarlama:rakip-profili`
 - Kitlenin nerede vakit geçirdiğini mi bilmek istiyorsun? → Global kitlede SparkToro; Türkiye'de Google Trends ve elle tarama (bkz. kaynak rehberi)
 
 **Kullanım koşulları:** Her sitenin kullanım koşullarına uy. Otomatik veri toplamaya (kazıma) başlamadan önce o sitenin güncel koşullarını kontrol et; izin vermiyorsa veya emin değilsen elle oku, örnekle ya da sitenin resmî dışa aktarımını kullan. Kapalı grupları ve giriş gerektiren alanları kazıma. Bu paket hiçbir sitenin kullanım koşullarını doğrulamadı.
@@ -377,7 +377,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Araştırmadan beslenen metin yazmak | `pazarlama:metin-yazarligi` |
 | Müşteri sesiyle bir sayfayı iyileştirmek | `pazarlama:donusum-optimizasyonu` |
 | Rakip karşılaştırma sayfası kurmak | `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`) |
-| Tek bir rakip için yapılandırılmış rakip dosyası | `pazarlama:rakip-profili` (henüz yayımlanmadıysa orijinal paketteki `competitor-profiling`) |
+| Tek bir rakip için yapılandırılmış rakip dosyası | `pazarlama:rakip-profili` |
 | Ayrılma araştırmasından abone kaybını önleme stratejisi | `pazarlama:abone-kaybi` |
 | Araştırmadan beslenen ücretli reklam planı ve reklam kreatifi | `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi` |
 | İtirazlardan teklif, bonus ve garanti tasarlamak | `pazarlama:teklif-tasarimi` |

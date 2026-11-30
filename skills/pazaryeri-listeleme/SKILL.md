@@ -283,7 +283,7 @@ Kullanıcı mevcut bir kartı denetletmek isterse her boyuta 0-10 puan ver, ağ�
 - **`pazarlama:donusum-optimizasyonu`**: Kendi e-ticaret sitenin dönüşümü
 - **`pazarlama:yapisal-veri`**: Kendi sitende Product/Offer yapısal verisi
 - **`pazarlama:musteri-arastirmasi`**: Yorum ve sorulardan müşteri içgörüsü
-- **`pazarlama:rakip-profili`** (henüz yayımlanmadıysa orijinal paketteki `competitor-profiling`): Aynı kategorideki rakip mağazaların incelenmesi
+- **`pazarlama:rakip-profili`**: Aynı kategorideki rakip mağazaların incelenmesi
 
 ## Kaynak notları
 
