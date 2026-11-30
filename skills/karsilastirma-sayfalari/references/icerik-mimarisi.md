@@ -195,7 +195,7 @@ Geçmeyi mi düşünüyorsun? [Ürünün]'ün değerlendirdiğin araçlarla nas�
 - **[Rakip C alternatifi](/alternatifler/rakip-c-alternatifi)**: [Z]'ye ihtiyacı olan ekipler için
 ```
 
-Rakip adı geçen dizin sayfası da rakip adı geçen sayfalarla aynı hukuki değerlendirmeye girer (`SKILL.md`, "Türkiye'de rakip adı: önce bunu oku").
+Rakip adı geçen dizin sayfası da rakip adı geçen sayfalarla aynı kurala girer: Türkiye'deki kitleye yönelik sitede kurulmaz, yalnız yurt dışı pazarlar içindir (`SKILL.md`, "Türkiye'de rakip adı: önce bunu oku").
 
 ---
 
@@ -283,7 +283,7 @@ Alt bilgi
 - Yalnız gerçekten sayfasını kurduğun biçimler için sütun aç
 - Arama hacmi en yüksek rakiplere öncelik ver
 
-**Türkiye notu:** Alt bilgi her sayfada göründüğü için rakip adları sitenin tamamına yayılır. Rakip adı geçen sayfalar için hukukçu onayı yoksa Seçenek 1'i ve rakip adı geçmeyen rehberleri tercih et.
+**Türkiye notu:** Alt bilgi her sayfada göründüğü için rakip adları sitenin tamamına yayılır. Türkiye'deki kitleye yönelik sitede alt bilgiye rakip adı koyma; Seçenek 1'i ve rakip adı geçmeyen rehberleri kullan. Rakip adlı sütunlar yalnız yurt dışı pazarlara yönelik sitede düşünülebilir.
 
 ### Alt bilgi bağlantıları neden önemli
 

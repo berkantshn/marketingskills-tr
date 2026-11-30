@@ -29,7 +29,7 @@ Sayfa yazmadan önce şunları netleştir:
 2. **Rekabet ortamı:** doğrudan ve dolaylı rakipler, her birinin pazardaki yeri, rakip terimlerinin Türkiye'deki arama hacmi
 3. **Hedef:** organik trafik, satış ekibine destek, rakip kullanıcılarını kazanmak, marka konumlandırma
 4. **Kitle:** sayfa Türkiye'deki kitleye mi, yurt dışına mı yazılıyor (hukuki çerçeve değişir)
-5. **Hukuki onay:** rakip adı geçecekse sayfayı yayından önce bir hukukçu görecek mi
+5. **Hukuki onay:** yurt dışı kitleye rakip adı geçen bir sayfa yazılacaksa o ülkenin hukukunu bilen bir hukukçu sayfayı yayından önce görecek mi
 
 ---
 
@@ -37,24 +37,22 @@ Sayfa yazmadan önce şunları netleştir:
 
 Orijinal paket, ABD'de yaygın olan ve rakibin adını açıkça kullanan sayfaları anlatır. Türkiye'de çerçeve farklıdır:
 
-- **Karşılaştırmalı reklam** yapılabilir ama koşulları vardır: rakibin ürün adına, markasına, logosuna, ticaret unvanına veya diğer ayırt edici unsurlarına yer verilmez; karşılaştırma aynı ihtiyaca yönelik ürünler arasında, doğrulanabilir ve tipik özellikler (fiyat dâhil) üzerinden objektif yapılır; rakip kötülenmez; iddialar üniversite, akredite veya bağımsız test kuruluşlarından alınmış belgelerle kanıtlanabilmelidir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (karşılaştırmalı reklam bölümü).
-- **Rakip markasıyla arama motoru reklamı:** Rakibin tescilli markası, ETBİS'e kayıtlı alan adının ana unsuruysa bu markayı izni olmadan kullanarak arama motorunda pazarlama ve tanıtım yapılamaz. Kaynak: aynı skill → `references/pazaryeri-ve-vergi.md`. Reklam metninde rakip adı geçmesi ayrıca karşılaştırmalı reklam kuralına takılır; reklam platformlarının kendi marka politikaları da uygulanır (`pazarlama:reklam-yonetimi`).
-- **Doğrulanmamış sorular.** Aşağıdakiler mevzuat skill'inde doğrulanmış değil; bunlarda kesin hüküm verme, "teyit gerekiyor" de:
-  - Kendi sitendeki, ürününü öne çıkaran bir "Biz vs X" veya "X alternatifi" sayfasının bu kurallar bakımından reklam sayılıp sayılmadığı. **Güvenli varsayım: sayılır.**
-  - Rakip markasını hedefleyen organik içeriğin (sayfa başlığı, URL, metin) arama motoru reklamına ilişkin yasağın kapsamına girip girmediği
-  - Rakip markasını URL'de, başlıkta ve metinde kullanmanın ve rakibin ekran görüntülerini göstermenin marka ve telif hakkı açısından sınırı
+- **Karşılaştırmalı reklam** yapılabilir ama koşulları vardır: rakibin ürün adına, markasına, logosuna, ticaret unvanına, işletme adına veya diğer ayırt edici unsurlarına yer verilmez; karşılaştırma aynı ihtiyaca yönelik ürünler arasında, doğrulanabilir ve tipik özellikler (fiyat dâhil) üzerinden objektif yapılır; rakip kötülenmez; iddialar üniversite, akredite veya bağımsız test kuruluşlarından alınmış belgelerle kanıtlanabilmelidir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (karşılaştırmalı reklam bölümü).
+- **Kendi sitendeki sayfa da reklamdır.** Yönetmelikteki tanıma göre ticari reklam internet dâhil "herhangi bir mecrada" yapılır; ürününü öne çıkaran "Biz vs X" veya "X alternatifi" sayfası, kendi sitende ya da sosyal medya hesabında olsa da ticari reklamdır. Bu yüzden Türkiye'deki kitleye yönelik böyle bir sayfada rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına **yer verilmez**. Kaynak: aynı dosya, karşılaştırmalı reklam bölümü.
+- **Rakip markasıyla arama motoru reklamı:** Rakibin tescilli markası, ETBİS'e kayıtlı alan adının ana unsuruysa bu markayı izni olmadan kullanarak arama motorunda pazarlama ve tanıtım yapılamaz. Kaynak: aynı skill → `references/pazaryeri-ve-vergi.md`. Reklam metninde rakip adına ayrıca karşılaştırmalı reklam kuralı gereği yer verilmez; reklam platformlarının kendi marka politikaları da uygulanır (`pazarlama:reklam-yonetimi`).
+- **Açık sorular.** Aşağıdakiler mevzuat skill'inde doğrulanmış değil; bunlarda kesin hüküm verme, "teyit gerekiyor" de (`references/teyit-gerekenler.md`, "Karşılaştırmalı içerikte açık sorular" ve "Telif ve marka hakları (FSEK/SMK)"):
+  - Rakip markasının, karşılaştırma yapmayan organik içerikte (sayfa başlığı, URL, metin) geçmesinin arama motoru reklamına ilişkin yasağın kapsamına girip girmediği
+  - Rakibin ekran görüntülerini göstermenin ve markasını anmanın marka ve telif hakkı açısından sınırı
   - Rakip hakkında doğru ama olumsuz bir cümlenin haksız rekabet ve ticari itibar açısından sınırı
 - **Müşteri alıntıları:** Rakipten geçen müşterinin adı, fotoğrafı veya şirketiyle verilen alıntı kişisel veridir (`references/kvkk.md`); hangi hukuki sebebe dayanılacağı teyit bekliyor (`references/teyit-gerekenler.md`, "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep"). Reklamda kullanılan yorumlar satın alması doğrulanmış kişilerden gelmeli ve kaynaktaki genel tabloyu yansıtmalı (`references/reklam-ve-etkileyici.md`, tüketici yorumları bölümü).
 - **Fiyat:** Karşılaştırmadaki fiyatlar TL ve vergiler dâhil toplam fiyat olarak gösterilir (`references/reklam-ve-etkileyici.md`, fiyat bölümü); indirim iddiası varsa `references/indirim-ve-fiyat.md`.
 
-Bu bir özettir, hukuki tavsiye değildir. Rakip adı geçen her sayfayı yayımlamadan önce bir hukukçuya göster.
+Bu bir özettir, hukuki tavsiye değildir.
 
-**Pratik sonuç:** Kullanıcıya iki yol sun, seçimi ona bırak:
+**Pratik sonuç:**
 
-1. **Rakip adı geçmeyen sayfalar** (Biçim 0): daha düşük risk; Türkiye'deki kitle için varsayılan öneri.
-2. **Rakip adı geçen sayfalar** (Biçim 1-4): yalnız hukukçu onayıyla ve aşağıdaki kanıt disiplini eksiksiz uygulanarak. Rakibin logosunu hiçbir sayfada kullanma.
-
-**Yurt dışına satış yapıyorsan:** Başka bir ülkedeki kitleye yazılan (ör. İngilizce) sayfalarda o ülkenin karşılaştırmalı reklam ve marka kuralları geçerlidir; bu paket onları incelemez, orada da yerel bir hukukçuya danış.
+1. **Türkiye'deki kitle için yalnız Biçim 0** (rakip adı geçmeyen sayfalar). Rakip adı geçen biçimleri (Biçim 1-4) Türkiye'ye yönelik sayfalar için seçenek olarak sunma; kullanıcı isterse yukarıdaki kuralı ve kaynağını göster.
+2. **Biçim 1-4 yalnız yurt dışı pazarlar için.** Başka bir ülkedeki kitleye yazılan (ör. İngilizce) sayfalarda o ülkenin karşılaştırmalı reklam, marka ve haksız rekabet kuralları geçerlidir. Bu paket o kuralları incelemez; orijinal paketin anlattığı yasal çerçeveye de güvenme. Temkinli ilerle: sayfayı yayından önce o ülkenin hukukunu bilen bir hukukçuya göster, aşağıdaki kanıt disiplinini eksiksiz uygula, rakibin logosunu hiçbir sayfada kullanma.
 
 ---
 
@@ -108,7 +106,7 @@ Aynı niyet Türkçede birkaç biçimde aranır. Kalıbı sayfa biçimiyle eşle
 | "X vs Y", "X mi Y mi", "X ile Y farkı", "X ve Y karşılaştırması" | İki rakibi karşılaştırıyor | Biçim 4 |
 | "[kategori] programı hangisi", "en iyi [kategori] uygulaması", "[kategori] seçerken nelere dikkat edilmeli" | Kategori araştırıyor, henüz marka yok | Biçim 0 |
 
-Tabloda "Biz", kendi markanın adı yerine geçer; X ve Y rakip adlarıdır.
+Tabloda "Biz", kendi markanın adı yerine geçer; X ve Y rakip adlarıdır. Türkiye'deki kitle için bu aramaların hepsine Biçim 0 ile karşılık ver; Biçim 1-4 yalnız yurt dışı pazarlar içindir (yukarıdaki "Pratik sonuç").
 
 Notlar:
 
@@ -117,13 +115,13 @@ Notlar:
 - **Marka adı ve ekler:** Kullanıcılar kesme işaretini çoğu zaman atlar ("xe alternatif", "xten gecis") ve araçlar ek almış biçimleri ayrı kelime sayar. Hacmi en yüksek kalıbı başlıkta kullan (çoğu zaman "X alternatifi"), diğerlerini alt başlıklarda ve SSS'de doğal yerlerinde geçir.
 - **"vs" ve Türkçe karşılıkları:** Türkçe aramalarda da "vs" kullanılır; "X mi Y mi" ve "X ile Y farkı" aynı niyetin Türkçe biçimleridir. Hangisinin hacmi yüksekse başlıkta onu kullan.
 - **Türkiye'ye özgü niyetler:** "Türkçe X alternatifi", "yerli X alternatifi", "TL ile ödenen X alternatifi" gibi aramalar Türkçe arayüz ve destek, TL fiyat, e-Fatura entegrasyonu veya yerel ödeme ihtiyacını gösterir. Bu farklar gerçekse sayfanın ana mesajı olabilir.
-- **"X muadili":** E-ticarette sık görülen bu kalıp, başka bir markanın ürününe benzeyen ürünleri anlatır. Marka hakkı ve tüketiciyi yanıltma riski taşır; bu kalıpla sayfa veya ürün başlığı yazmadan önce hukukçuya danış.
+- **"X muadili":** E-ticarette sık görülen bu kalıp, başka bir markanın ürününe benzeyen ürünleri anlatır. Ürününü tanıtan bir sayfada veya ürün başlığında başka markanın adına yer vermek karşılaştırmalı reklam kuralına takılır; marka hakkı ve tüketiciyi yanıltma riski de vardır (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"). Bu kalıbı Türkiye'deki kitle için kullanma.
 
 ---
 
 ## Sayfa biçimleri
 
-### Biçim 0: Rakip adı geçmeyen sayfalar (Türkiye'de varsayılan)
+### Biçim 0: Rakip adı geçmeyen sayfalar (Türkiye'deki kitle için tek biçim)
 
 **Arama niyeti:** Kategori araştıran veya bugünkü yönteminden memnun olmayan kişi.
 
@@ -146,7 +144,7 @@ Notlar:
 
 ---
 
-### Biçim 1: X alternatifi (tekil)
+### Biçim 1: X alternatifi (tekil; yalnız yurt dışı pazarlar için)
 
 **Arama niyeti:** Belirli bir rakipten ayrılmak isteyen kullanıcı.
 
@@ -165,7 +163,7 @@ Notlar:
 
 ---
 
-### Biçim 2: X alternatifleri (çoğul)
+### Biçim 2: X alternatifleri (çoğul; yalnız yurt dışı pazarlar için)
 
 **Arama niyeti:** Seçenekleri araştıran, yolculuğun başındaki kullanıcı.
 
@@ -188,7 +186,7 @@ Notlar:
 
 ---
 
-### Biçim 3: Biz vs X
+### Biçim 3: Biz vs X (yalnız yurt dışı pazarlar için)
 
 **Arama niyeti:** Seni doğrudan belirli bir rakiple karşılaştıran kullanıcı.
 
@@ -208,7 +206,7 @@ Notlar:
 
 ---
 
-### Biçim 4: X vs Y
+### Biçim 4: X vs Y (yalnız yurt dışı pazarlar için)
 
 **Arama niyeti:** İki rakibi karşılaştıran (seni doğrudan değil) kullanıcı.
 
@@ -224,7 +222,7 @@ Notlar:
 
 **Neden işe yarar:** Rakip terimlerindeki aramayı yakalar, seni konuyu bilen taraf olarak konumlar.
 
-**Türkiye notu:** İki rakibin adı geçtiği ve senin ürününü öne çıkardığı için bu biçim en yüksek hukuki riski taşır. Tarafsız bir inceleme gibi görünüp senin ürününü tanıtan bir sayfa, yayımlayanın sen olduğunu açıkça göstermeli; aksi örtülü reklam riskidir (`references/reklam-ve-etkileyici.md`, örtülü reklam bölümü). Sayfanın başına "Bu karşılaştırma [Şirket] tarafından hazırlanmıştır" notu koy. Hukuki tavsiye değildir.
+**Not:** İki rakibin adı geçtiği ve senin ürününü öne çıkardığı için Türkiye'deki kitle için kullanılmaz. Yurt dışı sayfada da tarafsız bir inceleme gibi görünüp senin ürününü tanıtan bir sayfa, yayımlayanın sen olduğunu açıkça göstermeli; sayfanın başına "Bu karşılaştırma [Şirket] tarafından hazırlanmıştır" notu koy (Türkiye'deki örtülü reklam kuralı için: `references/reklam-ve-etkileyici.md`, örtülü reklam bölümü). Hukuki tavsiye değildir.
 
 ---
 
@@ -314,7 +312,7 @@ Mevcut rekabet içeriğinin eskimiş veya riskli iddialar için kontrol edilmesi
    - **Değişti:** artık yanlış; şu an ne yazdığıyla birlikte
    - **Doğrulanamıyor:** bir zamanlar kaynağı vardı ama şimdi hiçbir şey doğrulamıyor veya çürütmüyor. "Listelenmiyor ([tarih] itibarıyla)" diye yumuşat veya kaldır
    - **Fazla iddia:** arkasında kaynak olmadan olgu gibi yazılmış (doğrulanmamış ✗, tahmin edilen niyet, kanıtsız "neden kazanıyoruz"). Kanıtın desteklediği hâle getir veya kaldır
-4. **Türkiye mevzuat işaretleri:** Her varlıkta ayrıca işaretle: reklamda rakip adı, markası veya logosu; belgesiz ölçülebilir üstünlük iddiası; kötüleme sayılabilecek ifade; KDV durumu belirsiz veya tarihsiz fiyat; rızası ve satın alma doğrulaması olmayan müşteri alıntısı; rakip markasına verilen arama reklamı. Bunlar hukukçuya gidecek listedir; kesin hüküm verme.
+4. **Türkiye mevzuat işaretleri:** Her varlıkta ayrıca işaretle: reklamda (kendi sitendeki ve sosyal medya hesaplarındaki tanıtım sayfaları dâhil) rakibin adı, markası, logosu, ticaret unvanı veya işletme adı; belgesiz ölçülebilir üstünlük iddiası; kötüleme sayılabilecek ifade; KDV durumu belirsiz veya tarihsiz fiyat; rızası ve satın alma doğrulaması olmayan müşteri alıntısı; rakip markasına verilen arama reklamı. Bunlar hukukçuya gidecek listedir; kesin hüküm verme.
 5. **Önceliklendir:** önce herkese açık sayfalar ve reklamlar (alıcılar ve rakipler okur), sonra satış temsilcilerinin görüşmelerde söyledikleri, sonra iç belgeler.
 6. **Raporla:** denetlenen varlıklar, kontrol edilen iddialar, duruma göre sayılar, yerine yazılacak ifadeyle düzeltme listesi.
 
@@ -336,7 +334,7 @@ Kanıt disiplini kurallarını, iç satış belgelerindekiler dâhil her iddiaya
 
 ### URL ve başlık
 - Slug'larda Türkçe harfleri çevir, küçük harf ve tire kullan (`/alternatifler/ornek-rakip-alternatifi`, `/karsilastirma/biz-vs-ornek-rakip`); kurallar `pazarlama:seo-denetimi` → `references/turkce-seo.md`.
-- Rakip adını URL'de ve sayfa başlığında kullanmak yukarıdaki doğrulanmamış sorulardandır; hukukçu onayı olmadan yapma.
+- Türkiye'deki kitleye yönelik, ürününü öne çıkaran sayfanın URL'sinde ve başlığında rakip adı yer almaz; yurt dışı sayfalarda o ülkenin hukukçusuna sor.
 - Başlık ve meta açıklama doğru Türkçeyle; karaktersiz yazım eklenmez.
 
 ### İç bağlantılar
@@ -366,8 +364,9 @@ Onlarca rakip veya kategori için şablondan sayfa üretmek: `pazarlama:programa
 
 ## Yayından önce kontrol listesi
 
-- [ ] Rakibin adı geçiyorsa hukukçu sayfayı gördü
-- [ ] Rakibin logosu ve ekran görüntüsü yok (hukukçu ayrıca onaylamadıysa)
+- [ ] Türkiye'deki kitleye yönelik sayfada rakibin adı, markası, logosu, ticaret unvanı veya işletme adı yok; tanınabilir tarif de yok
+- [ ] Yurt dışı sayfada rakip adı geçiyorsa o ülkenin hukukçusu sayfayı gördü
+- [ ] Rakibin logosu ve ekran görüntüsü yok
 - [ ] Rakip hakkındaki her olgunun kaynağı ve tarihi var; "görülmedi" ile "yok" ayrılmış
 - [ ] Ölçülebilir üstünlük iddialarının yayın tarihinde geçerli belgesi var
 - [ ] Fiyatlar TL, KDV durumu açık, tarihli
@@ -403,7 +402,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 2. Rakipten geçen müşterilerin alıntıları var mı; adlarıyla kullanmak için izin alındı mı?
 3. Rakiplere göre fiyatın nasıl (TL, KDV, taksit)?
 4. Geçiş (veri taşıma) desteği veriyor musun?
-5. Rakip adı geçen sayfalar için bir hukukçuya danışabiliyor musun?
+5. Yurt dışı kitleye rakip adı geçen sayfa yazılacaksa o ülkenin hukukunu bilen bir hukukçuya danışabiliyor musun?
 
 ---
 
@@ -425,6 +424,6 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 
 ## Uyarlama notları
 
-Evrensel bölümler (başlamadan önce, temel ilkeler ve kanıt disiplini, dört sayfa biçimi, olmazsa olmaz bölümler, içerik mimarisi, araştırma süreci, rekabet içeriği denetimi, SEO, çıktı biçimi, sorular, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu ve okunacak bölümleri eklendi; rakip olguları `pazarlama:rakip-profili`'nin `rakip-profilleri/` çıktısına bağlandı. Türkiye için eklendi: "Türkiye'de rakip adı: önce bunu oku" (karşılaştırmalı reklam, rakip markasıyla arama reklamı, müşteri alıntısı ve fiyat gösterimi yalnız `pazarlama-mevzuati` referans bağlantılarıyla; kendi sitedeki sayfanın reklam sayılıp sayılmadığı, organik içerikte rakip markası, marka ve telif hakkı, haksız rekabet doğrulanmamış soru olarak işaretlendi), rakip adı geçmeyen "Biçim 0", Türkçe arama kalıpları tablosu (karaktersiz yazım, ekler, "vs" karşılıkları, "muadil" uyarısı), Biçim 2'ye sıralama ölçütü ve reklam ibaresi, Biçim 4'e örtülü reklam notu, fiyat karşılaştırmasına TL, KDV, taksit ve kur, denetime mevzuat işaretleri, kitleye göre notlar (SaaS, e-ticaret, mobil uygulama), yayından önce kontrol listesi. Değiştirilenler: yorum kaynakları Türkiye (Şikayetvar, pazaryeri, Türkiye mağaza vitrini, Google Haritalar) ve global (G2, Capterra, TrustRadius) diye ayrıldı; fiyat güncelleme sıklığı üç aydan aya indirildi; "FAQ schema" önerisi Google'ın SSS zengin sonucunu kaldırmasına göre `pazarlama:yapisal-veri`'ye bağlandı; "TL;DR" "Kısaca" oldu; ürüne kaydolma adımına kullanım koşulları ve gerçek kimlik notu eklendi. Referans dosyaları Türkçe adlarla uyarlandı (`templates.md` → `sablonlar.md`, `content-architecture.md` → `icerik-mimarisi.md`); örneklerdeki gerçek ABD markaları ve dolar fiyatları kurgusal rakip ve yer tutucularla değiştirildi, puan tablosuna Türkiye uyarısı, sayfaya kaynak ve tarih notu şablonu eklendi. `evals/` taşınmadı; çıkarılan bölüm yok.
+Evrensel bölümler (başlamadan önce, temel ilkeler ve kanıt disiplini, dört sayfa biçimi, olmazsa olmaz bölümler, içerik mimarisi, araştırma süreci, rekabet içeriği denetimi, SEO, çıktı biçimi, sorular, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu ve okunacak bölümleri eklendi; rakip olguları `pazarlama:rakip-profili`'nin `rakip-profilleri/` çıktısına bağlandı. Türkiye için eklendi: "Türkiye'de rakip adı: önce bunu oku" (karşılaştırmalı reklam, rakip markasıyla arama reklamı, müşteri alıntısı ve fiyat gösterimi yalnız `pazarlama-mevzuati` referans bağlantılarıyla; kendi sitedeki sayfanın da ticari reklam olduğu Yönetmeliğin tanımına bağlandı; organik içerikte rakip markası, marka ve telif hakkı, haksız rekabet açık soru olarak işaretlendi), rakip adı geçen Biçim 1-4 yalnız yurt dışı pazarlar için bırakıldı (orijinalin ABD hukuk çerçevesi yerine temkin notu), rakip adı geçmeyen "Biçim 0", Türkçe arama kalıpları tablosu (karaktersiz yazım, ekler, "vs" karşılıkları, "muadil" uyarısı), Biçim 2'ye sıralama ölçütü ve reklam ibaresi, Biçim 4'e örtülü reklam notu, fiyat karşılaştırmasına TL, KDV, taksit ve kur, denetime mevzuat işaretleri, kitleye göre notlar (SaaS, e-ticaret, mobil uygulama), yayından önce kontrol listesi. Değiştirilenler: yorum kaynakları Türkiye (Şikayetvar, pazaryeri, Türkiye mağaza vitrini, Google Haritalar) ve global (G2, Capterra, TrustRadius) diye ayrıldı; fiyat güncelleme sıklığı üç aydan aya indirildi; "FAQ schema" önerisi Google'ın SSS zengin sonucunu kaldırmasına göre `pazarlama:yapisal-veri`'ye bağlandı; "TL;DR" "Kısaca" oldu; ürüne kaydolma adımına kullanım koşulları ve gerçek kimlik notu eklendi. Referans dosyaları Türkçe adlarla uyarlandı (`templates.md` → `sablonlar.md`, `content-architecture.md` → `icerik-mimarisi.md`); örneklerdeki gerçek ABD markaları ve dolar fiyatları kurgusal rakip ve yer tutucularla değiştirildi, puan tablosuna Türkiye uyarısı, sayfaya kaynak ve tarih notu şablonu eklendi. `evals/` taşınmadı; çıkarılan bölüm yok.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — competitors v2.3.3 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

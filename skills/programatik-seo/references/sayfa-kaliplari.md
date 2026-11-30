@@ -107,7 +107,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Kullanım durumuna göre net öneri
 - Ürünler değiştikçe güncelleme
 
-**Türkiye notu:** Rakip adı, markası veya logosu geçen karşılaştırma Türkiye'de karşılaştırmalı reklam kurallarına takılabilir; ölçekli üretimde her rakip için ayrı doğrulama yükü vardır. Çerçeve, Türkçe arama kalıpları, rakip adı geçmeyen "Biçim 0" ve hukuki uyarılar: `pazarlama:karsilastirma-sayfalari`. Hukuki tavsiye değildir.
+**Türkiye notu:** Türkiye'de karşılaştırmalı reklamda rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına yer verilmez; kendi sitendeki tanıtım sayfası da ticari reklamdır. Rakip adlı karşılaştırma şablonları yalnız yurt dışı pazarlar içindir ve orada da her rakip için ayrı doğrulama yükü vardır. Çerçeve, Türkçe arama kalıpları, rakip adı geçmeyen "Biçim 0" ve hukuki uyarılar: `pazarlama:karsilastirma-sayfalari`. Hukuki tavsiye değildir.
 
 **URL yapısı:** `/karsilastirma/[x]-vs-[y]/` veya `/[x]-vs-[y]/`
 

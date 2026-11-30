@@ -2,7 +2,7 @@
 
 Karşılaştırma ve alternatif sayfalarının her bölümü için kullanıma hazır şablonlar. Köşeli parantezli her değer gerçek, kaynaklı ve tarihli bir bilgiyle doldurulur; doldurulamayan satır sayfadan çıkar.
 
-Rakip adı geçen şablonları (`[Rakip]`) yayımlamadan önce `SKILL.md`'deki "Türkiye'de rakip adı: önce bunu oku" bölümünü uygula: karşılaştırmalı reklam kuralları `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir, hukukçuya göster.
+Rakip adı geçen şablonlar (`[Rakip]`) yalnız yurt dışı pazarlara yazılan sayfalar içindir; Türkiye'deki kitleye yönelik tanıtım sayfasında rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına yer verilmez. Önce `SKILL.md`'deki "Türkiye'de rakip adı: önce bunu oku" bölümünü uygula: karşılaştırmalı reklam kuralları `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir. Yurt dışı sayfayı o ülkenin hukukunu bilen bir hukukçuya göster.
 
 ## İçindekiler
 - Kısa özet

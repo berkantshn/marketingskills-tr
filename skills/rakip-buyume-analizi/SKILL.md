@@ -312,7 +312,7 @@ Zamanlamak için bunu `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa 
 
 Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama veya kampanyaya dönüşür. Kısa özet (ayrıntı `pazarlama:pazarlama-mevzuati`; hukuki tavsiye değildir):
 
-- **Karşılaştırmalı iddia ve rakip adı:** Zayıf noktalardan doğan alternatif sayfaları ve reklamlar doğru, güncel ve kanıtlanabilir olmalı; Türkiye'de rakibin adının, markasının ve ayırt edici unsurlarının reklamda kullanımına sıkı sınırlar var. Bkz. `references/reklam-ve-etkileyici.md`.
+- **Karşılaştırmalı iddia ve rakip adı:** Zayıf noktalardan doğan alternatif sayfaları ve reklamlar doğru, güncel ve kanıtlanabilir olmalı; Türkiye'de karşılaştırmalı reklamda (kendi sitendeki tanıtım sayfaları dâhil) rakibin adına, markasına, logosuna, ticaret unvanına, işletme adına ve diğer ayırt edici unsurlarına yer verilmez. Bkz. `references/reklam-ve-etkileyici.md`.
 - **Rakip markasına arama reklamı:** Rakibin markası e-ticaret alan adının ana unsuruysa o markayla arama motoru reklamı vermek yasak olabilir. Bkz. `references/pazaryeri-ve-vergi.md`.
 - **Kopyalanan aciliyet ve indirim:** Hedefin sayaçlarını, "son N ürün" mesajlarını ve üstü çizili fiyatlarını kopyalamadan önce `references/indirim-ve-fiyat.md` ve `references/reklam-ve-etkileyici.md`.
 - **Kopyalanan çekiliş, e-posta ve SMS akışları:** Çekiliş izni `references/cekilis-ve-kampanya.md`, ticari ileti onayı `references/iys-ticari-ileti.md`.
