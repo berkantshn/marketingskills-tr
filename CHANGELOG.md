@@ -18,3 +18,4 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 - Kurulum betiği artık boş cevapla şu anki klasöre kurmaz; proje yolu yazılmalı ve indirilen paketin kendi klasörü reddedilir.
 - Betiği tekrar çalıştırmak plugin kuruluysa kataloğu yeniler ve plugin'i günceller (önceden hiçbir şey yapmıyordu).
 - Plugin sürümü artık commit numarasından türetilir (`plugin.json` içindeki sabit `version` kaldırıldı); böylece içerik düzeltmeleri kullanıcılara ulaşır.
+- Faz 1 incelemesi sonrası: Apple'ın otomatik yenilenen abonelik fiyatlarını kur/vergi değişiminde kendiliğinden değiştirmediği düzeltildi; mevzuat atıf kuralı tüm skill'lerde birleştirildi, KVKK'ya ölçülülük ilkesi eklendi, belirsiz mesaj türleri "teyit gerekenler" listesinde toplandı.
