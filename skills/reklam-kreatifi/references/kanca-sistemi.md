@@ -43,7 +43,7 @@ Kesim → Motivasyon → Biçim → Kanca (üç bileşen)
 | # | Kesim | Motivasyon (birebir kaynak) | Biçim | Görsel hareket | Söylenen cümle | Ekran yazısı |
 ```
 
-Tek bir sütunun aşağısına değil, matrisin geneline üret: on farklı kesim×motivasyon hücresi için on kanca, tek hücrenin otuz farklı söylenişinden iyidir. Bu, statik şablon kütüphanesindeki açı çeşitliliği ilkesiyle aynıdır: matris çeşitliliği kitle çeşitliliğidir.
+Tek bir sütunun aşağısına değil, matrisin geneline üret: on farklı kesim×motivasyon hücresi için on kanca, tek hücrenin otuz farklı söylenişinden iyidir. Bu, [statik şablon kütüphanesindeki](statik-reklam-sablonlari.md) açı çeşitliliği ilkesiyle aynıdır: matris çeşitliliği kitle çeşitliliğidir.
 
 ### Dört kitleden örnek matris satırları
 

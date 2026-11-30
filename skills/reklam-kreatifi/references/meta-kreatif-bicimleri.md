@@ -89,7 +89,7 @@ Açıkça önceliği düşürülmüş biçimler. Yalnız zayıf değiller; gerç
 
 - **Basın reklamları:** artık bir izin kâbusu. Bir gazete veya derginin logosunu, sayfa tasarımını ya da manşetini izinsiz kullanmak marka ve telif sorununa, "basında biz" diye sunulan uydurma haber ise yanıltıcı reklama yol açar. Yıllar önce şampiyon biçimdi; zemin kaydı.
 - **Podcast reklamları:** **kurucu gerçekten tanınan bir programa** çıkmadıysa boşa harcama. Stüdyo kiralamak veya yapay zekâyla sahte podcast klibi üretmek karşılığını vermiyor.
-- **Not uygulaması / arayüz taklidi reklamlar:** eğitmen videolarında her yerde, ama **dönüştürmüyorlar**. Tanıdık arayüz *herkesi* durdurduğu için doğru kişiyi seçmiyor ve **algoritmanın kafasını karıştırıyor**. "Yerli" görünüm ne kadar cazip olursa olsun atla. Bu, gerçek bir arayüz gibi davranan reklamlar içindir (telefon notu, sistem uyarısı, bildirim). Eski bir uygulamayı veya telefon ekranını açıkça dekoratif bir çerçeve olarak kullanmak bir görsel stildir (statik şablonların ilgili referans dosyasındaki görsel stiller bölümü).
+- **Not uygulaması / arayüz taklidi reklamlar:** eğitmen videolarında her yerde, ama **dönüştürmüyorlar**. Tanıdık arayüz *herkesi* durdurduğu için doğru kişiyi seçmiyor ve **algoritmanın kafasını karıştırıyor**. "Yerli" görünüm ne kadar cazip olursa olsun atla. Bu, gerçek bir arayüz gibi davranan reklamlar içindir (telefon notu, sistem uyarısı, bildirim). Eski bir uygulamayı veya telefon ekranını açıkça dekoratif bir çerçeve olarak kullanmak bir görsel stildir ([statik-reklam-sablonlari.md](statik-reklam-sablonlari.md), "Görsel stiller" bölümü). Sohbet görünümlü canlandırma videoları ayrı bir biçimdir ve kendi kurallarıyla [sohbet-gorunumlu-video-reklamlar.md](sohbet-gorunumlu-video-reklamlar.md)'de; bu katman notunu akılda tutarak küçük testle başla.
 
 ---
 
@@ -113,8 +113,8 @@ Kısa özet; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-
 
 Bu dosya **biçim haritasıdır**: öncelik ve seçim. *Nasıl üretilir* ayrıntısı başka yerde:
 
-- **Statik biçimler** (ızgara, biz ve onlar, başlık, seslenme, önce/sonra, kurucu mektubu, SSS kartı, tweet/forum vb.) → kopya yuvalı yapısal şablonlar: statik reklam şablonlarının ilgili referans dosyası.
-- **Video biçimleri** (VSL, konuşkan anlatıcı, yeşil perde, UGC tepki, yüzsüz/hareketli, telefon arayüzü açılışları) → dikey video üretim kuralları ve üretici biçim kütüphanesi, hareketli video hattı ve mesajlaşma görünümlü açılış videoları için ilgili referans dosyaları; görsel ve video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+- **Statik biçimler** (ızgara, biz ve onlar, başlık, seslenme, önce/sonra, kurucu mektubu, SSS kartı, tweet/forum vb.) → metin yuvalı yapısal şablonlar: [statik-reklam-sablonlari.md](statik-reklam-sablonlari.md).
+- **Video biçimleri** (VSL, konuşkan anlatıcı, yeşil perde, UGC tepki, yüzsüz/hareketli, telefon arayüzü açılışları) → dikey video üretim kuralları ve üretici biçim kütüphanesi: [dikey-video-ozellikleri.md](dikey-video-ozellikleri.md); hareketli video hattı: [hareketli-video-reklamlari.md](hareketli-video-reklamlari.md); sohbet görünümlü açılış videoları: [sohbet-gorunumlu-video-reklamlar.md](sohbet-gorunumlu-video-reklamlar.md); araçlar: [uretken-araclar.md](uretken-araclar.md); görsel ve video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
 - **Hangi belirli konseptlerin üretileceğine karar vermek** (kanıta göre sıralı, hesap durumuna göre) → [kreatif-yol-haritasi.md](kreatif-yol-haritasi.md)'deki kreatif strateji döngüsü.
 - **Yayındaki reklamlar için kapat/koru/ölçekle hesabı** → `pazarlama:reklam-yonetimi` → `references/meta-karar-sistemi.md`.
 

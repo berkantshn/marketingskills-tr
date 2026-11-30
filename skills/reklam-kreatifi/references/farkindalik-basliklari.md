@@ -51,7 +51,7 @@ Küçük bir kanıt sayfası kur: kaynak kimliği, birebir ifade veya ürün olg
 
 ## Başlığı görselin kendisi yap
 
-Kelimeler konsepti taşıyorsa bunu statik kütüphanedeki "başlık ifadesi" veya "istatistik vurgusu" şablonlarına uygula (statik şablonların ilgili referans dosyası). Bu bir üretim hipotezidir; yalnız yazılı reklamların her biçimi yeneceğinin garantisi değildir.
+Kelimeler konsepti taşıyorsa bunu statik kütüphanedeki "başlık ifadesi" veya "istatistik vurgusu" şablonlarına uygula ([statik-reklam-sablonlari.md](statik-reklam-sablonlari.md)). Bu bir üretim hipotezidir; yalnız yazılı reklamların her biçimi yeneceğinin garantisi değildir.
 
 - Tek baskın cümle ve kalın, okunaklı tırnaksız (sans-serif) bir yazı tipiyle başla. Tasarım başlangıcı olarak başlığın kompozisyonun kabaca %50-70'ini kaplamasına izin ver; gerçek boyut testinden sonra ayarla.
 - Satır sonlarını kelime öbeklerini bölmeyecek biçimde bilerek koy. Türkçe uzun ekli kelimeler ("siparişlerinizden") dar satırda kötü bölünür; tireyle bölmek yerine kelimeyi alt satıra al veya cümleyi kısalt. Ürün ve logo, konseptin işi ürünü tanıtmak değilse ikinci planda kalsın.
