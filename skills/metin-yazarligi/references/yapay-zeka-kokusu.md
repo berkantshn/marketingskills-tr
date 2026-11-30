@@ -342,4 +342,4 @@ Kalıplar ve kanıtlar aşağıdaki kaynaklardan alınıp orijinal pakette kendi
 - Profound'un `humanizer` ve `improved-copywriting` skill'leri ile Wispr Flow'un `writing` skill'i, [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library) içinde yayımlandı (MIT): yazar kurma soruları, insan yazısının özellikleri ve ikinci kuşak kokular
 - Karşı görüş: [A case for the defense](https://robotsatemyhomework.substack.com/p/ai-writing-patterns) (söz sanatları bilinçli seçildiğinde sorun yoktur; sorun, varsayılan olarak kullanılmalarıdır)
 
-İçerik denetimlerinde kullanılan daha geniş, kelime düzeyinde bir liste için `pazarlama:seo-denetimi` (henüz yayımlanmadıysa orijinal paketteki `seo-audit`; oradaki `references/ai-writing-detection.md`, İngilizce).
+İçerik denetimlerinde kullanılan daha geniş, kelime düzeyinde bir liste için `pazarlama:seo-denetimi` → `references/yapay-zeka-yazi-tespiti.md`.

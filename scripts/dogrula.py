@@ -224,6 +224,68 @@ def abd_kalinti_tara(metin: str, dosya: str) -> list:
     return bulgular
 
 
+# Markdown bağlantısı: [metin](hedef) veya [metin](<hedef> "başlık")
+MD_BAGLANTI_REGEX = re.compile(r"\[[^\]]*\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
+# Ters tırnak içindeki paket yolu: `references/x.md`, `../assets/y.json`
+TT_YOL_REGEX = re.compile(r"`((?:\.\./)*(?:references|assets|scripts)/[^`\s]+)`")
+SATIR_ICI_KOD_REGEX = re.compile(r"`[^`]*`")
+SEMA_REGEX = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")  # https:, mailto:, tel: ...
+YER_TUTUCU_REGEX = re.compile(r"[*<>\[\]{}]")
+YAYIMLANMIS_DURUMLAR = ("uyarlandi", "tr-ozel")
+BAYAT_NOT_REGEX = re.compile(r"henüz yayımlanmadı|\byakında\)")
+
+
+def yerel_baglanti_tara(metin: str, yol: Path, dosya: str, skills_klasoru: Path) -> list:
+    """skills/ altındaki bir .md dosyasında çözülmeyen yerel bağlantıları hata olarak raporlar.
+
+    - Markdown bağlantıları dosyanın kendi klasörüne göre çözülür; http(s), mailto gibi
+      şemalı adresler, yalnız çapa (#...) ve site kökü yolları (/...) yok sayılır.
+    - Ters tırnaklı `references/...`, `assets/...`, `scripts/...` yolları dosyaya göre veya
+      herhangi bir skill klasörüne göre bulunmalıdır (başka skill'in referansını anmak serbest).
+    - Kod blokları ve satır içi kod içindeki Markdown bağlantıları yok sayılır.
+    """
+    bulgular = []
+    skill_klasorleri = [p for p in skills_klasoru.iterdir() if p.is_dir()] if skills_klasoru.is_dir() else []
+    kod_blogu = False
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        if satir.lstrip().startswith(("```", "~~~")):
+            kod_blogu = not kod_blogu
+            continue
+        if kod_blogu:
+            continue
+        for m in MD_BAGLANTI_REGEX.finditer(SATIR_ICI_KOD_REGEX.sub("", satir)):
+            hedef = m.group(1)
+            if SEMA_REGEX.match(hedef) or hedef.startswith(("#", "/")):
+                continue
+            hedef_yol = hedef.split("#", 1)[0].split("?", 1)[0]
+            if hedef_yol and not (yol.parent / hedef_yol).exists():
+                bulgular.append(_hata(dosya, no, f"yerel bağlantı çözülmüyor: {hedef}"))
+        for m in TT_YOL_REGEX.finditer(satir):
+            hedef_yol = m.group(1).split("#", 1)[0]
+            if YER_TUTUCU_REGEX.search(hedef_yol) or (yol.parent / hedef_yol).exists():
+                continue
+            goreli = re.sub(r"^(?:\.\./)+", "", hedef_yol)
+            if not any((k / goreli).exists() for k in skill_klasorleri):
+                bulgular.append(_hata(dosya, no, f"yerel bağlantı çözülmüyor (hiçbir skill'de yok): {hedef_yol}"))
+    return bulgular
+
+
+def bayat_not_tara(metin: str, dosya: str, durumlar: dict) -> list:
+    """Yayımlanmış (uyarlandi/tr-ozel) bir skill'e bağlı "henüz yayımlanmadı(ysa)" veya
+    "(yakında)" notunu uyarı olarak raporlar. Not, `pazarlama:<ad>` ile satırdaki bir sonraki
+    yönlendirme arasındaki metinde aranır; böylece aynı satırdaki başka (bekleyen) skill'in
+    notu yayımlanmış skill'e yüklenmez."""
+    bulgular = []
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        eslesmeler = list(YONLENDIRME_REGEX.finditer(satir))
+        for i, m in enumerate(eslesmeler):
+            son = eslesmeler[i + 1].start() if i + 1 < len(eslesmeler) else len(satir)
+            if durumlar.get(m.group(1)) in YAYIMLANMIS_DURUMLAR and BAYAT_NOT_REGEX.search(satir[m.end():son]):
+                bulgular.append(Bulgu("uyari", dosya, no,
+                                      f"pazarlama:{m.group(1)} yayımlandı; 'henüz yayımlanmadı'/'yakında' notunu kaldır"))
+    return bulgular
+
+
 def _eposta_izinli(tam: str, alan: str) -> bool:
     tam, alan = tam.lower(), alan.lower()
     son = alan.rsplit(".", 1)[-1]
@@ -319,7 +381,9 @@ def repo_denetle(kok: Path) -> list:
 
     # ABD kalıntıları: yalnız skills/ altındaki .md dosyaları
     # kişisel bilgi: tüm metin dosyaları
+    # yerel bağlantılar ve bayat "yayımlanmadı" notları: yalnız skills/ altındaki .md dosyaları
     desenler = _desenleri_oku(kok)
+    durumlar = {ad: k.get("durum") for ad, k in kayitlar.items()}
     for yol in _dosyalari_listele(kok):
         try:
             metin = yol.read_text(encoding="utf-8")
@@ -328,6 +392,8 @@ def repo_denetle(kok: Path) -> list:
         goreli = yol.relative_to(kok).as_posix()
         if yol.suffix == ".md" and goreli.startswith("skills/"):
             bulgular += abd_kalinti_tara(metin, goreli)
+            bulgular += yerel_baglanti_tara(metin, yol, goreli, skills_klasoru)
+            bulgular += bayat_not_tara(metin, goreli, durumlar)
         bulgular += kisisel_bilgi_tara(metin, goreli, desenler)
     return bulgular
 
