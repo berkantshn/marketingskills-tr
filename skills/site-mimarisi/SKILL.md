@@ -329,7 +329,7 @@ graph TD
 | Tür | Amacı | Örnek |
 |---|---|---|
 | Gezinme | Bölümler arasında geçiş | Üst menü, alt bilgi, kenar menüsü |
-| Bağlamsal | Metin içinde ilgili içerik | "[Stok takibi](/ozellikler/stok-takibi) özelliğimizle..." |
+| Bağlamsal | Metin içinde ilgili içerik | `[Stok takibi](/ozellikler/stok-takibi) özelliğimizle...` |
 | Merkez ve uydu (hub-and-spoke) | Konu kümesini merkez sayfaya bağlar | Blog yazılarından kapsamlı rehbere |
 | Bölümler arası | Farklı bölümlerdeki ilgili sayfaları bağlar | Özellik sayfasından ilgili müşteri hikâyesine |
 

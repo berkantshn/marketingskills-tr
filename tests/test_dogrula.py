@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -296,8 +297,26 @@ class YerelBaglantiTest(unittest.TestCase):
 
     def test_dis_baglanti_ve_capa_yok_sayilir(self):
         metin = ("[g](https://example.com/a.md) [h](http://example.com) [c](#baslik) "
-                 "[m](mailto:a@example.com) [kok](/ozellikler/stok-takibi)\n")
+                 "[m](mailto:a@example.com)\n")
         self.assertEqual(self.tara(metin), [])
+
+    def test_guvensiz_hedefler_dosya_sistemine_dokunmadan_hata(self):
+        # UNC, sürücü, mutlak yol, ters bölü ve depo dışına kaçan yollar: exists() hiç çağrılmamalı
+        hedefler = ["//host/share/x.md", "\\\\host\\share\\x.md", "C:/x.md", "C:x.md",
+                    "/etc/x.md", "references\\var.md", "../../../outside.md",
+                    "../../../../../outside.md"]
+        for hedef in hedefler:
+            with mock.patch.object(Path, "exists", autospec=True) as exists:
+                b = self.tara(f"[x]({hedef})\n")
+                self.assertEqual([x.seviye for x in b], ["hata"], hedef)
+                self.assertFalse(exists.called, hedef)
+
+    def test_ters_tirnakli_guvensiz_yol_dosya_sistemine_dokunmaz(self):
+        for hedef in ("references/..\\..\\x.md", "../../../../references/x.md"):
+            with mock.patch.object(Path, "exists", autospec=True) as exists:
+                b = self.tara(f"`{hedef}`\n")
+                self.assertEqual([x.seviye for x in b], ["hata"], hedef)
+                self.assertFalse(exists.called, hedef)
 
     def test_kod_blogu_ve_satir_ici_kod_yok_sayilir(self):
         metin = "```\n[yok](references/yok.md)\n```\n`[yok](references/yok.md)`\n"
