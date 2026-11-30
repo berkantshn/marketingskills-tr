@@ -61,7 +61,7 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
-- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran (ikincil kaynaklarda %1) resmî metinden doğrulanmadı, GİB'den teyit et. → `references/pazaryeri-ve-vergi.md`
+- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran %1, matrah satışın KDV hariç bedeli (Gelir Vergisi Genel Tebliği Seri No: 330). Muafiyet ve mahsup durumunu mali müşavirine sor. → `references/pazaryeri-ve-vergi.md`
 - **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. → `references/pazaryeri-ve-vergi.md`
 
 ## Çıktı biçimi

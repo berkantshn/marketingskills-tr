@@ -147,7 +147,7 @@ Türkçe için iki not:
 ### Destekleyici bölümler
 
 **Müşteri yorumları**
-- Ad, ünvan ve şirketle tam alıntı (kişiden yazılı izinle)
+- Ad, ünvan ve şirketle tam alıntı (kişinin açık rızasıyla; bkz. `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, hukuki tavsiye değildir)
 - Mümkünse fotoğraf
 - Belirsiz övgü yerine somut sonuç
 - Biçimler: alıntı kartları, video, sosyal medya paylaşımı

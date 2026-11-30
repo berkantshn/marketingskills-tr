@@ -32,6 +32,16 @@ Kişisel veri kural olarak açık rıza olmadan işlenemez. Ancak Kanun açık r
 - Doğrulama: 2026-11-30
 - 6563 kapsamındaki ticari ileti onayı ile KVKK açık rızasının ilişkisi için bkz. `teyit-gerekenler.md`.
 
+**Açık rızanın şekli ve ispatı.** Diğer mevzuattaki düzenlemeler saklı kalmak üzere açık rıza belirli bir şekle bağlı değildir; yazılı olması gerekmez, elektronik ortamda veya çağrı merkezi gibi yollarla da alınabilir. Kanuna uygun açık rıza alındığını ispat yükü veri sorumlusundadır. Bu yüzden rızanın ne zaman, hangi konu için ve hangi metinle alındığını kayıt altında tut.
+
+- Kaynak: Kişisel Verileri Koruma Kurumu, Açık Rıza (KVKK Yayınları No: 98, Haziran 2025) — https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/e3c6aa10-9de4-46f8-9b51-71bcf07c09b5.pdf
+- Doğrulama: 2026-11-30
+
+**Reklamda müşterinin adı, fotoğrafı ve yorumu.** Kimliği belirli veya belirlenebilir müşterinin adı, fotoğrafı, tanınabilir görüntüsü ve sesi kişisel veridir (bölüm 1). Bunları reklamda veya sitede kullanmak için Kanundaki hukuki sebeplerden birine dayanman gerekir. Bu kullanım için hangi sebebin uygun olduğu bu çalışmada resmî kaynakta açıkça düzenlenmiş olarak bulunamadı (`teyit-gerekenler.md` madde 32). Güvenli yol: kişiyi bu kullanım hakkında aydınlat, bu belirli konu için açık rızasını aydınlatmadan ayrı al ve ispatlanabilir biçimde sakla. Yorumun reklamda kullanılmasına ilişkin reklam kuralları için bkz. `reklam-ve-etkileyici.md`.
+
+- Kaynak: 6698 sayılı Kanun md. 3/1-d ve md. 5 (bölüm 1 ve 3); Açık Rıza rehberi (yukarıda).
+- Doğrulama: 2026-11-30
+
 ## 4. Aydınlatma yükümlülüğü
 
 Veri toplanırken kişiye şunlar bildirilir: veri sorumlusunun kimliği, verilerin hangi amaçla işleneceği, kimlere ve hangi amaçla aktarılabileceği, toplama yöntemi ve hukuki sebebi, kişinin Kanun md. 11'deki hakları. Aydınlatma ile açık rıza **ayrı ayrı** yapılmalıdır; tek bir metinde "okudum, onaylıyorum" diye birleştirmek uygun kabul edilmez. Pek çok konuyu bir arada anlatan genel bir "Gizlilik Bildirimi" tek başına aydınlatma yapıldığı veya rıza alındığı anlamına gelmez.

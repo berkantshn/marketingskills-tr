@@ -96,7 +96,7 @@ outputs/         Tarihli grup klasörleri (outputs/YYYY-AA-GG/)
 - Her konsept kaynağını gösterir (hangi yoruma, kazanan reklama veya yoruma dayandığı).
 - Uydurma iddia, istatistik veya müşteri yorumu yok; hiçbir zaman.
 - `inputs/winning-ads/` veya `inputs/reviews/` boşsa dur ve üretmeden önce kullanıcıdan doldurmasını iste. Yedek olarak dayanaksız konsept üretme.
-- Yorumları dil kaynağı olarak kullanmak serbesttir; bir yorumu reklamda **alıntılamak** ise başka şeydir: Türkiye'de reklamda yalnız satın alması doğrulanmış kişilerin yorumları, kaynak mecradaki genel tabloyu çarpıtmadan kullanılabilir. Gerçek kişinin adı ve fotoğrafı için ayrıca izin al. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- Yorumları dil kaynağı olarak kullanmak serbesttir; bir yorumu reklamda **alıntılamak** ise başka şeydir: Türkiye'de reklamda yalnız satın alması doğrulanmış kişilerin yorumları, kaynak mecradaki genel tabloyu çarpıtmadan kullanılabilir. Gerçek kişinin adı ve fotoğrafı kişisel veridir; kullanmak için KVKK'daki bir hukuki sebep gerekir, güvenli yol bu kullanım için ayrı açık rıza alıp ispatlanabilir biçimde saklamaktır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/kvkk.md` (hukuki tavsiye değildir).
 - Girdiler eskir: yeni reklamlar ölçeklendikçe `inputs/winning-ads/` klasörünü, her ay `inputs/reviews/` ve `inputs/comments/` klasörlerini tazele.
 
 ---

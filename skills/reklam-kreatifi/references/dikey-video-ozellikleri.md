@@ -235,7 +235,7 @@ Büyüme ve ücretli reklamda düzenli olarak iyi giden, UGC ve içerik üretici
 
 - **Ne zaman:** senaryosuz halk tepkisinin inandırıcılığını istiyorsun. Duruma bağlı ve dürüstçe yakalaması operasyonel olarak ağır.
 - **Mekanizma:** dürüst yakalama zahmetli (izin formları, boşa giden çekimler, hava, şans); bu yüzden biçim çoğu zaman aynı görsel dille **kurgulanıp canlandırılırsa** daha iyi olur: canlandırma daha hızlı, kontrol edilebilir ve aynı okunur. Canlandırırsan iddiaları gerçek tut (dayanaklı girdiler yine geçerli) ve canlandırmayı gerçek bir müşteri deneyimi gibi sunma.
-- **Türkiye notu:** görüntüsü ve sesi reklamda kullanılan herkesten yazılı izin al; tanınabilir yüz ve ses kişisel veridir, arka planda kalan tanınabilir kişileri buğula. Ayrıntı `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir).
+- **Türkiye notu:** tanınabilir yüz ve ses kişisel veridir; görüntüsü ve sesi reklamda kullanılan herkesten bu kullanım için açık rıza al ve ispatlanabilir biçimde sakla, arka planda kalan tanınabilir kişileri buğula. Ayrıntı `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir).
 
 ### Kurucu / organik vlog yapıları
 

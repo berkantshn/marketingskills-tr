@@ -135,7 +135,7 @@ Her cümleden sonra okurun yerine "Ee, yani?" diye sor. Metin bu soruya daha der
 
 **Süreç:** Kanıt gerektiren her iddiayı bul ve kanıtın yakında olup olmadığına bak. Desteksiz iddia için kanıt eklemeyi veya iddiayı yumuşatmayı öner; kanıt yoksa uydurma, `[GEREKLİ: kanıt]` diye işaretle.
 
-**Türkiye'de bu bir üslup meselesinden fazlasıdır.** Kısa özet: Reklam veren iddialarının doğruluğunu kanıtlamakla yükümlüdür; "en iyi", "en ucuz" ve yüzdeli üstünlük iddiaları belge ister. Rakiple karşılaştırma ancak sıkı koşullarla yapılabilir; güvenli yol, rakip yerine eski yöntemle ("Excel", "defter", "elle takip") kıyaslamaktır. Reklamda kullanılan müşteri yorumu gerçek bir alıcıdan gelmeli; müşterinin adı ve fotoğrafı kişisel veridir, kullanmadan önce kendisinden izin alınır. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/kvkk.md`. Bu bilgiler hukuki tavsiye değildir.
+**Türkiye'de bu bir üslup meselesinden fazlasıdır.** Kısa özet: Reklam veren iddialarının doğruluğunu kanıtlamakla yükümlüdür; "en iyi", "en ucuz" ve yüzdeli üstünlük iddiaları belge ister. Rakiple karşılaştırma ancak sıkı koşullarla yapılabilir; güvenli yol, rakip yerine eski yöntemle ("Excel", "defter", "elle takip") kıyaslamaktır. Reklamda kullanılan müşteri yorumu gerçek bir alıcıdan gelmeli; müşterinin adı ve fotoğrafı kişisel veridir; kullanmak için KVKK'daki bir hukuki sebep gerekir, güvenli yol kişiyi aydınlatıp bu kullanım için ayrı açık rızasını almak ve ispatlanabilir biçimde saklamaktır. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/kvkk.md`. Bu bilgiler hukuki tavsiye değildir.
 
 **Bu turdan sonra:** "Ee, yani?", ses ve ton, ardından açıklık turuna dön.
 

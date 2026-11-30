@@ -201,7 +201,7 @@ Adı belli uzman atfı güvenilirlik ekler ve kaynak gösterilme olasılığın�
 "Müşterilerin çoğu kargo ücretini ödeme adımında ilk kez görünce sepeti bırakıyor," diyor [Ad Soyad], [Mağaza Adı]'nda e-ticaret müdürü. Bu yüzden kargo bilgisini ürün sayfasında göstermek terk oranını düşürebilir.
 ```
 
-Alıntı gerçek bir kişiden, izniyle ve söylediği biçimde alınmalı; uydurma veya yazılı izinsiz alıntı kullanma.
+Alıntı gerçek bir kişiden, izniyle ve söylediği biçimde alınmalı; uydurma veya izinsiz alıntı kullanma.
 
 ### Otoriteli iddia bloğu
 

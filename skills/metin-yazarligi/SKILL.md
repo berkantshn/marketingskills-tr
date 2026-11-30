@@ -355,7 +355,7 @@ Sayfa metni de reklamdır. Aşağıdakiler yalnız kısa özettir; kaynak, ayrı
 - **İndirim:** "Önceki fiyat" rastgele seçilemez, mevzuattaki kurala göre belirlenir; indirim ilanında başlangıç ve bitiş tarihi gerekir. "%70'e varan indirim" gibi ifadeler gerçek ürün dağılımını yansıtmalı. → `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek olmayan "son gün", "yalnız bugün", "son 3 ürün" haksız ticari uygulama sayılabilir. → `references/reklam-ve-etkileyici.md`
 - **Yasal hakkı avantaj gibi sunma:** Cayma ve iptal hakkını "size özel güvence" diye pazarlama; kendi ek garantini yasal haktan ayrı yaz. → `references/reklam-ve-etkileyici.md`
-- **Yorum ve referanslar:** Reklamda kullanılan müşteri yorumu satın alması doğrulanmış birinden olmalı ve kaynak mecradaki genel tabloyu yansıtmalı. Müşterinin adı ve fotoğrafı kişisel veridir; kullanmadan önce kendisinden yazılı izin al. → `references/reklam-ve-etkileyici.md`, `references/kvkk.md`
+- **Yorum ve referanslar:** Reklamda kullanılan müşteri yorumu satın alması doğrulanmış birinden olmalı ve kaynak mecradaki genel tabloyu yansıtmalı. Müşterinin adı ve fotoğrafı kişisel veridir; kullanmak için KVKK'daki bir hukuki sebep gerekir. Güvenli yol: kişiyi aydınlat, bu kullanım için açık rızasını ayrı al ve ispatlanabilir biçimde sakla (açık rızanın yazılı olması şart değildir, ama alındığını ispat etmek sana düşer). → `references/reklam-ve-etkileyici.md`, `references/kvkk.md` (hukuki tavsiye değildir)
 
 ---
 
