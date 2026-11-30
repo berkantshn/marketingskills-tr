@@ -189,7 +189,8 @@ class TaramaTest(unittest.TestCase):
         b = dogrula.kisisel_bilgi_tara(f"yaz: {gercek}\n", "a.md", desen)
         self.assertEqual([x.seviye for x in b], ["hata"])
         ok = ["noreply@anthropic.com", "ali@example.com", "x@test.example",
-              "1234+kisi@users.noreply.github.com", "a@example.org", "a@example.net"]
+              "1234+kisi@users.noreply.github.com", "a@example.org", "a@example.net",
+              "you@company.com"]
         for e in ok:
             self.assertEqual(dogrula.kisisel_bilgi_tara(f"{e}\n", "a.md", desen), [], e)
 

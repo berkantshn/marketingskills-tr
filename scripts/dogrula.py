@@ -39,7 +39,8 @@ ABD_DESENLERI = [
 ]
 
 EPOSTA_REGEX = re.compile(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
-IZINLI_EPOSTALAR = {"noreply@anthropic.com"}
+# you@company.com: orijinal paketin teardown.mjs dosyasındaki yer tutucu (kod dosyaları değiştirilmeden kopyalanır)
+IZINLI_EPOSTALAR = {"noreply@anthropic.com", "you@company.com"}
 IZINLI_ALANLAR = {"users.noreply.github.com", "example.com", "example.org", "example.net"}
 
 # Dosya adı gibi görünen "alan adı" sonekleri (logo@2x.png), git adresleri ve sürüm numaraları
