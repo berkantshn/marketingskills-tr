@@ -203,8 +203,9 @@ def _kurulu_mu(claude: str, proje: Path) -> dict | None:
     return None
 
 
-def _katalog_ekli_mi(claude: str) -> bool:
-    liste = run_json([claude, "plugin", "marketplace", "list", "--json"])
+def _katalog_ekli_mi(claude: str, proje: Path) -> bool:
+    # Katalog proje kapsamında eklendiği için liste de proje klasöründen okunur
+    liste = run_json([claude, "plugin", "marketplace", "list", "--json"], cwd=proje)
     if not isinstance(liste, list):
         return False
     return any(k.get("name") == KATALOG_AD for k in liste)
@@ -221,7 +222,7 @@ def guncelleme_ozeti(eski, yeni) -> str:
 
 def guncelle(claude: str, proje: Path, kayit: dict) -> tuple[bool, str]:
     """Katalogu yeniler, sonra plugin'i bu proje için günceller. (başarılı mı, özet)."""
-    ok, cikti = run([claude, "plugin", "marketplace", "update", KATALOG_AD])
+    ok, cikti = run([claude, "plugin", "marketplace", "update", KATALOG_AD], cwd=proje)
     if not ok:
         return False, f"HATA: katalog yenilenemedi: {cikti}"
     ok, cikti = run([claude, "plugin", "update", PLUGIN_ID, "--scope", "project", "-y"], cwd=proje)
@@ -312,7 +313,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
 
     # Kurulum
-    if _katalog_ekli_mi(claude):
+    if _katalog_ekli_mi(claude, proje):
         print(f"Katalog zaten ekli: {KATALOG_AD}")
     else:
         # --scope project: katalog kaydı kullanıcı ayarlarına değil, yalnız bu projeye yazılır
