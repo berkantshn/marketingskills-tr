@@ -27,7 +27,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 
 | Konu | Referans |
 |---|---|
-| Kişisel veri, aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
+| Kişisel veri, veri işleme ilkeleri (amaçla sınırlı ve ölçülü veri), aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
 | SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
 | Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |

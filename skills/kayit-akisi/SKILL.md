@@ -2,7 +2,7 @@
 name: kayit-akisi
 description: "Kayıt (signup), üyelik ve deneme başlatma akışlarını iyileştirir: formda hangi alan ve adımların kalkacağı, deneme için kart istenip istenmeyeceği, Google / Apple ile giriş ve kurumsal SSO, hesap oluşmadan önceki terk. Türkiye'ye göre: telefonla kayıt ve SMS doğrulama kodu (+90 numara biçimi, Türk SMS sağlayıcıları), e-Devlet ile giriş beklentisinin olmadığı notu, T.C. kimlik numarası istememe, kayıt formunda KVKK aydınlatması ile açık rızanın ve ticari ileti onayının ayrı kutularda tutulması, sen/siz hitabıyla Türkçe form ve hata metinleri. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'üyelik sayfası', 'telefonla kayıt ekleyelim mi', 'SMS doğrulama ekranı', 'deneme için kart isteyelim mi', 'Google ile giriş', 'formda çok alan var', 'signup', 'registration', 'sign up flow', 'trial signup', 'SSO', 'social login', 'signup drop-off' gibi isteklerde tetiklenir. Kayıttan sonrası için pazarlama:ilk-kullanim, hesap açmayan potansiyel müşteri formları için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: signup
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -151,7 +151,7 @@ Türk kullanıcı, özel bir uygulamada veya e-ticaret sitesinde "e-Devlet ile g
 
 ### T.C. kimlik numarası
 
-Kayıtta T.C. kimlik numarası isteme. Kullanıcı bunu fazla ve riskli bir veri olarak görür ve formu bırakır; işletme için de saklaması sorumluluk gerektiren bir veridir. Yalnız bir yasal yükümlülük gerektiriyorsa iste, o zaman da kayıtta değil, gerektiği adımda (ör. ödeme, fatura, kimlik doğrulama) ve nedenini yazarak. Neyin zorunlu olduğunu mali müşavirine veya hukukçuna teyit ettir. KVKK'ya göre veriyi işleme amacıyla sınırlı tutma ilkesinin kısa özeti ve aydınlatma: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
+Kayıtta T.C. kimlik numarası isteme. Kullanıcı bunu fazla ve riskli bir veri olarak görür ve formu bırakır; işletme için de saklaması sorumluluk gerektiren bir veridir. Yalnız bir yasal yükümlülük gerektiriyorsa iste, o zaman da kayıtta değil, gerektiği adımda (ör. ödeme, fatura, kimlik doğrulama) ve nedenini yazarak. Neyin zorunlu olduğunu mali müşavirine veya hukukçuna teyit ettir. KVKK'nın genel ilkelerine göre kişisel veri, işlendiği amaçla bağlantılı, sınırlı ve ölçülü olmalıdır; formdaki her alan, aydınlatma metninde yazdığın bir amaca dayanmalı. Ayrıntı (genel ilkeler ve aydınlatma): `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ### Şirket / kurum
 - Mümkünse ertele
