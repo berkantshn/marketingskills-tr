@@ -33,7 +33,7 @@ Tüketici, **on dört gün** içinde gerekçe göstermeden ve cezai şart ödeme
 
 ### 4. İade ödemesi ve iade kargo masrafı
 
-Satıcı, cayma hakkına konu mal, ön bilgilendirmede belirttiği iade taşıyıcısına teslim edildiği tarihten itibaren on dört gün içinde, varsa teslim masrafları dahil tahsil ettiği tüm ödemeleri, tüketicinin kullandığı ödeme aracına uygun biçimde ve tek seferde iade eder. Satıcının belirttiği taşıyıcıyla gönderilen iadede tüketici iade masrafından sorumlu tutulamaz; satıcı taşıyıcı belirtmemişse tüketiciden iade masrafı istenemez. Pazaryeri üzerinden bedel tahsil edildiğinde aracı hizmet sağlayıcı da belirli durumlarda iadeden satıcıyla birlikte sorumludur.
+Satıcı, cayma hakkına konu mal, ön bilgilendirmede belirttiği iade taşıyıcısına teslim edildiği tarihten itibaren on dört gün içinde, varsa teslim masrafları dâhil tahsil ettiği tüm ödemeleri, tüketicinin kullandığı ödeme aracına uygun biçimde ve tek seferde iade eder. Satıcının belirttiği taşıyıcıyla gönderilen iadede tüketici iade masrafından sorumlu tutulamaz; satıcı taşıyıcı belirtmemişse tüketiciden iade masrafı istenemez. Pazaryeri üzerinden bedel tahsil edildiğinde aracı hizmet sağlayıcı da belirli durumlarda iadeden satıcıyla birlikte sorumludur.
 
 - Kaynak: Mesafeli Sözleşmeler Yönetmeliği md. 12/1, 12/4, 12/5 (RG 24/5/2025 değişikliğiyle).
 - Doğrulama: 2026-11-30

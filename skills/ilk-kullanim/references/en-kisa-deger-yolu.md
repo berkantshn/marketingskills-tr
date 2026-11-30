@@ -27,7 +27,7 @@ En kısa değer yolunu üç turda kurarsın (veya düzeltirsin):
 
 2. **Gerekli olmayanı çıkar.** Her adım için sor: Kullanıcı değere ulaşmak için bunu *şu an* yapmak *zorunda* mı? Değilse çıkar, sonraya at, önceden doldur veya atlanabilir yap. Varsayılan karar çıkarmaktır. Ayarlar, profil tamamlama, ileri seçenekler ve "bilsen iyi olur" eğitimleri ilk değer için neredeyse hiçbir zaman zorunlu değildir.
 
-   Türkiye'de sık görülen ve çoğu zaman sonraya atılabilecek adımlar: e-Fatura / e-Arşiv başvurusu ve mali mühür, vergi levhası yükleme, pazaryeri API anahtarı alma, banka veya kargo firması entegrasyonu, ayrıntılı firma unvanı ve adres bilgisi. Bunlar gerçekten gerekliyse bile ilk değeri örnek veri, taslak veya test siparişiyle göster, resmî adımı kontrol listesine koy.
+   Türkiye'de sık görülen ve çoğu zaman sonraya atılabilecek adımlar: e-Fatura / e-Arşiv başvurusu ve mali mühür, vergi levhası yükleme, pazaryeri API anahtarı alma, banka veya kargo firması entegrasyonu, ayrıntılı firma ünvanı ve adres bilgisi. Bunlar gerçekten gerekliyse bile ilk değeri örnek veri, taslak veya test siparişiyle göster, resmî adımı kontrol listesine koy.
 
 3. **Yeniden kur ve tekrarla.** Yolu yalnız elenmeden kalan adımlarla, önce değer gelecek sırada yeniden kur. Sonra ölç ve tekrarla: İlk kurulum bir hipotezdir, bitiş çizgisi değil. Kullanıcıların hâlâ nerede takıldığını izle ve yeniden kes.
 

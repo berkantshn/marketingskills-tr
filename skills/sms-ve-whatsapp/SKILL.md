@@ -2,7 +2,7 @@
 name: sms-ve-whatsapp
 description: "SMS, MMS ve WhatsApp pazarlaması: terk edilen sepet, sipariş sonrası, geri kazanım (win-back) ve kampanya mesajları, WhatsApp şablonları ve 24 saatlik pencere, SMS mi e-posta mı, bu mesajı göndermek serbest mi. Türkiye'ye göre: ticari SMS'te İYS onayı, ret yolu ve MERSİS'li alt bilgi, bilgilendirme ile ticari ileti ayrımı, başlık (gönderici adı) onayı, Türkçe karakterin SMS'i pahalılaştırması (UCS-2, parça sayısı), Netgsm, İleti Merkezi, Verimor, Mutlucell gibi sağlayıcılar, WhatsApp'ın İYS karşısındaki belirsiz durumu, WhatsApp'tan satış ve WhatsApp'a tıklatan reklamlar. 'Kampanya SMS'i yaz', 'sepeti terk edene SMS', 'toplu SMS atmak istiyorum', 'SMS başlığı nasıl alınır', 'WhatsApp'tan kampanya gönderebilir miyim', 'WhatsApp Business API', 'WhatsApp şablonu reddedildi', 'İYS onayı olmadan SMS', 'SMS marketing', 'text message marketing', 'WhatsApp marketing' gibi isteklerde tetiklenir. E-posta için pazarlama:eposta-akislari, telefonla kayıt ve doğrulama kodu ekranı için pazarlama:kayit-akisi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: sms
   upstream_version: 1.1.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -206,7 +206,7 @@ Abonelik iptali, başarısız ödeme ve geri kazanım teklifleri için `pazarlam
 - Kampanya başına en fazla 1-2 SMS
 - E-postayla aynı takvimde planla; aynı gün aynı kişiye hem e-posta hem SMS gönderme
 
-İndirim duyururken indirimden önceki fiyat kuralına uy, kampanyanın başlangıç ve bitiş tarihini belirt; "son 2 saat" gibi aciliyet gerçek değilse kullanma. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Çekiliş duyuruyorsan `references/cekilis-ve-kampanya.md`. Hukuki tavsiye değildir. Teklifin kendisini kurgulamak için `pazarlama:teklif-tasarimi` (henüz yayımlanmadıysa orijinal paketteki `offers`).
+İndirim duyururken indirimden önceki fiyat kuralına uy, kampanyanın başlangıç ve bitiş tarihini belirt; "son 2 saat" gibi aciliyet gerçek değilse kullanma. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Çekiliş duyuruyorsan `references/cekilis-ve-kampanya.md`. Hukuki tavsiye değildir. Teklifin kendisini kurgulamak için `pazarlama:teklif-tasarimi`.
 
 ### Bilgilendirme mesajları · Bilgilendirme
 - Sipariş, kargo, teslimat, randevu, ödeme hatırlatma, doğrulama kodu, hesap uyarısı
@@ -263,7 +263,7 @@ Meta bu kuralları sık değiştirir; **Meta'nın güncel belgesini kontrol et.*
 - Art arda ünlem, "MUHTEŞEM FIRSAT", "kaçırma!!!" spam ve dolandırıcılık mesajı gibi görünür.
 - Sahte samimiyet ("Canım müşterim") ters teper.
 
-Yapay zekâ kokan kalıpların tam listesi için `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`).
+Yapay zekâ kokan kalıpların tam listesi için `pazarlama:metin-yazarligi`.
 
 ### Kişiselleştirme
 - Varsa ad değişkeni; değişkene ek getirme (`{ad}'ın siparişi` yerine "Siparişin hazır, {ad}"). Türkçede ünlü uyumu her adda tutmaz.
@@ -305,7 +305,7 @@ Orijinal paket ABD e-ticaret markaları için şu kıyasları verir: e-posta abo
 - Dönüşüm atfı: SMS'ten gelen oturumlar, son tıklama geliri, destekli dönüşümler
 - Yaşam boyu değer (LTV) farkı: SMS onaylı müşteriler ile yalnız e-posta onaylılar (onay verenler zaten daha bağlı olabilir; farkın tamamını kanala yazma)
 
-Kurulum için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`); hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
 
 ### Neyi A/B test et
 - Gönderim saati (öğleden sonra / akşam)
@@ -394,13 +394,13 @@ Türkiye'deki SMS sağlayıcıları ve WhatsApp Business: `tools/TURKIYE.md` →
 - **`pazarlama:ilk-kullanim`**: Kayıt sonrası kilometre taşı hatırlatmaları, uygulama bildirimi, WhatsApp destek bağlantısı
 - **`pazarlama:abone-kaybi`**: SMS + e-posta geri kazanım, başarısız ödeme hatırlatması
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı, hitap ve marka sesi
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): SMS bağlantısının açtığı sayfanın dönüşümü
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Hoş geldin kodu, sepet indirimi, geri kazanım teklifi
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): Sitede telefon numarası ve onay toplayan pencereler
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Ölçekli SMS metni ve SMS'in bağlandığı sayfalar
+- **`pazarlama:donusum-optimizasyonu`**: SMS bağlantısının açtığı sayfanın dönüşümü
+- **`pazarlama:teklif-tasarimi`**: Hoş geldin kodu, sepet indirimi, geri kazanım teklifi
+- **`pazarlama:acilir-pencereler`**: Sitede telefon numarası ve onay toplayan pencereler
+- **`pazarlama:metin-yazarligi`**: Ölçekli SMS metni ve SMS'in bağlandığı sayfalar
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Onay karşılığı teşvik ("listeye katıl, indirim kazan")
-- **`pazarlama:reklam-yonetimi`** (henüz yayımlanmadıysa orijinal paketteki `ads`): WhatsApp'a tıklatan reklamlar
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): UTM ve dönüşüm ölçümü
+- **`pazarlama:reklam-yonetimi`**: WhatsApp'a tıklatan reklamlar
+- **`pazarlama:analitik`**: UTM ve dönüşüm ölçümü
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): SMS'e özgü test tasarımı
 
 ## Uyarlama notları

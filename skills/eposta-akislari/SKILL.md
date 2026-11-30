@@ -2,7 +2,7 @@
 name: eposta-akislari
 description: "Otomatik e-posta akışları: hoş geldin, ilk kullanım (onboarding), besleme (nurture), yeniden etkileşim ve geri kazanım (win-back); ne zaman ne gönderilir, konu satırı ve önizleme metni, akış işe yarıyor mu. Türkiye'ye göre: her akışın bilgilendirme mi ticari elektronik ileti mi olduğu, ticari iletide İYS onayı ve kolay ret, sen/siz hitabıyla yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok, sahte 'Ynt:' yok), bayram, Efsane Cuma, 11.11 ve yılbaşı akışları, SPF/DKIM/DMARC ve Gmail/Yahoo toplu gönderici kuralları. 'Hoş geldin e-postası yaz', 'kayıt olanlara hangi e-postaları gönderelim', 'e-posta dizisi kur', 'sepeti terk edene e-posta', 'e-postalarımız açılmıyor', 'bülten', 'email sequence', 'drip campaign', 'nurture', 'lifecycle email', 'win-back email' gibi isteklerde tetiklenir. Soğuk e-posta için pazarlama:soguk-eposta, uygulama içi ilk kullanım için pazarlama:ilk-kullanim, SMS için pazarlama:sms-ve-whatsapp."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: emails
   upstream_version: 2.1.9
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -356,7 +356,7 @@ E-postaya özgü kokular:
 - **Dolgu kapanışlar**: "Herhangi bir sorunuz olursa bizimle iletişime geçmekten çekinmeyin." Tek ve somut bir eylem iste ya da bitir.
 - **Hitap karışıklığı**: Aynı e-postada "Hesabını aç" ve "Şifrenizi girin".
 
-Tam kara liste için `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`) skill'inin yapay zekâ kokusu referansına bak; hazır bir taslağın düzeltilmesi için `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`).
+Tam kara liste için `pazarlama:metin-yazarligi` skill'inin yapay zekâ kokusu referansına bak; hazır bir taslağın düzeltilmesi için `pazarlama:metin-duzeltme`.
 
 ### Uzunluk
 - Bilgilendirme e-postası: 50-125 kelime
@@ -473,13 +473,13 @@ Türkiye'de yaygın e-posta ve pazarlama otomasyonu servisleri (Related Digital,
 - **`pazarlama:odeme-duvari`**: Deneme bitişi ve uygulama içi yükseltme anları
 - **`pazarlama:fiyatlandirma`**: Kampanya fiyatı, yıllık plan, zam duyurusu
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı, hitap ve marka sesi
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): E-postaların bağlandığı açılış sayfaları ve tam yapay zekâ kokusu listesi
-- **`pazarlama:metin-duzeltme`** (henüz yayımlanmadıysa orijinal paketteki `copy-editing`): Hazır taslağı düzeltmek
+- **`pazarlama:metin-yazarligi`**: E-postaların bağlandığı açılış sayfaları ve tam yapay zekâ kokusu listesi
+- **`pazarlama:metin-duzeltme`**: Hazır taslağı düzeltmek
 - **`pazarlama:soguk-eposta`** (henüz yayımlanmadıysa orijinal paketteki `cold-email`): Tanımadığın kişilere ilk e-posta
 - **`pazarlama:sms-ve-whatsapp`**: Aynı akışın SMS ve WhatsApp ayağı
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Besleme dizisini besleyen ücretsiz içerik
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): E-posta öğelerini test etmek
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): E-posta toplayan açılır pencereler
+- **`pazarlama:acilir-pencereler`**: E-posta toplayan açılır pencereler
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Dizileri tetikleyen yaşam döngüsü aşamaları
 
 ## Uyarlama notları

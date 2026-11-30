@@ -56,7 +56,7 @@ Dört soru satın alma olasılığını değil, fiyat algısını ölçer. Talep
 Rakamlar varsayımsaldır (Kasım 2026 itibarıyla bir KOBİ aracı için uydurulmuş örnek), gerçek bir pazar verisi değildir.
 
 ```
-Fiyat Duyarlılığı Analizi Sonuçları (aylık, KDV dahil, TL):
+Fiyat Duyarlılığı Analizi Sonuçları (aylık, KDV dâhil, TL):
 ─────────────────────────────────────────────────────────
 Marjinal Ucuzluk Noktası:    600 TL/ay
 Optimal Fiyat Noktası:       1.000 TL/ay
@@ -176,7 +176,7 @@ Ortalama entegrasyon: 0
 
 ## Türkiye'de fiyat araştırması yaparken
 
-- **Para birimi ve vergi**: Anketi TL ile yap ve fiyatın KDV dahil mi hariç mi olduğunu her soruda sabitle. Tüketiciye KDV dahil, kurumsal alıcıya KDV hariç sormak daha doğal gelir; ikisini aynı ankette karıştırma.
+- **Para birimi ve vergi**: Anketi TL ile yap ve fiyatın KDV dâhil mi hariç mi olduğunu her soruda sabitle. Tüketiciye KDV dâhil, kurumsal alıcıya KDV hariç sormak daha doğal gelir; ikisini aynı ankette karıştırma.
 - **Aylık mı yıllık mı**: Faturalama dönemini sabitle. Türk kullanıcı aylık tutarı daha kolay değerlendirir; yıllık fiyatı ayrıca sor.
 - **Taksit algısı**: Yüksek tutarlı üründe "peşin" ve "taksitli" fiyat algısı farklıdır; gerekirse ayrı bir soru ekle.
 - **Enflasyon**: TL cinsinden sonuçlar birkaç ay içinde eskir. Sonuçları anket tarihiyle kaydet ve bir sonraki kararda ya anketi yenile ya da sonuçları bir referansa oranla (ör. bilinen bir rakip fiyatının katı) sakla.

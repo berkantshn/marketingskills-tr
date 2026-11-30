@@ -6,7 +6,7 @@ Kayıt akışında kullanılabilecek hazır Türkçe metinler: başlık, etiket,
 
 - **Kısa ve somut yaz.** "Platformumuza katılarak ayrıcalıklı dünyamızı keşfedin" yerine "Ücretsiz hesabını 30 saniyede aç".
 - **Çeviri kokan kalıplardan kaçın:** "sadece X değil, aynı zamanda Y", "yolculuğunuza başlayın", "hayatınızı kolaylaştıracak", art arda ünlem, gereksiz emoji.
-- **Hitabı karıştırma.** Başlıkta "sen", düğmede "siz" olmasın. Düğmede emir kipi hitapla uyumlu olsun: "Hesap oluştur" / "Hesap oluşturun". Kısa düğmelerde ("Devam", "Kayıt ol") iki hitapta aynı kalabilir.
+- **Hitabı karıştırma.** Başlıkta "sen", düğmede "siz" olmasın. Düğmede emir kipi hitapla uyumlu olsun: "Hesap oluştur" / "Hesap oluşturun". Kısa düğmelerde ("Devam", "Kaydol") iki hitapta aynı kalabilir.
 - **Değişkene ek getirme.** `{ad}'a`, `{numara}'ya` gibi kalıplar ünlü uyumunu bozar. Cümleyi değişken eksiz kalacak biçimde kur: "Kodu gönderdiğimiz numara: {numara}".
 - **Türkçe büyük harfe dikkat.** Dil ayarı Türkçe değilse "i" → "I" olur; düğmeleri büyük harfle yazdırıyorsan Türkçe dil ayarıyla çevir. E-posta adresini ise Türkçe dil ayarıyla küçük harfe çevirme ("I" → "ı" olur).
 - **Ne olduğunu, nedenini, ne yapılacağını söyle.** Özellikle hata metinlerinde.

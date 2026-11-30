@@ -1,6 +1,13 @@
 # PROGRESS
 
 ### [2026-11-30 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 2 (14 skill: donusum-optimizasyonu, metin-yazarligi, metin-duzeltme, teklif-tasarimi, acilir-pencereler, yapisal-veri, seo-denetimi, site-mimarisi, analitik, donusum-takibi, yapay-zeka-seo, reklam-yonetimi, reklam-kreatifi, pazaryeri-listeleme) tamamlandı. README durum tablosu (24 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.2.0] - 2026-11-30` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.2.0. Gerçek oturum denemesi (4 cümle: dönüşüm, yapısal veri, reklam, pazaryeri): dördünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (Trendyol, TL, taksit, KVKK/çerez onayı).
+- **Son Commit:** 709aff0 chore: address minor phase 2 review findings
+- **Aktif Branch:** feature/faz-2
+- **Sıradaki İlk İş (Next Action):** Kullanıcı onayıyla `v0.2.0` sürümü (repo private kalır); ardından Faz 3 planı.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 2 bağımsız incelemesi: 29 bilgiden 24 doğru, 1 yanlış (unvan→ünvan, düzeltildi), 4 doğrulanamadı; önemli bulgular düzeltildi ve yeniden incelendi (temiz). Doğrulayıcıya iki kural eklendi (kırık yerel bağlantı, eskimiş "henüz yayımlanmadı" notu) ve güvenlik eklentisinin bulduğu ağ yolu (UNC) açığı kapatıldı. E-ticaret stopajı %1 ve KDV hariç tutar üzerinden (Resmî Gazete'deki tebliğle doğrulandı); yayından önce bir mali müşavirce okunması iyi olur. Google Alışveriş reklamları 10.08.2020'den beri Türkiye'de Google Arama'da gösterilmiyor. Bekleyen mevzuat teyitleri: ETBİS karekod, taksit sınırları, havale indirimi, sağlık reklamları, müşteri yorumu/fotoğrafında hukuki dayanak (#32).
+
+### [2026-11-30 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 1 (8 skill: fiyatlandirma, odeme-duvari, uygulama-magazasi, ilk-kullanim, kayit-akisi, abone-kaybi, eposta-akislari, sms-ve-whatsapp) tamamlandı. README durum tablosu (10 skill hazır), Deneme cümleleri ve CHANGELOG `[0.1.0] - 2026-11-30` hazırlandı; `plugin.json`'a bilerek sürüm eklenmedi, `marketplace.json` `metadata.version` 0.1.0. Gerçek oturum denemesi (3 cümle: abonelik paywall, SMS/WhatsApp, ASO): üçünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (önce bağlam soruları soruyor).
 - **Son Commit:** fe49979 docs: record phase 1 review fixes and progress
 - **Aktif Branch:** feature/faz-1

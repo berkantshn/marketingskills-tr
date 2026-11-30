@@ -1,8 +1,8 @@
 ---
 name: fiyatlandirma
-description: "Fiyat ve paket stratejisi: ne kadar fiyat konacağı, paket (tier) yapısı, değer ölçütü (value metric), kullanıcı başı mı kullanım bazlı mı, freemium mu ücretsiz deneme mi, ödeme isteği (willingness to pay) araştırması, fiyat sayfası incelemesi. Türkiye'ye göre: TL ve enflasyonda düzenli fiyat güncellemesi ve bunun müşteriye duyurulması, KDV dahil gösterim, taksit ve havale indirimi, yıllık plan indirimi, mağaza ve pazaryeri komisyonu sonrası net gelir, yurt dışına satanlar için bölgesel fiyat. 'Ne kadar fiyat koymalıyım', 'zam yapmalı mıyım', 'fiyatları enflasyona göre nasıl güncellerim', 'eski müşterilere zammı nasıl duyururum', 'paketlerimi nasıl ayırayım', 'yıllık planda ne kadar indirim', 'KDV dahil mi yazayım', 'uygulama abonelik fiyatı', 'pricing', 'pricing page', 'freemium', 'free trial', 'value metric' gibi isteklerde tetiklenir. Uygulama içi yükseltme ekranı için pazarlama:odeme-duvari, hizmet, kurs ve yüksek tutarlı B2B teklifleri için pazarlama:teklif-tasarimi."
+description: "Fiyat ve paket stratejisi: ne kadar fiyat konacağı, paket (tier) yapısı, değer ölçütü (value metric), kullanıcı başı mı kullanım bazlı mı, freemium mu ücretsiz deneme mi, ödeme isteği (willingness to pay) araştırması, fiyat sayfası incelemesi. Türkiye'ye göre: TL ve enflasyonda düzenli fiyat güncellemesi ve bunun müşteriye duyurulması, KDV dâhil gösterim, taksit ve havale indirimi, yıllık plan indirimi, mağaza ve pazaryeri komisyonu sonrası net gelir, yurt dışına satanlar için bölgesel fiyat. 'Ne kadar fiyat koymalıyım', 'zam yapmalı mıyım', 'fiyatları enflasyona göre nasıl güncellerim', 'eski müşterilere zammı nasıl duyururum', 'paketlerimi nasıl ayırayım', 'yıllık planda ne kadar indirim', 'KDV dâhil mi yazayım', 'uygulama abonelik fiyatı', 'pricing', 'pricing page', 'freemium', 'free trial', 'value metric' gibi isteklerde tetiklenir. Uygulama içi yükseltme ekranı için pazarlama:odeme-duvari, hizmet, kurs ve yüksek tutarlı B2B teklifleri için pazarlama:teklif-tasarimi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: pricing
   upstream_version: 2.1.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -19,7 +19,7 @@ Abonelik/SaaS, mobil uygulama ve e-ticaret işletmelerinin fiyatlandırma ve gel
 
 Fiyat işi için en çok şu bölümler işe yarar:
 
-- **Ürüne genel bakış**: ürün tipi, iş modeli ve mevcut fiyatlandırma (fiyatlar KDV dahil mi)
+- **Ürüne genel bakış**: ürün tipi, iş modeli ve mevcut fiyatlandırma (fiyatlar KDV dâhil mi)
 - **Hedef kitle** ve **Personalar**: kim ödüyor, kim karar veriyor
 - **Rekabet ortamı** ve **Farklılaşma**: alternatifler ve neden sen
 - **İtirazlar**: fiyatla ilgili duyulan itirazlar
@@ -41,7 +41,7 @@ Bağlamda yoksa şunları topla:
 ### 2. Değer ve rekabet
 - Müşteriye sağladığın temel değer ne?
 - Müşteri seni hangi alternatiflerle kıyaslıyor? (dolar fiyatlı yabancı araçlar, yerli rakipler, Excel veya WhatsApp gibi elle çözümler)
-- Rakipler nasıl fiyatlıyor? TL mi, döviz mi; KDV dahil mi, hariç mi?
+- Rakipler nasıl fiyatlıyor? TL mi, döviz mi; KDV dâhil mi, hariç mi?
 
 ### 3. Mevcut performans
 - Dönüşüm oranın ne?
@@ -184,7 +184,7 @@ Kabul edilebilir fiyat aralığını bulan dört soru:
 3. Pahalı ama düşünebilirim
 4. Kelepir
 
-Eğrilerin kesişimleriyle algılanan kabul aralığını ve test edilecek aday fiyatları bul. "Optimal Fiyat Noktası" adı verilen nokta bir anket kesişimidir; gelirin veya kârın en yüksek olduğu fiyatın kanıtı değildir. Dört soru tek başına yeni fiyatta dönüşümü, churn'ü veya talebi tahmin etmez. Türkiye'de anketi TL ile, KDV dahil/hariç ve aylık/yıllık ayrımını sabitleyerek yap; enflasyon yüzünden sonuçlar çabuk eskir.
+Eğrilerin kesişimleriyle algılanan kabul aralığını ve test edilecek aday fiyatları bul. "Optimal Fiyat Noktası" adı verilen nokta bir anket kesişimidir; gelirin veya kârın en yüksek olduğu fiyatın kanıtı değildir. Dört soru tek başına yeni fiyatta dönüşümü, churn'ü veya talebi tahmin etmez. Türkiye'de anketi TL ile, KDV dâhil/hariç ve aylık/yıllık ayrımını sabitleyerek yap; enflasyon yüzünden sonuçlar çabuk eskir.
 
 ### MaxDiff analizi
 
@@ -214,10 +214,10 @@ TL fiyatı bir yıl değişmeyen ürün, aslında her ay biraz ucuzlamıştır. 
 
 Abonelerin fiyatını değiştirmeden önce mevcut dönemin nasıl etkileneceğini ve değişikliğin nasıl bildirileceğini `pazarlama:pazarlama-mevzuati` üzerinden kontrol et (`references/tuketici-ve-abonelik.md`; fiyat değişikliği bildirimi için `references/teyit-gerekenler.md`).
 
-### KDV dahil mi, hariç mi?
+### KDV dâhil mi, hariç mi?
 
-- **Tüketiciye** gösterilen fiyat, reklamdaki fiyat dahil, tüm vergiler dahil ve TL olarak gösterilir. Kısa özet budur; kaynak ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` ve `references/reklam-ve-etkileyici.md`.
-- **Kurumsal (B2B)** fiyatlarda "+KDV" alışkanlığı yaygındır; yazacaksan her fiyatın yanında açıkça yaz. Hem bireysel hem kurumsal müşterin varsa KDV dahil fiyatı ana fiyat yap, KDV hariç tutarı altında küçük göster.
+- **Tüketiciye** gösterilen fiyat, reklamdaki fiyat dâhil, tüm vergiler dâhil ve TL olarak gösterilir. Kısa özet budur; kaynak ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` ve `references/reklam-ve-etkileyici.md`.
+- **Kurumsal (B2B)** fiyatlarda "+KDV" alışkanlığı yaygındır; yazacaksan her fiyatın yanında açıkça yaz. Hem bireysel hem kurumsal müşterin varsa KDV dâhil fiyatı ana fiyat yap, KDV hariç tutarı altında küçük göster.
 - KDV oranını hafızadan yazma; ürün grubuna göre değişir ve bu pakette doğrulanmadı (`references/teyit-gerekenler.md`). Kullanıcıdan veya mali müşavirinden al.
 
 ### Taksit ve havale indirimi
@@ -235,7 +235,7 @@ Fiyat kararını liste fiyatına göre değil, **cebine giren net tutara** göre
 - **Pazaryeri**: KDV düşülmüş tutar − kategori komisyonu − kargo − pazaryeri hizmet bedelleri − iade. Pazaryeri ödemelerinden yapılan vergi kesintisi nakit akışını da etkiler (`references/pazaryeri-ve-vergi.md`).
 - **App Store / Google Play**: Mağazanın sana ödediği tutar, vergi ve mağaza komisyonu düşüldükten sonra kalandır. Komisyon oranı programa ve aboneliğin süresine göre değişir; güncel oranı geliştirici panelinden teyit et.
 
-Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel; henüz yayımlanmadıysa bu skill'deki net gelir şablonunu kullan). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`.
+Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`.
 
 ### Yıllık plan indirimi
 
@@ -303,7 +303,7 @@ Bir miktar churn bekle ve kabul et. Gerekçeli bir artış yüzünden en çok ay
 - Önerilen paket vurgulu
 - Aylık/yıllık geçiş düğmesi
 - Her pakette ana eylem çağrısı (CTA)
-- KDV dahil/hariç bilgisi her fiyatın hemen yanında
+- KDV dâhil/hariç bilgisi her fiyatın hemen yanında
 
 ### Sık görülen öğeler
 - Özellik karşılaştırma tablosu
@@ -327,14 +327,14 @@ Fiyat psikolojisinin genel ilkeleri için `pazarlama:pazarlama-psikolojisi` (hen
 
 ## Fiyat sayfası incelemesi
 
-Biri mevcut bir fiyat *sayfasını* **netlik, şeffaflık ve yapay zekâ tarafından okunabilirlik** açısından denetlemek istediğinde (fiyat stratejisinin kendisi veya dönüşüm optimizasyonu değil; o iş `pazarlama:donusum-optimizasyonu`, henüz yayımlanmadıysa orijinal paketteki `cro`), sayfayı iki eksende puanlayan ve öncelikli düzeltmeler çıkaran bir **inceleme** yap:
+Biri mevcut bir fiyat *sayfasını* **netlik, şeffaflık ve yapay zekâ tarafından okunabilirlik** açısından denetlemek istediğinde (fiyat stratejisinin kendisi veya dönüşüm optimizasyonu değil; o iş `pazarlama:donusum-optimizasyonu`), sayfayı iki eksende puanlayan ve öncelikli düzeltmeler çıkaran bir **inceleme** yap:
 
 - **İnsan alıcı deneyimi**: değer önerisinin netliği, paketlerin ayrışması, bilişsel yük, güven sinyalleri, fiyat psikolojisi ve fiyat şeffaflığı.
 - **Yapay zekâ ajanlarına hazırlık**: Araçları giderek daha çok kısa listeye alan ve karşılaştıran büyük dil modelleri (LLM) ve ajanlar fiyatını okuyup aktarabiliyor mu? Fiyatlar metin olarak mı (görselde veya "Bize ulaşın" arkasında değil), SSS ve itiraz cevapları çıkarılabilir mi, her paketin içeriği yazıyla anlatılmış mı, yapısal veri var mı? Alıcılar siteye gelmeden önce ChatGPT, Perplexity veya Claude'a "en iyi X hangisi, ne kadar?" diye soruyor; bir ajanın okuyamadığı fiyat sayfası, hiç görmediğin satışları kaybettirir.
 
-**Hızlı kontrol, "yapıştırma testi":** Fiyat sayfasının adresini web'de gezinebilen bir yapay zekâya (Perplexity, aramalı ChatGPT, web erişimli Claude) ver ya da sayfanın görünen metnini yapıştır ve "Paketler ve fiyatlar neler?" diye sor. Açıkça ıskalıyorsa sayfanı okuyan ajanlar da zorlanır (bu bir sezgisel test, her ajanın başarısız olacağının kanıtı değil). Türkiye'de ayrıca fiyatın KDV dahil mi hariç mi aktarıldığına bak; ajan "+KDV" notunu kaçırırsa fiyatın yanlış aktarılır.
+**Hızlı kontrol, "yapıştırma testi":** Fiyat sayfasının adresini web'de gezinebilen bir yapay zekâya (Perplexity, aramalı ChatGPT, web erişimli Claude) ver ya da sayfanın görünen metnini yapıştır ve "Paketler ve fiyatlar neler?" diye sor. Açıkça ıskalıyorsa sayfanı okuyan ajanlar da zorlanır (bu bir sezgisel test, her ajanın başarısız olacağının kanıtı değil). Türkiye'de ayrıca fiyatın KDV dâhil mi hariç mi aktarıldığına bak; ajan "+KDV" notunu kaçırırsa fiyatın yanlış aktarılır.
 
-Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşük işlerdir (fiyatı metne koy, `Offer` şeması ekle, para birimini `TRY` olarak belirt). Uygulamayı `pazarlama:yapisal-veri` (henüz yayımlanmadıysa orijinal paketteki `schema`; Product/Offer JSON-LD) ve `pazarlama:yapay-zeka-seo` (henüz yayımlanmadıysa orijinal paketteki `ai-seo`; çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`) skill'lerine devret.
+Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşük işlerdir (fiyatı metne koy, `Offer` şeması ekle, para birimini `TRY` olarak belirt). Uygulamayı `pazarlama:yapisal-veri` (Product/Offer JSON-LD) ve `pazarlama:yapay-zeka-seo` (çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`) skill'lerine devret.
 
 **10 boyutlu puan cetveli, puanlama ve rapor şablonu için:** bkz. [references/fiyat-sayfasi-incelemesi.md](references/fiyat-sayfasi-incelemesi.md). *(Yapay zekâ ajanlarına hazırlık bakışı Kyle Poyar / Growth Unhinged'dan uyarlanmıştır.)*
 
@@ -344,7 +344,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 
 ### Fiyat belirlemeden önce
 - [ ] Hedef müşteri personaları tanımlandı
-- [ ] Rakip fiyatları araştırıldı (TL/döviz, KDV dahil/hariç not edildi)
+- [ ] Rakip fiyatları araştırıldı (TL/döviz, KDV dâhil/hariç not edildi)
 - [ ] Değer ölçütü belirlendi
 - [ ] Ödeme isteği araştırması yapıldı
 - [ ] Özellikler paketlere dağıtıldı
@@ -358,7 +358,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - [ ] Kurumsal / özel teklif paketi planlandı
 - [ ] Fiyat güncelleme takvimi ve müşteriye duyurma yöntemi belli
 - [ ] Taksit ve havale/EFT seçenekleri ve maliyetleri belli
-- [ ] Tüketiciye gösterilen fiyatlar KDV dahil ve TL
+- [ ] Tüketiciye gösterilen fiyatlar KDV dâhil ve TL
 
 ---
 
@@ -378,23 +378,23 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 ## İlgili skill'ler
 
 - **`pazarlama:urun-pazarlama`**: Fiyat kararının dayandığı işletme bağlamı
-- **`pazarlama:pazarlama-mevzuati`**: KDV dahil gösterim, indirim ve üstü çizili fiyat, abonelik yenileme ve iptal, taksitli fiyat reklamı
+- **`pazarlama:pazarlama-mevzuati`**: KDV dâhil gösterim, indirim ve üstü çizili fiyat, abonelik yenileme ve iptal, taksitli fiyat reklamı
 - **`pazarlama:odeme-duvari`**: Uygulama içi yükseltme ekranları
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Hizmet, kurs ve yüksek tutarlı B2B teklifleri
+- **`pazarlama:teklif-tasarimi`**: Hizmet, kurs ve yüksek tutarlı B2B teklifleri
 - **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, gelir kaybını azaltma
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Fiyat sayfası dönüşümünü iyileştirme
-- **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
-- **`pazarlama:yapisal-veri`** (henüz yayımlanmadıysa orijinal paketteki `schema`): Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Fiyat sayfası ve zam duyurusu metni
+- **`pazarlama:donusum-optimizasyonu`**: Fiyat sayfası dönüşümünü iyileştirme
+- **`pazarlama:yapay-zeka-seo`**: Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
+- **`pazarlama:yapisal-veri`**: Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
+- **`pazarlama:metin-yazarligi`**: Fiyat sayfası ve zam duyurusu metni
 - **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): Fiyat psikolojisi ilkeleri
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Fiyat değişikliklerini test etme
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları
-- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel, henüz yayımlanmadı): Pazaryeri ürün kartı, komisyon ve kargo dahil marj
+- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri ürün kartı, komisyon ve kargo dâhil marj
 - **`pazarlama:uygulama-magazasi`**: Uygulama mağazası sayfası ve mağaza tarafı
 
 ## Uyarlama notları
 
-Evrensel bölümler (temeller, değer ölçütü, paketler, araştırma, fiyat artırma ve yayın yöntemi, fiyat sayfası ve incelemesi, kontrol listesi) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; dolar basamakları (10/100/1.000 kuralı, "9 dolar tuzağı", "50 dolar iste" örneği, eski fiyat hesabı, küsurat örnekleri) oranlara ve TL'ye çevrildi; değer ölçütü örneklerine Türkiye karşılıkları eklendi; yıllık indirim enflasyon ve peşin tahsilat açısından yeniden yazıldı; "Türkiye'de fiyatın pratiği" bölümü (enflasyon güncellemesi ve duyurusu, KDV dahil gösterim, taksit ve havale indirimi, komisyon sonrası net gelir, yurt dışı için bölgesel fiyat) ve yeni `references/turkiye-fiyat-pratikleri.md` eklendi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; referans dosyaları Türkçe adlarla uyarlandı; `evals/` taşınmadı; çıkarılan bölüm yok.
+Evrensel bölümler (temeller, değer ölçütü, paketler, araştırma, fiyat artırma ve yayın yöntemi, fiyat sayfası ve incelemesi, kontrol listesi) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; dolar basamakları (10/100/1.000 kuralı, "9 dolar tuzağı", "50 dolar iste" örneği, eski fiyat hesabı, küsurat örnekleri) oranlara ve TL'ye çevrildi; değer ölçütü örneklerine Türkiye karşılıkları eklendi; yıllık indirim enflasyon ve peşin tahsilat açısından yeniden yazıldı; "Türkiye'de fiyatın pratiği" bölümü (enflasyon güncellemesi ve duyurusu, KDV dâhil gösterim, taksit ve havale indirimi, komisyon sonrası net gelir, yurt dışı için bölgesel fiyat) ve yeni `references/turkiye-fiyat-pratikleri.md` eklendi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; referans dosyaları Türkçe adlarla uyarlandı; `evals/` taşınmadı; çıkarılan bölüm yok.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — pricing v2.1.7 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

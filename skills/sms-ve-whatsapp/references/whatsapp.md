@@ -171,7 +171,7 @@ Nasıl kullanılır:
 4. **Pencere açıkken satışı tamamla veya temsilciye aktar:** ödeme bağlantısı, randevu bağlantısı veya canlı temsilci.
 5. **Sohbet içinde ayrıca pazarlama izni iste**, sonraki kampanyaları şablonla gönderebilmek için. Reklamdan yazmış olmak kampanya izni anlamına gelmez.
 
-Reklam kurgusu için `pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`).
+Reklam kurgusu için `pazarlama:reklam-yonetimi`.
 
 ---
 
@@ -179,7 +179,7 @@ Reklam kurgusu için `pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa oriji
 
 Türkiye'de birçok küçük işletme (butik, ev yemeği, kuaför, kurs, yerel hizmet) siparişi doğrudan WhatsApp'tan alır. Bu kanalı düzenli işletmek için:
 
-- **Katalog:** Ürün ve hizmetleri fiyatlarıyla WhatsApp kataloğuna koy; müşteri sormadan fiyatı görsün. Fiyat KDV dahil ve TL olsun (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`).
+- **Katalog:** Ürün ve hizmetleri fiyatlarıyla WhatsApp kataloğuna koy; müşteri sormadan fiyatı görsün. Fiyat KDV dâhil ve TL olsun (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`).
 - **Ödeme:** Sohbette havale bilgisi yazmak yerine sanal POS ödeme bağlantısı gönder (iyzico, PayTR, Param gibi; `tools/TURKIYE.md` → "Ödeme ve abonelik"). Hem güvenli hem kayıtlı olur.
 - **Mesafeli satış yükümlülükleri:** WhatsApp'tan yapılan satış da mesafeli satıştır. Ön bilgilendirme, sözleşme ve cayma hakkı bilgisini müşteriye ödeme öncesinde ilet (ödeme sayfası bu işi görebilir). Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir.
 - **Sipariş onayı ve kargo:** Platform kullanıyorsan bunları hizmet şablonuyla gönder; içine kampanya ekleme, yoksa şablon pazarlamaya döner ve Türk mevzuatında ticari ileti olur.

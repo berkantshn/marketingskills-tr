@@ -38,13 +38,13 @@
 Mobil abonelikte mağazalar; yenileme fiyatının, sürenin, deneme varsa süresinin ve bitince alınacak ücretin, otomatik yenilemenin ve iptal yolunun ekranda açıkça görünmesini istiyor (kaynaklar: [mobil-abonelik-odeme-duvarlari.md](mobil-abonelik-odeme-duvarlari.md)). Aşağıdaki metinler bu bilgileri sade bir dille verir; mağazanın güncel kuralına ve hukukçunun görüşüne göre uyarla.
 
 **Yıllık plan, denemeli (sen):**
-> 7 gün ücretsiz, sonra yıllık X TL (KDV dahil). Deneme bitmeden iptal etmezsen aboneliğin her yıl otomatik yenilenir ve X TL ücretlendirilir. İstediğin zaman App Store / Google Play abonelik ayarlarından iptal edebilirsin.
+> 7 gün ücretsiz, sonra yıllık X TL (KDV dâhil). Deneme bitmeden iptal etmezsen aboneliğin her yıl otomatik yenilenir ve X TL ücretlendirilir. İstediğin zaman App Store / Google Play abonelik ayarlarından iptal edebilirsin.
 
 **Yıllık plan, denemeli (siz):**
-> 7 gün ücretsiz, ardından yıllık X TL (KDV dahil). Deneme bitmeden iptal etmezseniz aboneliğiniz her yıl otomatik olarak yenilenir ve X TL ücretlendirilir. Dilediğiniz zaman App Store / Google Play abonelik ayarlarından iptal edebilirsiniz.
+> 7 gün ücretsiz, ardından yıllık X TL (KDV dâhil). Deneme bitmeden iptal etmezseniz aboneliğiniz her yıl otomatik olarak yenilenir ve X TL ücretlendirilir. Dilediğiniz zaman App Store / Google Play abonelik ayarlarından iptal edebilirsiniz.
 
 **Aylık plan, web'den ödeme (sen):**
-> Aylık X TL (KDV dahil), her ay kartından otomatik çekilir. Hesap > Abonelik sayfasından tek dokunuşla iptal edebilirsin.
+> Aylık X TL (KDV dâhil), her ay kartından otomatik çekilir. Hesap > Abonelik sayfasından tek dokunuşla iptal edebilirsin.
 
 İptalden sonra kalan dönemin ne olacağını (kullanım devam mı ediyor, kalan tutar iade mi ediliyor) kendi akışına göre ekle. Web'den satılan abonelikte fesih ve iade kuralları senin sorumluluğundadır: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir.
 
@@ -66,7 +66,7 @@ Bu iletiler yalnız aboneliğin durumunu bildirdiği sürece bilgilendirme ileti
 > Deneme süreniz 12 Aralık'ta bitiyor
 
 **E-posta gövdesi (siz):**
-> Deneme süresince 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'ta kartınızdan yıllık X TL (KDV dahil) çekilecek. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
+> Deneme süresince 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'ta kartınızdan yıllık X TL (KDV dâhil) çekilecek. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
 
 ## Vazgeçme teklifi
 

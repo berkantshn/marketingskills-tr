@@ -80,7 +80,7 @@ Uygulama notları:
 - Onay elektronik ortamda (İYS dışında) alındıysa, alındığını ret yolunu da göstererek alıcıya bildir. Hoş geldin SMS'i bu işi görebilir ([akis-sablonlari.md](akis-sablonlari.md) → "Hoş geldin / onay teyidi").
 - Onay, üyelik veya satış sözleşmesinin içine konuyorsa ayrı başlık ve okunur büyüklük gibi biçim şartları vardır; bu kurguyu kullanacaksan mevzuat referansına bak.
 - Onay karşılığında indirim vermek ("SMS listesine katıl, %10 indirim kazan") yaygın bir kurgudur. Alışverişin kendisi ise onaya bağlanamaz: Onay vermeyen de aynı ürünü satın alabilmeli. Bu kurguyu kullanmadan önce hukukçuna danış.
-- Kayıt formundaki form ve onay kutularının tasarımı için `pazarlama:kayit-akisi` (Türkçe form metinleri dahil).
+- Kayıt formundaki form ve onay kutularının tasarımı için `pazarlama:kayit-akisi` (Türkçe form metinleri dâhil).
 
 ---
 

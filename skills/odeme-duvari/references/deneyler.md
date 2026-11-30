@@ -73,7 +73,7 @@
 
 ### İndirim ve teklifler
 
-İndirimi yeni alıcılara kalıcı bir fiyat kesintisi olarak değil, bağlılığı veya gerçek bir anı ödüllendirdiği yerde test et (edinme indirimlerinin neden geri teptiği için `pazarlama:teklif-tasarimi`, henüz yayımlanmadıysa orijinal paketteki `offers`). Her geri sayım gerçek bir bitiş tarihini yansıtmalı. İndirim oranı veya üstü çizili fiyat gösteriyorsan indirimli satış kurallarına uy: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir).
+İndirimi yeni alıcılara kalıcı bir fiyat kesintisi olarak değil, bağlılığı veya gerçek bir anı ödüllendirdiği yerde test et (edinme indirimlerinin neden geri teptiği için `pazarlama:teklif-tasarimi`). Her geri sayım gerçek bir bitiş tarihini yansıtmalı. İndirim oranı veya üstü çizili fiyat gösteriyorsan indirimli satış kurallarına uy: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir).
 
 - Yıllık plan fiyatının sunumu (taahhüt indirimi; aylık karşılığı ile faturalanan tutar)
 - Gerçek bir döneme bağlı süreli teklif (Efsane Cuma / Black Friday, Yılbaşı, Ramazan, okul açılışı veya deneme bitişi) ile teklifsiz

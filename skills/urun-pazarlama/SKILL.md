@@ -2,7 +2,7 @@
 name: urun-pazarlama
 description: "İşletmenin pazarlama bağlam dosyasını (.agents/urun-pazarlama.md) oluşturur ve günceller: ürün, hedef müşteri (ICP), konumlandırma, rakipler, müşteri dili, marka sesi ve sen/siz hitabı, satış kanalları (site, pazaryeri, uygulama mağazası, WhatsApp, fiziksel mağaza), ödeme ve fatura, İYS ve KVKK hazırlığı, ücretli reklam hedefleri ve öğrenilenler. Yeni bir projede diğer pazarlama skill'lerinden önce, hedef kitle veya konumlandırma değiştiğinde ve bir test ya da kampanyadan ders çıktığında kullan. 'Bağlam dosyası oluştur', 'işletmemi tanıt', 'müşterim kim', 'konumlandırmam yeterince net mi', 'marka sesimizi belirleyelim', 'sen mi siz mi diyelim', 'rakiplerimizi kaydet', 'bu dersi bağlama ekle', 'product marketing context', 'ICP', 'positioning', 'brand voice' gibi isteklerde tetiklenir."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: product-marketing
   upstream_version: 2.2.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -70,7 +70,7 @@ Her bölüm için:
 - Ne yaptığı (2-3 cümle)
 - Ürün kategorisi (hangi "rafta" durduğun: müşteri seni ararken ne yazıyor)
 - Ürün tipi (e-ticaret, pazaryeri satıcısı, abonelik/SaaS, mobil uygulama, hizmet vb.)
-- İş modeli ve fiyatlandırma (tek seferlik satış, abonelik, freemium, komisyon; fiyatlar KDV dahil mi)
+- İş modeli ve fiyatlandırma (tek seferlik satış, abonelik, freemium, komisyon; fiyatlar KDV dâhil mi)
 
 ### 2. Hedef kitle
 - Hedef şirket tipi (sektör, büyüklük, aşama); tüketiciye satılıyorsa hedef müşteri profili (yaş aralığı, şehir/bölge, alışkanlık)
@@ -178,9 +178,9 @@ Bu bölüm hukuki değerlendirme değil, **durum kaydıdır**: "var / yok / bili
 "Yok" veya "bilinmiyor" olan maddelerde kural ve ayrıntılar için `pazarlama:pazarlama-mevzuati` (İYS: `references/iys-ticari-ileti.md`, KVKK ve çerez: `references/kvkk.md`, mesafeli satış ve abonelik: `references/tuketici-ve-abonelik.md`). Bir metnin var olması içeriğinin uygun olduğunu göstermez; uygunluk değerlendirmesi bu skill'in işi değildir.
 
 ### 16. Ücretli reklam (isteğe bağlı, yalnız reklam veriliyorsa)
-`pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`) bu bölümü okur, böylece kullanıcı reklam hesabını her oturumda baştan anlatmaz.
+`pazarlama:reklam-yonetimi` bu bölümü okur, böylece kullanıcı reklam hesabını her oturumda baştan anlatmaz.
 - **Marj gerçeği**: İşi kârlı tutan hedef CPA (dönüşüm başına maliyet) veya ROAS (reklam harcamasının getirisi) ve kesin alt sınır (ROAS'ın altına düştüğü ya da CPA'nın üstüne çıktığı an hemen uyarılacak değer). E-ticarette marjı kargo, pazaryeri komisyonu, taksit komisyonu ve iade düşüldükten sonra hesapla.
-- **Bütçe ve harcama hızı**: Aylık bütçe, kabul edilebilir günlük sapma ve bütçenin KDV dahil mi hariç mi konuşulduğu
+- **Bütçe ve harcama hızı**: Aylık bütçe, kabul edilebilir günlük sapma ve bütçenin KDV dâhil mi hariç mi konuşulduğu
 - **Dönüşümün gerçeği**: Hangi dönüşüm eylemleri sayılıyor ve her birinin değeri ne; bilinen ölçüm zayıflıkları (gecikme, çift sayım, WhatsApp veya telefonla gelen siparişlerin ölçülememesi gibi çevrim dışı boşluklar); iyi bir müşteri adayını (lead) yalnızca form dolduran birinden ne ayırıyor
 - **Kampanya adlandırma kuralı** ve her kampanyanın ne için olduğu, her biri tek satır
 - **Ajanın yetkisi**: Neleri yapabilir (okuma, karşılaştırma, uyarma, taslak hazırlama, öneri) ve onaysız neleri yapamaz (bütçe veya teklif değiştirmek, kampanya durdurmak veya başlatmak, ölçümü düzenlemek, reklam yayımlamak)
@@ -330,7 +330,7 @@ Bilgiyi topladıktan sonra `.agents/urun-pazarlama.md` dosyasını şu yapıyla 
 ## Ücretli reklam (isteğe bağlı)
 **Hedef CPA / ROAS:**
 **Alt sınır:**
-**Aylık bütçe ve günlük sapma (KDV dahil/hariç):**
+**Aylık bütçe ve günlük sapma (KDV dâhil/hariç):**
 **Sayılan dönüşümler:**
 | Eylem | Anlamı | Değeri | Teklif stratejisini besliyor mu? |
 |-------|--------|--------|----------------------------------|

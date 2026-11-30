@@ -51,7 +51,7 @@ Puanlamadan önce uygulamanın kademesini belirle: **Baskın**, **Yerleşik** ve
 
 - Kullanılan karakter / sınır (ad: 30, alt başlık: 30, Google kısa açıklama: 80). "Sınıra yakın" = sınırın 3 karakter altı (27+/30, 77+/80)
 - Adda birincil anahtar kelime
-- Ad ile alt başlık arasında kelime tekrarı (Türkçede aynı kökün ekli hâlleri dahil: "tarif" ve "tarifleri")
+- Ad ile alt başlık arasında kelime tekrarı (Türkçede aynı kökün ekli hâlleri dâhil: "tarif" ve "tarifleri")
 - Uygulamanın amacı hemen anlaşılıyor mu
 - Yer kaplayan gereksiz kelimeler ("ve", "ile", "için", "en", "çok")
 - Ret riski taşıyan özel karakter veya iddialar ("#1", "en iyi", "Türkiye'nin 1 numaralı")

@@ -11,9 +11,9 @@ Kampanya sayfası, "indirimli" etiketi, Efsane Cuma veya 11.11 kurgusu hazırlar
 
 > **Dikkat, kural değişti:** İndirimden önceki fiyat için eskiden sık anılan "son 30 günün en düşük fiyatı" kuralı yerine, mal satışlarında artık **indirimden önceki 10 gün içinde uygulanan en düşük fiyat** esas alınır (aşağıda madde 2). Eski kaynaklardaki 30 gün bilgisini kullanma.
 
-## 1. Fiyat vergiler dahil gösterilir
+## 1. Fiyat vergiler dâhil gösterilir
 
-Perakende satışa sunulan malların etiketinde veya listesinde, tüketicinin ödeyeceği **tüm vergiler dahil** satış fiyatı ve birim fiyat gösterilir. Etiketteki fiyatla kasadaki fiyat farklıysa tüketici lehine olan uygulanır. Reklamlarda da fiyat, tüm vergiler dahil toplam satış fiyatı olarak ve TL cinsinden verilir.
+Perakende satışa sunulan malların etiketinde veya listesinde, tüketicinin ödeyeceği **tüm vergiler dâhil** satış fiyatı ve birim fiyat gösterilir. Etiketteki fiyatla kasadaki fiyat farklıysa tüketici lehine olan uygulanır. Reklamlarda da fiyat, tüm vergiler dâhil toplam satış fiyatı olarak ve TL cinsinden verilir.
 
 - Kaynak: 6502 sayılı Kanun md. 54/1-2; Fiyat Etiketi Yönetmeliği md. 10/1; Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 13/2 ve 13/4.
 - Doğrulama: 2026-11-30
@@ -65,7 +65,7 @@ Gerçeğe aykırı olarak bir ürünün yalnız çok kısıtlı bir süre sunula
 - Üstü çizili fiyat, o kanalda son 10 gün içindeki en düşük fiyat mı? Bunun kaydı (fiyat geçmişi) saklanıyor mu?
 - İndirim reklamında başlangıç-bitiş tarihi ve (varsa) stok miktarı yazıyor mu?
 - "%X'e varan" ifadesi gerçekten o orana ulaşan ürünler içeriyor mu?
-- Fiyatlar KDV dahil mi?
+- Fiyatlar KDV dâhil mi?
 - Kampanya bitince indirim gerçekten kalkıyor mu?
 
 Kampanyaya çekiliş veya hediye ekleniyorsa bkz. `cekilis-ve-kampanya.md`. Pazaryeri komisyonu ve vergi kesintisi için bkz. `pazaryeri-ve-vergi.md`.

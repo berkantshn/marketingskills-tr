@@ -2,7 +2,7 @@
 name: odeme-duvari
 description: "Uygulama içi ödeme duvarı (paywall) ve yükseltme anları: ücretsiz kullanıcıdan ne zaman ve ne kadar ısrarla ödeme isteneceği (değeri gördükten sonra), yükseltme ekranları, upsell pencereleri, özellik kilitleri, limit doldu ve deneme bitti ekranları, mobil uygulamalarda abonelik ekranı. Türkiye'ye göre: App Store / Google Play abonelik ekranında gösterilmesi gerekenler, otomatik yenileme ve deneme süresi açıklaması, Türkiye mağazasında TL fiyat ayarı, web'den ödemede iyzico/PayTR ve ön bilgilendirme, sen/siz hitabıyla Türkçe paywall metni. 'Uygulamama abonelik ekranı', 'premium'a geç ekranı', 'ücretsiz kullanıcıları ücretliye nasıl geçiririm', 'deneme süresi bitiyor ekranı', 'limit doldu mesajı', 'kimse yükseltmiyor', 'paywall', 'upgrade screen', 'upsell modal', 'feature gate', 'hard paywall', 'freemium' gibi isteklerde tetiklenir. Herkese açık fiyat sayfası için pazarlama:donusum-optimizasyonu, fiyat ve paket kararları için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: paywalls
   upstream_version: 2.1.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -97,7 +97,7 @@ Belirli bir süre ücretsiz kullanımdan sonra:
 1. **Başlık**: Kullanıcının ne kazandığına odaklan: "[Özellik] ile [fayda]"
 2. **Değerin gösterimi**: Önizleme, önce/sonra, "Pro ile şunu yapabilirsin…"
 3. **Özellik karşılaştırması**: Ana farklar öne çıkar, mevcut plan işaretli
-4. **Fiyat**: Açık ve sade; aylık ve yıllık seçenekleri. Tüketiciye gösterilen fiyat KDV dahil ve TL'dir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir). Yıllık planda taksit sunuyorsan toplam tutar da görünür.
+4. **Fiyat**: Açık ve sade; aylık ve yıllık seçenekleri. Tüketiciye gösterilen fiyat KDV dâhil ve TL'dir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir). Yıllık planda taksit sunuyorsan toplam tutar da görünür.
 5. **Sosyal kanıt**: Kullanıcı yorumları, uygulama puanı, "X ekip kullanıyor". Yalnız gerçek ve doğrulanabilir rakamlar.
 6. **Eylem çağrısı (CTA)**: Belirli ve değere odaklı: "[Fayda]'ya başla"
 7. **Çıkış yolu**: Açık bir "Şimdi değil" ya da ücretsiz plan varsa "Ücretsiz devam et". Yalnız ücretli ürünlerde de görünür bir geri dönüş yolu gerekir.
@@ -207,7 +207,7 @@ Bu sürede yaptıkların:
 - **İptal kolaylığı:** İptal, üye olunan yoldan daha zor olamaz. "İki dokunuşla abone ol, iptal için müşteri hizmetlerini ara" kurgusu kurala aykırıdır. → `references/tuketici-ve-abonelik.md`
 - **Deneme süresi ve cayma hakkı:** Anında ifa edilen dijital hizmetlerde cayma hakkının istisnaları vardır; ücretsiz denemeden ücretli plana geçişe nasıl uygulanacağı ve onayın nasıl alınacağı teyit bekliyor. → `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md`
 - **Mağaza üzerinden satış:** App Store / Google Play'de iptal ve iade büyük ölçüde mağazanın akışıyla işler; uygulama metninde mağazanın sunmadığı bir iade sözü verme. Türk mevzuatındaki yükümlülüklerin geliştirici ile mağaza arasında nasıl paylaşıldığı teyit bekliyor. → `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md`
-- **Fiyat gösterimi:** Tüketiciye fiyat vergiler dahil ve TL olarak gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da görünür. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
+- **Fiyat gösterimi:** Tüketiciye fiyat vergiler dâhil ve TL olarak gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da görünür. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
 - **"Ücretsiz" ve indirim:** Ödeme bilgisi isteyen ve sonunda ücretli plana dönüşen bir denemede bu koşul ana mesajda açıkça yazılır. Üstü çizili "eski fiyat" ve indirim oranı, indirimli satış kurallarına uymalıdır. → `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek bir bitiş tarihi olmayan geri sayım, sürekli sıfırlanan sayaç ve "son fırsat" söylemi haksız ticari uygulama sayılabilir. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
 - **Kişiselleştirilmiş fiyat:** Kullanıcının davranışına göre farklı fiyat gösteriyorsan bunun kişiselleştirilmiş fiyat olduğu güncel fiyatla birlikte belirtilir. → `references/reklam-ve-etkileyici.md`
@@ -276,13 +276,13 @@ Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve 
 - **`pazarlama:pazarlama-mevzuati`**: Abonelik yenileme ve iptal, cayma hakkı, fiyat ve indirim gösterimi, bilgilendirme ve ticari ileti farkı
 - **`pazarlama:urun-pazarlama`**: Ödeme duvarının dayandığı işletme bağlamı ve hitap kararı
 - **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, yükseltme sonrası churn
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Herkese açık fiyat sayfası
+- **`pazarlama:donusum-optimizasyonu`**: Herkese açık fiyat sayfası
 - **`pazarlama:ilk-kullanim`**: Kullanıcıyı ödeme isteğinden önce aha anına taşımak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Ödeme ekranı varyasyonlarını test etmek
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): İndirim ve teklif kurgusu
+- **`pazarlama:teklif-tasarimi`**: İndirim ve teklif kurgusu
 - **`pazarlama:uygulama-magazasi`**: Mağaza sayfası ve uygulama içi satın alımların mağazada görünümü
 - **`pazarlama:eposta-akislari`**: Deneme bitişi ve yükseltme e-postaları
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Ödeme ekranı metni
+- **`pazarlama:metin-yazarligi`**: Ödeme ekranı metni
 
 ## Uyarlama notları
 

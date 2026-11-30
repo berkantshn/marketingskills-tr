@@ -41,7 +41,7 @@ Hangi fiyatın konacağı, yıllık planın ne kadar indirimli olacağı ve mağ
 
 Resmî belgelerde doğrulananlar:
 
-- **Apple:** Otomatik yenilenen abonelikler mağaza ülkesine (storefront) göre fiyatlandırılabilir ve her para biriminde 800 fiyat noktası arasından seçilir; istek üzerine ek yüksek fiyat noktaları açılabilir. App Store Connect, vergileri ve döviz kurlarını hesaba katarak bütün ülkeler için karşılaştırılabilir fiyatlar önerir; istediğin ülkeye ayrı fiyat girebilirsin. Apple'a göre bir ülkede vergi değişikliği veya kur ayarlaması olduğunda abonelik fiyatları, sen bu değişikliği kullanıcıya yansıtmaya karar vermedikçe genellikle etkilenmez. App Store Connect'teki varsayılan fiyatlar, Apple'ın tahsil edip ödediği vergiler dahildir. Kaynak: https://developer.apple.com/app-store/subscriptions/ ve https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions (İngilizce)
+- **Apple:** Otomatik yenilenen abonelikler mağaza ülkesine (storefront) göre fiyatlandırılabilir ve her para biriminde 800 fiyat noktası arasından seçilir; istek üzerine ek yüksek fiyat noktaları açılabilir. App Store Connect, vergileri ve döviz kurlarını hesaba katarak bütün ülkeler için karşılaştırılabilir fiyatlar önerir; istediğin ülkeye ayrı fiyat girebilirsin. Apple'a göre bir ülkede vergi değişikliği veya kur ayarlaması olduğunda abonelik fiyatları, sen bu değişikliği kullanıcıya yansıtmaya karar vermedikçe genellikle etkilenmez. App Store Connect'teki varsayılan fiyatlar, Apple'ın tahsil edip ödediği vergiler dâhildir. Kaynak: https://developer.apple.com/app-store/subscriptions/ ve https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions (İngilizce)
 - **Google Play:** Fiyatı tüm ülkeler için veya ülke ülke belirleyebilirsin. Play, girdiğin temel fiyatı günün kuru ve ülkeye özgü fiyat alışkanlıklarıyla yerel para birimine çevirir; bazı ülkelerde vergiyi ekler. Her para birimi için izin verilen fiyat aralıkları ayrı bir listede yayımlanır. Kaynak: https://support.google.com/googleplay/android-developer/answer/6334373 (İngilizce)
 
 Pratikte:
@@ -49,7 +49,7 @@ Pratikte:
 - Türkiye fiyatını otomatik dönüşüme bırakma; Türkiye'deki alım gücüne göre **elle belirle** ve iki mağazada tutarlı tut.
 - Mağazanın Türkiye için sunduğu fiyat noktalarını ve izin verilen aralığı App Store Connect ve Play Console'da gör; buraya hafızadan kademe veya tutar yazma.
 - Ödeme duvarında gösterdiğin fiyatı koddan değil, mağazanın döndürdüğü yerel fiyattan oku; elle yazılmış TL tutarı mağaza fiyatıyla çelişebilir.
-- Tüketiciye gösterilen fiyat vergiler dahil olmalıdır; mağazanın gösterdiği fiyatın vergi dahil olup olmadığını kontrol et. Kural için `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Hukuki tavsiye değildir.
+- Tüketiciye gösterilen fiyat vergiler dâhil olmalıdır; mağazanın gösterdiği fiyatın vergi dâhil olup olmadığını kontrol et. Kural için `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Hukuki tavsiye değildir.
 
 ## Deneme süresi
 
@@ -62,7 +62,7 @@ Pratikte:
 
 Kullanıcı deneme başlatmadan ödeme duvarını kapattığında, tek seferlik indirimli bir yıllık teklif yaygın bir hamledir. Bunu her kapatışta değil **bir kez** göster ve ana skilldeki kurallarla tutarlı tut ("hayır"a saygı, sahte geri sayım yok). Teklifte "eski fiyat" veya indirim oranı gösteriyorsan indirimli satış kurallarına uy: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Hukuki tavsiye değildir.
 
-Apple; teklif kodları (offer codes), uygulama içi promosyon teklifleri ve eski aboneleri geri kazanma (win-back) teklifleri sunuyor (kaynak: https://developer.apple.com/app-store/subscriptions/, İngilizce). Teklif kurgusu için `pazarlama:teklif-tasarimi` (henüz yayımlanmadıysa orijinal paketteki `offers`).
+Apple; teklif kodları (offer codes), uygulama içi promosyon teklifleri ve eski aboneleri geri kazanma (win-back) teklifleri sunuyor (kaynak: https://developer.apple.com/app-store/subscriptions/, İngilizce). Teklif kurgusu için `pazarlama:teklif-tasarimi`.
 
 ## Mağaza komisyonu
 
@@ -79,7 +79,7 @@ Orijinal pakette anlatılan **web'den uygulamaya huni** (reklam → web'de ilk k
 
 Uygulamanın **içinden** web'e yönlendirme ayrı bir konudur:
 
-- **Apple:** İnceleme kuralları 3.1.1(a) ve 3.1.3'e göre ABD mağazası dışında (Türkiye dahil) uygulamada ve meta verilerinde, kullanıcıyı uygulama içi satın alma dışındaki bir ödeme yoluna yönlendiren düğme, harici bağlantı veya eylem çağrısı bulunamaz; istisnalar yalnız bu kurallarda tanımlanan özel izinlerle mümkündür. Uygulama dışında (ör. e-posta ile) kullanıcılara başka ödeme yollarını duyurmak serbesttir. Birden çok platformda çalışan uygulamalar, web'de satın alınan aboneliğe uygulamada erişim verebilir; ancak aynı öğelerin uygulama içi satın alma olarak da sunulması gerekir (3.1.3(b)). Kaynak: https://developer.apple.com/app-store/review/guidelines/ (İngilizce)
+- **Apple:** İnceleme kuralları 3.1.1(a) ve 3.1.3'e göre ABD mağazası dışında (Türkiye dâhil) uygulamada ve meta verilerinde, kullanıcıyı uygulama içi satın alma dışındaki bir ödeme yoluna yönlendiren düğme, harici bağlantı veya eylem çağrısı bulunamaz; istisnalar yalnız bu kurallarda tanımlanan özel izinlerle mümkündür. Uygulama dışında (ör. e-posta ile) kullanıcılara başka ödeme yollarını duyurmak serbesttir. Birden çok platformda çalışan uygulamalar, web'de satın alınan aboneliğe uygulamada erişim verebilir; ancak aynı öğelerin uygulama içi satın alma olarak da sunulması gerekir (3.1.3(b)). Kaynak: https://developer.apple.com/app-store/review/guidelines/ (İngilizce)
 - **Google Play:** Uygulama dışı ödeme ve harici bağlantı programları ülkeye göre farklıdır; Türkiye için geçerli olup olmadığını Play'in güncel ödeme politikasından kontrol et. Hizmet bedeli sayfası, yeni yapının geçerli olduğu bölgelerde web bağlantısıyla yapılan ödemelere de ücret uygulandığını belirtiyor (kaynak: https://support.google.com/googleplay/android-developer/answer/112622, İngilizce).
 
 Web hunisini kurmadan önce her iki mağazanın Türkiye için güncel yönlendirme kuralını oku.

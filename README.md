@@ -6,7 +6,7 @@ Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge 
 
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Şu an Faz 0-1 hazır: 10 skill ve kurulum altyapısı var (abonelik ve mobil uygulama skill'leri dahil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); ilk sürüm `v0.1.0` ile birlikte herkese açılacak.
+> **Yapım aşamasında.** Şu an Faz 0-2 hazır: 24 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO ve reklam skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
 
 ## Kimler için
 
@@ -108,6 +108,20 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 - "Abonelerim çok iptal ediyor, vazgeçirme akışı kurmak istiyorum" (`abone-kaybi`)
 - "Yeni üyeler için 5 e-postalık bir karşılama serisi yaz" (`eposta-akislari`)
 - "Müşterilerime WhatsApp ve SMS ile kampanya duyurusu göndermek istiyorum" (`sms-ve-whatsapp`)
+- "Ürün sayfamda ziyaretçi çok ama sepete ekleyen az, dönüşümü nasıl artırırım?" (`donusum-optimizasyonu`)
+- "Ana sayfam için satış odaklı bir başlık ve açıklama metni yaz" (`metin-yazarligi`)
+- "Bu ürün açıklamasını sadeleştir ve düzelt: ..." (`metin-duzeltme`)
+- "Bayram öncesi kampanya için nasıl bir teklif kurgulamalıyım?" (`teklif-tasarimi`)
+- "Sitemde ilk girişte çıkan açılır pencereyi nasıl tasarlamalıyım?" (`acilir-pencereler`)
+- "Ürün sayfalarımda arama sonucunda yıldız ve fiyat görünsün, yapısal veri nasıl eklenir?" (`yapisal-veri`)
+- "Sitemin SEO denetimini yap, nerede sorun var?" (`seo-denetimi`)
+- "Online mağazamın kategori ve menü yapısını nasıl kurmalıyım?" (`site-mimarisi`)
+- "Sitemde ölçüm kurulumunu yapmak ve GA4 raporlarını okumak istiyorum" (`analitik`)
+- "Satışlarımı Google ve Meta reklamlarında izlemek için dönüşüm takibi kurmak istiyorum" (`donusum-takibi`)
+- "Sitemin ChatGPT ve Google yapay zeka özetlerinde görünmesini istiyorum" (`yapay-zeka-seo`)
+- "Aylık 20.000 TL bütçeyle Google ve Meta reklamı nasıl yönetmeliyim?" (`reklam-yonetimi`)
+- "Meta reklamı için 5 farklı görsel ve metin varyasyonu hazırla" (`reklam-kreatifi`)
+- "Trendyol'daki ürün sayfamı başlık, görsel ve açıklama açısından iyileştir" (`pazaryeri-listeleme`)
 
 ## Skill listesi
 
@@ -128,20 +142,20 @@ Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://gith
 | `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` | ✅ Hazır |
 | `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` | ✅ Hazır |
 | `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` | ✅ Hazır |
-| `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` | ⏳ Faz 2 |
-| `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` | ⏳ Faz 2 |
-| `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` | ⏳ Faz 2 |
-| `seo-denetimi` | Sitenin arama motoru sorunlarını bulma | `seo-audit` | ⏳ Faz 2 |
-| `yapisal-veri` | Arama sonuçlarında zengin görünüm için yapısal veri | `schema` | ⏳ Faz 2 |
-| `yapay-zeka-seo` | Yapay zeka arama araçlarında görünür olma | `ai-seo` | ⏳ Faz 2 |
-| `site-mimarisi` | Sayfa yapısı, menü ve iç bağlantı planı | `site-architecture` | ⏳ Faz 2 |
-| `analitik` | Ölçüm kurulumu ve rapor okuma | `analytics` | ⏳ Faz 2 |
-| `donusum-takibi` | Satış ve kayıtları reklam/analitik araçlarında izleme | `conversion-tracking` | ⏳ Faz 2 |
-| `reklam-yonetimi` | Ücretli reklam kampanyası kurma ve yönetme | `ads` | ⏳ Faz 2 |
-| `reklam-kreatifi` | Reklam görseli ve metni üretme, deneme | `ad-creative` | ⏳ Faz 2 |
-| `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` | ⏳ Faz 2 |
-| `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` | ⏳ Faz 2 |
-| `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | yok (Türkiye'ye özel) | ⏳ Faz 2 |
+| `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` | ✅ Hazır |
+| `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` | ✅ Hazır |
+| `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` | ✅ Hazır |
+| `seo-denetimi` | Sitenin arama motoru sorunlarını bulma | `seo-audit` | ✅ Hazır |
+| `yapisal-veri` | Arama sonuçlarında zengin görünüm için yapısal veri | `schema` | ✅ Hazır |
+| `yapay-zeka-seo` | Yapay zeka arama araçlarında görünür olma | `ai-seo` | ✅ Hazır |
+| `site-mimarisi` | Sayfa yapısı, menü ve iç bağlantı planı | `site-architecture` | ✅ Hazır |
+| `analitik` | Ölçüm kurulumu ve rapor okuma | `analytics` | ✅ Hazır |
+| `donusum-takibi` | Satış ve kayıtları reklam/analitik araçlarında izleme | `conversion-tracking` | ✅ Hazır |
+| `reklam-yonetimi` | Ücretli reklam kampanyası kurma ve yönetme | `ads` | ✅ Hazır |
+| `reklam-kreatifi` | Reklam görseli ve metni üretme, deneme | `ad-creative` | ✅ Hazır |
+| `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` | ✅ Hazır |
+| `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` | ✅ Hazır |
+| `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
 | `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` | ⏳ Faz 3 |
 | `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` | ⏳ Faz 3 |
 | `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` | ⏳ Faz 3 |
@@ -200,6 +214,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-1 are ready (10 skills: `urun-pazarlama`, `pazarlama-mevzuati` and the subscription/mobile-app skills); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-2 are ready (24 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, and the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`); the remaining skills follow in phases. The repo is private for now; the date it goes public is not set yet.
 
 Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.

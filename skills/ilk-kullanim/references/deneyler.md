@@ -263,4 +263,4 @@ Bütün deneylerde şunları ölç:
 | Geri dönüş oranı | Geri gelen kullanıcılar |
 | 1./7./30. gün elde tutma | Zaman içindeki kullanım |
 | Özellik benimseme | Hangi özelliklerin kullanıldığı |
-| Destek talepleri | İlk kullanım sırasındaki talep sayısı (WhatsApp ve telefon dahil) |
+| Destek talepleri | İlk kullanım sırasındaki talep sayısı (WhatsApp ve telefon dâhil) |

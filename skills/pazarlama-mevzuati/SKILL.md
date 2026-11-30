@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -31,7 +31,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
 | Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
-| İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dahil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
+| İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dâhil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
 | Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
 | Pazaryeri satışında vergi kesintisi (e-ticaret stopajı), rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
 | Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri vb.) | `references/teyit-gerekenler.md` |
@@ -45,7 +45,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | Influencer açıklama kuralları <!-- abd-bilincli --> (FTC) | Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 23/A → `references/reklam-ve-etkileyici.md` |
 | Abonelik iptal kuralları (click-to-cancel) | 6502 md. 52, Abonelik Sözleşmeleri Yönetmeliği → `references/tuketici-ve-abonelik.md` |
 | Sweepstakes kuralları | Milli Piyango İdaresi çekiliş izni → `references/cekilis-ve-kampanya.md` |
-| Sales tax | KDV dahil fiyat gösterimi ve pazaryeri vergi kesintisi → `references/indirim-ve-fiyat.md`, `references/pazaryeri-ve-vergi.md` |
+| Sales tax | KDV dâhil fiyat gösterimi ve pazaryeri vergi kesintisi → `references/indirim-ve-fiyat.md`, `references/pazaryeri-ve-vergi.md` |
 
 ## En sık sorulan noktalar (kısa cevap + dosya)
 
@@ -61,7 +61,7 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
-- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran (ikincil kaynaklarda %1) resmî metinden doğrulanmadı, GİB'den teyit et. → `references/pazaryeri-ve-vergi.md`
+- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran %1, matrah satışın KDV hariç bedeli (Gelir Vergisi Genel Tebliği Seri No: 330). Muafiyet ve mahsup durumunu mali müşavirine sor. → `references/pazaryeri-ve-vergi.md`
 - **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. → `references/pazaryeri-ve-vergi.md`
 
 ## Çıktı biçimi
@@ -88,7 +88,7 @@ Madde numarası, süre, tutar veya doğrulama tarihi diğer skill'lere yazılmaz
 
 Kullanıcıya cevap verirken Claude, kaynağı (kanun veya yönetmelik adı, madde) ve doğrulama tarihini ilgili referans dosyasındaki `Kaynak:` ve `Doğrulama:` satırlarından alıp aktarır; bunları kendisi üretmez.
 
-Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` kullanılır.
+Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme`, SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` kullanılır.
 
 ## Yapılmayacaklar
 

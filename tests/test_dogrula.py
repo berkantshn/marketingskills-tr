@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -262,6 +263,117 @@ class RepoDenetleTest(unittest.TestCase):
         self.assertEqual(dogrula.main(["--kok", str(self.kok)]), 0)
         repo_kur(self.kok, [self.kayit("fiyatlandirma", "uyarlandi")])
         self.assertEqual(dogrula.main(["--kok", str(self.kok)]), 1)
+
+
+class YerelBaglantiTest(unittest.TestCase):
+    """Kural (a): skills/ altındaki .md dosyalarında yerel bağlantılar çözülmeli."""
+
+    def setUp(self):
+        self._t = tempfile.TemporaryDirectory()
+        self.kok = Path(self._t.name)
+        self.addCleanup(self._t.cleanup)
+        self.skill = self.kok / "skills" / "fiyatlandirma"
+        (self.skill / "references").mkdir(parents=True)
+        (self.skill / "references" / "var.md").write_text("x\n", encoding="utf-8")
+        (self.skill / "SKILL.md").write_text("x\n", encoding="utf-8")
+        (self.kok / "skills" / "analitik").mkdir()
+        (self.kok / "skills" / "analitik" / "SKILL.md").write_text("x\n", encoding="utf-8")
+
+    def tara(self, metin, dosya="SKILL.md"):
+        yol = self.skill / dosya
+        return dogrula.yerel_baglanti_tara(metin, yol, yol.as_posix(), self.kok / "skills")
+
+    def test_var_olan_baglanti_gecer(self):
+        self.assertEqual(self.tara("Bkz. [var](references/var.md) ve [x](references/var.md#bolum)\n"), [])
+        self.assertEqual(self.tara("[a](../analitik/SKILL.md)\n"), [])
+        self.assertEqual(self.tara("[geri](../SKILL.md)\n", "references/var.md"), [])
+
+    def test_olmayan_baglanti_hata(self):
+        b = self.tara("Giriş\nBkz. [yok](references/yok.md)\n")
+        self.assertEqual([x.seviye for x in b], ["hata"])
+        self.assertEqual(b[0].satir, 2)
+        self.assertTrue(seviyeler(self.tara("[s](../yok-skill/SKILL.md)\n"), "hata"))
+        self.assertTrue(seviyeler(self.tara("[v](var.md)\n"), "hata"))  # SKILL.md'nin klasörüne göre çözülür
+
+    def test_dis_baglanti_ve_capa_yok_sayilir(self):
+        metin = ("[g](https://example.com/a.md) [h](http://example.com) [c](#baslik) "
+                 "[m](mailto:a@example.com)\n")
+        self.assertEqual(self.tara(metin), [])
+
+    def test_guvensiz_hedefler_dosya_sistemine_dokunmadan_hata(self):
+        # UNC, sürücü, mutlak yol, ters bölü ve depo dışına kaçan yollar: exists() hiç çağrılmamalı
+        hedefler = ["//host/share/x.md", "\\\\host\\share\\x.md", "C:/x.md", "C:x.md",
+                    "/etc/x.md", "references\\var.md", "../../../outside.md",
+                    "../../../../../outside.md"]
+        for hedef in hedefler:
+            with mock.patch.object(Path, "exists", autospec=True) as exists:
+                b = self.tara(f"[x]({hedef})\n")
+                self.assertEqual([x.seviye for x in b], ["hata"], hedef)
+                self.assertFalse(exists.called, hedef)
+
+    def test_ters_tirnakli_guvensiz_yol_dosya_sistemine_dokunmaz(self):
+        for hedef in ("references/..\\..\\x.md", "../../../../references/x.md"):
+            with mock.patch.object(Path, "exists", autospec=True) as exists:
+                b = self.tara(f"`{hedef}`\n")
+                self.assertEqual([x.seviye for x in b], ["hata"], hedef)
+                self.assertFalse(exists.called, hedef)
+
+    def test_kod_blogu_ve_satir_ici_kod_yok_sayilir(self):
+        metin = "```\n[yok](references/yok.md)\n```\n`[yok](references/yok.md)`\n"
+        self.assertEqual(self.tara(metin), [])
+
+    def test_ters_tirnakli_referans_yolu_hicbir_skillde_yoksa_hata(self):
+        self.assertTrue(seviyeler(self.tara("Bkz. `references/ai-writing-detection.md`\n"), "hata"))
+        # başka bir skill'in referansı (adı satırda geçmese de) bulunursa geçer
+        (self.kok / "skills" / "analitik" / "references").mkdir()
+        (self.kok / "skills" / "analitik" / "references" / "ga4.md").write_text("x\n", encoding="utf-8")
+        self.assertEqual(self.tara("`references/var.md` ve `references/ga4.md`\n"), [])
+        # yer tutuculu yollar yok sayılır
+        self.assertEqual(self.tara("`assets/snippets/{tool}.js` `references/*.md`\n"), [])
+
+
+class BayatNotTest(unittest.TestCase):
+    """Kural (b): yayımlanmış skill'e bağlı "henüz yayımlanmadı(ysa)" / "(yakında)" notu uyarıdır."""
+
+    DURUMLAR = {"analitik": "uyarlandi", "pazaryeri-listeleme": "tr-ozel", "ab-testi": "bekliyor"}
+
+    def tara(self, metin):
+        return dogrula.bayat_not_tara(metin, "a.md", self.DURUMLAR)
+
+    def test_yayimlanmis_skille_kosullu_not_uyari(self):
+        b = self.tara("Giriş\n`pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`)\n")
+        self.assertEqual([x.seviye for x in b], ["uyari"])
+        self.assertEqual(b[0].satir, 2)
+
+    def test_yakinda_ve_kosulsuz_not_uyari(self):
+        self.assertEqual(len(self.tara("`pazarlama:pazaryeri-listeleme` (yakında)\n")), 1)
+        self.assertEqual(len(self.tara("(`pazarlama:pazaryeri-listeleme`, yakında)\n")), 1)
+        self.assertEqual(len(self.tara(
+            "`pazarlama:pazaryeri-listeleme` (Türkiye'ye özel, henüz yayımlanmadı)\n")), 1)
+
+    def test_bekleyen_skill_notu_serbest(self):
+        self.assertEqual(
+            self.tara("`pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`)\n"), [])
+
+    def test_not_yalniz_bagli_oldugu_yonlendirmeye_sayilir(self):
+        metin = ("`pazarlama:analitik` ile ölç; test için `pazarlama:ab-testi` "
+                 "(henüz yayımlanmadıysa orijinal paketteki `ab-testing`)\n")
+        self.assertEqual(self.tara(metin), [])
+
+    def test_notsuz_yonlendirme_serbest(self):
+        self.assertEqual(self.tara("`pazarlama:analitik` kullan. Çok yakında...\n"), [])
+
+    def test_repo_denetle_iki_kurali_uygular(self):
+        with tempfile.TemporaryDirectory() as d:
+            kok = Path(d)
+            kayit = {"tr": "fiyatlandirma", "upstream": "pricing", "upstream_version": "1.0.0",
+                     "upstream_commit": "abc123", "durum": "uyarlandi", "faz": 1}
+            (kok / "esleme.json").write_text(json.dumps({"skills": [kayit]}), encoding="utf-8")
+            govde = "[yok](references/yok.md) `pazarlama:fiyatlandirma` (yakında)"
+            skill_yaz(kok / "skills", ad="fiyatlandirma", govde=govde)
+            b = dogrula.repo_denetle(kok)
+            self.assertTrue(any("bağlantı" in x.mesaj for x in seviyeler(b, "hata")))
+            self.assertTrue(any("yayımlan" in x.mesaj for x in seviyeler(b, "uyari")))
 
 
 if __name__ == "__main__":

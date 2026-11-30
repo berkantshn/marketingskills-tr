@@ -35,9 +35,9 @@ Biçimi ve mecrası ne olursa olsun reklamın reklam olduğu açıkça anlaşıl
 
 Aynı ihtiyacı karşılayan veya aynı amaca yönelik rakip mal ve hizmetlerin karşılaştırmalı reklamı yapılabilir; ancak Yönetmelik koşullarının **tamamı** sağlanmalıdır. Öne çıkanlar:
 
-- Rakibin ürün adı, markası, logosu, unvanı veya diğer ayırt edici unsurlarına **yer verilmez** (2018 değişikliği).
+- Rakibin ürün adı, markası, logosu, ünvanı veya diğer ayırt edici unsurlarına **yer verilmez** (2018 değişikliği).
 - Aldatıcı olmamalı, haksız rekabete yol açmamalı, rakibi kötülememeli.
-- Tüketiciye fayda sağlayan, maddi, esaslı, doğrulanabilir ve tipik özellikler (fiyat dahil) objektif olarak karşılaştırılmalı.
+- Tüketiciye fayda sağlayan, maddi, esaslı, doğrulanabilir ve tipik özellikler (fiyat dâhil) objektif olarak karşılaştırılmalı.
 - Karşılaştırmaya konu iddialar her durumda üniversite veya akredite ya da bağımsız test kuruluşlarından alınmış belgelerle kanıtlanmalı.
 
 - Kaynak: 6502 sayılı Kanun md. 61/5; Yönetmelik md. 8/1 ve md. 9/3.
@@ -45,7 +45,7 @@ Aynı ihtiyacı karşılayan veya aynı amaca yönelik rakip mal ve hizmetlerin 
 
 ## 5. Fiyat bilgisi içeren reklamlar
 
-Reklamda verilen fiyat, **tüm vergiler dahil toplam satış fiyatı** olmalı ve TL olarak belirtilmelidir (yurt dışında ifa edilen paket tur gibi istisnalar dışında). Teslimden doğan ve tüketicinin ödeyeceği giderler varsa tutarı veya hesaplama yöntemi bildirilir. Taksit tutarı verilen reklamda toplam fiyat ve taksit sayısı da okunabilir büyüklükte gösterilir. Fiyatın süresi veya stok sınırı varsa reklamda açıkça yazılır. "Ücretsiz" denilen bir şey belirli yükümlülüklere bağlıysa, bu yükümlülükler reklamın ana mesajında açıkça belirtilir. Tüketicinin satın alma davranışı ve kişisel verileri analiz edilerek sunulan **kişiselleştirilmiş fiyat**, bu bilgiyle birlikte ve güncel satış fiyatıyla aynı alanda gösterilir.
+Reklamda verilen fiyat, **tüm vergiler dâhil toplam satış fiyatı** olmalı ve TL olarak belirtilmelidir (yurt dışında ifa edilen paket tur gibi istisnalar dışında). Teslimden doğan ve tüketicinin ödeyeceği giderler varsa tutarı veya hesaplama yöntemi bildirilir. Taksit tutarı verilen reklamda toplam fiyat ve taksit sayısı da okunabilir büyüklükte gösterilir. Fiyatın süresi veya stok sınırı varsa reklamda açıkça yazılır. "Ücretsiz" denilen bir şey belirli yükümlülüklere bağlıysa, bu yükümlülükler reklamın ana mesajında açıkça belirtilir. Tüketicinin satın alma davranışı ve kişisel verileri analiz edilerek sunulan **kişiselleştirilmiş fiyat**, bu bilgiyle birlikte ve güncel satış fiyatıyla aynı alanda gösterilir.
 
 - Kaynak: Yönetmelik md. 13/1-10.
 - Doğrulama: 2026-11-30
@@ -67,7 +67,7 @@ Yönetmeliğin ekindeki listede her durumda haksız sayılan uygulamalar vardır
 
 1/7/2026 tarihli değişiklikle (yürürlük 1/8/2026) Yönetmeliğe "sosyal medya etkileyicisi" tanımı ve md. 23/A eklendi. Etkileyici; reklam verenin ürününe yönlendirme yaptığında, reklam verenden para, ücretsiz veya indirimli ürün gibi bir fayda aldığında, reklam verenin çekiliş veya kampanyasını paylaştığında ya da reklam verenin etkinliğine menfaat karşılığı katılıp paylaşım yaptığında içeriğin reklam olduğunu açıkça belirtir.
 
-- Paylaşımda **"Reklam" veya "Tanıtım"** ifadelerinden birine yer verilmesi zorunludur. Bununla birlikte reklam verenin adı veya unvanı ya da "@[reklam veren] tarafından sağlandı.", "Ürünleri bana gönderdiği için @[reklam verene] teşekkürler.", "@[reklam verene] teşekkürler." açıklamalarından biri bulunur.
+- Paylaşımda **"Reklam" veya "Tanıtım"** ifadelerinden birine yer verilmesi zorunludur. Bununla birlikte reklam verenin adı veya ünvanı ya da "@[reklam veren] tarafından sağlandı.", "Ürünleri bana gönderdiği için @[reklam verene] teşekkürler.", "@[reklam verene] teşekkürler." açıklamalarından biri bulunur.
 - Etiket arka plandan ayırt edilebilir, kolay okunur büyüklükte olmalı; kullanıcı paylaşımı ilk gördüğü anda, ekranı kaydırmadan veya başka bir alana gitmeden fark edebilmeli.
 - Başka etiketler varsa reklam etiketi onlardan **önce** gelir; içerik birden çok paylaşıma yayılıyorsa veya farklı biçimlerde (hikâye, gönderi, kısa video) alıntılanıyorsa her birinde tekrarlanır.
 - Yalnız sesli paylaşımlarda yayının başında ve reklamdan önce "[reklam veren] hakkında reklam/tanıtım içerir." denir.
@@ -123,7 +123,7 @@ Reklam Kurulu, inceleme sonucunda durdurma, aynı yöntemle düzeltme, idari par
 
 - Her ölçülebilir iddianın (yüzde, "en", "1 numara") yayın tarihinde geçerli bir belgesi var mı?
 - Karşılaştırmada rakibin adı veya logosu geçiyor mu? (Geçmemeli.)
-- Fiyat KDV dahil ve TL mi; taksitte toplam fiyat görünüyor mu?
+- Fiyat KDV dâhil ve TL mi; taksitte toplam fiyat görünüyor mu?
 - "Son gün", "sınırlı süre" gerçekten öyle mi?
 - Influencer paylaşımında "Reklam" veya "Tanıtım" ibaresi ilk ekranda ve diğer etiketlerden önce mi?
 - Reklamda kullanılan müşteri yorumları satın alması doğrulanmış kişilerden mi?

@@ -84,105 +84,105 @@
     {
       "tr": "donusum-optimizasyonu",
       "upstream": "cro",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.6",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "metin-yazarligi",
       "upstream": "copywriting",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.3.6",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "metin-duzeltme",
       "upstream": "copy-editing",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.2.4",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "seo-denetimi",
       "upstream": "seo-audit",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.2.10",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "yapisal-veri",
       "upstream": "schema",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.5",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "yapay-zeka-seo",
       "upstream": "ai-seo",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.12.7",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "site-mimarisi",
       "upstream": "site-architecture",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.1.3",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "analitik",
       "upstream": "analytics",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.2.7",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "donusum-takibi",
       "upstream": "conversion-tracking",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "1.0.6",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "reklam-yonetimi",
       "upstream": "ads",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.7.9",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "reklam-kreatifi",
       "upstream": "ad-creative",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.13.5",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "acilir-pencereler",
       "upstream": "popups",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.4",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
       "tr": "teklif-tasarimi",
       "upstream": "offers",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "1.0.6",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 2
     },
     {
@@ -190,7 +190,7 @@
       "upstream": null,
       "upstream_version": null,
       "upstream_commit": null,
-      "durum": "bekliyor",
+      "durum": "tr-ozel",
       "faz": 2
     },
     {
