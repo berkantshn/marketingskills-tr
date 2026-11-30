@@ -259,7 +259,7 @@ Cihaz ve platform başına aynı anda tek yeni hesap ısıt. Yaşlandırılmış
 
 **Biçim**, bir videonun tekrarlanabilir şeklidir: kanca tarzı, yapı, görsel kalıp ve ürünün nasıl göründüğü. Ürünün için işe yarayanı bulmak onlarca, bazen yüzlerce gönderi sürebilir ve her ürün için farklıdır.
 
-1. **Kanıttan başla.** Fikir dosyandaki, nişinde zaten işe yarayan biçimleri kendi fikrin, kendi görüntün ve kendi kelimelerinle yeniden yap. Başkasının görüntüsünü veya metnini asla kullanma (tersine çözme rehberi: ilgili referans dosyası).
+1. **Kanıttan başla.** Fikir dosyandaki, nişinde zaten işe yarayan biçimleri kendi fikrin, kendi görüntün ve kendi kelimelerinle yeniden yap. Başkasının görüntüsünü veya metnini asla kullanma (tersine çözme rehberi: [tersine-cozme.md](tersine-cozme.md)).
 2. **Her gönderiyi ürüne bağla.** Kanca, açıklama veya bitiş kartı ürünü doğal bir sonraki adım yapmalı. Hiçbir yere götürmeyen izlenme sayılmaz.
 3. **Her testi kaydet** (tek tabloda): tarih, hesap, biçim, kanca, 48. saatteki izlenme, izlenme süresi, yorum, bağlantı tıklaması ve o günkü kayıt, indirme veya sipariş.
 4. **Kazananı izlenmeyle değil, sonuçla seç.** Kazanan biçim izlenme tabanını tekrar tekrar geçer ve kayıt, indirme veya satış getirir. Viral olup hiçbir şey getirmeyen biçim huninin tepesi içindir, kazananın değil.

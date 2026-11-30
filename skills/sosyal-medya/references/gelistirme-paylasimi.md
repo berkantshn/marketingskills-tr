@@ -67,7 +67,7 @@ Aynı değişiklik iki farklı gönderi olur. Birini ötekine yapıştırma.
 
 **X**
 - Tek fikir, 280 karakter veya daha az (bağlantı 23 sayılır; X'te emoji ve ₺ 2 karakter sayılır, bkz. [platform-sinirlari.md](platform-sinirlari.md)).
-- Konu yönlendirmesinin yerleştirebilmesi için ilk satırda belirli şeyi adlandır (X'in sıralama sinyalleri: ilgili referans dosyası).
+- Konu yönlendirmesinin yerleştirebilmesi için ilk satırda belirli şeyi adlandır (X'in sıralama sinyalleri: [x-algoritmasi.md](x-algoritmasi.md)).
 - Sade geliştirici dili. Değişikliğin ekran görüntüsü veya kısa ekran kaydı çoğu zaman yalnız metinden iyidir.
 - Kullanıcının yalnız "Gönder"e basması için bir yazma bağlantısı ver: `https://x.com/intent/post?text=<URL kodlu gönderi>`. Türkçe karakterler URL kodlamasında bozulmasın diye metni UTF-8 ile kodla.
 

@@ -146,7 +146,7 @@ Türkiye'de WhatsApp müşteriyle konuşmanın varsayılan yeridir. Mesajla sat�
 - Kendi yorumunu eklediğin alıntı, düz yeniden paylaşımdan iyidir.
 - Video yeterince uzun ve altyazılı olmalı.
 
-**Algoritma ipuçları:** Orijinal paket, xAI'nin açık kaynak yaptığı "Sana Özel" akış algoritmasından paylaşım kuralları çıkarır (DM ile paylaşılmak ve takip edilmek için yaz, profil tıklaması, gönderiler arasında bekleme, ilk dakikalarda orada olma, etkileşim yemi ifadelerinden kaçınma). Sinyaller ve tam oyun kitabı: ilgili referans dosyası.
+**Algoritma ipuçları:** "Sana Özel" akışının kodu xAI'nin resmî açık kaynak deposunda yayımlanır. Paylaşılmak (DM ve bağlantı kopyalama dâhil), yanıt ve alıntı almak ve takip edilmek için yaz; gönderiler arasında aralık bırak, ilk dakikalarda orada ol, etkileşim yemi ifadelerinden kaçın. Hangi sinyallerin puanlandığı, hangilerinin şu an sıfır ağırlıkta olduğu (profil tıklaması, video izlenmesi) ve tam kural listesi: [x-algoritmasi.md](x-algoritmasi.md).
 
 ---
 
