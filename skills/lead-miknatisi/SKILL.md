@@ -246,7 +246,7 @@ Kişi formu doldurduktan sonra:
 - Ana maddelerden kaydırmalı (carousel) gönderi yap.
 - Profildeki bağlantıda lead magnet'i çağrı olarak kullan.
 - Instagram'da "yorumla, sana DM'den gönderelim" kurgusu Türkiye'de yaygın; DM'den teslimden sonra e-posta veya telefon istiyorsan aynı aydınlatma ve onay kuralları geçerli.
-- Sosyal medya stratejisi için `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`).
+- Sosyal medya stratejisi için `pazarlama:sosyal-medya`.
 
 ### Ücretli tanıtım
 
@@ -380,7 +380,7 @@ Lead magnet stratejisi hazırlarken şunları ver:
 | İçerik planı ve konu seçimi | `pazarlama:icerik-stratejisi` |
 | Lead magnet performansını ölçmek | `pazarlama:analitik`, `pazarlama:donusum-takibi` |
 | Ücretli tanıtım | `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi` |
-| Sosyal medyada tanıtım | `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
+| Sosyal medyada tanıtım | `pazarlama:sosyal-medya` |
 | Teklifin kendisini (indirim, hediye, paket) tasarlamak | `pazarlama:teklif-tasarimi` |
 | Herkese açık site görünürlüğü ve yapay zekâ araması | `pazarlama:yapay-zeka-seo` |
 | KVKK, İYS, reklam, indirim ve çekiliş kuralları | `pazarlama:pazarlama-mevzuati` |

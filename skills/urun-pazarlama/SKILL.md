@@ -397,7 +397,7 @@ Kaynak olarak `.agents/product-marketing.md` (veya eski adlarından biri) okunuy
 
 ## Öğrenilenleri yönetmek
 
-Değişiklik günlüğü belgenin nasıl değiştiğini kaydeder. **Öğrenilenler** ise ekibin işi yayına çıkararak öğrendiklerini tutar: hangi açılar kazandı, hangi teklifler tutmadı, hangi kararlar neden alındı. Metin üreten skill'ler (`pazarlama:metin-yazarligi`, `pazarlama:eposta-akislari`, `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi`, `pazarlama:sosyal-medya`; henüz yayımlanmadıysa orijinal paketteki `copywriting`, `emails`, `ads`, `ad-creative`, `social`) yazmaya başlamadan önce bunu okur, böylece her yeni iş bilineni bilerek başlar.
+Değişiklik günlüğü belgenin nasıl değiştiğini kaydeder. **Öğrenilenler** ise ekibin işi yayına çıkararak öğrendiklerini tutar: hangi açılar kazandı, hangi teklifler tutmadı, hangi kararlar neden alındı. Metin üreten skill'ler (`pazarlama:metin-yazarligi`, `pazarlama:eposta-akislari`, `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi`, `pazarlama:sosyal-medya`) yazmaya başlamadan önce bunu okur, böylece her yeni iş bilineni bilerek başlar.
 
 **Kayıt biçimi:** Her öğrenilene bir satır.
 - **Öğrenilen:** Bir taslağı değiştirecek kadar somut tek cümle. "Fiyat sayfasında fiyatı öne çıkaran başlıklar sonucu öne çıkaranlardan iyi çalışıyor" işe yarar. "Daha net ol" yaramaz.

@@ -29,7 +29,7 @@ Araştırma için en çok şu bölümler işe yarar:
 - **Satış kanalları**: müşterinin nerede yorum bıraktığı (site, pazaryeri, uygulama mağazası, Google, WhatsApp)
 - **Öğrenilenler**: daha önce test edilmiş ve kapanmış sorular
 
-**Dinleme kaynakları:** `.agents/dinleme-kaynaklari.md` varsa oradaki kaynak listesini (topluluklar, forumlar, anahtar kelimeler, rakipler) başlangıç noktası olarak kullan. Yoksa ve kullanıcı sürekli dinleme kurmak istiyorsa bu dosyayı `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) ile oluşturmayı öner.
+**Dinleme kaynakları:** `.agents/dinleme-kaynaklari.md` varsa oradaki kaynak listesini (topluluklar, forumlar, anahtar kelimeler, rakipler) başlangıç noktası olarak kullan. Yoksa ve kullanıcı sürekli dinleme kurmak istiyorsa bu dosyayı `pazarlama:sosyal-medya` ile oluşturmayı öner.
 
 ---
 
@@ -386,7 +386,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Acı ve tetikleyici araştırmasıyla soğuk e-posta | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
 | Araştırmayı giden satış için ideal müşteri profiline çevirmek | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
 | Bulunan konulardan içerik planlamak | `pazarlama:icerik-stratejisi` |
-| Sürekli sosyal dinleme kurmak | `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
+| Sürekli sosyal dinleme kurmak | `pazarlama:sosyal-medya` |
 | Araştırmadan çıkan bir varsayımı test etmek | `pazarlama:ab-testi` |
 | Araştırmayı kapsamlı bir pazarlama planına taşımak; pazar büyüklüğü (TAM/SAM/SOM) | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
 | Görüşme kaydı, anket, alıntı kullanımı, davet mesajı ve teşvikte mevzuat | `pazarlama:pazarlama-mevzuati` |

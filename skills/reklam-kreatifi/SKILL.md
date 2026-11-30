@@ -433,7 +433,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 - **`pazarlama:ab-testi`**: kreatif testlerini istatistiksel titizlikle kurmak
 - **`pazarlama:pazarlama-psikolojisi`**: yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
 - **`pazarlama:gorsel`** (henüz yayımlanmadıysa orijinal paketteki `image`) ve **`pazarlama:video`** (henüz yayımlanmadıysa orijinal paketteki `video`): reklam görseli ve videosu üretimi
-- **`pazarlama:sosyal-medya`** (henüz yayımlanmadıysa orijinal paketteki `social`): organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
+- **`pazarlama:sosyal-medya`**: organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
 - **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
 - **`pazarlama:donusum-optimizasyonu`**: reklamın vaadini sürdüren açılış sayfası
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamdan sonraki mesajlaşma

@@ -296,7 +296,7 @@ Bu oran bir başlangıç noktasıdır, duruma göre değiştir. Yeni bir blog te
 
 - **Blog yazısı:** Taslağa başlamadan **10 başlık seçeneği** yaz (işin çoğunu başlık yapar; en güçlüsünü seç). **Yaklaşık 5 düzeltme turu** planla (yapı, açıklık, kanıt, satır düzeltmesi, başlık ve SEO). Yazım için `pazarlama:metin-yazarligi`, düzeltme turları için `pazarlama:metin-duzeltme`.
 - **Uzun rehber:** Sütunun amiral gemisi. Konunun başvurulan kaynağı olacak kadar kapsamlı; içindekiler tablosu ve uydulara iç bağlantılarla kurulur. Uydulardan önce merkezi yaz.
-- **Video:** Önce açılışı (ilk saniyeleri) yaz; vaadi başa koy. Kısa kesitleri üretim anında planla: `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`); video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+- **Video:** Önce açılışı (ilk saniyeleri) yaz; vaadi başa koy. Kısa kesitleri üretim anında planla: `pazarlama:sosyal-medya`; video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
 - **Podcast:** Bir söyleşiden döküm, alıntı görselleri, kısa kesitler ve yazılı özet çıkar. Bölümü, parçalara bölüneceğini bilerek tasarla.
 - **E-posta:** Her gönderimde tek fikir; konu satırı başlıktır, birkaç tane yaz ve seç. Dizi ve yaşam döngüsü e-postaları için `pazarlama:eposta-akislari`. Ticari içerikli e-posta, SMS ve WhatsApp gönderimi onay ister: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir).
 
@@ -309,7 +309,7 @@ Türkiye'de keşif yalnız Google aramasından gelmez; birçok kategoride YouTub
 - **LinkedIn:** B2B SaaS ve hizmetlerde düşünce liderliği ve vaka çalışmaları için ana dağıtım kanalı.
 - **TikTok ve X:** TikTok genç kitle ve ürün keşfinde, X gündem ve haber akışında. Kitlen oradaysa deneysel %10'dan başla.
 
-Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`). Etkileyici iş birliğiyle üretilen içerikte reklam olduğunun açıkça belirtilmesi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarlama:sosyal-medya`. Etkileyici iş birliğiyle üretilen içerikte reklam olduğunun açıkça belirtilmesi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 ---
 
@@ -325,7 +325,7 @@ Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarl
 - **Kiralık (rented):** Sosyal platformlar, reklam ağları, pazaryeri mağazaları. Etkileşim sağlar ama kitle de algoritma da senin değildir.
 - **Sahip olunan (owned):** E-posta listesi, blog, topluluk, uygulama. Dönüşüm ve kalıcı varlık; yukarıdaki her şey buraya akmalı.
 
-ORB'nin kanal bazında uygulaması `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), içeriği parçalara bölme ve yeniden kullanma `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) içindedir; buradaki değer, içerik stratejisinin "dağıt" yarısını tek yerde toplamaktır.
+ORB'nin kanal bazında uygulaması `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), içeriği parçalara bölme ve yeniden kullanma `pazarlama:sosyal-medya` içindedir; buradaki değer, içerik stratejisinin "dağıt" yarısını tek yerde toplamaktır.
 
 **Kaçınılacak hatalar:**
 - **Her yere rastgele paylaşım:** Amiral gemisi ve yeniden kullanım planı olmadan her platformda paylaşmak. Emek dağılır, hiçbir şey birikmez.
@@ -412,7 +412,7 @@ Bir içerik stratejisi hazırlarken şunları ver:
 | İçeriğe yapısal veri eklemek | `pazarlama:yapisal-veri` |
 | E-posta ile içerik dağıtımı ve diziler | `pazarlama:eposta-akislari` |
 | İçeriğin trafiğini ve dönüşümünü ölçmek | `pazarlama:analitik` |
-| Sosyal medya içeriği, parçalama ve yeniden kullanım | `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
+| Sosyal medya içeriği, parçalama ve yeniden kullanım | `pazarlama:sosyal-medya` |
 | Ölçekli sayfa üretimi | `pazarlama:programatik-seo` |
 | İçeriğe ve desteklediği sayfalara bağlantı kazanmak | `pazarlama:baglanti-kazanma` |
 | Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` |

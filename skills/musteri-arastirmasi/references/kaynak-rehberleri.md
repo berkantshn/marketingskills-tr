@@ -171,7 +171,7 @@ Bir video veya gönderinin altındaki yorumlar kısa, kendiliğinden ve karış�
 
 İki uyarı: En çok beğenilen yorumlar en temsil edici olanlar değil, en çok onaylanan veya en komik olanlardır; üst sıraların ötesini oku. Ve yorum yapanlar müşteri listesi değildir: söylediklerini toplu kullan, kimin söylediğini toplama.
 
-Yorumları toplu çekmek için orijinal paketteki [ScrapeCreators rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md) (İngilizce). Kullanmadan önce yukarıdaki dört kurala ve platformun güncel kurallarına bak. Sürekli sosyal dinleme kurmak için `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`).
+Yorumları toplu çekmek için orijinal paketteki [ScrapeCreators rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md) (İngilizce). Kullanmadan önce yukarıdaki dört kurala ve platformun güncel kurallarına bak. Sürekli sosyal dinleme kurmak için `pazarlama:sosyal-medya`.
 
 ---
 
