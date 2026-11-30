@@ -4,7 +4,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 
 **Döngüler hakkında:** Üçüncü sütundaki döngüler `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki döngülerdir. Türkçe adlar bu uyarlamanın çalışma adlarıdır; parantezdeki İngilizce ad orijinal paketteki karşılığıdır. Türkçe skill yayımlandığında oradaki adı esas al.
 
-**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:ortak-pazarlama` → `co-marketing`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`, `pazarlama:etkinlikler` → `events`.
+**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`, `pazarlama:etkinlikler` → `events`.
 
 ## İçindekiler
 - Yönlendirme tablosu
@@ -37,7 +37,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Hızlı ilk sonuç, hafif kayıt | `pazarlama:kayit-akisi`, `pazarlama:ilk-kullanim` | İlk kullanım kayıp döngüsü (onboarding drop-off loop) |
 | Büyümeyle örtüşen bir fiyat veya paket değişikliği | `pazarlama:fiyatlandirma` | Fiyat sayfası deney döngüsü (pricing-page-experiment loop) |
 | Dönüştüren bir deneme veya kredi modeli | `pazarlama:odeme-duvari` | Deneme dönüşüm döngüsü (trial-conversion loop) |
-| İş ortağı veya entegrasyon listeleri | `pazarlama:ortak-pazarlama`* | İş ortağı hattı döngüsü (partner-pipeline loop) |
+| İş ortağı veya entegrasyon listeleri | `pazarlama:ortak-pazarlama` | İş ortağı hattı döngüsü (partner-pipeline loop) |
 | Yaşam döngüsü e-postası veya uygulama içi dürtmeler | `pazarlama:eposta-akislari` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | Lead mıknatısı veya kilitli içerik | `pazarlama:lead-miknatisi` | Lead toplama varlığı döngüsü (lead-capture-asset loop) |
 | Tanımlı bir hesap listesine dış satış | `pazarlama:musteri-adayi-bulma`*, `pazarlama:soguk-eposta`* | Sinyal tarama döngüsü (signal-sweep loop) |
@@ -53,7 +53,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Kupon veya ömür boyu anlaşma dağıtımı (5. aşama) | `pazarlama:teklif-tasarimi` | (yok; tek seferlik test) |
 | Etkinlikler, çevrim içi etkinlikler veya konferans sponsorlukları (5. aşama) | `pazarlama:etkinlikler`* | (yok; etkinlik başına) |
 | Bir yorum kampanyası (5. aşamadaki yorum sıçraması) | `pazarlama:tavsiye-programi` (yorum programları) | Yorum sitesi yönetimi döngüsü (review-site-management loop) |
-| Bir pazaryeri veya entegrasyon listesi (5. aşama) | `pazarlama:ortak-pazarlama`*, `pazarlama:dizin-kayitlari`* | İş ortağı hattı döngüsü (partner-pipeline loop) |
+| Bir pazaryeri veya entegrasyon listesi (5. aşama) | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari`* | İş ortağı hattı döngüsü (partner-pipeline loop) |
 | Sepet ekleme, üst satış veya alt satış dizisi (Huni çözümleme) | `pazarlama:teklif-tasarimi`, `pazarlama:donusum-optimizasyonu` | Fiyat sayfası deney döngüsü (pricing-page-experiment loop) |
 | Terk edilen sepet veya terk edilen kayıt akışı (Huni çözümleme) | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | Test (quiz) veya webinar hunisi (Huni çözümleme) | `pazarlama:lead-miknatisi`, `pazarlama:etkinlikler`* | Lead toplama varlığı döngüsü (lead-capture-asset loop) |

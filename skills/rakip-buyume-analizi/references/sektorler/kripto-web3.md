@@ -77,7 +77,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Taktik | Hangi skill'le |
 |---|---|
 | Zincir üstü veya hesap ödüllü tavsiye programı (izin ve mevzuat kontrolünden sonra) | `pazarlama:tavsiye-programi` |
-| Dağıtım getiren entegrasyon ve iş ortağı listelemeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
+| Dağıtım getiren entegrasyon ve iş ortağı listelemeleri | `pazarlama:ortak-pazarlama` |
 | Kurucunun X'te açık geliştirme (build in public) güncellemeleri | `pazarlama:sosyal-medya` |
 | Kategorideki "nasıl yapılır" aramalarında sıralanan belgeler ve rehberler (yatırım tavsiyesi dili olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:programatik-seo` |
 | Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` |

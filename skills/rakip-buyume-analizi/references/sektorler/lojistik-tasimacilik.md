@@ -76,7 +76,7 @@ Bu rehberi yük komisyoncuları ve taşıma organizatörleri, 3PL ve e-ticaret d
 | Göndericilerin aramaları için güzergâh ve il sayfaları ("[il] [il] nakliye") | `pazarlama:programatik-seo` |
 | Göndericiler için anında teklif araçları | `pazarlama:ucretsiz-araclar`, `pazarlama:donusum-optimizasyonu` |
 | Hedef göndericiler için ihale ve tedarikçi listesi takip listeleri | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
-| Fulfillment için e-ticaret altyapısı entegrasyonları ve uygulama listeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Fulfillment için e-ticaret altyapısı entegrasyonları ve uygulama listeleri | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
 | Taşıyıcı tavsiye ve sadakat programları | `pazarlama:tavsiye-programi` |
 | Sektöre göre gönderici vaka çalışmaları | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 

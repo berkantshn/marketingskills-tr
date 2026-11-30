@@ -76,7 +76,7 @@ Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir ş
 | Her açıklamada talep sıçraması yaratan tarihli duyuru takvimi | `pazarlama:lansman`, `pazarlama:sosyal-medya` |
 | Son tarihleri açık fiyat aşamaları | `pazarlama:fiyatlandirma`, `pazarlama:teklif-tasarimi` |
 | Satış açılışından aylar önce kurulan ön satış listesi | `pazarlama:lead-miknatisi`, `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
-| Kadro veya konuşmacılar için ortak tanıtım kitleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:etkileyici-pazarlama` |
+| Kadro veya konuşmacılar için ortak tanıtım kitleri | `pazarlama:ortak-pazarlama`, `pazarlama:etkileyici-pazarlama` |
 | Grup ve elçi bilet kodları | `pazarlama:tavsiye-programi` |
 | Paketleri ve kitle kanıtıyla sponsor sayfası | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Eski katılımcıları ilgili tutan yıl boyu içerik | `pazarlama:icerik-stratejisi`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |

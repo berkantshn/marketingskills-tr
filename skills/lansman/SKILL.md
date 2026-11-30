@@ -92,7 +92,7 @@ Başkasının kitlesine erişerek en zor kısmı, fark edilmeyi, kısaltırsın.
 
 **Pasif kalma, harekete geç:**
 1. Kitlenin takip ettiği sektör isimlerini ve yayınları listele
-2. İki taraf için de kazançlı iş birlikleri öner (`pazarlama:ortak-pazarlama`, henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+2. İki taraf için de kazançlı iş birlikleri öner (`pazarlama:ortak-pazarlama`)
 3. Kitle örtüşmesini bulmak için orijinal pakete göre SparkToro veya Listen Notes gibi araçlar kullanılabilir ([sparktoro.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sparktoro.md), İngilizce); Türkçe kitlede kapsamlarını kendi denemenle kontrol et
 4. Ortaklık veya tavsiye teşviki kur (`pazarlama:tavsiye-programi`; kanal ortağı lansmanlarında anlaşma kaydı ve komisyonu yönetmek için orijinal paket [Introw](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) (İngilizce) öneriyor)
 

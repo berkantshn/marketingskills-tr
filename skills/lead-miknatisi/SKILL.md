@@ -264,7 +264,7 @@ Platformların form ve hedefleme özellikleri sık değişir; güncel resmî bel
 - Ortağın kitlesine konuk webinar
 - Ortağın bülteninde yer almak (ortağın kendi listesi için ticari ileti onayı ortağın sorumluluğundadır; aday bilgisinin size aktarılması ayrıca aydınlatma ister)
 - Kaynak derlemelerinde paket olarak yer almak
-- Ayrıntı için `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+- Ayrıntı için `pazarlama:ortak-pazarlama`
 
 ---
 

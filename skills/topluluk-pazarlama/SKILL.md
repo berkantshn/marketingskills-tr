@@ -268,7 +268,7 @@ Her zaman somut ol. "Tutarlı ol", "değer kat" gibi genel tavsiyeler işe yaram
 | Topluluğu elde tutma ile birlikte kullanmak | `pazarlama:abone-kaybi` |
 | İlk kullanım ve aktivasyona topluluk adımı eklemek | `pazarlama:ilk-kullanim` |
 | Topluluk ölçümlerini izlemek | `pazarlama:analitik` |
-| Başka markalarla ortak topluluk etkinliği | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
+| Başka markalarla ortak topluluk etkinliği | `pazarlama:ortak-pazarlama` |
 | KVKK, İYS, çekiliş, reklam etiketi, sektör kısıtları | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

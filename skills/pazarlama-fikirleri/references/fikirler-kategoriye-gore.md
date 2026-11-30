@@ -284,15 +284,15 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 56. **Bayi ve yeniden satıcı programları** (Reseller Programs): Ajansların ürününü yeniden satmasını sağla. Beyaz etiket (white-label) seçeneği dağıtım ortağı yaratır.
     - Durum: **Uyarlanarak uygulanabilir.** Bayi ve çözüm ortağı modeli Türkiye'de B2B yazılımda yaygındır. Fatura akışını (kim kime fatura keser, e-Fatura) ve komisyonu mali müşavirle kur.
-    - Skill: `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+    - Skill: `pazarlama:ortak-pazarlama`
 
 57. **Uzman ağları** (Expert Networks): Ürününü kuran ve uygulayan sertifikalı uzmanlardan bir ağ oluştur.
     - Durum: **Türkiye'de uygulanabilir.** Türkiye'de serbest danışmanlar, ajanslar ve mali müşavirler doğal uzman ağı adaylarıdır (ürününe göre).
-    - Skill: `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+    - Skill: `pazarlama:ortak-pazarlama`
 
 58. **Bülten takası** (Newsletter Swaps): Tamamlayıcı bültenlerle karşılıklı tanıtım yap.
     - Durum: **Uyarlanarak uygulanabilir.** Listeler paylaşılmaz; her bülten tanıtımı kendi onaylı listesine gönderir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`.
-    - Skill: `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+    - Skill: `pazarlama:ortak-pazarlama`
 
 59. **Haberlere uzman görüşü** (Article Quotes): Gazetecilere uzman görüşü ver. Orijinal pakete göre HARO gibi servisler uzmanla yazarı buluşturur.
     - Durum: **Uyarlanarak uygulanabilir.** Orijinalde anılan servisler İngilizce ve ABD medyasına yöneliktir. Türkiye'de sektör muhabirlerine ve editörlere doğrudan, haber değeri olan veri ve görüşle ulaş; gazeteci iletişim bilgisi kişisel veridir.
@@ -300,7 +300,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 60. **Piksel paylaşımı** (Pixel Sharing): Tamamlayıcı şirketlerle yeniden pazarlama kitlelerini paylaş.
     - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Ziyaretçi ve müşteri kitlesini başka bir şirketle paylaşmak kişisel verinin üçüncü kişiye aktarılmasıdır; ayrı hukuki sebep, aydınlatma ve çoğu durumda açık rıza gerekir, araçlar yurt dışındaysa aktarım kuralları da eklenir. Piksel ve müşteri listesi yükleme konuları ayrıca teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/teyit-gerekenler.md`. Yerine kitle paylaşmadan ortak içerik veya ortak etkinlik yap (63, 65. fikirler).
-    - Skill: `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+    - Skill: `pazarlama:ortak-pazarlama`
 
 61. **Ortak Slack kanalları** (Shared Slack Channels): İş ortakları ve müşterilerle ortak kanallar aç.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de B2B müşteriyle iletişim çoğu zaman WhatsApp grubunda yürür; kurumsal müşteride Slack veya Microsoft Teams. Kanala müşteri kişisel verisi taşınıyorsa erişimi sınırla.
@@ -312,7 +312,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 63. **Entegrasyon pazarlaması** (Integration Marketing): Entegrasyon ortaklarıyla ortak pazarlama yap.
     - Durum: **Türkiye'de uygulanabilir.** Türkiye'de pazaryerleri, e-ticaret altyapıları, ödeme ve muhasebe/e-Fatura yazılımları doğal entegrasyon ortaklarıdır.
-    - Skill: `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`)
+    - Skill: `pazarlama:ortak-pazarlama`
 
 64. **Topluluk sponsorluğu** (Community Sponsorship): İlgili topluluklara, bültenlere veya yayınlara sponsor ol.
     - Durum: **Uyarlanarak uygulanabilir.** Sponsorlu içerik reklam olduğu anlaşılacak biçimde işaretlenir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (örtülü reklam).

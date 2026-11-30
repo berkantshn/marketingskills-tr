@@ -232,7 +232,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
 | Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` |
 | Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` |
-| Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
+| Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` |
 | Kaynak karışımı, istem takibi ve yapay zekâ cevapları için site içi çalışma | `pazarlama:yapay-zeka-seo` |
 | Rakiplerin bağlantı veren alan adları ve bağlantı kaynakları | `pazarlama:rakip-profili` |
 | Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |

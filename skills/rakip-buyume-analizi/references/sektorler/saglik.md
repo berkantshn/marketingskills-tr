@@ -82,7 +82,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Segmentleyen ve fiyatı gösteren ön değerlendirme testi (sağlık verisi toplamadan veya hukukçu onayıyla) | `pazarlama:lead-miknatisi`, `pazarlama:donusum-optimizasyonu` |
 | İddiaları kanıtlanmış, uyumlu reklam kreatifi | `pazarlama:reklam-kreatifi`, `pazarlama:reklam-yonetimi` |
 | Sunucu tarafı, onaya duyarlı dönüşüm takibi | `pazarlama:donusum-takibi`, `pazarlama:analitik` |
-| Yönlendiren hekimlerle ilişki (yönlendirmeye bağlı ödeme veya hediye olmadan; hukukçu onayıyla) | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Yönlendiren hekimlerle ilişki (yönlendirmeye bağlı ödeme veya hediye olmadan; hukukçu onayıyla) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 
 ## Sorulacak ölçütler
 
