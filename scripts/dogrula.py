@@ -236,6 +236,10 @@ SEMA_REGEX = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]+:")
 YER_TUTUCU_REGEX = re.compile(r"[*<>\[\]{}]")
 YAYIMLANMIS_DURUMLAR = ("uyarlandi", "tr-ozel")
 BAYAT_NOT_REGEX = re.compile(r"henüz yayımlanmadı|\byakında\)")
+# Birden çok yönlendirmenin paylaştığı not: "(henüz yayımlanmadıysa orijinal paketteki `a`, `b` ve `c`)"
+ORTAK_NOT_REGEX = re.compile(
+    r"henüz yayımlanmadıysa orijinal paketteki ((?:`[a-z0-9-]+`(?:,\s*|\s+ve\s+|\s+veya\s+)?)+)")
+TT_AD_REGEX = re.compile(r"`([a-z0-9-]+)`")
 
 
 def _guvenli_yerel_yol(taban: Path, hedef: str, kok: Path) -> Optional[Path]:
@@ -308,19 +312,37 @@ def yerel_baglanti_tara(metin: str, yol: Path, dosya: str, skills_klasoru: Path)
     return bulgular
 
 
-def bayat_not_tara(metin: str, dosya: str, durumlar: dict) -> list:
+def bayat_not_tara(metin: str, dosya: str, durumlar: dict,
+                   upstream_esleme: Optional[dict] = None) -> list:
     """Yayımlanmış (uyarlandi/tr-ozel) bir skill'e bağlı "henüz yayımlanmadı(ysa)" veya
-    "(yakında)" notunu uyarı olarak raporlar. Not, `pazarlama:<ad>` ile satırdaki bir sonraki
-    yönlendirme arasındaki metinde aranır; böylece aynı satırdaki başka (bekleyen) skill'in
-    notu yayımlanmış skill'e yüklenmez."""
+    "(yakında)" notunu uyarı olarak raporlar. İki kural uygulanır:
+
+    1. Bölüm kuralı: not, `pazarlama:<ad>` ile satırdaki bir sonraki yönlendirme arasındaki
+       metinde aranır; böylece aynı satırdaki başka (bekleyen) skill'in notu yayımlanmış
+       skill'e yüklenmez.
+    2. Ortak not kuralı (upstream_esleme verilirse; upstream adı -> Türkçe skill adı):
+       "orijinal paketteki `x`, `y`" notundaki her upstream adı esleme.json üzerinden skill'e
+       eşlenir; o skill yayımlanmışsa uyarı verilir. Böylece birden çok yönlendirmenin
+       paylaştığı tek not da yakalanır.
+
+    Aynı satırda aynı skill için tek uyarı verilir."""
     bulgular = []
     for no, satir in enumerate(metin.splitlines(), start=1):
+        uyarilan = set()
         eslesmeler = list(YONLENDIRME_REGEX.finditer(satir))
         for i, m in enumerate(eslesmeler):
             son = eslesmeler[i + 1].start() if i + 1 < len(eslesmeler) else len(satir)
             if durumlar.get(m.group(1)) in YAYIMLANMIS_DURUMLAR and BAYAT_NOT_REGEX.search(satir[m.end():son]):
-                bulgular.append(Bulgu("uyari", dosya, no,
-                                      f"pazarlama:{m.group(1)} yayımlandı; 'henüz yayımlanmadı'/'yakında' notunu kaldır"))
+                uyarilan.add(m.group(1))
+        if upstream_esleme:
+            for n in ORTAK_NOT_REGEX.finditer(satir):
+                for upstream_ad in TT_AD_REGEX.findall(n.group(1)):
+                    ad = upstream_esleme.get(upstream_ad)
+                    if ad is not None and durumlar.get(ad) in YAYIMLANMIS_DURUMLAR:
+                        uyarilan.add(ad)
+        for ad in sorted(uyarilan):
+            bulgular.append(Bulgu("uyari", dosya, no,
+                                  f"pazarlama:{ad} yayımlandı; 'henüz yayımlanmadı'/'yakında' notunu kaldır"))
     return bulgular
 
 
@@ -422,6 +444,7 @@ def repo_denetle(kok: Path) -> list:
     # yerel bağlantılar ve bayat "yayımlanmadı" notları: yalnız skills/ altındaki .md dosyaları
     desenler = _desenleri_oku(kok)
     durumlar = {ad: k.get("durum") for ad, k in kayitlar.items()}
+    upstream_esleme = {k["upstream"]: ad for ad, k in kayitlar.items() if k.get("upstream")}
     for yol in _dosyalari_listele(kok):
         try:
             metin = yol.read_text(encoding="utf-8")
@@ -431,7 +454,7 @@ def repo_denetle(kok: Path) -> list:
         if yol.suffix == ".md" and goreli.startswith("skills/"):
             bulgular += abd_kalinti_tara(metin, goreli)
             bulgular += yerel_baglanti_tara(metin, yol, goreli, skills_klasoru)
-            bulgular += bayat_not_tara(metin, goreli, durumlar)
+            bulgular += bayat_not_tara(metin, goreli, durumlar, upstream_esleme)
         bulgular += kisisel_bilgi_tara(metin, goreli, desenler)
     return bulgular
 

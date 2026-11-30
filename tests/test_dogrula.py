@@ -364,6 +364,47 @@ class BayatNotTest(unittest.TestCase):
     def test_notsuz_yonlendirme_serbest(self):
         self.assertEqual(self.tara("`pazarlama:analitik` kullan. Çok yakında...\n"), [])
 
+    # Ortak not: birden çok yönlendirme tek bir "orijinal paketteki ..." notunu paylaşır;
+    # not içindeki upstream adları esleme.json üzerinden skill'e eşlenir.
+    ORTAK_DURUMLAR = {"musteri-arastirmasi": "uyarlandi", "rakip-profili": "uyarlandi",
+                      "ilk-kullanim": "uyarlandi", "eposta-akislari": "uyarlandi",
+                      "abone-kaybi": "uyarlandi", "satis-destegi": "bekliyor", "analitik": "uyarlandi"}
+    UPSTREAM = {"customer-research": "musteri-arastirmasi", "competitor-profiling": "rakip-profili",
+                "onboarding": "ilk-kullanim", "emails": "eposta-akislari",
+                "churn-prevention": "abone-kaybi", "sales-enablement": "satis-destegi",
+                "analytics": "analitik"}
+
+    def ortak_tara(self, metin):
+        return dogrula.bayat_not_tara(metin, "a.md", self.ORTAK_DURUMLAR, self.UPSTREAM)
+
+    def test_ortak_not_tum_yayimlanmis_upstream_adlarini_yakalar(self):
+        # 5abcea3:skills/reklam-yonetimi/SKILL.md:434 satırı (ikisi de yayımlandı)
+        satir = ("- **`pazarlama:musteri-arastirmasi`**, **`pazarlama:rakip-profili`** "
+                 "(henüz yayımlanmadıysa orijinal paketteki `customer-research`, "
+                 "`competitor-profiling`): reklam metnini ve açıları besleyen müşteri sesi ve rakip dosyaları\n")
+        b = self.ortak_tara(satir)
+        self.assertEqual(len(b), 2)
+        self.assertEqual({x.seviye for x in b}, {"uyari"})
+        self.assertTrue(any("musteri-arastirmasi" in x.mesaj for x in b))
+        self.assertTrue(any("rakip-profili" in x.mesaj for x in b))
+
+    def test_ortak_not_yalniz_bekleyen_upstream_adi_serbest(self):
+        # skills/rakip-buyume-analizi/SKILL.md:366 satırı (yalnız satis-destegi bekliyor)
+        satir = ("| 3. aşamada ürünün içinde bulunanların kıyas noktaları | `pazarlama:ilk-kullanim`, "
+                 "`pazarlama:eposta-akislari`, `pazarlama:abone-kaybi`, `pazarlama:satis-destegi` "
+                 "(henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |\n")
+        self.assertEqual(self.ortak_tara(satir), [])
+
+    def test_ortak_not_ve_segment_kurali_cift_uyari_vermez(self):
+        b = self.ortak_tara("`pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`)\n")
+        self.assertEqual(len(b), 1)
+
+    def test_ortak_not_ve_veya_ayiricilari(self):
+        b = self.ortak_tara("(henüz yayımlanmadıysa orijinal paketteki `customer-research` ve "
+                            "`competitor-profiling` veya `sales-enablement`)\n")
+        self.assertEqual(sorted(x.mesaj.split()[0] for x in b),
+                         ["pazarlama:musteri-arastirmasi", "pazarlama:rakip-profili"])
+
     def test_repo_denetle_iki_kurali_uygular(self):
         with tempfile.TemporaryDirectory() as d:
             kok = Path(d)
@@ -375,6 +416,17 @@ class BayatNotTest(unittest.TestCase):
             b = dogrula.repo_denetle(kok)
             self.assertTrue(any("bağlantı" in x.mesaj for x in seviyeler(b, "hata")))
             self.assertTrue(any("yayımlan" in x.mesaj for x in seviyeler(b, "uyari")))
+
+    def test_repo_denetle_ortak_notu_esleme_ile_esler(self):
+        with tempfile.TemporaryDirectory() as d:
+            kok = Path(d)
+            kayit = {"tr": "fiyatlandirma", "upstream": "pricing", "upstream_version": "1.0.0",
+                     "upstream_commit": "abc123", "durum": "uyarlandi", "faz": 1}
+            (kok / "esleme.json").write_text(json.dumps({"skills": [kayit]}), encoding="utf-8")
+            govde = "Fiyat için (henüz yayımlanmadıysa orijinal paketteki `pricing`) bak."
+            skill_yaz(kok / "skills", ad="fiyatlandirma", govde=govde)
+            uyarilar = seviyeler(dogrula.repo_denetle(kok), "uyari")
+            self.assertTrue(any("pazarlama:fiyatlandirma" in x.mesaj for x in uyarilar))
 
 
 if __name__ == "__main__":
