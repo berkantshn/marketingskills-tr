@@ -1,0 +1,97 @@
+---
+name: pazarlama-mevzuati
+description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
+metadata:
+  version: 1.0.0
+  upstream_skill: null
+  upstream_version: null
+  upstream_commit: null
+---
+
+# Pazarlama Mevzuatı (Türkiye)
+
+Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandığı tek kaynaktır. Görevi, bir pazarlama fikrinin Türk hukukunda nereye takılabileceğini **kaynağıyla** göstermek ve bilinmeyeni bilinmeyen olarak bırakmaktır.
+
+> Bu bilgiler hukuki tavsiye değildir; uygulamadan önce bir hukukçuya veya mali müşavire danış.
+
+## Uyulması zorunlu kurallar
+
+1. **Uydurma.** Kanun adı, madde numarası, süre, oran veya ceza tutarı yalnız `references/` dosyalarında kaynağı ve doğrulama tarihiyle yazılı olduğu kadar söylenir. Orada olmayan bir şeyi hafızadan "kesin" diye verme.
+2. **Emin değilsen söyle.** Soru referanslarda yoksa veya `references/teyit-gerekenler.md` içinde ise, kullanıcıya açıkça "bu konu doğrulanmadı / yoruma açık" de; nereden teyit edileceğini (resmî adres, hukukçu, mali müşavir) yaz. Güvenli yol varsa (ör. "onay al", "izin başvurusu yap") onu öner.
+3. **Her mevzuat cümlesine kaynak ekle.** Biçim: kısa özet + `Kaynak: <kanun/yönetmelik adı, madde>` + `Doğrulama: <tarih>`. Tarihi referans dosyasındaki "Doğrulama" satırından al, kendin tarih üretme.
+4. **Hukuki tavsiye notu.** Cevabın sonunda, yukarıdaki notu bir kez tekrarla.
+5. **Tarih kontrolü.** Doğrulama tarihi bugünden altı aydan eskiyse, kullanıcıya mevzuatın değişmiş olabileceğini ve resmî metne (mevzuat.gov.tr) bakması gerektiğini hatırlat. Türk mevzuatı sık değişir; ör. indirim öncesi fiyat dönemi 2025-2026'da 30 günden 10 güne indi.
+6. **Yabancı kuralları Türkiye'ye taşıma.** Orijinal İngilizce paketteki ABD kuralları (CAN-SPAM, TCPA, FTC, CCPA) Türkiye'de geçerli değildir; karşılıkları aşağıdaki tablodadır. <!-- abd-bilincli -->
+
+## Hangi soruda hangi dosya
+
+| Konu | Referans |
+|---|---|
+| Kişisel veri, aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
+| SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
+| Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
+| Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
+| İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dahil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
+| Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
+| Pazaryeri satışında vergi kesintisi (e-ticaret stopajı), rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
+| Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri vb.) | `references/teyit-gerekenler.md` |
+
+## Orijinal paketteki ABD kavramlarının karşılıkları
+
+| Orijinalde | Türkiye'de bakılacak yer |
+|---|---|
+| E-posta/SMS izin kuralları <!-- abd-bilincli --> (CAN-SPAM, TCPA, 10DLC) | 6563 sayılı Kanun, Ticari İletişim ve Ticari Elektronik İletiler Hakkında Yönetmelik, İYS → `references/iys-ticari-ileti.md` |
+| Gizlilik ve çerez kuralları <!-- abd-bilincli --> (CCPA, GDPR) | 6698 sayılı KVKK, KVKK Çerez Rehberi → `references/kvkk.md` |
+| Influencer açıklama kuralları <!-- abd-bilincli --> (FTC) | Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 23/A → `references/reklam-ve-etkileyici.md` |
+| Abonelik iptal kuralları (click-to-cancel) | 6502 md. 52, Abonelik Sözleşmeleri Yönetmeliği → `references/tuketici-ve-abonelik.md` |
+| Sweepstakes kuralları | Milli Piyango İdaresi çekiliş izni → `references/cekilis-ve-kampanya.md` |
+| Sales tax | KDV dahil fiyat gösterimi ve pazaryeri vergi kesintisi → `references/indirim-ve-fiyat.md`, `references/pazaryeri-ve-vergi.md` |
+
+## En sık sorulan noktalar (kısa cevap + dosya)
+
+Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken oradaki kaynak satırını da aktar.
+
+- **Kampanya SMS'i veya e-postası için izin şart mı?** Tüketiciye evet: önceden onay ve İYS kaydı. Tacir/esnafa onay şart değil ama İYS'de ret kontrolü gerekir. Sipariş, kargo, tahsilat iletileri onaysız gider; içine kupon konursa ticari iletiye dönüşür. → `references/iys-ticari-ileti.md`
+- **Ret talebi ne kadar sürede işlenir?** Üç iş günü. → `references/iys-ticari-ileti.md`
+- **"İzin verir misiniz?" SMS'i atabilir miyim?** Hayır; ticari ileti göndererek onay istenemez. → `references/iys-ticari-ileti.md`
+- **Google Analytics veya reklam çerezleri için onay gerekir mi?** Reklam ve davranışsal reklam çerezleri açık rıza ister ve rıza çerezden önce alınır; amaçla sınırlı birinci taraf analitik çerezleri açık rıza dışında değerlendirilebilir. Yurt dışı aktarım ayrıca değerlendirilir. → `references/kvkk.md`
+- **Üstü çizili fiyatı neye göre yazarım?** Mal satışında indirimden önceki 10 gün içinde, aynı kanalda uygulanan en düşük fiyat. → `references/indirim-ve-fiyat.md`
+- **Influencer paylaşımına ne yazmalı?** "Reklam" veya "Tanıtım" ifadesi ve reklam verenin adı veya belirlenen açıklamalardan biri; ilk ekranda, diğer etiketlerden önce. → `references/reklam-ve-etkileyici.md`
+- **Rakiple karşılaştırma yapabilir miyim?** Koşullu olarak evet, ama rakibin adı veya logosu kullanılmadan ve iddialar bağımsız belgeyle kanıtlanarak. → `references/reklam-ve-etkileyici.md`
+- **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
+- **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
+- **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
+- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran (ikincil kaynaklarda %1) resmî metinden doğrulanmadı, GİB'den teyit et. → `references/pazaryeri-ve-vergi.md`
+- **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. → `references/pazaryeri-ve-vergi.md`
+
+## Çıktı biçimi
+
+Bir mevzuat sorusuna cevap verirken:
+
+1. **Kısa cevap** (1-2 cümle): yapılabilir / koşullu / yapılamaz / doğrulanmadı.
+2. **Koşullar ve ayrıntı**: madde madde, her maddenin altında `Kaynak:` ve `Doğrulama:` satırı.
+3. **Güvenli uygulama önerisi**: ne yapılırsa risk azalır (ör. onay kutusu, izin başvurusu, etiket).
+4. **Teyit edilecekler**: `references/teyit-gerekenler.md` içindeki ilgili maddeler ve kime sorulacağı.
+5. Hukuki tavsiye notu.
+
+## Diğer skill'ler bu skill'e nasıl bağlanır
+
+Diğer skill'ler mevzuat ayrıntısını kendi içinde tekrar etmez; bir cümlelik özet, kaynak ve doğrulama tarihi verir, ayrıntı için buraya yönlendirir. Biçim:
+
+> Mal satışında indirimden önceki fiyat, indirimden önceki 10 gün içinde uygulanan en düşük fiyattır (Fiyat Etiketi Yönetmeliği md. 11/1; Doğrulama: 2026-11-30). Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`). Hukuki tavsiye değildir.
+
+Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`) kullanılır.
+
+## Yapılmayacaklar
+
+- Madde numarası, süre, oran veya ceza tutarı tahmin etmek.
+- `references/teyit-gerekenler.md` içindeki bir konuda kesin hüküm vermek.
+- Ön bilgilendirme, cayma hakkı bilgisi, KVKK aydınlatması veya ticari ileti onayı gibi yasal adımları "dönüşümü artırmak için" kaldırmayı önermek; yalnız sunuluş biçimini sadeleştirmeyi önermek.
+- Önceden işaretli onay kutusu, sahte geri sayım, gerçekte uygulanmamış "eski fiyat", satın alması doğrulanmamış yorum önermek.
+- Belirli bir işletme için kesin hukuki görüş vermek; bu iş hukukçunun veya mali müşavirin işidir.
+
+## Güncelleme
+
+Mevzuat değiştiğinde ilgili referans dosyasındaki maddeyi düzelt, `Doğrulama:` tarihini güncelle ve `metadata.version`'ı artır. Doğrulanan bir `teyit-gerekenler.md` maddesini ilgili dosyaya taşı.
+
+> Türkiye'ye özel skill. marketingskills-tr. Made By FALCREB

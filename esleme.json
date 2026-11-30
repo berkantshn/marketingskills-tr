@@ -4,9 +4,9 @@
     {
       "tr": "urun-pazarlama",
       "upstream": "product-marketing",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.2.3",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 0
     },
     {
@@ -14,7 +14,7 @@
       "upstream": null,
       "upstream_version": null,
       "upstream_commit": null,
-      "durum": "bekliyor",
+      "durum": "tr-ozel",
       "faz": 0
     },
     {

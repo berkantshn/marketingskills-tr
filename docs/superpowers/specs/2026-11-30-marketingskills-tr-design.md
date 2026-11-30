@@ -223,7 +223,7 @@ Uygulayıcı her kalemi kendi araştırmasıyla doğrular; bu tablo başlangıç
 | GDPR/CCPA çerez ve gizlilik | KVKK (6698), aydınlatma metni, açık rıza, VERBİS, yurt dışı aktarım (madde 9), Kurul'un çerez rehberi |
 | FTC endorsement kuralları | Reklam Kurulu'nun Sosyal Medya Etkileyicileri Tarafından Yapılan Ticari Reklam ve Haksız Ticari Uygulamalar Hakkında Kılavuzu; Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği |
 | ABD abonelik iptal kuralları (click-to-cancel vb.) | 6502 sayılı Tüketicinin Korunması Hakkında Kanun, Abonelik Sözleşmeleri Yönetmeliği, Mesafeli Sözleşmeler Yönetmeliği (cayma hakkı ve dijital içerik istisnaları), otomatik yenileme bildirimi |
-| İndirim/karşılaştırmalı reklam (ABD) | İndirimli satış kuralı (indirim öncesi son 30 günün en düşük fiyatı), karşılaştırmalı reklam şartları (Ticari Reklam Yönetmeliği) |
+| İndirim/karşılaştırmalı reklam (ABD) | İndirimli satış kuralı (indirim öncesi fiyatın hangi süredeki en düşük fiyat olacağı; süre değişebildiği için sayı burada yazılmaz, `pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` esas alınır), karşılaştırmalı reklam şartları (Ticari Reklam Yönetmeliği) |
 | Product Hunt, BetaList, G2, Capterra | Bunlar korunur (global). Türkiye eklemeleri: Webrazzi, Startups.watch, Egirisim, ShiftDelete; yorum ve itibarda Şikayetvar, Google Yorumları, pazaryeri yorumları |
 | Amazon/Shopify ağırlıklı e-ticaret | Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti, Pazarama; altyapılar: ikas, Ticimax, IdeaSoft, T-Soft, Shopify; kargo: Yurtiçi, Aras, MNG, Sürat, Trendyol Express, HepsiJet |
 | ABD SMS sağlayıcıları (Twilio vb.) | Netgsm, İleti Merkezi, Verimor, Mutlucell; WhatsApp Business API çözüm ortakları; başlık (originator) onayı |
