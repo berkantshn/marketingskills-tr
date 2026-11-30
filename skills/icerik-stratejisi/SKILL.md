@@ -131,7 +131,7 @@ Yüksek niyetli sorgular ve ürün benimsemesi birlikte gelir.
 - Ürünün şablonu nasıl kolaylaştırdığını göster
 - Hukuki belge şablonu (sözleşme, aydınlatma metni) yayımlayacaksan bir hukukçuya kontrol ettir ve "hukuki tavsiye değildir" notu ekle
 
-Şablon veya rehberi e-posta karşılığında veriyorsan: `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`).
+Şablon veya rehberi e-posta karşılığında veriyorsan: `pazarlama:lead-miknatisi`.
 
 ### Paylaşılabilir içerik türleri
 
@@ -415,7 +415,7 @@ Bir içerik stratejisi hazırlarken şunları ver:
 | Sosyal medya içeriği, parçalama ve yeniden kullanım | `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
 | Ölçekli sayfa üretimi | `pazarlama:programatik-seo` |
 | İçeriğe ve desteklediği sayfalara bağlantı kazanmak | `pazarlama:baglanti-kazanma` |
-| Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`) |
+| Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` |
 | Hesaplayıcı ve ücretsiz araçlar | `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
 | ORB kanal oyun planı ve lansman günü dağıtımı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
 | İçeriğin satışa katkısını görmek | `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`) |

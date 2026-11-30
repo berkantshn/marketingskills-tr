@@ -435,7 +435,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
 - **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfası
 - **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
-- **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
+- **`pazarlama:lead-miknatisi`**: Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
 - **`pazarlama:pazarlama-mevzuati`**: Yorum, örtülü reklam, fiyat gösterimi ve KVKK kuralları (hukuki tavsiye değildir)
 
 ## Uyarlama notları

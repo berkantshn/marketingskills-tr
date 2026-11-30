@@ -398,7 +398,7 @@ Türkiye'deki SMS sağlayıcıları ve WhatsApp Business: `tools/TURKIYE.md` →
 - **`pazarlama:teklif-tasarimi`**: Hoş geldin kodu, sepet indirimi, geri kazanım teklifi
 - **`pazarlama:acilir-pencereler`**: Sitede telefon numarası ve onay toplayan pencereler
 - **`pazarlama:metin-yazarligi`**: Ölçekli SMS metni ve SMS'in bağlandığı sayfalar
-- **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Onay karşılığı teşvik ("listeye katıl, indirim kazan")
+- **`pazarlama:lead-miknatisi`**: Onay karşılığı teşvik ("listeye katıl, indirim kazan")
 - **`pazarlama:reklam-yonetimi`**: WhatsApp'a tıklatan reklamlar
 - **`pazarlama:analitik`**: UTM ve dönüşüm ölçümü
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): SMS'e özgü test tasarımı

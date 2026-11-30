@@ -209,7 +209,7 @@ Her öneride **yasal adımları dokunulmaz** say: ön bilgilendirme ve teyit, KV
 ### Blog yazısı
 - Yazının konusuyla uyumlu, bağlama oturan CTA'lar
 - Doğal duraklama noktalarında metin içi CTA'lar
-- İçerik yükseltmesi (yazıya özel kontrol listesi, şablon) için `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`)
+- İçerik yükseltmesi (yazıya özel kontrol listesi, şablon) için `pazarlama:lead-miknatisi`
 
 ### Mobil uygulama tanıtım sayfası
 - Kullanıcının cihazına göre doğru mağaza düğmesi (iOS'ta App Store, Android'de Google Play)
