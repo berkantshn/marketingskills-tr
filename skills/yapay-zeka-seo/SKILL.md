@@ -385,7 +385,7 @@ Google'ın rehberi bunları açıkça anıyor; hem klasik aramada hem yapay zek�
 
 1. **"Yapay zekâ için" ayrı içerik yazmak.** Aynı içerik hem insana hem yapay zekâya hizmet etmeli. Yapay zekâya yönelik varyantlar ölçekli içerik kötüye kullanımı spam politikasına girer.
 2. **Sayfayı yapay zekâ yemi parçalara bölmek.** Normal paragraf ve başlık yapısını kullan.
-3. **Sıralama oyunu için toplu üretim.** Yapay zekâyla üretilmiş içerik, Google'ın temel kurallarına ve spam politikalarına uyuyorsa sorun değildir; ince varyantları toplu üretmek sorundur. Çok sayfa üretmek için `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`).
+3. **Sıralama oyunu için toplu üretim.** Yapay zekâyla üretilmiş içerik, Google'ın temel kurallarına ve spam politikalarına uyuyorsa sorun değildir; ince varyantları toplu üretmek sorundur. Çok sayfa üretmek için `pazarlama:programatik-seo`.
 4. **Sahte anılma peşine düşmek.** Kaynak uydurma, ödül uydurma, sahibi olduğun "bağımsız" inceleme sitesi kurma, Ekşi Sözlük, Şikayetvar, forum veya Vikipedi'ye toplu yazı basma. Sahte veya bedeli gizlenmiş yorum ve tanıtım Türkiye'de reklam ve tüketici mevzuatına da takılabilir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir). Yalnız gerçek katılım.
 5. **Her yapay zekâ ajanını aynı ayar saymak.** `GPTBot`, `ClaudeBot` ve `Google-Extended`, `OAI-SearchBot`, `Claude-SearchBot` ve `PerplexityBot`'tan farklı belgelenmiş amaçlara sahiptir. Keşif, kullanıcı getirmesi, eğitim ve dayanak için ayrı karar ver.
 6. **Ana içeriği çizilmeyen JavaScript'in arkasına saklamak.** Hem temel arama hem ajanlar içeriği görmeli.
@@ -433,7 +433,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
 - **`pazarlama:icerik-stratejisi`**: Hangi içeriğin üretileceği
 - **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfası
+- **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfası
 - **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
 - **`pazarlama:pazarlama-mevzuati`**: Yorum, örtülü reklam, fiyat gösterimi ve KVKK kuralları (hukuki tavsiye değildir)

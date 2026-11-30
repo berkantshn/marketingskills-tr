@@ -285,7 +285,7 @@ Yerel hizmet işletmeleri (klima servisi, nakliyat, temizlik, diş kliniği) ve 
 - **Önce az ve güçlü başla.** Gerçekten hizmet verilen ve talep olan birkaç il veya ilçe için zengin sayfalar; diğerleri için tek bir "Hizmet bölgelerimiz" sayfası. Tek merkezden komşu ilçelere hizmet veren işletmede tek bir dürüst kapsam sayfası çoğu zaman yeter.
 - **Hiyerarşi:** `/hizmet-bolgeleri` → `/hizmet-bolgeleri/istanbul` → `/hizmet-bolgeleri/istanbul/kadikoy`. Şubeler için `/subeler/{il}-{ilce}` de olur. Slug'larda harf çevirisi (`/sisli`, `/uskudar`, `/canakkale`).
 - **Bağlantı:** İl sayfası ilçe sayfalarına, ilçe sayfası üst il sayfasına ve ilgili hizmet sayfalarına bağlanır; hizmet sayfası da ilgili bölgelere. Yetim (hiç bağlantı almayan) konum sayfası bırakma.
-- **Ölçek:** Onlarca veya yüzlerce konum sayfasını veriyle üretmek gerekiyorsa şablon ve veri tasarımı için `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`). Yerel SEO, Google İşletme Profili ve konum sayfası içeriği için `pazarlama:seo-denetimi` → `references/yerel-seo.md` ve `references/yerel-seo-sayfalar-ve-olcum.md`.
+- **Ölçek:** Onlarca veya yüzlerce konum sayfasını veriyle üretmek gerekiyorsa şablon ve veri tasarımı için `pazarlama:programatik-seo`. Yerel SEO, Google İşletme Profili ve konum sayfası içeriği için `pazarlama:seo-denetimi` → `references/yerel-seo.md` ve `references/yerel-seo-sayfalar-ve-olcum.md`.
 
 ---
 
@@ -428,7 +428,7 @@ Sayfa ilişkilerini ve menü bölgelerini gösteren diyagram. Gerektiğinde men�
 ## İlgili skill'ler
 
 - **`pazarlama:icerik-stratejisi`**: Hangi içeriğin yazılacağı ve konu kümeleri
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Şablon ve veriyle çok sayıda sayfa (il/ilçe, entegrasyon, karşılaştırma)
+- **`pazarlama:programatik-seo`**: Şablon ve veriyle çok sayıda sayfa (il/ilçe, entegrasyon, karşılaştırma)
 - **`pazarlama:seo-denetimi`**: Teknik SEO, XML site haritası, dizine ekleme, Türkçe slug, hreflang, yerel SEO
 - **`pazarlama:donusum-optimizasyonu`**: Tek tek sayfaların dönüşümü, sepet ve ödeme sayfası
 - **`pazarlama:yapisal-veri`**: İçerik haritası (BreadcrumbList) ve diğer yapısal veriler

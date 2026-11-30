@@ -352,7 +352,7 @@ Kanıt disiplini kurallarını, iç satış belgelerindekiler dâhil her iddiaya
 Karşılaştırma tablolarının ve adil anlatımın yapay zekâ cevaplarındaki yeri: `pazarlama:yapay-zeka-seo` → `references/icerik-turleri.md` (karşılaştırma ve alternatif sayfaları bölümü) ve biçimin oynaklığı için `references/bicim-oynakligi.md`.
 
 ### Ölçekli üretim
-Onlarca rakip veya kategori için şablondan sayfa üretmek: `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`). İnce içerik riski ve rakip başına doğrulama yükü burada katlanır.
+Onlarca rakip veya kategori için şablondan sayfa üretmek: `pazarlama:programatik-seo`. İnce içerik riski ve rakip başına doğrulama yükü burada katlanır.
 
 ---
 
@@ -417,7 +417,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 | SSS ve diğer yapısal veri | `pazarlama:yapisal-veri` |
 | Yapay zekâ cevaplarında kaynak gösterilmek | `pazarlama:yapay-zeka-seo` |
 | Hub sayfası, menü ve URL yapısı | `pazarlama:site-mimarisi` |
-| Karşılaştırma sayfalarını ölçekli üretmek | `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`) |
+| Karşılaştırma sayfalarını ölçekli üretmek | `pazarlama:programatik-seo` |
 | Satış ekibi için rakip kartları, sunumlar ve itiraz belgeleri | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Yorumlardan ve görüşmelerden geçiş nedenleri | `pazarlama:musteri-arastirmasi` |
 | Rakip markası ve karşılaştırma içeren reklamlar | `pazarlama:reklam-yonetimi` |

@@ -171,7 +171,7 @@ Orijinal pakete göre:
 
 ### Programatik SEO
 
-CMS'yi programatik sayfaların veri kaynağı olarak kullan. Yapılandırılmış veriyi (SSS, karşılaştırmalar, il/ilçe sayfaları) içerik türü olarak sakla ve sayfaları sorgulardan üret. Bkz. `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`).
+CMS'yi programatik sayfaların veri kaynağı olarak kullan. Yapılandırılmış veriyi (SSS, karşılaştırmalar, il/ilçe sayfaları) içerik türü olarak sakla ve sayfaları sorgulardan üret. Bkz. `pazarlama:programatik-seo`.
 
 ### Metin yazarlığı
 
