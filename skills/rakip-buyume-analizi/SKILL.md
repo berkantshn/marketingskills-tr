@@ -385,7 +385,7 @@ Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama 
 | Hedefe bağlantı veren sitelerden bağlantı | `pazarlama:baglanti-kazanma` |
 | Pazaryeri mağazası ve ürün kartı dersleri | `pazarlama:pazaryeri-listeleme` |
 | Her taktiğin izlediği ölçütü kurmak | `pazarlama:analitik` |
-| İncelenecek belli bir şirket yokken fikir | `pazarlama:pazarlama-fikirleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-ideas`) |
+| İncelenecek belli bir şirket yokken fikir | `pazarlama:pazarlama-fikirleri` |
 | Karşılaştırmalı iddia, kişisel veri, kampanya kuralları | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları
