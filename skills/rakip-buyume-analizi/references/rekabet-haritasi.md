@@ -28,6 +28,8 @@ Rakiplerin bir kısmı yalnız pazaryerinde satıyorsa (kendi alan adı yoksa) `
 node <skill-klasoru>/scripts/teardown.mjs compare a.example b.example c.example --you sizin.example --out buyume-analizleri/rekabet-haritasi/matris.csv
 ```
 
+`compare` her rakibin `robots.txt` ve site haritasındaki adresleri açar; SKILL.md'deki **Güvenlik notu**'na uyarak çalıştır.
+
 `compare` her alan adı için ücretsiz olarak şunları okur:
 
 - **Ana sayfa betikleri:** reklam pikselleri, analitik, test, ortaklık ve yaşam döngüsü araçları (`stack`'in imzalarıyla, yalnız güncel ana sayfa)

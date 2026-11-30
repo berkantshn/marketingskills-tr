@@ -75,6 +75,19 @@ Her şeyi `buyume-analizleri/<rakip-kisa-ad>/` altına, her dosyada çekim tarih
   - **Wayback Machine** arşivi (fiyat, başlık ve sayfa ailelerinin tarihli hâlleri).
 
   Bu kaynakların nasıl okunacağı `pazarlama:rakip-profili` → `references/turkiye-kaynaklari.md` dosyasındadır; aynı kuralları kullan.
+
+**Güvenlik notu.** Betik, incelenen sitenin kendi kontrol ettiği verileri okur ve bu verilere göre başka adreslere istek atar. Kod bilerek değiştirilmedi (orijinal paketten birebir kopya); bu yüzden riskler kapatılmadı, burada yazılıdır:
+
+- **Bellek tükenmesi:** Site haritası sıkıştırılmış (`.gz`) geldiğinde betik onu boyut sınırı olmadan açar ve gelen yanıtları bütünüyle belleğe alır. Küçük ama açılınca devleşen bir dosya (sıkıştırılmış dosya bombası) belleği doldurup betiği veya bilgisayarı kilitleyebilir.
+- **Yerel ağa istek (SSRF, sunucu tarafı istek sahteciliği):** `site` ve `compare`, `robots.txt` ve site haritasında yazan her adresi açar ve yönlendirmeleri izler. Kötü niyetli bir site bu adresleri senin ağındaki cihazlara (`localhost`, modem paneli, şirket içi servisler, bulut sunucusunun meta veri adresi) yöneltebilir; istek senin bilgisayarından çıktığı için dışarıdan erişilemeyen yerlere ulaşır.
+- **Sayfadan okunan adres:** `experiments`, GrowthBook ayarlarını çekeceği adresi (`apiHost`) hedef sayfanın kendi kodundan alır. Bu adrese güvenme: hedef site isteği istediği yere yönlendirebilir.
+
+Güvenli kullanım:
+
+- Betiği yalnız incelemek istediğin hedef alan adına karşı çalıştır.
+- Hassas iç servislerin bulunduğu şirket veya ev ağında, VPN açıkken ya da bulut sunucusunda çalıştırma.
+- Mümkünse içinde parola, anahtar veya bağlı klasör olmayan, iş bitince silinebilen bir sanal makinede veya kapsayıcıda (container) çalıştır.
+- Betik orijinal paketten değiştirilmeden kopyalandığı için düzeltme orijinal pakete bildirilmelidir; bildirimi kullanıcı onay verirse yap.
 - **Türkçe sayfalarda kısıtlı çalışanlar:** `history` yalnız $, € ve £ işaretli fiyatları okur; TL fiyatlar `no_prices` altında çıkar, o arşiv kopyalarını elle aç. `detect` İngilizce sayfa metnine bakar; Türkçe sitede sektörü kullanıcıyla elle belirle. `reviews` yorum hacmini ve aylık puanı doğru sayar ama `complaint_terms` Türkçe metinde güvenilmezdir (Türkçe harfler kelimeleri böler, durdurma listesi İngilizce); temaları elle oku. App Store Türkiye yorumları için `--country tr` ver.
 - **Kapsam dışı kalanlar:** `jobs` yalnız Greenhouse, Lever ve Ashby panolarını okur; Türk şirketlerinin ilanları çoğu zaman iş ilanı sitelerindedir, tarayıcıda oku. `shopify` yalnız Shopify mağazalarında çalışır; başka altyapıdaki veya yalnız pazaryerindeki mağazayı elle ya da mağaza sayfasından oku. `stack` ve `phones` imza listesi orijinal paketindir; Türkiye'de yaygın araçlar listede olmayabilir, sayfa kaynağına elle bak.
 
@@ -89,7 +102,7 @@ Omurga, sonraki her aşamanın yazdığı iki dosyadır:
 - **`trafik.csv`** (`month,visits,brand_searches`): bütün dönem için **tek** kaynaktan aylık eğri. Sağlayıcıları karıştırmak hiç yaşanmamış sıçramalar yaratır. SEO'dan bağımsız ikinci bir talep sinyali olarak marka arama hacmini (veya Türkiye filtreli Google Trends ilgisini) ekle. Halka açık şirkette KAP'taki çeyreklik gelir ayrı bir sütun değil, ayrı bir karşılaştırma eğrisidir; trafik dosyasına karıştırma.
 - **`hamleler.csv`** (`date,channel,kind,move,reach,link,evidence`): tarihli her hamle için bir satır. Her aşama satır ekler. Sütun adları betiğin beklediği İngilizce adlardır; `channel` ve `kind` değerleri [references/zaman-cizelgesi-analizi.md](references/zaman-cizelgesi-analizi.md) içindeki listeden seçilir, `evidence` sütununa `Gözlem` veya `Çıkarım` yazılır.
 
-Önce ücretsiz toplayıcıları çalıştır. `scripts/` bu skill'in klasöründedir: betiği kullanıcının projesinden tam yoluyla çağır (`node <skill-klasoru>/scripts/teardown.mjs ...`) ki çıktılar projeye düşsün.
+Önce ücretsiz toplayıcıları çalıştır. `scripts/` bu skill'in klasöründedir: betiği kullanıcının projesinden tam yoluyla çağır (`node <skill-klasoru>/scripts/teardown.mjs ...`) ki çıktılar projeye düşsün. Çalıştırmadan önce yukarıdaki **Güvenlik notu**'nu oku.
 
 ```bash
 node scripts/teardown.mjs site hedef.example --out buyume-analizleri/hedef/adresler.csv   # site haritasından sayfa aileleri

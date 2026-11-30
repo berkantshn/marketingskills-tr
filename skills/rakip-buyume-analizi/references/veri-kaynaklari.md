@@ -24,6 +24,8 @@ Her aşamanın kanıtı nereden gelir. Arama ve trafik verisinde skill belli bir
 
 `scripts/teardown.mjs` (Node 18+, bağımlılık yok, API anahtarı gerekmez) ücretsiz kanıtları toplar. Orijinal paketten değiştirilmeden kopyalandı; çıktısı ve hata mesajları İngilizcedir.
 
+**Güvenlik:** Betik hedef sitenin verdiği adreslere istek atar (sıkıştırılmış site haritasıyla bellek tükenmesi, `robots.txt`/site haritası ve GrowthBook `apiHost` üzerinden yerel ağa istek riski). Yalnız hedef alan adına karşı, hassas iç servislerin olmadığı bir ağda, mümkünse silinebilir bir sanal makinede çalıştır. Ayrıntı: SKILL.md → "Türkiye'de kaynaklar ve betiğin sınırları" → **Güvenlik notu**.
+
 | Komut | Ne döndürür | Türkiye'de |
 |---|---|---|
 | `site <alan-adı>` | Site haritasındaki her adres, sayfa ailelerine gruplanmış, dil önekleri birleştirilmiş | Çalışır |

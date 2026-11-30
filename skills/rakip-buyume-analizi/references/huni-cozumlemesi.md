@@ -51,7 +51,7 @@ Her geri sayım sayacını, "son N ürün" ve "kampanya bu gece bitiyor" mesajı
 
 ## Testlerini bul
 
-- **`teardown.mjs experiments <alan-adı>`** istemci tarafı test araçlarını ve Optimizely ile GrowthBook için yapılandırmalarındaki okunabilir adları listeler. `fiyat_yillik_varsayilan_v3` veya `odeme_ek_corap` gibi adlar neyi test ettiklerine işaret eder; ama yapılandırmadaki bir ad durdurulmuş veya bitmiş olabilir.
+- **`teardown.mjs experiments <alan-adı>`** istemci tarafı test araçlarını ve Optimizely ile GrowthBook için yapılandırmalarındaki okunabilir adları listeler. `fiyat_yillik_varsayilan_v3` veya `odeme_ek_corap` gibi adlar neyi test ettiklerine işaret eder; ama yapılandırmadaki bir ad durdurulmuş veya bitmiş olabilir. GrowthBook adresini (`apiHost`) hedef sayfadan aldığı için SKILL.md'deki **Güvenlik notu**'na uyarak çalıştır.
 - **Varyant kontrolü:** açılış sayfasını, fiyat sayfasını ve ödeme sayfasını üç-dört temiz oturumda aç ve karşılaştır. Farklı başlıklar, fiyatlar veya sepet ekleme teklifleri canlı bir test veya kişiselleştirme olabilir; Çıkarım diye etiketle. Her varyantın ekran görüntüsünü al.
 - **Dinamik metin:** bir reklam açılış sayfasında `?keyword=`, `?utm_term=` veya `?q=` değerini değiştir ve başlığın buna uyup uymadığına bak.
 - **Bölgesel fiyat:** tarayıcı aracı ülke vekil sunucusunu (proxy) destekliyorsa fiyatları ülkeye göre karşılaştır. Kişiselleştirilmiş fiyat görürsen not et; bunun gösterim kuralları `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` içinde.
