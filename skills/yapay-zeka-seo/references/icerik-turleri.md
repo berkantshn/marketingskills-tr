@@ -88,7 +88,7 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 **Optimize et:**
 - Gerçekten hizmet verdiğin her temel sektör veya segment için bir sayfa; sektöre özgü iş akışları, entegrasyonlar, mevzuat ve müşteri kanıtıyla
 - Temel segmentlerle başla. Her sayfa segmente özgü gerçek değer katıyorsa çok sayfa sorun değildir; yalnız sektör adını değiştiren şablon sayfalar ölçekli içerik politikasının hedefidir (`pazarlama:programatik-seo`, henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`)
-- Üçüncü taraf profillerindeki segment diliyle uyumlu ol (konumlandırma ve ortak söylem için ilgili referans dosyası)
+- Üçüncü taraf profillerindeki segment diliyle uyumlu ol (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md))
 
 ---
 

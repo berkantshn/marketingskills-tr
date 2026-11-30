@@ -21,7 +21,7 @@ Profound yapay zekâ görünürlük takibi satıyor; rakamlarını satıcı ara�
 | Alan | Ne yazılır |
 |---|---|
 | Motor ve tarih | ChatGPT (arama açık), Gemini, AI Overviews, AI Mode, Perplexity, Copilot, Claude; kayıt tarihi |
-| İstem | Birebir metin (Türkçe/İngilizce) ve hangi istem ailesine ait olduğu (istem portföyü için ilgili referans dosyası) |
+| İstem | Birebir metin (Türkçe/İngilizce) ve hangi istem ailesine ait olduğu (istem portföyü için [istem-portfoyu.md](istem-portfoyu.md)) |
 | İddia | Modelin yazdığı cümle |
 | İddia türü | Fiyat, stok, uyumluluk, özellik, sınır, karşılaştırma, sıralama, tavsiye, çekince, ton |
 | Hüküm | Aşağıdaki yedi hükümden biri |
@@ -78,7 +78,7 @@ Kaynak düzeltmesinin cevabı değiştireceğini asla vaat etme. Modeller kendi 
 5. Yeniden test planı ve tarihi
 6. Bilinmeyenler
 
-Bu denetim konumlandırma çalışmasıyla eşleşir: doğruluk yanlış bilgileri, konumlandırma yanlış hikâyeyi düzeltir (konumlandırma ve ortak söylem için ilgili referans dosyası). `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki yapay zekâ doğruluk denetimi döngüsü bunu takvime bağlayabilir.
+Bu denetim konumlandırma çalışmasıyla eşleşir: doğruluk yanlış bilgileri, konumlandırma yanlış hikâyeyi düzeltir (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md)). `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki yapay zekâ doğruluk denetimi döngüsü bunu takvime bağlayabilir.
 
 ---
 

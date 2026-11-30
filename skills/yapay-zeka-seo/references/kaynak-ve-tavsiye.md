@@ -21,7 +21,7 @@ Yapay zekâ görünürlüğü var/yok değil, bir merdivendir. Her basamağın s
 
 Bir de gölge basamak var: **aleyhte tavsiye.** Ayrıntılı, çok şartlı sorularda modeller alıcının kendi kullanımı için *kaçınması gereken* ürünleri de kaynaklarıyla birlikte giderek daha sık sayıyor. Zayıf üçüncü taraf ortak söyleminin bedeli artık yalnız kısa listede olmamak değil, açıkça elenmek de olabilir. Bu yüzden anılmaları saymanın yanında çevrelerindeki **çerçeveyi** (olumlu, nötr, çekinceli, olumsuz) izlemek de işin parçasıdır.
 
-**Modellerin tekrarladığı bir zayıflığı onarmak.** Zayıflığı herkesin önünde, ayrıntıyla ve gerçek bir kişinin ağzından ele al. Orijinal paketin aktardığı bir uygulayıcı anekdotunda (Eylül 2026), kurulum süresi yüzünden modellerin sürekli eleştirdiği bir müşteri için 1,5-2 yıl boyunca kurucunun süreç üzerine gönderileri, gerçek süreleri anlatan rehberler ve kurulum sayfasına yazılan somut "4-8 hafta" bilgisi, modellerin markayı anlatışını değiştirdi. Türkiye'de bu zayıflık çoğu zaman Şikayetvar başlıklarında veya Ekşi Sözlük'te yaşar: şikâyetleri silmeye değil, çözüp herkese açık cevaplamaya odaklan. Konumlandırma tarafı ilgili referans dosyasında (konumlandırma ve ortak söylem).
+**Modellerin tekrarladığı bir zayıflığı onarmak.** Zayıflığı herkesin önünde, ayrıntıyla ve gerçek bir kişinin ağzından ele al. Orijinal paketin aktardığı bir uygulayıcı anekdotunda (Eylül 2026), kurulum süresi yüzünden modellerin sürekli eleştirdiği bir müşteri için 1,5-2 yıl boyunca kurucunun süreç üzerine gönderileri, gerçek süreleri anlatan rehberler ve kurulum sayfasına yazılan somut "4-8 hafta" bilgisi, modellerin markayı anlatışını değiştirdi. Türkiye'de bu zayıflık çoğu zaman Şikayetvar başlıklarında veya Ekşi Sözlük'te yaşar: şikâyetleri silmeye değil, çözüp herkese açık cevaplamaya odaklan. Konumlandırma tarafı [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md) dosyasında.
 
 ---
 
@@ -90,7 +90,7 @@ Teşhisi ayrıntılı sınıflarla yap; yöneticilere üç üst grupla raporla. 
 - **Motorlar ayrışıyor:** Motor başına plan yap. Karışık bir ortalama zıt davranışları gizleyebilir.
 - **Pazaryerleri baskın (e-ticaret):** Pazaryeri ürün kartlarının ve mağaza sayfalarının doğru, eksiksiz ve kendi sitenle tutarlı olmasını sağla; `pazarlama:pazaryeri-listeleme` (yakında).
 
-Aynı istem grubunda zaman içinde yeniden ölç; karışımlar getirme güncellemeleriyle kayar (kaynak oynaklığı ilgili referans dosyasında, ajan hazırlığı; biçim oynaklığı [bicim-oynakligi.md](bicim-oynakligi.md)).
+Aynı istem grubunda zaman içinde yeniden ölç; karışımlar getirme güncellemeleriyle kayar (kaynak oynaklığı [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında; biçim oynaklığı [bicim-oynakligi.md](bicim-oynakligi.md)).
 
 ---
 

@@ -15,7 +15,7 @@ Her katmanı ayrı raporla. Artan görünürlük, artan geliri kanıtlamaz.
 
 | Katman | Neyi yakalar | Nereden gelir |
 |---|---|---|
-| **Görünürlük** | Anılmalar, tavsiyeler, öne çıkma, çerçeve, kaynak gösterilmeler | İstem takibi (istem portföyü için ilgili referans dosyası) |
+| **Görünürlük** | Anılmalar, tavsiyeler, öne çıkma, çerçeve, kaynak gösterilmeler | İstem takibi (istem portföyü için [istem-portfoyu.md](istem-portfoyu.md)) |
 | **Anlık davranış** | Yapay zekâ yönlendirmeli oturumlar, giriş sayfaları, etkileşimli oturumlar | Analitik; yapay zekâ yönlendirenleri tek kanalda toplanmış (`pazarlama:analitik`) |
 | **Gecikmeli davranış** | Marka araması, doğrudan ziyaret, geri dönen ziyaret, oturumlar arası dönüşüm | Search Console'da marka sorguları, analitik, CRM |
 | **İş sonucu** | Kayıt, potansiyel müşteri (lead), nitelikli satış fırsatı, sipariş, gelir, elde tutma | CRM, sipariş ve fatura sistemi, uygulama mağazası panelleri |

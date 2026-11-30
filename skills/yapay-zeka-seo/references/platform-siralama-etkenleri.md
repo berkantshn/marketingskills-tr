@@ -39,7 +39,7 @@ Orijinal paketin aktardığına göre BrightEdge, Şubat 2026'da izlediği sorgu
 - "Nasıl yapılır" ve "nedir" sorularını hedefle; orijinal pakete göre AI Overview en sık bunlarda çıkıyor
 - Türkiye'den kontrol et: sonuçlar konuma ve dile göre değişir; Search Console'da ülke = Türkiye filtresini kullan (`pazarlama:seo-denetimi`)
 
-**OKF'yi izle.** Google Haziran 2026'da [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing)'ı (İngilizce) tanıttı: ajanların okuyabileceği site paketleri için bir Markdown biçimi. AI Overviews'un bugün bunu hesaba kattığına dair doğrulanmış bir işaret yok. Ne zaman denemeye değer olduğu SKILL.md'deki makinece okunabilir dosyalar bölümünde anılan ilgili referans dosyasında.
+**OKF'yi izle.** Google Haziran 2026'da [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing)'ı (İngilizce) tanıttı: ajanların okuyabileceği site paketleri için bir Markdown biçimi. AI Overviews'un bugün bunu hesaba kattığına dair doğrulanmış bir işaret yok. Ne zaman denemeye değer olduğu [okf.md](okf.md) dosyasında.
 
 ---
 
@@ -53,7 +53,7 @@ OpenAI'nin belgesine göre ChatGPT'nin arama özelliklerinde siteleri gösteren 
 
 **Sayfa düzeyinde en önemlisi içerik-cevap uyumu.** Orijinal paketin aktardığına göre Sellm.io 10.000 sorguda 400.000'den fazla URL ile bir model eğitti (tarihsiz satıcı çalışması): sayfanın özü ve yapısının ChatGPT'nin kendi cevabına ne kadar benzediği, alan adı otoritesinin ve sayfa yapısının çok önünde, en güçlü göstergeydi. Sorunun hak ettiği doğrudan cevabı yaz.
 
-**Sitenin dışında nereye bakıyor:** Orijinal paketin aktardığına göre Profound'un Ağustos 2024-Haziran 2025 verisinde (680 milyon kaynak gösterilme) ChatGPT kaynaklarının %7,8'i Vikipedi, %1,8'i Reddit, %1,1'i Forbes'tu. Bu paylar o zamandan beri değişti: orijinal pakete göre ChatGPT'nin Ağustos 2026 getirme değişiklikleri Reddit'i neredeyse kaynak olmaktan çıkardı (kaynak oynaklığı ilgili referans dosyasında, ajan hazırlığı). Profound'un sonraki veri setinde kaynakların çoğu şirket sitelerine gitti ([kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md)); üçüncü taraf anılmalar ise tavsiyeleri şekillendirmeye devam ediyor. Türkçe sorularda hangi yerel kaynakların çıktığını kendi testinle bul.
+**Sitenin dışında nereye bakıyor:** Orijinal paketin aktardığına göre Profound'un Ağustos 2024-Haziran 2025 verisinde (680 milyon kaynak gösterilme) ChatGPT kaynaklarının %7,8'i Vikipedi, %1,8'i Reddit, %1,1'i Forbes'tu. Bu paylar o zamandan beri değişti: orijinal pakete göre ChatGPT'nin Ağustos 2026 getirme değişiklikleri Reddit'i neredeyse kaynak olmaktan çıkardı (kaynak oynaklığı [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında). Profound'un sonraki veri setinde kaynakların çoğu şirket sitelerine gitti ([kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md)); üçüncü taraf anılmalar ise tavsiyeleri şekillendirmeye devam ediyor. Türkçe sorularda hangi yerel kaynakların çıktığını kendi testinle bul.
 
 **Odaklan:**
 - Kazanılmış bağlantı ve otoriteye yatırım yap (`pazarlama:baglanti-kazanma`, henüz yayımlanmadıysa orijinal paketteki `link-building`)
@@ -98,7 +98,7 @@ Copilot Edge, Windows, Microsoft 365 ve Bing aramasına gömülüdür ve Bing di
 - Yeni ve güncellenen içeriğin hızlı dizine eklenmesi için IndexNow protokolünü kullan ([indexnow.org](https://www.indexnow.org), İngilizce)
 - Sayfa hızını iyileştir (Core Web Vitals için `pazarlama:seo-denetimi`)
 - Net varlık tanımları yaz: bir terimi tanımlıyorsan tanımı açık ve alıntılanabilir yap
-- B2B'deysen LinkedIn'de (makale, gönderi, eksiksiz şirket sayfası; ayrıntı ilgili referans dosyasında, LinkedIn) ve uygunsa GitHub'da var ol
+- B2B'deysen LinkedIn'de (makale, gönderi, eksiksiz şirket sayfası; ayrıntı: [linkedin-kaynak-gosterilme.md](linkedin-kaynak-gosterilme.md)) ve uygunsa GitHub'da var ol
 - Bingbot'un tam tarama erişimi olduğundan emin ol
 
 ---

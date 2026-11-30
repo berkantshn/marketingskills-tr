@@ -1,6 +1,6 @@
 # Biçim Oynaklığı: Yapay Zekâ Hangi İçerik Biçimlerini Kaynak Gösteriyor ve Bu Ne Kadar Hızlı Değişiyor
 
-Kaynak *oynaklığı* (orijinal pakete göre Reddit'in bir gecede neredeyse silinmesi, Gemini'nin şirketlerin kendi sitelerini tercih etmesi) ilgili referans dosyasında (ajan hazırlığı) anlatılıyor. Bu dosya ikinci oynaklık eksenini anlatır: kaynak gösterilen *biçim*, yani yapay zekâ motorlarının hangi sayfa türlerini getirip kaynak gösterdiği ve Ağustos 2026'da yoğun istismar edilen biçimlerin geriletildiğine dair kanıt.
+Kaynak *oynaklığı* (orijinal pakete göre Reddit'in bir gecede neredeyse silinmesi, Gemini'nin şirketlerin kendi sitelerini tercih etmesi) [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında anlatılıyor. Bu dosya ikinci oynaklık eksenini anlatır: kaynak gösterilen *biçim*, yani yapay zekâ motorlarının hangi sayfa türlerini getirip kaynak gösterdiği ve Ağustos 2026'da yoğun istismar edilen biçimlerin geriletildiğine dair kanıt.
 
 Yapay zekâ görünürlüğü için karşılaştırma sayfası, liste veya "en iyi X" içeriği önermeden önce bunu oku. Orijinal paketin aktardığına göre tavsiye ChatGPT 5.6 ile belirgin biçimde değişti. Aşağıdaki veriler İngilizce sorgulara dayanır; Türkçe sorgularda aynı kaymanın olup olmadığını kendi izleme verinle kontrol et.
 
@@ -62,7 +62,7 @@ Orijinal paketin aktardığına göre LinkedIn profesyonel sorgularda en çok ka
 
 Düzeltme (orijinal pakete göre): LinkedIn'in rehberi makalelerin kaynak gösterilmelerin ~%60'ını, gönderilerin ~%40'ını aldığını söylemiyor; makale, bülten ve gönderilerin *toplamda* %60'ını oluşturduğunu söylüyor. Üçüncü taraf ayrımlar makaleleri genel olarak öne koyuyor (kabaca %60-70'e %25-35), ama artık ChatGPT'de değil.
 
-Motor bazında ayrıntı, tarayıcı erişimi, `noindex` öz kontrolü ve gönderileri kaynak gösterilebilir yapan şeyler ilgili referans dosyasında (LinkedIn). Türkiye'de LinkedIn ağırlıkla B2B için önemlidir; tüketici markalarında önceliği kendi testine göre belirle.
+Motor bazında ayrıntı, tarayıcı erişimi, `noindex` öz kontrolü ve gönderileri kaynak gösterilebilir yapan şeyler [linkedin-kaynak-gosterilme.md](linkedin-kaynak-gosterilme.md) dosyasında. Türkiye'de LinkedIn ağırlıkla B2B için önemlidir; tüketici markalarında önceliği kendi testine göre belirle.
 
 ## Kendin yap teşhisi: ChatGPT'nin gerçek dağıtım sorgularını çıkar
 
@@ -75,7 +75,7 @@ Nişinde ChatGPT'nin gerçekte ne aradığını görmek için araç gerekmez (or
 
 **Ne için kullan:** Sorgu test listeni tahmin yerine *gerçek* dağıtım davranışından kurmak; kategorinin dağıtımlarının hâlâ "en iyi / karşılaştırma" eklerini mi kullandığını yoksa `site:` / "resmî" kalıplarına mı kaydığını görmek; içeriğinin kapsamadığı alt konuları bulmak. Türkçe istemlerde arka plan sorgularının Türkçe mi, İngilizce mi, karışık mı olduğuna da bak: İngilizce arka plan sorgusu, Türkçe kaynak açığının bir işareti olabilir.
 
-**Sonra alan adlarından geriye doğru çalış.** Dağıtım, kategorin için üçüncü taraf kaynaklarda (Gartner, G2, Capterra; Türkiye'de Şikayetvar, pazaryerleri, haber siteleri) `site:` araması yapıyorsa o profiller öncelik listendir; çoğu zaman kendi sitende yeni sayfa açmaktan önce gelir (konumlandırma ve ortak söylem için ilgili referans dosyası).
+**Sonra alan adlarından geriye doğru çalış.** Dağıtım, kategorin için üçüncü taraf kaynaklarda (Gartner, G2, Capterra; Türkiye'de Şikayetvar, pazaryerleri, haber siteleri) `site:` araması yapıyorsa o profiller öncelik listendir; çoğu zaman kendi sitende yeni sayfa açmaktan önce gelir (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md)).
 
 **Ne için kullanma:** Her dağıtım sorgusu için otomatik yazı üretip toplu yayımlamak. Bu, 5.6'nın gerilettiği ve Google'ın ölçekli içerik kötüye kullanımı politikasının adını koyduğu kalıbın ta kendisi. Teşhis kapsam planlaması içindir, içerik spam'i için değil.
 
@@ -90,7 +90,7 @@ Denetler veya izlerken:
 - **Anılma ve kaynak gösterilme *oranını* izle** ("5 denemenin 3'ünde kaynak"); tek çalıştırmadan evet/hayır çıkarma.
 - **Her rakamla birlikte örneklem büyüklüğünü raporla** ("%40 anılma oranı, n=5"); ileride ne kadar güveneceğini bilirsin.
 - **Çalıştırmaları değil oranları zaman içinde karşılaştır.** 4/5'ten 3/5'e düşüş gürültüdür; bir ay boyunca süren 4/5'ten 0/5'e düşüş işarettir.
-- *Neden* kaynak gösterilmediğini teşhis etmeden önce nedenleri bir denetimin yapması gerektiği gibi ayır: **teknik** (taranamıyor veya ayrıştırılamıyor; ajan hazırlığı için ilgili referans dosyası), **anlama** (yapay zekâ seni yanlış veya belirsiz anlatıyor; [cevap-dogrulugu.md](cevap-dogrulugu.md)) veya **güven** (anlaşılıyor ama seçilmiyor; [kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md)).
+- *Neden* kaynak gösterilmediğini teşhis etmeden önce nedenleri bir denetimin yapması gerektiği gibi ayır: **teknik** (taranamıyor veya ayrıştırılamıyor; ajan hazırlığı için [ajan-hazirligi.md](ajan-hazirligi.md)), **anlama** (yapay zekâ seni yanlış veya belirsiz anlatıyor; [cevap-dogrulugu.md](cevap-dogrulugu.md)) veya **güven** (anlaşılıyor ama seçilmiyor; [kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md)).
 
 ---
 
