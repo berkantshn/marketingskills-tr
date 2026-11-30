@@ -21,7 +21,7 @@ Derin kanıt toplamadan önce yaygın durumları yakalayan ucuz kontrolleri çal
 - [ ] Canlı etiketlerde unutulmuş test değerleri var mı (sabit bir değer, bir test olay kodu, bir yer tutucu kimlik)?
 - [ ] Yalnız masaüstünde değil mobilde ve uygulama içi tarayıcılarda (Instagram, Facebook, TikTok, LinkedIn web görünümleri) da tetikleniyor mu?
 - [ ] Çerez bandında "Reddet" seçildiğinde reklam ve analitik etiketleri gerçekten duruyor, "Kabul et" sonrasında çalışıyor mu?
-- [ ] Bozulmayı tarihleyen bir şey var mı (platformun kullanımdan kaldırması, bir eklenti güncellemesi, çerez bandı devreye alınması, site taşıması, ödeme kuruluşu veya altyapı değişikliği)? SKILL.md'deki platform takvimine ve e-ticaret altyapıları referansına bak.
+- [ ] Bozulmayı tarihleyen bir şey var mı (platformun kullanımdan kaldırması, bir eklenti güncellemesi, çerez bandı devreye alınması, site taşıması, ödeme kuruluşu veya altyapı değişikliği)? SKILL.md'deki platform takvimine ve [e-ticaret-altyapilari.md](e-ticaret-altyapilari.md) dosyasına bak.
 
 ## 1. adım: statik keşif (giriş gerekmez)
 
@@ -43,7 +43,7 @@ Kod tabanı erişimin varsa her formun gönderim işleyicisini de aç ve başar�
 ## 2. adım: dönüşüm anını sınıflandır
 
 - **Lead toplama:** gönderim kalıbını belirle (araç bazlı ayrıntı `donusum-anlari.md` içinde): teşekkür sayfasına yönlendiren klasik POST, sayfa içi başarı mesajlı AJAX (hiç sayfa görüntüleme olmaz, bu yüzden adres tabanlı tetikleyiciler sessizce sıfır sayar), üçüncü taraf iframe yerleşimi (üst sayfanın etiketleri gönderimi göremez) veya harici bir işlemciye devir. Sonra belirleyici çapraz kontrol: sayfa, takibin beklediği olayın tam adını gönderiyor mu? Sitenin gönderdiği dataLayer olaylarını 1. adım 3. maddedeki tetikleyici koşullarıyla karşılaştır. `formSubmitted` gönderen bir site ile `gravity_form_submitted` bekleyen bir GTM, panolarda görünmeyen tam bir arızadır.
-- **E-ticaret:** satın alma olayının nereden çıktığını belirle (hazır kanal, uygulama veya eklenti, altyapının panel entegrasyonu, özel piksel, tema kodu, ödeme bildirimi veya sipariş webhook'u), sonra gönderici envanterini çıkar: aynı sipariş için satın alma gönderebilecek her şeyi listele ve ortak bir tekilleştirme anahtarı (`transaction_id`, `event_id`) olup olmadığına bak. Satın almanın ödeme onayından mı yoksa teşekkür sayfasına varıştan mı sayıldığını kontrol et (`donusum-anlari.md`, 4.1). Ardından değer kontrolleri: KDV ve kargo dâhil mi hariç mi, para birimi (`TRY`), taksit vade farkı değere ekleniyor mu, iadeler bir yerde düzeltiliyor mu. Platform ayrıntıları e-ticaret altyapıları referansında.
+- **E-ticaret:** satın alma olayının nereden çıktığını belirle (hazır kanal, uygulama veya eklenti, altyapının panel entegrasyonu, özel piksel, tema kodu, ödeme bildirimi veya sipariş webhook'u), sonra gönderici envanterini çıkar: aynı sipariş için satın alma gönderebilecek her şeyi listele ve ortak bir tekilleştirme anahtarı (`transaction_id`, `event_id`) olup olmadığına bak. Satın almanın ödeme onayından mı yoksa teşekkür sayfasına varıştan mı sayıldığını kontrol et (`donusum-anlari.md`, 4.1). Ardından değer kontrolleri: KDV ve kargo dâhil mi hariç mi, para birimi (`TRY`), taksit vade farkı değere ekleniyor mu, iadeler bir yerde düzeltiliyor mu. Platform ayrıntıları [e-ticaret-altyapilari.md](e-ticaret-altyapilari.md) içinde.
 
 ## 3. adım: tıklama kimliği zincirini yürü
 
@@ -58,7 +58,7 @@ Zincir: reklamın son adresindeki tıklama kimliği, her yönlendirmeden sağ ç
 
 ## 4. adım: yönlendirmeli hesap kontrolleri
 
-Reklam hesaplarına genellikle giriş yapamazsın. Kullanıcıya tam olarak nereye bakacağını söyle ve bildirdiğini yorumla; cevapları **bildirilen** kanıttır. Platform ayrıntısı ilgili platform referans dosyalarındadır (Google Ads, Meta, diğer platformlar).
+Reklam hesaplarına genellikle giriş yapamazsın. Kullanıcıya tam olarak nereye bakacağını söyle ve bildirdiğini yorumla; cevapları **bildirilen** kanıttır. Platform ayrıntısı ilgili platform referans dosyalarındadır: [google-ads.md](google-ads.md), [meta.md](meta.md), [diger-platformlar.md](diger-platformlar.md).
 
 - **Google Ads** (Hedefler, sonra Dönüşümler, sonra Özet). Durum çözücü: 48 saatten uzun Doğrulanmamış (Unverified), etiketin bir kez bile tetiklenmediği anlamına gelir; Etkin değil (Inactive), bozulmayı tarihleyen bir son algılanma tarihi içerir, o gün ne değiştiğini sor; "Son dönüşüm yok" (No recent conversions) etiketin çalıştığı ve bunun bir takip sorunu olmayabileceği anlamına gelir. Sonra: Birincil ve İkincil (İkincil, Dönüşümler sütununda hiç görünmez), lead'ler için Sayım = Bir, otomatik etiketleme açık mı ve aynı gerçek olay hem bir web sitesi etiketiyle hem içe aktarılmış bir GA4 önemli etkinliğiyle sayılıyor mu. Hesabın para birimi ve saat dilimi (TRY, Türkiye saati) sipariş sistemiyle aynı mı.
 - **Meta** (Etkinlik Yöneticisi). Olay hiç görünüyor mu; huniyi gezerken Test Etkinlikleri; sağlıklı bir piksel + CAPI çifti olayları Tekilleştirildi (Deduplicated) olarak gösterir; Etkinlik Engellemeyi Yönet altında engellenmiş özel olaylar; olay kartındaki Etkinlik Eşleşme Kalitesi.

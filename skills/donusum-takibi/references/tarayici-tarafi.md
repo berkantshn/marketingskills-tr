@@ -2,7 +2,7 @@
 
 Pikselleri ve etiketleri doğrudan ya da Google Tag Manager (GTM) üzerinden bu skill'in tarif sistemiyle kurmak için bunu yükle. Bu yol ücretsizdir, kendin kurabilirsin ve eksiksizdir; yalnız analitiğe giden hedefler için sağlam bir varsayılandır, ama sunucu tarafı yine de reklam engelleyicilerin durdurduğu dönüşümleri kurtarır ve daha doğru rakam verir. Hedef bir reklam platformuysa tavanını dürüstçe söyle; tavan iki şeydir. Bazı dönüşümler, kitleye göre genellikle %10-30'u, reklama hiç atfedilmez (reklam engelleyiciler, Safari'nin çerez sınırları, reklama bir cihazda tıklanıp dönüşümün başka bir cihazda olduğu yolculuklar; büyüklükler `rakam-farklari.md` içinde). Ayrıca varsayılan bir etiket yalnız tıklama kimliğini, IP adresini ve tarayıcı bilgisini (user agent) taşır. Tarayıcı etiketleri karma (hash) alınmış e-posta ve telefon da gönderebilir (Google'ın web için Gelişmiş Dönüşümleri (Enhanced Conversions), Meta'nın gelişmiş eşleştirmesi (advanced matching), TikTok `ttq.identify`); önce bunları aç, ama etiketin kayıplarını paylaştıklarını bil. İkisini de söyle ki kullanıcının seçimi bilgiye dayansın.
 
-Komşu referanslarla iş bölümü: bu dosya sayfadaki koddur. Hesap tarafı yapılandırma (dönüşüm işlemleri, veri kümeleri (dataset) ve hedefler oluşturma) ve platform bazlı teşhis, platform referans dosyalarındadır (Google Ads, Meta ve diğer platformlar). Burada her şeyi tetiklemesi gereken anın algılanması `donusum-anlari.md` içindedir. Genel GTM ustalığı (adlandırma, çalışma alanları, Consent Mode, hata ayıklama) `pazarlama:analitik` skill'indedir (`references/gtm-kurulumu.md`) ve burada tekrarlanmaz.
+Komşu referanslarla iş bölümü: bu dosya sayfadaki koddur. Hesap tarafı yapılandırma (dönüşüm işlemleri, veri kümeleri (dataset) ve hedefler oluşturma) ve platform bazlı teşhis, platform referans dosyalarındadır: [google-ads.md](google-ads.md), [meta.md](meta.md) ve [diger-platformlar.md](diger-platformlar.md). Burada her şeyi tetiklemesi gereken anın algılanması `donusum-anlari.md` içindedir. Genel GTM ustalığı (adlandırma, çalışma alanları, Consent Mode, hata ayıklama) `pazarlama:analitik` skill'indedir (`references/gtm-kurulumu.md`) ve burada tekrarlanmaz.
 
 Aşağıda ne kurulursa kurulsun vazgeçilmezler geçerlidir: onaylanmış başarıda tetikle (asla düğme tıklamasında değil) ve dönüşümün yalnız tarayıcıda tetiklendiğini değil platforma ulaştığını doğrula. Türkiye'de bir şart daha: **reklam etiketleri ve pikseller, ziyaretçi çerez bandında onay vermeden çalışmaz** (SKILL.md, KVKK bölümü). Aşağıdaki doğrudan kod örneklerini onay yönetim platformuna (CMP) bağlamadan sayfaya yapıştırma; GTM'de bu, tariflerin onay ayarlarıyla zaten sağlanır.
 
@@ -99,7 +99,7 @@ python3 ../scripts/build_recipe.py --tool gravity-forms --send google-ads \
     --conversion-id 123456789 --conversion-label AbCdEfGhIj -o import-me.json
 ```
 
-Çıkan dosya aracın algılama dinleyicisini, standart dataLayer olayına bağlı özel olay tetikleyicisini, bir Conversion Linker'ı ve hedefin dönüşüm etiketini birbirine bağlı olarak içerir. GTM'de içe aktar (Yönetici, sonra Kapsayıcıyı İçe Aktar, mevcut çalışma alanını seç, yeniden adlandırmayla **Birleştir** (Merge) seç), önizleme farkını incele, Önizleme modunda test et, sonra yayımla. Araç kısa adları ve olay adları `../assets/gtm-recipes/event-map.json` içinde; beklenen çıktılar ve hata biçimleriyle adım adım anlatım Google Ads platform referansındadır.
+Çıkan dosya aracın algılama dinleyicisini, standart dataLayer olayına bağlı özel olay tetikleyicisini, bir Conversion Linker'ı ve hedefin dönüşüm etiketini birbirine bağlı olarak içerir. GTM'de içe aktar (Yönetici, sonra Kapsayıcıyı İçe Aktar, mevcut çalışma alanını seç, yeniden adlandırmayla **Birleştir** (Merge) seç), önizleme farkını incele, Önizleme modunda test et, sonra yayımla. Araç kısa adları ve olay adları `../assets/gtm-recipes/event-map.json` içinde; beklenen çıktılar ve hata biçimleriyle adım adım anlatım [google-ads.md](google-ads.md) içindedir.
 
 GTM yoksa aracın algılama kodunu `../assets/snippets/` klasöründen alıp platformun özel kod ayarıyla sitenin head bölümüne yapıştır, sonra platform etiketini kodun gönderdiği dataLayer olayına bağla.
 
@@ -394,7 +394,7 @@ Tek yol seç. Site GTM kullanıyorsa A yolu, kullanmıyorsa B yolu. Asla ikisi b
 
 ### Önemli etkinliği Google Ads'e aktarmak
 
-Bu yalnız sitede doğrudan bir Google Ads dönüşüm etiketi yoksa mantıklıdır (Google Ads platform referansındaki A veya B yolu). Doğrudan Ads etiketi daha hızlı ve daha eksiksizdir; aktarımlar 1-3 gün gecikmeli gelir.
+Bu yalnız sitede doğrudan bir Google Ads dönüşüm etiketi yoksa mantıklıdır ([google-ads.md](google-ads.md) içindeki A veya B yolu). Doğrudan Ads etiketi daha hızlı ve daha eksiksizdir; aktarımlar 1-3 gün gecikmeli gelir.
 
 **9. adım: GA4 ile Google Ads'i bağla**
 - **Amaç.** Google Ads'e mülkün önemli etkinliklerini görme izni vermek.
@@ -408,7 +408,7 @@ Bu yalnız sitede doğrudan bir Google Ads dönüşüm etiketi yoksa mantıklıd
 - **Beklenen.** Ads Özet tablosunda kaynağı Google Analytics olan yeni bir dönüşüm işlemi.
 - **Hata olursa.** Önemli etkinlik listede yoksa 7. veya 9. adım eksiktir ya da olay 24 saatten yenidir. Verinin günler sonra görünmesi normaldir; aktarımlar 1-3 gün gecikir.
 
-**Çift sayım tuzağı.** Aynı gerçek eylem için hem bir Ads web sitesi dönüşüm işlemini HEM içe aktarılmış bir GA4 önemli etkinliğini Birincil (Primary) bırakma. Teklif stratejisi o zaman her lead'i iki kez sayar. Google çakışmayı fark edince içe aktarılanı genellikle kendisi İkincil (Secondary) yapar, ama Özet tablosunda doğrula. İkisi de varsa doğrudan Ads etiketini Birincil, içe aktarılanı İkincil tut. Ayrıntı Google Ads platform referansında ve `rakam-farklari.md` içinde.
+**Çift sayım tuzağı.** Aynı gerçek eylem için hem bir Ads web sitesi dönüşüm işlemini HEM içe aktarılmış bir GA4 önemli etkinliğini Birincil (Primary) bırakma. Teklif stratejisi o zaman her lead'i iki kez sayar. Google çakışmayı fark edince içe aktarılanı genellikle kendisi İkincil (Secondary) yapar, ama Özet tablosunda doğrula. İkisi de varsa doğrudan Ads etiketini Birincil, içe aktarılanı İkincil tut. Ayrıntı [google-ads.md](google-ads.md) ve `rakam-farklari.md` içinde.
 
 ### Doğrulama
 
@@ -421,7 +421,7 @@ Yalnız gözlenebilir kontroller:
 
 ### Sık arızalar
 
-"GA4 ile Google Ads tutmuyor" soruları ve her türlü sessiz eksik sayım için `rakam-farklari.md` üzerinden ilerle. Bir aktarımın Ads tarafındaki sorunlar (durumlar, Birincil/İkincil, atıf) için Google Ads platform referansını kullan.
+"GA4 ile Google Ads tutmuyor" soruları ve her türlü sessiz eksik sayım için `rakam-farklari.md` üzerinden ilerle. Bir aktarımın Ads tarafındaki sorunlar (durumlar, Birincil/İkincil, atıf) için [google-ads.md](google-ads.md) dosyasını kullan.
 
 ## Kurduğunu doğrulamak
 
