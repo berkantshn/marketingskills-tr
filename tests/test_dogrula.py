@@ -1,0 +1,250 @@
+"""scripts/dogrula.py için birim testleri (yalnız sentetik veri, geçici klasörler)."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+import dogrula  # noqa: E402
+
+ATIF = ("> Uyarlandığı orijinal: coreyhaines31/marketingskills — pricing v1.0.0 "
+        "(MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB")
+
+KAYIT = {"tr": "fiyatlandirma", "upstream": "pricing", "upstream_version": "1.0.0",
+         "upstream_commit": "abc123", "durum": "uyarlandi", "faz": 1}
+
+ADLAR = {"fiyatlandirma", "ab-testi", "odeme-duvari"}
+
+
+def skill_metni(ad="fiyatlandirma", aciklama="Fiyat kararları için.", surum="1.0.0",
+                up_skill="pricing", up_ver="1.0.0", up_commit="abc123",
+                govde="İçerik.", atif=ATIF):
+    return (
+        "---\n"
+        f"name: {ad}\n"
+        f"description: {aciklama}\n"
+        "metadata:\n"
+        f"  version: {surum}\n"
+        f"  upstream_skill: {up_skill}\n"
+        f"  upstream_version: {up_ver}\n"
+        f"  upstream_commit: {up_commit}\n"
+        "---\n"
+        f"{govde}\n\n{atif}\n"
+    )
+
+
+def skill_yaz(kok: Path, ad="fiyatlandirma", metin=None, **kw):
+    klasor = kok / ad
+    klasor.mkdir(parents=True, exist_ok=True)
+    (klasor / "SKILL.md").write_text(metin if metin is not None else skill_metni(ad=ad, **kw),
+                                     encoding="utf-8", newline="\n")
+    return klasor
+
+
+def seviyeler(bulgular, seviye):
+    return [b for b in bulgular if b.seviye == seviye]
+
+
+class SkillDenetleTest(unittest.TestCase):
+    def setUp(self):
+        self._t = tempfile.TemporaryDirectory()
+        self.kok = Path(self._t.name)
+        self.addCleanup(self._t.cleanup)
+
+    def test_gecerli_skill_bulgusuz(self):
+        k = skill_yaz(self.kok)
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_ad_klasorle_uyusmaz(self):
+        k = skill_yaz(self.kok, ad="fiyatlandirma", metin=skill_metni(ad="fiyat"))
+        b = dogrula.skill_denetle(k, KAYIT, ADLAR)
+        self.assertEqual(len(seviyeler(b, "hata")), 1)
+
+    def test_turkce_karakterli_ad_reddedilir(self):
+        k = skill_yaz(self.kok, ad="odeme-duvari", metin=skill_metni(ad="odeme-duvarı"))
+        b = dogrula.skill_denetle(k, None, ADLAR)
+        self.assertTrue(seviyeler(b, "hata"))
+
+    def test_aciklama_1025_karakter_hata(self):
+        k = skill_yaz(self.kok, aciklama="a" * 1025)
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+        k = skill_yaz(self.kok, aciklama="a" * 1024)
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_500_satir_hata(self):
+        def metin(n):
+            m = skill_metni(govde="GOVDE")
+            fazla = n - len(m.splitlines()) + 1
+            return m.replace("GOVDE", "\n".join(["x"] * fazla))
+        m500, m499 = metin(500), metin(499)
+        self.assertEqual(len(m500.splitlines()), 500)
+        self.assertEqual(len(m499.splitlines()), 499)
+        k = skill_yaz(self.kok, metin=m500)
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+        k = skill_yaz(self.kok, metin=m499)
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_crlf_frontmatter(self):
+        metin = skill_metni().replace("\n", "\r\n")
+        fm, _ = dogrula.frontmatter_oku(metin)
+        self.assertEqual(fm["name"], "fiyatlandirma")
+        self.assertEqual(fm["metadata"]["version"], "1.0.0")
+
+    def test_crlf_skill_denetle(self):
+        k = self.kok / "fiyatlandirma"
+        k.mkdir()
+        (k / "SKILL.md").write_bytes(skill_metni().replace("\n", "\r\n").encode("utf-8"))
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_frontmatter_yoksa_valueerror(self):
+        with self.assertRaises(ValueError):
+            dogrula.frontmatter_oku("merhaba\n")
+
+    def test_frontmatter_tirnak_ve_null(self):
+        fm, govde = dogrula.frontmatter_oku(
+            '---\nname: "x"\ndescription: \'a: b\'\nmetadata:\n  upstream_skill: null\n---\ngövde\n')
+        self.assertEqual(fm["name"], "x")
+        self.assertEqual(fm["description"], "a: b")
+        self.assertIsNone(fm["metadata"]["upstream_skill"])
+        self.assertEqual(govde, "gövde\n")
+
+    def test_esleme_uyusmazligi(self):
+        k = skill_yaz(self.kok, up_ver="2.1.6")
+        kayit = dict(KAYIT, upstream_version="2.1.7")
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, kayit, ADLAR), "hata"))
+
+    def test_tr_ozel_upstream_null(self):
+        atif = "> Türkiye'ye özel skill. marketingskills-tr. Made By FALCREB"
+        kayit = {"tr": "fiyatlandirma", "upstream": None, "upstream_version": None,
+                 "upstream_commit": None, "durum": "tr-ozel", "faz": 0}
+        k = skill_yaz(self.kok, up_skill="null", up_ver="null", up_commit="null", atif=atif)
+        self.assertEqual(dogrula.skill_denetle(k, kayit, ADLAR), [])
+        k = skill_yaz(self.kok, atif=atif)  # upstream_skill dolu -> hata
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, kayit, ADLAR), "hata"))
+
+    def test_surum_bicimi(self):
+        k = skill_yaz(self.kok, surum="1.0")
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+
+    def test_baglantisiz_referans_hata(self):
+        k = skill_yaz(self.kok)
+        (k / "references").mkdir()
+        (k / "references" / "x.md").write_text("içerik\n", encoding="utf-8")
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+
+    def test_baglantili_referans_gecer(self):
+        k = skill_yaz(self.kok, govde="Bkz. references/x.md ve y.md")
+        (k / "references").mkdir()
+        (k / "references" / "x.md").write_text("içerik\n", encoding="utf-8")
+        (k / "references" / "y.md").write_text("içerik\n", encoding="utf-8")
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_referans_baska_referanstan_baglanir(self):
+        k = skill_yaz(self.kok, govde="Bkz. references/x.md")
+        (k / "references").mkdir()
+        (k / "references" / "x.md").write_text("bkz. z.md\n", encoding="utf-8")
+        (k / "references" / "z.md").write_text("içerik\n", encoding="utf-8")
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_bilinmeyen_yonlendirme_hata(self):
+        k = skill_yaz(self.kok, govde="Bkz. pazarlama:yok-boyle")
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+        k = skill_yaz(self.kok, govde="Bkz. pazarlama:ab-testi")
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+    def test_atif_satiri_eksik_hata(self):
+        k = skill_yaz(self.kok, atif="Sadece bir cümle.")
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+
+    def test_atif_son_satir_degilse_hata(self):
+        m = skill_metni() + "\nSonradan eklenen satır.\n"
+        k = skill_yaz(self.kok, metin=m)
+        self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
+
+    def test_uyarlama_notlari_atiftan_once_gecer(self):
+        k = skill_yaz(self.kok, govde="## Uyarlama notları\n\n- Not.")
+        self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+
+class TaramaTest(unittest.TestCase):
+    def test_abd_kalinti_uyari_ve_susturma(self):
+        b = dogrula.abd_kalinti_tara("Aylık $29/ay\n", "a.md")
+        self.assertEqual([x.seviye for x in b], ["uyari"])
+        self.assertEqual(b[0].satir, 1)
+        self.assertEqual(dogrula.abd_kalinti_tara("$29/ay <!-- abd-bilincli -->\n", "a.md"), [])
+        self.assertEqual(dogrula.abd_kalinti_tara("Stripe ve iyzico\n", "a.md"), [])
+        self.assertEqual(len(dogrula.abd_kalinti_tara("Stripe kullan\n", "a.md")), 1)
+        self.assertEqual(len(dogrula.abd_kalinti_tara("CAN-SPAM ve TCPA\n", "a.md")), 2)
+
+    def test_kisisel_bilgi_hata(self):
+        desen = ["ornek-sirket"]
+        b = dogrula.kisisel_bilgi_tara("Merhaba Ornek-Sirket\n", "a.md", desen)
+        self.assertEqual([x.seviye for x in b], ["hata"])
+        self.assertEqual(
+            dogrula.kisisel_bilgi_tara("github.com/berkantshn/x\n", "a.md", desen), [])
+        gercek = "ali" + "@" + "sirket.com.tr"
+        b = dogrula.kisisel_bilgi_tara(f"yaz: {gercek}\n", "a.md", desen)
+        self.assertEqual([x.seviye for x in b], ["hata"])
+        ok = ["noreply@anthropic.com", "ali@example.com", "x@test.example",
+              "1234+kisi@users.noreply.github.com", "a@example.org", "a@example.net"]
+        for e in ok:
+            self.assertEqual(dogrula.kisisel_bilgi_tara(f"{e}\n", "a.md", desen), [], e)
+
+
+def repo_kur(kok: Path, esleme_skills, klasorler=()):
+    (kok / "esleme.json").write_text(
+        json.dumps({"kaynak_repo": "x/y", "skills": esleme_skills}), encoding="utf-8")
+    for ad in klasorler:
+        skill_yaz(kok / "skills", ad=ad, metin=skill_metni(ad=ad))
+
+
+class RepoDenetleTest(unittest.TestCase):
+    def setUp(self):
+        self._t = tempfile.TemporaryDirectory()
+        self.kok = Path(self._t.name)
+        self.addCleanup(self._t.cleanup)
+
+    def kayit(self, ad, durum):
+        return {"tr": ad, "upstream": "pricing", "upstream_version": "1.0.0",
+                "upstream_commit": "abc123", "durum": durum, "faz": 1}
+
+    def test_bos_repo_temiz(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "bekliyor")])
+        self.assertEqual(seviyeler(dogrula.repo_denetle(self.kok), "hata"), [])
+
+    def test_gecerli_repo(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "uyarlandi")], ["fiyatlandirma"])
+        self.assertEqual(seviyeler(dogrula.repo_denetle(self.kok), "hata"), [])
+
+    def test_bekliyor_ama_klasor_var_hata(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "bekliyor")], ["fiyatlandirma"])
+        self.assertTrue(seviyeler(dogrula.repo_denetle(self.kok), "hata"))
+
+    def test_uyarlandi_ama_klasor_yok_hata(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "uyarlandi")])
+        self.assertTrue(seviyeler(dogrula.repo_denetle(self.kok), "hata"))
+
+    def test_kayitsiz_klasor_hata(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "bekliyor")], ["baska-skill"])
+        self.assertTrue(seviyeler(dogrula.repo_denetle(self.kok), "hata"))
+
+    def test_yerel_desen_dosyasi_uygulanir_ama_taranmaz(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "bekliyor")])
+        (self.kok / "yerel").mkdir()
+        (self.kok / "yerel" / "kisisel-desenler.txt").write_text(
+            "# yorum\n\nornek-sirket\n", encoding="utf-8")
+        self.assertEqual(seviyeler(dogrula.repo_denetle(self.kok), "hata"), [])
+        (self.kok / "notlar.md").write_text("Ornek-Sirket müşterisi\n", encoding="utf-8")
+        self.assertTrue(seviyeler(dogrula.repo_denetle(self.kok), "hata"))
+
+    def test_main_cikis_kodu(self):
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "bekliyor")])
+        self.assertEqual(dogrula.main(["--kok", str(self.kok)]), 0)
+        repo_kur(self.kok, [self.kayit("fiyatlandirma", "uyarlandi")])
+        self.assertEqual(dogrula.main(["--kok", str(self.kok)]), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

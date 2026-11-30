@@ -1,0 +1,347 @@
+#!/usr/bin/env python3
+"""marketingskills-tr depo doğrulayıcısı.
+
+Skill klasörlerini, esleme.json tutarlılığını, ABD kalıntılarını ve kişisel bilgi
+sızıntısını denetler. Yalnız standart kütüphane kullanır (Python 3.9+).
+
+Kullanım: python scripts/dogrula.py [--sessiz-uyari] [--kok <klasör>]
+Hata varsa çıkış kodu 1, yoksa 0.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import subprocess
+import sys
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Optional
+
+AD_REGEX = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+SURUM_REGEX = re.compile(r"^\d+\.\d+\.\d+$")
+YONLENDIRME_REGEX = re.compile(r"pazarlama:([a-z0-9-]+)")
+ATIF_ONEKLERI = ("> Uyarlandığı orijinal:", "> Türkiye'ye özel skill.")
+SUSTURMA = "<!-- abd-bilincli -->"
+
+# (desen, açıklama); Stripe için ayrıca iyzico/PayTR kontrolü yapılır
+ABD_DESENLERI = [
+    (re.compile(r"\$\s?\d"), "dolar fiyatı"),
+    (re.compile(r"\bTCPA\b"), "TCPA"),
+    (re.compile(r"CAN-SPAM"), "CAN-SPAM"),
+    (re.compile(r"\bFTC\b"), "FTC"),
+    (re.compile(r"10DLC"), "10DLC"),
+    (re.compile(r"\bCCPA\b"), "CCPA"),
+    (re.compile(r"Thanksgiving"), "Thanksgiving"),
+    (re.compile(r"\bStripe\b"), "Stripe (iyzico/PayTR yanında anılmıyor)"),
+]
+
+EPOSTA_REGEX = re.compile(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
+IZINLI_EPOSTALAR = {"noreply@anthropic.com"}
+IZINLI_ALANLAR = {"users.noreply.github.com", "example.com", "example.org", "example.net"}
+
+DESEN_DOSYASI = Path("yerel") / "kisisel-desenler.txt"
+ATLANAN_KLASORLER = {".git", "yerel", ".superpowers"}
+
+
+@dataclass
+class Bulgu:
+    seviye: str  # "hata" | "uyari"
+    dosya: str
+    satir: Optional[int]
+    mesaj: str
+
+
+def _tirnak_sil(deger: str):
+    deger = deger.strip()
+    if deger == "null":
+        return None
+    if len(deger) >= 2 and deger[0] == deger[-1] and deger[0] in "\"'":
+        return deger[1:-1]
+    return deger
+
+
+def frontmatter_oku(metin: str):
+    """Küçük YAML alt kümesi ayrıştırıcısı. (frontmatter sözlüğü, gövde) döner."""
+    metin = metin.replace("\r\n", "\n").replace("\r", "\n")
+    if metin.startswith("﻿"):
+        metin = metin[1:]
+    satirlar = metin.split("\n")
+    if not satirlar or satirlar[0].strip() != "---":
+        raise ValueError("frontmatter bulunamadı (dosya '---' ile başlamıyor)")
+    bitis = None
+    for i in range(1, len(satirlar)):
+        if satirlar[i].strip() == "---":
+            bitis = i
+            break
+    if bitis is None:
+        raise ValueError("frontmatter kapanmıyor (ikinci '---' yok)")
+    veri: dict = {}
+    blok = None  # açık iç içe blok anahtarı
+    for no, ham in enumerate(satirlar[1:bitis], start=2):
+        if not ham.strip() or ham.lstrip().startswith("#"):
+            continue
+        girintili = ham.startswith("  ")
+        eslesme = re.match(r"^(\s*)([A-Za-z0-9_-]+):\s*(.*)$", ham)
+        if not eslesme:
+            raise ValueError(f"frontmatter satır {no}: anlaşılamadı: {ham!r}")
+        anahtar, deger = eslesme.group(2), eslesme.group(3)
+        if girintili:
+            if blok is None:
+                raise ValueError(f"frontmatter satır {no}: beklenmeyen girinti")
+            veri[blok][anahtar] = _tirnak_sil(deger)
+        elif deger == "":
+            veri[anahtar] = {}
+            blok = anahtar
+        else:
+            veri[anahtar] = _tirnak_sil(deger)
+            blok = None
+    govde = "\n".join(satirlar[bitis + 1:])
+    return veri, govde
+
+
+def _hata(dosya, satir, mesaj):
+    return Bulgu("hata", str(dosya), satir, mesaj)
+
+
+def _metin_oku(yol: Path) -> str:
+    return yol.read_text(encoding="utf-8").replace("\r\n", "\n")
+
+
+def skill_denetle(klasor: Path, esleme_kaydi, gecerli_adlar) -> list:
+    """Tek bir skill klasörünü denetler."""
+    bulgular: list = []
+    skill_md = klasor / "SKILL.md"
+    dosya = str(skill_md)
+    if not skill_md.is_file():
+        return [_hata(dosya, None, "SKILL.md bulunamadı")]
+    try:
+        metin = _metin_oku(skill_md)
+    except UnicodeDecodeError:
+        return [_hata(dosya, None, "SKILL.md UTF-8 olarak okunamadı")]
+    try:
+        fm, _govde = frontmatter_oku(metin)
+    except ValueError as e:
+        return [_hata(dosya, 1, str(e))]
+
+    # name
+    ad = fm.get("name")
+    if not isinstance(ad, str) or not ad:
+        bulgular.append(_hata(dosya, 1, "name eksik"))
+    else:
+        if len(ad) > 64 or not AD_REGEX.match(ad):
+            bulgular.append(_hata(dosya, 1, f"name geçersiz: {ad!r} (küçük harf/rakam/tire, en çok 64, Türkçe karakter yok)"))
+        if ad != klasor.name:
+            bulgular.append(_hata(dosya, 1, f"name ({ad}) klasör adıyla ({klasor.name}) aynı değil"))
+
+    # description
+    aciklama = fm.get("description")
+    if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= 1024):
+        uzunluk = len(aciklama) if isinstance(aciklama, str) else 0
+        bulgular.append(_hata(dosya, 1, f"description 1-1024 karakter olmalı (şu an {uzunluk})"))
+
+    # satır sayısı
+    satir_sayisi = len(metin.splitlines())
+    if satir_sayisi >= 500:
+        bulgular.append(_hata(dosya, None, f"SKILL.md 500 satırdan az olmalı (şu an {satir_sayisi})"))
+
+    # metadata
+    meta = fm.get("metadata")
+    if not isinstance(meta, dict):
+        meta = {}
+        bulgular.append(_hata(dosya, 1, "metadata bloğu eksik"))
+    surum = meta.get("version")
+    if not isinstance(surum, str) or not SURUM_REGEX.match(surum):
+        bulgular.append(_hata(dosya, 1, f"metadata.version X.Y.Z biçiminde olmalı (şu an {surum!r})"))
+
+    if esleme_kaydi is not None:
+        durum = esleme_kaydi.get("durum")
+        if durum == "tr-ozel":
+            if meta.get("upstream_skill") is not None:
+                bulgular.append(_hata(dosya, 1, "tr-ozel skill'de metadata.upstream_skill null olmalı"))
+        else:
+            for alan in ("upstream_skill", "upstream_version", "upstream_commit"):
+                beklenen = esleme_kaydi.get("upstream" if alan == "upstream_skill" else alan)
+                if meta.get(alan) != beklenen:
+                    bulgular.append(_hata(
+                        dosya, 1,
+                        f"metadata.{alan} ({meta.get(alan)!r}) esleme.json ile ({beklenen!r}) uyuşmuyor"))
+
+    # atıf satırı: son boş olmayan satır
+    bos_degil = [s for s in metin.splitlines() if s.strip()]
+    if not bos_degil or not bos_degil[-1].startswith(ATIF_ONEKLERI):
+        bulgular.append(_hata(dosya, len(metin.splitlines()) or None,
+                              "son boş olmayan satır atıf satırı olmalı ('> Uyarlandığı orijinal:' veya \"> Türkiye'ye özel skill.\")"))
+
+    # referans bağlantıları
+    ref_klasoru = klasor / "references"
+    ref_dosyalari = sorted(p for p in ref_klasoru.rglob("*") if p.is_file()) if ref_klasoru.is_dir() else []
+    ref_metinleri = {}
+    for p in ref_dosyalari:
+        try:
+            ref_metinleri[p] = _metin_oku(p)
+        except UnicodeDecodeError:
+            ref_metinleri[p] = ""
+    for p in ref_dosyalari:
+        kaynaklar = [metin] + [t for q, t in ref_metinleri.items() if q != p]
+        if not any(p.name in t for t in kaynaklar):
+            bulgular.append(_hata(str(p), None, f"referans dosyasına ({p.name}) hiçbir yerden bağlantı yok"))
+
+    # yönlendirmeler
+    tum_metinler = [(skill_md, metin)] + [(p, t) for p, t in ref_metinleri.items() if p.suffix == ".md"]
+    for yol, t in tum_metinler:
+        for no, satir in enumerate(t.splitlines(), start=1):
+            for m in YONLENDIRME_REGEX.finditer(satir):
+                if m.group(1) not in gecerli_adlar:
+                    bulgular.append(_hata(str(yol), no, f"bilinmeyen yönlendirme: pazarlama:{m.group(1)}"))
+    return bulgular
+
+
+def abd_kalinti_tara(metin: str, dosya: str) -> list:
+    """ABD'ye özel kalıntıları uyarı olarak raporlar."""
+    bulgular = []
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        if SUSTURMA in satir:
+            continue
+        for desen, ad in ABD_DESENLERI:
+            if not desen.search(satir):
+                continue
+            if ad.startswith("Stripe") and ("iyzico" in satir or "PayTR" in satir):
+                continue
+            bulgular.append(Bulgu("uyari", dosya, no, f"ABD kalıntısı olabilir: {ad}"))
+    return bulgular
+
+
+def _eposta_izinli(tam: str, alan: str) -> bool:
+    tam, alan = tam.lower(), alan.lower()
+    return (tam in IZINLI_EPOSTALAR or alan in IZINLI_ALANLAR
+            or alan.endswith(".example") or alan.endswith(".users.noreply.github.com"))
+
+
+def kisisel_bilgi_tara(metin: str, dosya: str, desenler: list) -> list:
+    """İzin listesi dışı e-postaları ve yerel desenleri hata olarak raporlar."""
+    derlenmis = []
+    for d in desenler:
+        try:
+            derlenmis.append((re.compile(d, re.IGNORECASE), d))
+        except re.error:
+            derlenmis.append((re.compile(re.escape(d), re.IGNORECASE), d))
+    bulgular = []
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        for m in EPOSTA_REGEX.finditer(satir):
+            if not _eposta_izinli(m.group(0), m.group(1)):
+                bulgular.append(_hata(dosya, no, "izin listesi dışında e-posta adresi (değer gizlendi)"))
+        for rx, ham in derlenmis:
+            if rx.search(satir):
+                bulgular.append(_hata(dosya, no, "yerel kişisel desenle eşleşti (değer gizlendi)"))
+    return bulgular
+
+
+def _dosyalari_listele(kok: Path) -> list:
+    """git ls-files -co --exclude-standard; git yoksa/başarısızsa ağaç yürüyüşü."""
+    try:
+        sonuc = subprocess.run(
+            ["git", "-C", str(kok), "ls-files", "-co", "--exclude-standard", "-z"],
+            capture_output=True, check=True, timeout=60)
+        yollar = [Path(x) for x in sonuc.stdout.decode("utf-8").split("\0") if x]
+        return [kok / p for p in yollar if (kok / p).is_file() and p.parts[0] not in ATLANAN_KLASORLER]
+    except (OSError, subprocess.SubprocessError, UnicodeDecodeError):
+        pass
+    dosyalar = []
+    for p in kok.rglob("*"):
+        if not p.is_file():
+            continue
+        if set(p.relative_to(kok).parts[:-1]) & ATLANAN_KLASORLER:
+            continue
+        dosyalar.append(p)
+    return dosyalar
+
+
+def _desenleri_oku(kok: Path) -> list:
+    yol = kok / DESEN_DOSYASI
+    if not yol.is_file():
+        return []
+    try:
+        satirlar = yol.read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeDecodeError):
+        return []
+    return [s.strip() for s in satirlar if s.strip() and not s.lstrip().startswith("#")]
+
+
+def repo_denetle(kok: Path) -> list:
+    """Tüm depoyu denetler."""
+    kok = Path(kok)
+    bulgular: list = []
+    esleme_yolu = kok / "esleme.json"
+    try:
+        esleme = json.loads(esleme_yolu.read_text(encoding="utf-8"))
+        kayitlar = {k["tr"]: k for k in esleme["skills"]}
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        return [_hata(str(esleme_yolu), None, f"esleme.json okunamadı/geçersiz: {e}")]
+    gecerli_adlar = set(kayitlar)
+
+    skills_klasoru = kok / "skills"
+    klasorler = {}
+    if skills_klasoru.is_dir():
+        klasorler = {p.name: p for p in sorted(skills_klasoru.iterdir()) if p.is_dir()}
+
+    for ad, klasor in klasorler.items():
+        kayit = kayitlar.get(ad)
+        if kayit is None:
+            bulgular.append(_hata(str(klasor), None, f"skills/{ad} için esleme.json kaydı yok"))
+            continue
+        if kayit.get("durum") not in ("uyarlandi", "tr-ozel"):
+            bulgular.append(_hata(str(klasor), None,
+                                  f"{ad} durumu {kayit.get('durum')!r} ama klasörü var"))
+            continue
+        bulgular += skill_denetle(klasor, kayit, gecerli_adlar)
+    for ad, kayit in kayitlar.items():
+        if kayit.get("durum") in ("uyarlandi", "tr-ozel") and ad not in klasorler:
+            bulgular.append(_hata(str(esleme_yolu), None,
+                                  f"{ad} durumu {kayit['durum']} ama skills/{ad} klasörü yok"))
+
+    # ABD kalıntıları: yalnız skills/ altındaki .md dosyaları
+    # kişisel bilgi: tüm metin dosyaları
+    desenler = _desenleri_oku(kok)
+    for yol in _dosyalari_listele(kok):
+        try:
+            metin = yol.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue  # ikili dosya
+        goreli = yol.relative_to(kok).as_posix()
+        if yol.suffix == ".md" and goreli.startswith("skills/"):
+            bulgular += abd_kalinti_tara(metin, goreli)
+        bulgular += kisisel_bilgi_tara(metin, goreli, desenler)
+    return bulgular
+
+
+def main(argv=None) -> int:
+    for akis in (sys.stdout, sys.stderr):
+        try:
+            akis.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+    ap = argparse.ArgumentParser(description="marketingskills-tr depo doğrulayıcısı")
+    ap.add_argument("--sessiz-uyari", action="store_true", help="uyarıları gizle")
+    ap.add_argument("--kok", default=None, help="depo kökü (varsayılan: scriptin üst klasörü)")
+    args = ap.parse_args(argv)
+    kok = Path(args.kok) if args.kok else Path(__file__).resolve().parents[1]
+
+    bulgular = repo_denetle(kok)
+    hatalar = 0
+    for b in bulgular:
+        if b.seviye == "uyari" and args.sessiz_uyari:
+            continue
+        konum = b.dosya + (f":{b.satir}" if b.satir else "")
+        etiket = "HATA" if b.seviye == "hata" else "UYARI"
+        print(f"[{etiket}] {konum} {b.mesaj}")
+        if b.seviye == "hata":
+            hatalar += 1
+    if hatalar:
+        print(f"{hatalar} hata bulundu.")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
