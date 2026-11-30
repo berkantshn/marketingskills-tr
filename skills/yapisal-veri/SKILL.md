@@ -282,7 +282,7 @@ Bir sayfada birden çok tür `@graph` ile birleştirilir; `@id` ile türler birb
 
 ### Dinamik siteler (React, Next.js)
 - İşaretlemeyi üreten bir bileşen yaz, sunucu tarafında oluştur, veriyi JSON olarak serileştir.
-- JSON-LD ham HTML olarak eklenirken ürün adında `</script>` gibi bir metin etiketi erken kapatabilir; serileştirilmiş JSON'daki her `<` karakterini `<` olarak kaçır (örnek: [references/json-ld-ornekleri.md](references/json-ld-ornekleri.md)).
+- JSON-LD ham HTML olarak eklenirken ürün adında `</script>` gibi bir metin etiketi erken kapatabilir ve araya kod sokulmasına (HTML enjeksiyonu) yol açar; `</script>` JSON-LD içinde ham hâliyle bulunmamalı. Serileştirilmiş JSON'daki her `<` karakterini `\u003c` dizisiyle değiştir; JSON ayrıştırıcısı onu yine `<` olarak okur (örnek: [references/json-ld-ornekleri.md](references/json-ld-ornekleri.md)).
 
 ### Hazır altyapılar ve WordPress
 - ikas, Ticimax, IdeaSoft, T-Soft, Shopify gibi altyapılar ve temalar ürün sayfasına kendi işaretlemesini ekleyebilir. Yeni işaretleme eklemeden önce sayfanın mevcut çıktısını zengin sonuç testinde incele; eksik alanları altyapının ayarlarından veya tema dosyasından tamamla, ikinci bir `Product` bloğu ekleme. Ayrıntılar altyapıya ve sürüme göre değişir; altyapının güncel yardım belgesine bak.
