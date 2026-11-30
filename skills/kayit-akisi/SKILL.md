@@ -117,7 +117,7 @@ Az alan aynı zamanda az kişisel veri demektir. Kullanmayacağın veriyi toplam
 - "Google ile devam et" seçeneğini ana yol yapmayı düşün
 - Platformun hazır giriş düğmesini kullan; düğmenin görünüşü ve metni için Apple ve Google'ın marka kurallarına uy, kendi düğmeni çizme
 
-**iOS uygulamalarında platform kuralı:** App Store İnceleme Kuralları'nın giriş hizmetleri bölümüne (4.8 Login Services) göre uygulama kullanıcının ana hesabını Google, Facebook gibi üçüncü taraf bir girişle açıyor veya doğruluyorsa, eşdeğer bir seçenek olarak şu özellikleri taşıyan başka bir giriş hizmeti de sunmalıdır: yalnız ad ve e-posta toplar, kullanıcının e-postasını gizli tutmasına izin verir, kullanıcının onayı olmadan uygulamadaki etkileşimleri reklam amacıyla toplamaz. Uygulama yalnız kendi hesap sistemini kullanıyorsa, kullanıcı mevcut bir kurumsal veya eğitim hesabıyla giriyorsa ya da devlet destekli bir elektronik kimlik sistemiyle doğruluyorsa bu şart aranmaz. "Apple ile giriş yap" bu şartları karşılayan yaygın seçenektir. Kaynak: https://developer.apple.com/app-store/review/guidelines/#login-services (İngilizce). Kurallar değişebilir; yayından önce güncel metni kontrol et.
+**iOS uygulamalarında platform kuralı:** App Store İnceleme Kuralları'nın giriş hizmetleri bölümüne (4.8 Login Services) göre uygulama kullanıcının ana hesabını Google, Facebook gibi üçüncü taraf bir girişle açıyor veya doğruluyorsa, eşdeğer bir seçenek olarak şu özellikleri taşıyan başka bir giriş hizmeti de sunmalıdır: yalnız ad ve e-posta toplar, kullanıcının e-postasını gizli tutmasına izin verir, kullanıcının onayı olmadan uygulamadaki etkileşimleri reklam amacıyla toplamaz. Şu durumlarda bu şart aranmaz: uygulama yalnız şirketin kendi hesap açma ve giriş sistemini kullanıyorsa; uygulama alternatif bir uygulama pazarıysa veya böyle bir pazardan dağıtılıyor ve hesap, indirme ve satın alma için o pazara özgü girişi kullanıyorsa; kullanıcının mevcut bir eğitim veya kurumsal hesapla girmesi gereken bir eğitim, kurumsal veya iş uygulamasıysa; kullanıcıyı devletin veya sektörün desteklediği bir vatandaş kimlik sistemiyle ya da elektronik kimlikle doğruluyorsa; uygulama belirli bir üçüncü taraf hizmetin istemcisiyse ve kullanıcı içeriğine erişmek için doğrudan o hizmetteki (e-posta, sosyal medya vb.) hesabıyla girmek zorundaysa. "Apple ile giriş yap" bu şartları karşılayan yaygın seçenektir. Kaynak: https://developer.apple.com/app-store/review/guidelines/#login-services (İngilizce). Kurallar değişebilir; yayından önce güncel metni kontrol et.
 
 ### Telefon numarası ve SMS doğrulama
 
@@ -143,7 +143,7 @@ Türkiye'de telefonla kayıt, özellikle mobil uygulamalarda, yemek ve market si
 
 **SMS sağlayıcısı ve maliyet:** Türkiye'de doğrulama SMS'i için Netgsm, İleti Merkezi, Verimor, Mutlucell gibi yerel sağlayıcılar kullanılır (liste: `tools/TURKIYE.md`, "SMS ve WhatsApp" bölümü). Gönderici adı (başlık) onayını ve fiyatlandırmayı sağlayıcıdan teyit et. Her SMS para demektir: kötü niyetli toplu kod istekleri (SMS pompalama) faturayı şişirebilir. Numara, cihaz ve IP başına gönderim sınırı koy ve olağandışı artışı izle.
 
-**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; doğrulama kodu SMS'i mevzuatta ayrıca sayılmadığından teyit bekleyen sınır durumlar arasında: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`).
+**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; doğrulama kodu SMS'i mevzuatta ayrıca sayılmadığından teyit bekleyen sınır durumlar arasında: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp`.
 
 ### e-Devlet ile giriş
 
@@ -286,7 +286,7 @@ Sen ve siz hitabıyla Türkçe etiket, düğme, hata, doğrulama kodu ve onay ku
 - Doğrulama beklerken ürünü gezmeye izin ver
 - Doğrulama yarım kalırsa net bir hatırlatma
 
-Doğrulama e-postası bilgilendirme iletisidir; içine kampanya koyma. E-posta akışlarının yazımı için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
+Doğrulama e-postası bilgilendirme iletisidir; içine kampanya koyma. E-posta akışlarının yazımı için `pazarlama:eposta-akislari`.
 
 ### Hesap silme de kayıt akışının parçasıdır
 Hesap açtıran bir mobil uygulama, hesap silmeyi de sunmak zorundadır:
@@ -461,8 +461,8 @@ Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orij
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Kayıt akışı değişikliklerini test etmek
 - **`pazarlama:odeme-duvari`**: Mobil uygulamada abonelik ekranı ve mağaza üzerinden deneme
 - **`pazarlama:fiyatlandirma`**: Deneme süresi, ücretsiz plan ve paket kararları
-- **`pazarlama:eposta-akislari`** (henüz yayımlanmadıysa orijinal paketteki `emails`): Doğrulama ve hoş geldin e-postaları
-- **`pazarlama:sms-ve-whatsapp`** (henüz yayımlanmadıysa orijinal paketteki `sms`): SMS ve WhatsApp ile kampanya akışları
+- **`pazarlama:eposta-akislari`**: Doğrulama ve hoş geldin e-postaları
+- **`pazarlama:sms-ve-whatsapp`**: SMS ve WhatsApp ile kampanya akışları
 - **`pazarlama:pazarlama-mevzuati`**: KVKK aydınlatma ve açık rıza, İYS ve ticari ileti, kartlı deneme ve abonelik kuralları
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası ve hitap kararı
 

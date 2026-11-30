@@ -96,7 +96,7 @@ Fiyat sayfasında her fiyatın yanına KDV dahil mi hariç mi olduğunu yaz.
 
 **E-ticaret yazılımı örneği:** Paketleri aylık sipariş sayısına, pazaryeri entegrasyonu sayısına ve e-Fatura/e-Arşiv entegrasyonuna göre ayırmak yaygındır.
 
-**Mobil uygulama örneği:** Genellikle ücretsiz sürüm + tek bir premium abonelik; premium içinde aylık ve yıllık seçenek, bazen ömür boyu erişim. Paket sayısını artırmak yerine dönem seçeneklerini net göster. Uygulama içi yükseltme ekranı için `pazarlama:odeme-duvari` (henüz yayımlanmadıysa orijinal paketteki `paywalls`).
+**Mobil uygulama örneği:** Genellikle ücretsiz sürüm + tek bir premium abonelik; premium içinde aylık ve yıllık seçenek, bazen ömür boyu erişim. Paket sayısını artırmak yerine dönem seçeneklerini net göster. Uygulama içi yükseltme ekranı için `pazarlama:odeme-duvari`.
 
 ---
 

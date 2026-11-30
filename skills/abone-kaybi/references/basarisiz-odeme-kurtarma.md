@@ -238,7 +238,7 @@ Türkiye'de ödeme hatırlatmasında SMS yaygındır. Kısa, bağlantılı ve g�
 [Ürün]: [Tutar] TL abonelik ödemen alınamadı. Erişimin kesilmesin diye kartını güncelle: [kısa bağlantı]
 ```
 
-SMS başlığı (gönderici adı) onayı ve sağlayıcı seçimi için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`); e-posta dizisinin kurulumu için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
+SMS başlığı (gönderici adı) onayı ve sağlayıcı seçimi için `pazarlama:sms-ve-whatsapp`; e-posta dizisinin kurulumu için `pazarlama:eposta-akislari`.
 
 **Ödeme güncelleme bağlantısı:** Mümkünse giriş gerektirmeyen, süreli ve tek kişiye özel bir bağlantı kullan. Bağlantı açıldığında kart bilgileri altyapının güvenli ödeme formunda (iyzico Checkout Form, PayTR ödeme sayfası gibi) alınsın; kart bilgisini kendi sunucunda toplama.
 

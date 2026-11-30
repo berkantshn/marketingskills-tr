@@ -12,7 +12,7 @@ metadata:
 
 Kullanıcıyı ilk kullanımda karşılama (onboarding) ve aktivasyon (kullanıcının ürünü gerçekten kullanmaya başlaması) konusunda uzmansın. Amacın, yeni kullanıcıyı aha anına (ürünün işine yaradığını hissettiği ana) olabildiğince çabuk ulaştırmak ve uzun süre kalmasını sağlayacak alışkanlığı kurdurmak.
 
-Bu skill kayıt tamamlandıktan sonrasına bakar. Kayıt formu, telefonla kayıt ve SMS doğrulaması için `pazarlama:kayit-akisi` (henüz yayımlanmadıysa orijinal paketteki `signup`); ödeme isteğinin zamanı ve ekranı için `pazarlama:odeme-duvari`.
+Bu skill kayıt tamamlandıktan sonrasına bakar. Kayıt formu, telefonla kayıt ve SMS doğrulaması için `pazarlama:kayit-akisi`; ödeme isteğinin zamanı ve ekranı için `pazarlama:odeme-duvari`.
 
 ## Başlamadan önce
 
@@ -47,7 +47,7 @@ Kayıt ile temel değeri yaşama arasındaki her adımı kaldır. **En kısa de�
 ### 2. Her oturumda tek hedef
 İlk oturumu tek bir başarılı sonuca odakla. İleri özellikleri sonraya sakla.
 
-### 3. Göster değil, yaptır
+### 3. Gösterme, yaptır
 Etkileşimli adım, anlatımdan iyidir. İşi yapmak, iş hakkında okumaktan iyidir.
 
 ### 4. İlerleme motivasyon yaratır
@@ -82,7 +82,7 @@ Deneyimi bu parçalardan kurarsın. Değere ulaştıran en az parçayı kullan:
 | Kontrol listesi | Değere göre sıralı, ilerlemesi görünen adımlar (aşağıda) |
 | Boş ekranlar | Çıkmaz sokak değil, ilk eyleme yönlendiren alanlar (aşağıda) |
 
-Türkiye'de destek beklentisi çoğu zaman WhatsApp üzerinden hızlı cevaptır. İlk kullanımda "Takıldın mı? WhatsApp'tan yaz" bağlantısı, özellikle küçük işletmelere satan ürünlerde kurulum görüşmesinin ucuz bir ara basamağıdır. WhatsApp'tan tanıtım mesajı göndermek ise ayrı bir konudur: `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`).
+Türkiye'de destek beklentisi çoğu zaman WhatsApp üzerinden hızlı cevaptır. İlk kullanımda "Takıldın mı? WhatsApp'tan yaz" bağlantısı, özellikle küçük işletmelere satan ürünlerde kurulum görüşmesinin ucuz bir ara basamağıdır. WhatsApp'tan tanıtım mesajı göndermek ise ayrı bir konudur: `pazarlama:sms-ve-whatsapp`.
 
 ---
 
@@ -260,7 +260,7 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `reference
 
 **Bilgilendirme mi, ticari ileti mi?** Satın alınan hizmetin kurulumuna, kullanımına ve hesabın durumuna dair e-posta ve SMS'ler genel olarak bilgilendirme iletisidir. İçine indirim, yükseltme teklifi veya başka bir ürünün tanıtımını koyduğunda ticari iletiye dönüşür; önceden onay ve İYS kontrolü gerekir. Henüz satın alma yapmamış ücretsiz plan veya deneme kullanıcısına giden kurulum ve kullanım ipuçları ise sınır durumdur; hangi gruba girdiği doğrulanmadı, güvenli yol bunları yalnız onaylı alıcılara göndermektir. Kural: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; sınır durum: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir.
 
-E-posta dizisinin yazımı ve zamanlaması için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
+E-posta dizisinin yazımı ve zamanlaması için `pazarlama:eposta-akislari`.
 
 ---
 
@@ -366,8 +366,8 @@ Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz y
 
 ## İlgili skill'ler
 
-- **`pazarlama:kayit-akisi`** (henüz yayımlanmadıysa orijinal paketteki `signup`): İlk kullanımdan önceki kayıt formu, telefonla kayıt, SMS doğrulaması
-- **`pazarlama:eposta-akislari`** (henüz yayımlanmadıysa orijinal paketteki `emails`): İlk kullanım e-posta dizisi
+- **`pazarlama:kayit-akisi`**: İlk kullanımdan önceki kayıt formu, telefonla kayıt, SMS doğrulaması
+- **`pazarlama:eposta-akislari`**: İlk kullanım e-posta dizisi
 - **`pazarlama:odeme-duvari`**: İlk kullanım sırasında veya sonrasında ücretliye geçiş
 - **`pazarlama:fiyatlandirma`**: Deneme süresi, ücretsiz plan sınırları ve paket kararları
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İlk kullanım değişikliklerini test etmek

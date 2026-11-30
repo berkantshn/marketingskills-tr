@@ -82,7 +82,7 @@ Notlar:
 - "Seçeneklerin" bölümüne bir satın alma teklifi (ör. "şimdi yıllığa geç, eski fiyattan") eklersen ileti bilgilendirme olmaktan çıkıp ticari iletiye dönüşebilir; İYS onayı gerekip gerekmediği için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Teklifi gerekirse ayrı ve onaylı bir iletiyle gönder.
 - Hitabı bağlam dosyasındaki **Marka sesi** → **Hitap** kararına göre yaz; kurumsal müşteriye genellikle "siz".
 - Abone çoksa duyuruyu kademeli gönder ve ilk dalgadan sonra destek taleplerini oku; sık sorulan soruyu ikinci dalganın metnine ekle.
-- Duyurunun e-posta akışı olarak kurgulanması için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`), iptal isteyen aboneyle konuşmak için `pazarlama:abone-kaybi` (henüz yayımlanmadıysa orijinal paketteki `churn-prevention`).
+- Duyurunun e-posta akışı olarak kurgulanması için `pazarlama:eposta-akislari`, iptal isteyen aboneyle konuşmak için `pazarlama:abone-kaybi`.
 
 ### E-ticarette
 

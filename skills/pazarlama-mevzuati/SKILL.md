@@ -88,7 +88,7 @@ Madde numarası, süre, tutar veya doğrulama tarihi diğer skill'lere yazılmaz
 
 Kullanıcıya cevap verirken Claude, kaynağı (kanun veya yönetmelik adı, madde) ve doğrulama tarihini ilgili referans dosyasındaki `Kaynak:` ve `Doğrulama:` satırlarından alıp aktarır; bunları kendisi üretmez.
 
-Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`) kullanılır.
+Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` kullanılır.
 
 ## Yapılmayacaklar
 

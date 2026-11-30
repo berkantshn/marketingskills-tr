@@ -117,7 +117,7 @@ Belirsiz kaldığında mesajı ticari say ve yalnız onaylı alıcıya gönder; 
 
 ### Başlık (gönderici adı)
 
-Türkiye'de markalı SMS, alıcının telefonunda numara yerine görünen **başlık** (originator, gönderici adı) ile gider. Başlık sağlayıcı üzerinden başvurularak tanımlanır; operatörlerin ve Bilgi Teknolojileri ve İletişim Kurumu'nun (BTK) onay sürecinden geçer. Bir sağlayıcının rehberine göre başlık en fazla 11 karakterdir, Türkçe karakter içermez, ticaret unvanıyla veya tescilli markayla uyumlu olmalıdır; "INFO", "KAMPANYA" gibi genel kelimeler genellikle reddedilir (https://www.iletimerkezi.com/en/docs/guides/sms-basligi-nasil-alinir, İngilizce; sağlayıcı belgesidir). İstenen belgeleri, süreyi ve kuralların güncel hâlini kendi sağlayıcından kontrol et.
+Türkiye'de markalı SMS, alıcının telefonunda numara yerine görünen **başlık** (originator, gönderici adı) ile gider. Başlık sağlayıcı üzerinden başvurularak tanımlanır. Bir sağlayıcının rehberine göre başlık operatörlerin ve Bilgi Teknolojileri ve İletişim Kurumu'nun (BTK) onayından geçer, en fazla 11 karakterdir, Türkçe karakter içermez, ticaret unvanıyla veya tescilli markayla uyumlu olmalıdır; "INFO", "KAMPANYA" gibi genel kelimeler genellikle reddedilir (https://www.iletimerkezi.com/en/docs/guides/sms-basligi-nasil-alinir, İngilizce; sağlayıcı belgesidir). İstenen belgeleri, süreyi ve kuralların güncel hâlini kendi sağlayıcından kontrol et.
 
 Pratik sonuçlar:
 - Başlığı kampanyadan haftalar önce al; onay gelmeden kampanya takvimi kurma.
@@ -242,12 +242,12 @@ Meta bu kuralları sık değiştirir; **Meta'nın güncel belgesini kontrol et.*
 ## SMS metin ilkeleri
 
 ### Yapı
-1. **Marka adı** ("[Marka]:") — her mesajda
-2. **Niteliği** — tanıtım olduğu içerikten anlaşılmıyorsa "Kampanya:" gibi bir ibare, mesajın başında
-3. **Kanca** — ilk beş kelime okunup okunmayacağını belirler
-4. **Değer** — onun için ne var, somut olarak
-5. **CTA + kısa bağlantı** — tek eylem, tek adres
-6. **Alt bilgi** — ticari SMS'te gönderen kimliği (MERSİS), iletişim bilgisi, ret yolu
+1. **Marka adı** ("[Marka]:"): her mesajda
+2. **Niteliği**: tanıtım olduğu içerikten anlaşılmıyorsa "Kampanya:" gibi bir ibare, mesajın başında
+3. **Kanca**: ilk beş kelime okunup okunmayacağını belirler
+4. **Değer**: onun için ne var, somut olarak
+5. **CTA + kısa bağlantı**: tek eylem, tek adres
+6. **Alt bilgi**: ticari SMS'te gönderen kimliği (MERSİS), iletişim bilgisi, ret yolu
 
 ### Uzunluk
 - Türkçe harfsiz: tek parça 160 karaktere kadar

@@ -235,7 +235,7 @@ Fiyat kararını liste fiyatına göre değil, **cebine giren net tutara** göre
 - **Pazaryeri**: KDV düşülmüş tutar − kategori komisyonu − kargo − pazaryeri hizmet bedelleri − iade. Pazaryeri ödemelerinden yapılan vergi kesintisi nakit akışını da etkiler (`references/pazaryeri-ve-vergi.md`).
 - **App Store / Google Play**: Mağazanın sana ödediği tutar, vergi ve mağaza komisyonu düşüldükten sonra kalandır. Komisyon oranı programa ve aboneliğin süresine göre değişir; güncel oranı geliştirici panelinden teyit et.
 
-Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel; henüz yayımlanmadıysa bu skill'deki net gelir şablonunu kullan). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi` (henüz yayımlanmadıysa orijinal paketteki `aso`).
+Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel; henüz yayımlanmadıysa bu skill'deki net gelir şablonunu kullan). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`.
 
 ### Yıllık plan indirimi
 
@@ -379,9 +379,9 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 
 - **`pazarlama:urun-pazarlama`**: Fiyat kararının dayandığı işletme bağlamı
 - **`pazarlama:pazarlama-mevzuati`**: KDV dahil gösterim, indirim ve üstü çizili fiyat, abonelik yenileme ve iptal, taksitli fiyat reklamı
-- **`pazarlama:odeme-duvari`** (henüz yayımlanmadıysa orijinal paketteki `paywalls`): Uygulama içi yükseltme ekranları
+- **`pazarlama:odeme-duvari`**: Uygulama içi yükseltme ekranları
 - **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Hizmet, kurs ve yüksek tutarlı B2B teklifleri
-- **`pazarlama:abone-kaybi`** (henüz yayımlanmadıysa orijinal paketteki `churn-prevention`): İptal akışları, elde tutma teklifleri, gelir kaybını azaltma
+- **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, gelir kaybını azaltma
 - **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Fiyat sayfası dönüşümünü iyileştirme
 - **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
 - **`pazarlama:yapisal-veri`** (henüz yayımlanmadıysa orijinal paketteki `schema`): Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
@@ -391,7 +391,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel, henüz yayımlanmadı): Pazaryeri ürün kartı, komisyon ve kargo dahil marj
-- **`pazarlama:uygulama-magazasi`** (henüz yayımlanmadıysa orijinal paketteki `aso`): Uygulama mağazası sayfası ve mağaza tarafı
+- **`pazarlama:uygulama-magazasi`**: Uygulama mağazası sayfası ve mağaza tarafı
 
 ## Uyarlama notları
 

@@ -2,7 +2,7 @@
 name: odeme-duvari
 description: "Uygulama içi ödeme duvarı (paywall) ve yükseltme anları: ücretsiz kullanıcıdan ne zaman ve ne kadar ısrarla ödeme isteneceği (değeri gördükten sonra), yükseltme ekranları, upsell pencereleri, özellik kilitleri, limit doldu ve deneme bitti ekranları, mobil uygulamalarda abonelik ekranı. Türkiye'ye göre: App Store / Google Play abonelik ekranında gösterilmesi gerekenler, otomatik yenileme ve deneme süresi açıklaması, Türkiye mağazasında TL fiyat ayarı, web'den ödemede iyzico/PayTR ve ön bilgilendirme, sen/siz hitabıyla Türkçe paywall metni. 'Uygulamama abonelik ekranı', 'premium'a geç ekranı', 'ücretsiz kullanıcıları ücretliye nasıl geçiririm', 'deneme süresi bitiyor ekranı', 'limit doldu mesajı', 'kimse yükseltmiyor', 'paywall', 'upgrade screen', 'upsell modal', 'feature gate', 'hard paywall', 'freemium' gibi isteklerde tetiklenir. Herkese açık fiyat sayfası için pazarlama:donusum-optimizasyonu, fiyat ve paket kararları için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: paywalls
   upstream_version: 2.1.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -275,13 +275,13 @@ Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve 
 - **`pazarlama:fiyatlandirma`**: Fiyat, paket yapısı, yıllık indirim, mağaza komisyonu sonrası net gelir
 - **`pazarlama:pazarlama-mevzuati`**: Abonelik yenileme ve iptal, cayma hakkı, fiyat ve indirim gösterimi, bilgilendirme ve ticari ileti farkı
 - **`pazarlama:urun-pazarlama`**: Ödeme duvarının dayandığı işletme bağlamı ve hitap kararı
-- **`pazarlama:abone-kaybi`** (henüz yayımlanmadıysa orijinal paketteki `churn-prevention`): İptal akışları, elde tutma teklifleri, yükseltme sonrası churn
+- **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, yükseltme sonrası churn
 - **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Herkese açık fiyat sayfası
-- **`pazarlama:ilk-kullanim`** (henüz yayımlanmadıysa orijinal paketteki `onboarding`): Kullanıcıyı ödeme isteğinden önce aha anına taşımak
+- **`pazarlama:ilk-kullanim`**: Kullanıcıyı ödeme isteğinden önce aha anına taşımak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Ödeme ekranı varyasyonlarını test etmek
 - **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): İndirim ve teklif kurgusu
-- **`pazarlama:uygulama-magazasi`** (henüz yayımlanmadıysa orijinal paketteki `aso`): Mağaza sayfası ve uygulama içi satın alımların mağazada görünümü
-- **`pazarlama:eposta-akislari`** (henüz yayımlanmadıysa orijinal paketteki `emails`): Deneme bitişi ve yükseltme e-postaları
+- **`pazarlama:uygulama-magazasi`**: Mağaza sayfası ve uygulama içi satın alımların mağazada görünümü
+- **`pazarlama:eposta-akislari`**: Deneme bitişi ve yükseltme e-postaları
 - **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Ödeme ekranı metni
 
 ## Uyarlama notları

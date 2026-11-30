@@ -60,13 +60,13 @@ Türk mevzuatı açısından: Yıllık bir aboneliğin tüketicinin onayı olmad
 Bu iletiler yalnız aboneliğin durumunu bildirdiği sürece bilgilendirme iletisidir. İçine indirim kodu veya başka bir ürünün tanıtımını eklersen ticari ileti olur; önceden onay ve İYS kontrolü gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir).
 
 **Bildirim / SMS (sen):**
-> Ücretsiz denemen 3 gün sonra, 12 Aralık'ta bitiyor. Sonra yıllık X TL ücretlendirileceksin. Devam etmek istemiyorsan abonelik ayarlarından iptal edebilirsin.
+> Ücretsiz denemen 3 gün sonra, 12 Aralık'ta bitiyor. Sonra kartından yıllık X TL çekilir. Devam etmek istemiyorsan abonelik ayarlarından iptal edebilirsin.
 
 **E-posta konu satırı (siz):**
 > Deneme süreniz 12 Aralık'ta bitiyor
 
 **E-posta gövdesi (siz):**
-> Deneme süresince 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'tan itibaren yıllık X TL (KDV dahil) ücretlendirileceksiniz. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
+> Deneme süresince 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'ta kartınızdan yıllık X TL (KDV dahil) çekilecek. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
 
 ## Vazgeçme teklifi
 
@@ -90,4 +90,4 @@ Bir kez gösterilir; gerçek bir son tarihi yoksa geri sayım koyma.
 
 ## İptal ekranına giden metinler
 
-Ödeme duvarında "istediğin zaman iptal et" diyorsan iptal gerçekten aynı kolaylıkta olmalı; iptal, üye olunan yoldan zor olamaz (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir). İptal akışı ve elde tutma teklifleri için `pazarlama:abone-kaybi` (henüz yayımlanmadıysa orijinal paketteki `churn-prevention`).
+Ödeme duvarında "istediğin zaman iptal et" diyorsan iptal gerçekten aynı kolaylıkta olmalı; iptal, üye olunan yoldan zor olamaz (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir). İptal akışı ve elde tutma teklifleri için `pazarlama:abone-kaybi`.

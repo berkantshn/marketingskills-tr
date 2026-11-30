@@ -258,7 +258,7 @@ Geri bildirimin için teşekkürler. Seni yeniden görmek isteriz.
 | 60. gün | İptal nedeni çözüldüyse o nedene özel ileti | Ticari ileti |
 | 90. gün | Özel teklifle son geri kazanım denemesi | Ticari ileti |
 
-Aboneliği biten kişiye gönderilen yenilik ve geri kazanım iletileri ticari iletidir: yalnız o kanalda İYS'de onayı olan kişiye gönder, her iletide ret yolu olsun (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Ayrıntılı geri kazanım e-posta dizileri için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
+Aboneliği biten kişiye gönderilen yenilik ve geri kazanım iletileri ticari iletidir: yalnız o kanalda İYS'de onayı olan kişiye gönder, her iletide ret yolu olsun (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Ayrıntılı geri kazanım e-posta dizileri için `pazarlama:eposta-akislari`.
 
 ---
 

@@ -2,7 +2,7 @@
 name: uygulama-magazasi
 description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): uygulama adı, alt başlık, anahtar kelime alanı, kısa ve uzun açıklama, ekran görüntüleri, önizleme videosu, puan ve yorumlar. Mağaza sayfasını denetler, 100 üzerinden puanlar, rakiplerle karşılaştırır ve öncelikli eylem planı çıkarır. Türkiye'ye göre: Türkçe anahtar kelime araştırması (öğrenci/ogrenci gibi Türkçe karaktersiz yazımlar, ekler), Türkiye mağaza vitrini ve Türkçe yerelleştirme, Türkçe yorumlara cevap, Huawei AppGallery notu. 'Uygulamam mağazada çıkmıyor', 'neden kimse indirmiyor', 'uygulamanın adına ne yazayım', 'anahtar kelime alanını doldur', 'ekran görüntülerini nasıl sıralayayım', 'rakip uygulamayla karşılaştır', 'kötü yorumlara nasıl cevap vereyim', 'ASO', 'App Store optimization', 'app store listing', 'keywords field', 'Google Play store listing' gibi isteklerde tetiklenir. Uygulama içi abonelik ekranı için pazarlama:odeme-duvari, fiyat için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: aso
   upstream_version: 2.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -214,7 +214,7 @@ Aşağıdakiler Kasım 2026'da resmî Apple ve Google belgelerinden kontrol edil
 - Ad, kısa açıklama veya uzun açıklamada tekrarlayan ya da alakasız anahtar kelime kullanımı uygulamanın askıya alınmasına yol açabilir. Kelimeyi doğal yerleştir.
 - Ad, simge ve geliştirici adında: emoji, tekrarlanan özel karakter, mağaza performansı veya sıralama iddiası ("#1", "Yılın uygulaması"), fiyat ve promosyon ("%10 indirim"), Google Play programlarına atıf ("Editörün Seçimi", "Yeni") yasak; marka adı değilse TAMAMI BÜYÜK HARF kullanma. Açıklamada kaynağı belirtilmemiş, isimsiz kullanıcı yorumu yasak.
 - Ekran görüntüsü: telefon için 2-8 adet; öne çıkan görsel 1024×500 piksel.
-- Android vitals: kullanıcının fark ettiği çökme oranı genelde %1,09'u, ANR (uygulamanın yanıt vermemesi) oranı %0,47'yi aşarsa Play görünürlüğü azaltabilir ve sayfada uyarı gösterebilir.
+- Android vitals: kullanıcının fark ettiği çökme oranı cihazların ortalamasında %1,09'u, ANR (uygulamanın yanıt vermemesi) oranı %0,47'yi ya da ikisinden biri tek bir telefon modelinde %8'i aşarsa Play görünürlüğü azaltabilir ve mağaza sayfasında kullanıcıya uyarı gösterebilir.
 - Özel mağaza sayfaları: en fazla 50; ülke, arama kelimesi, uygulamayı kaldıranlar ve reklam trafiği hedeflenebilir.
 - Ayrıntı: [references/google-play-ozellikleri.md](references/google-play-ozellikleri.md)
 

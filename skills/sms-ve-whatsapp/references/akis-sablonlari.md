@@ -82,7 +82,7 @@ Yalnız SMS onayı olan ve sepette ürün bırakan kişiye gider. Sepet hatırla
 ```text
 [Marka]: Sepetine özel %10 indirim: SEPET10. Yarın 23.59'a kadar: [link] [alt bilgi]
 ```
-*≈152 karakter, Türkçe harfli · Türkçe tabloyla 1, UCS-2 ile 3 parça*
+*≈152 karakter, Türkçe harfli · Türkçe tabloyla 1, UCS-2 ile 3 parça (sınırda: marka adı veya bağlantı biraz uzarsa Türkçe tabloyla da 2 parça olur)*
 
 **Notlar:**
 - İndirimi 1. mesaja koyma; müşteriye sepeti bırakmayı öğretir. Varsa 2. veya 3. mesaja sakla.

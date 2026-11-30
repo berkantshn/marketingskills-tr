@@ -166,7 +166,7 @@ Kişiselleştirme için sorduğun her soru kişisel veri olabilir; aydınlatma v
 | Kısa ipucu biçimi | Kısa ve uygulanabilir içerik |
 | E-postada video | Daha ilgi çekici biçim |
 
-E-postaya indirim veya yükseltme teklifi koymak, bilgilendirme iletisini ticari iletiye çevirir; bu durumda önceden onay ve İYS kontrolü gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Dizinin yazımı için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`).
+E-postaya indirim veya yükseltme teklifi koymak, bilgilendirme iletisini ticari iletiye çevirir; bu durumda önceden onay ve İYS kontrolü gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Dizinin yazımı için `pazarlama:eposta-akislari`.
 
 ### E-posta içeriği
 

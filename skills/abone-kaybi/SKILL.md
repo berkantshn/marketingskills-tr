@@ -299,7 +299,7 @@ Sinyalleri tek bir sağlık puanında (0-100) toplamak, hangi hesaba ne zaman do
 
 **Bilgilendirme mi, ticari ileti mi?** Kullanıcıya e-posta, SMS veya bildirimle ulaşırken: Aboneliğin durumu, yenileme, tahsilat ve ödeme hatırlatması gibi iletiler bilgilendirme iletisidir. İçine indirim, kampanya veya başka bir ürünün tanıtımını koyarsan ticari iletiye dönüşür; önceden onay ve İYS kontrolü ister. "Kullanmıyorsun, sana %30 indirim" iletisi ticari iletidir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir. Push bildirimiyle pazarlama için Apple ayrıca kullanıcının uygulama içinde açıkça izin vermesini istiyor (https://developer.apple.com/app-store/subscriptions/, İngilizce).
 
-Etkileşim e-postası dizileri için `pazarlama:eposta-akislari` (henüz yayımlanmadıysa orijinal paketteki `emails`); SMS ve WhatsApp için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`). Erken churn'ü önleyen aktivasyon için `pazarlama:ilk-kullanim`.
+Etkileşim e-postası dizileri için `pazarlama:eposta-akislari`; SMS ve WhatsApp için `pazarlama:sms-ve-whatsapp`. Erken churn'ü önleyen aktivasyon için `pazarlama:ilk-kullanim`.
 
 ---
 
@@ -477,8 +477,8 @@ Bu platformlar ağırlıkla uluslararası faturalama altyapılarıyla (Stripe, C
 - **`pazarlama:ilk-kullanim`**: Erken churn'ü önleyen aktivasyon
 - **`pazarlama:kayit-akisi`**: İptal akışını kıyaslayacağın kayıt akışı, kart saklama
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı ve hitap kararı
-- **`pazarlama:eposta-akislari`** (henüz yayımlanmadıysa orijinal paketteki `emails`): İptal sonrası geri kazanım ve ödeme hatırlatma e-postaları
-- **`pazarlama:sms-ve-whatsapp`** (henüz yayımlanmadıysa orijinal paketteki `sms`): SMS ile ödeme hatırlatma
+- **`pazarlama:eposta-akislari`**: İptal sonrası geri kazanım ve ödeme hatırlatma e-postaları
+- **`pazarlama:sms-ve-whatsapp`**: SMS ile ödeme hatırlatma
 - **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): İptal nedenlerini görüşmelerle derinleştirmek
 - **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Churn sinyali olaylarını kurmak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İptal akışı varyasyonlarını test etmek
