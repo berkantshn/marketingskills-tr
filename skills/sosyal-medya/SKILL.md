@@ -327,7 +327,7 @@ Tahmin etmek yerine nişindeki en iyi üreticilerde neyin işe yaradığını in
 5. **Kendi sesini ekle:** Kalıpları kendi hikâyenle uygula; görüntüyü ve metni kopyalama.
 6. **Dönüştür:** İlgiyi iş sonucuna bağla.
 
-Tam çerçeve: [references/tersine-cozme.md](references/tersine-cozme.md). Bir rakibin kimliği, konumlandırması ve fiyatı için `pazarlama:rakip-profili`; bir şirketin bütün kanallardaki içerik kalıplarını ve üslubunu okumak için `pazarlama:rakip-buyume-analizi` (henüz yayımlanmadıysa orijinal paketteki `reverse-engineer-marketing`).
+Tam çerçeve: [references/tersine-cozme.md](references/tersine-cozme.md). Bir rakibin kimliği, konumlandırması ve fiyatı için `pazarlama:rakip-profili`; bir şirketin bütün kanallardaki içerik kalıplarını ve üslubunu okumak için `pazarlama:rakip-buyume-analizi`.
 
 ---
 
@@ -423,7 +423,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
 | Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | Lansman gününde sosyal medya | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
-| Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` (henüz yayımlanmadıysa orijinal paketteki `reverse-engineer-marketing`) |
+| Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` |
 | Basın ve medya | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Sosyal medyadan gelen kitleyi e-postayla beslemek | `pazarlama:eposta-akislari` |
 | WhatsApp'tan mesaj ve satış | `pazarlama:sms-ve-whatsapp` |

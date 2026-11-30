@@ -2,7 +2,7 @@
 
 Neyin işe yaradığını tahmin etmek yerine nişindeki en iyi performans gösteren içeriği sistemli biçimde incele ve kanıtlanmış kalıpları çıkar. **Tersine çözme** (reverse engineering), bitmiş bir işi parçalarına ayırıp nasıl yapıldığını anlamaktır; burada amaç kalıbı öğrenmek, içeriği kopyalamak değil.
 
-Kapsam: Bu dosya üreticilerin ve hesapların **sosyal medya gönderilerindeki** kalıplara bakar. Bir rakibin kim olduğunu, konumlandırmasını ve fiyatını çıkarmak için `pazarlama:rakip-profili`; bir şirketin bütün kanallardaki büyüme hamlelerini, huni ve içerik stratejisini okumak için `pazarlama:rakip-buyume-analizi` (henüz yayımlanmadıysa orijinal paketteki `reverse-engineer-marketing`).
+Kapsam: Bu dosya üreticilerin ve hesapların **sosyal medya gönderilerindeki** kalıplara bakar. Bir rakibin kim olduğunu, konumlandırmasını ve fiyatını çıkarmak için `pazarlama:rakip-profili`; bir şirketin bütün kanallardaki büyüme hamlelerini, huni ve içerik stratejisini okumak için `pazarlama:rakip-buyume-analizi`.
 
 ## İçindekiler
 - Altı adımlı çerçeve (Niş, Toplama, Analiz, Oyun kitabı, Ses, Dönüşüm)

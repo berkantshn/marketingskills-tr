@@ -354,7 +354,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 | Ne zaman devredilir | Skill |
 |---|---|
 | Profillerden karşılaştırma ve "X alternatifi" sayfaları yapmak | `pazarlama:karsilastirma-sayfalari` |
-| Bir rakibin nasıl büyüdüğünün tarihli incelemesi, hangi hamlelerin büyümeyle örtüştüğü, kopyalanacak oyunlar | `pazarlama:rakip-buyume-analizi` (henüz yayımlanmadıysa orijinal paketteki `reverse-engineer-marketing`) |
+| Bir rakibin nasıl büyüdüğünün tarihli incelemesi, hangi hamlelerin büyümeyle örtüştüğü, kopyalanacak oyunlar | `pazarlama:rakip-buyume-analizi` |
 | Satış için geniş hedef müşteri listesi kurmak (bu skill belirli rakipleri derin inceler; o ilk listeyi kurar) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
 | Yorumları ve topluluk sesini derinlemesine kazmak | `pazarlama:musteri-arastirmasi` |
 | Rakiplerin içerik boşluklarından kendi içerik planını yapmak | `pazarlama:icerik-stratejisi` |
