@@ -112,7 +112,7 @@ Google'ın yapay zekâ özellikleri yalnız kullanıcının yazdığı soruyu ce
 - Yapay zekâ eş anlamlıları ve anlam denkliğini anlar; uzun kuyruk varyantlardan çok konu otoritesi önemlidir.
 - Ana konuyu alt sorularıyla birlikte eksiksiz cevaplayan bir sayfa, dar sorgu başına sayfalardan daha sık bulunur.
 
-**Eylem:** İçerik planlarken yapay zekânın dağıtacağı 5-10 ilişkili sorguyu çıkar ve içeriğinin (ya da sitenin bütününün) bunları karşıladığından emin ol; her bilgi ailesi için tek bir sahip sayfa olsun (matris: [icerik-kaliplari.md](references/icerik-kaliplari.md)). ChatGPT de sorgu dağıtır; arka plan sorgularını tarayıcı geliştirici araçlarıyla görme yöntemi ve 5.6 sürümüyle "en iyi / karşılaştırma" kalıplarından `site:` ve "resmî" aramalarına kayış: [bicim-oynakligi.md](references/bicim-oynakligi.md). İçerik planı için `pazarlama:icerik-stratejisi` (henüz yayımlanmadıysa orijinal paketteki `content-strategy`).
+**Eylem:** İçerik planlarken yapay zekânın dağıtacağı 5-10 ilişkili sorguyu çıkar ve içeriğinin (ya da sitenin bütününün) bunları karşıladığından emin ol; her bilgi ailesi için tek bir sahip sayfa olsun (matris: [icerik-kaliplari.md](references/icerik-kaliplari.md)). ChatGPT de sorgu dağıtır; arka plan sorgularını tarayıcı geliştirici araçlarıyla görme yöntemi ve 5.6 sürümüyle "en iyi / karşılaştırma" kalıplarından `site:` ve "resmî" aramalarına kayış: [bicim-oynakligi.md](references/bicim-oynakligi.md). İçerik planı için `pazarlama:icerik-stratejisi`.
 
 ---
 
@@ -431,7 +431,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:analitik`**: Yapay zekâ asistanlarından gelen trafiği GA4'te ayırmak
 - **`pazarlama:metin-yazarligi`**: Hem okunur hem alıntılanabilir sayfa metni
 - **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
-- **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin üretileceği
+- **`pazarlama:icerik-stratejisi`**: Hangi içeriğin üretileceği
 - **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfası
 - **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı

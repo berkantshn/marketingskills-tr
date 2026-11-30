@@ -385,7 +385,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Uygulama mağazası sayfası ve yorum yönetimi | `pazarlama:uygulama-magazasi` |
 | Acı ve tetikleyici araştırmasıyla soğuk e-posta | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
 | Araştırmayı giden satış için ideal müşteri profiline çevirmek | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
-| Bulunan konulardan içerik planlamak | `pazarlama:icerik-stratejisi` (henüz yayımlanmadıysa orijinal paketteki `content-strategy`) |
+| Bulunan konulardan içerik planlamak | `pazarlama:icerik-stratejisi` |
 | Sürekli sosyal dinleme kurmak | `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
 | Araştırmadan çıkan bir varsayımı test etmek | `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`) |
 | Araştırmayı kapsamlı bir pazarlama planına taşımak; pazar büyüklüğü (TAM/SAM/SOM) | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |

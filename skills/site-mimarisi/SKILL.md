@@ -355,7 +355,7 @@ Merkez: /blog/e-ticaret-seo-rehberi (kapsamlı genel bakış)
 └── Uydu: /blog/site-ici-arama (merkeze geri bağlanır)
 ```
 
-Her uydu merkeze bağlanır, merkez bütün uydulara bağlanır, uydular da ilgili oldukları yerde birbirine bağlanır. Hangi konuların yazılacağı için `pazarlama:icerik-stratejisi` (henüz yayımlanmadıysa orijinal paketteki `content-strategy`).
+Her uydu merkeze bağlanır, merkez bütün uydulara bağlanır, uydular da ilgili oldukları yerde birbirine bağlanır. Hangi konuların yazılacağı için `pazarlama:icerik-stratejisi`.
 
 ### İç bağlantı kontrol listesi
 
@@ -427,7 +427,7 @@ Sayfa ilişkilerini ve menü bölgelerini gösteren diyagram. Gerektiğinde men�
 
 ## İlgili skill'ler
 
-- **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin yazılacağı ve konu kümeleri
+- **`pazarlama:icerik-stratejisi`**: Hangi içeriğin yazılacağı ve konu kümeleri
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Şablon ve veriyle çok sayıda sayfa (il/ilçe, entegrasyon, karşılaştırma)
 - **`pazarlama:seo-denetimi`**: Teknik SEO, XML site haritası, dizine ekleme, Türkçe slug, hreflang, yerel SEO
 - **`pazarlama:donusum-optimizasyonu`**: Tek tek sayfaların dönüşümü, sepet ve ödeme sayfası
