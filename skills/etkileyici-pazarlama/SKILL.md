@@ -46,8 +46,8 @@ Dosyada yoksa topla: hedef (bilinirlik, satış, içerik üretimi, güven), büt
 | **Ücretli etkileyici** | Üretici ücret karşılığı tanıtım içeriği paylaşır | Nakit (sabit veya karma) | Hızlı erişim, güven ödünç almak | Bu skill |
 | **Komisyonlu üretici** | Üretici satış başına komisyonla tanıtır | Performans (satış başı, gelir payı) | Ölçekte dönüşüm, düşük peşin risk | Bu skill + `pazarlama:tavsiye-programi` (kod, link, hakediş) |
 | **Hediye ürün gönderimi** | Paylaşım şartı olmadan ürün gönderilir | Yalnız ürün | Fiziksel ürün, nano ve mikro üretici, hacim | Bu skill |
-| **Marka elçisi programı** | Aylarca paylaşım yapan bir savunucu grubu | Karma veya ayrıcalık | Sürekli görünürlük, topluluk derinliği | Bu skill (aşağıda) + `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| **Kendiliğinden savunan müşteri** | Seni zaten kendiliğinden öneren müşteri | Yok | Samimiyet, en ucuz güven | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| **Marka elçisi programı** | Aylarca paylaşım yapan bir savunucu grubu | Karma veya ayrıcalık | Sürekli görünürlük, topluluk derinliği | Bu skill (aşağıda) + `pazarlama:topluluk-pazarlama` |
+| **Kendiliğinden savunan müşteri** | Seni zaten kendiliğinden öneren müşteri | Yok | Samimiyet, en ucuz güven | `pazarlama:topluluk-pazarlama` |
 
 Sağa gittikçe iş alışverişten ilişkiye döner: güven ucuzlar ve kalıcılaşır, ama ölçeklemek yavaşlar. Programların çoğu birkaçını karıştırır (erişim için birkaç ücretli büyük paylaşım, hediye ürünlü bir mikro üretici grubu, dönüşüm için komisyonlu bir katman).
 
@@ -179,7 +179,7 @@ Tek seferlik gönderiler yerine *sürekli* görünürlük istiyorsan bir program
 
 **Elçi programında etiket:** Ürün, indirim, komisyon veya başka bir menfaat alan elçinin paylaşımları da reklam etiketi gerektirir; kuralı programın koşullarına yaz. Elçiye verilen ödül ve komisyonun belge ve vergi tarafı için mali müşavire danış ([references/sozlesme-ve-odeme.md](references/sozlesme-ve-odeme.md)).
 
-Bu yelpazenin ücretsiz, topluluk odaklı ucu (rozetler, takdir, topluluk desteği) için `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`); komisyon altyapısı için `pazarlama:tavsiye-programi`.
+Bu yelpazenin ücretsiz, topluluk odaklı ucu (rozetler, takdir, topluluk desteği) için `pazarlama:topluluk-pazarlama`; komisyon altyapısı için `pazarlama:tavsiye-programi`.
 
 ## Sık yapılan hatalar
 
@@ -247,7 +247,7 @@ Telegram kanallarını denetleme seçenekleri (manuel önizleme, yöneticinin is
 | Keşif yapay zekâ aramasında olduysa | `pazarlama:yapay-zeka-seo` |
 | Bülten sponsor metni ve düzeltme | `pazarlama:metin-yazarligi`, `pazarlama:metin-duzeltme` |
 | Üreticiye ulaşma mesajı ve takip | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
-| Topluluk odaklı, ücretsiz savunucu programı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Topluluk odaklı, ücretsiz savunucu programı | `pazarlama:topluluk-pazarlama` |
 | Reklam etiketi, örtülü reklam, yorum kuralları, KVKK, çekiliş | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

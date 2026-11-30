@@ -80,7 +80,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Dağıtım getiren entegrasyon ve iş ortağı listelemeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
 | Kurucunun X'te açık geliştirme (build in public) güncellemeleri | `pazarlama:sosyal-medya` |
 | Kategorideki "nasıl yapılır" aramalarında sıralanan belgeler ve rehberler (yatırım tavsiyesi dili olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:programatik-seo` |
-| Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` |
 | Yeni özellik, zincir veya sezon için lansman dizisi | `pazarlama:lansman` |
 
 ## Sorulacak ölçütler

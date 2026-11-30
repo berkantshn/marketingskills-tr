@@ -259,7 +259,7 @@ Ramazan, Ramazan Bayramı ve Kurban Bayramı her yıl kayar; Efsane Cuma / Black
 - Paylaşımlarını kaynak göstererek paylaş.
 - Zamanla birlikte iş yap (podcast, ortak canlı yayın, ortak içerik).
 
-Topluluk kurma (grup, Discord, Telegram, forum) `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) işidir.
+Topluluk kurma (grup, Discord, Telegram, forum) `pazarlama:topluluk-pazarlama` işidir.
 
 ---
 
@@ -421,7 +421,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Video üretimi | `pazarlama:video` |
 | Görsel ve carousel tasarımı | `pazarlama:gorsel` |
 | Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
-| Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Topluluk kurma | `pazarlama:topluluk-pazarlama` |
 | Lansman gününde sosyal medya | `pazarlama:lansman` |
 | Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` |
 | Basın ve medya | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |

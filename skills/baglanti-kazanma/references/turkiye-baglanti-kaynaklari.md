@@ -93,7 +93,7 @@ Belediyeler (`.bel.tr`), kalkınma ajansları, destek kuruluşları ve diğer ka
 
 ## Topluluklar ve Türkçe Vikipedi
 
-- **Ekşi Sözlük, forumlar, Reddit, Discord, Telegram grupları:** Bağlantıdan çok anılma getirir. Kendi kimliğinle katıl ve şirketle bağını açıkla; sahte hesaplarla yazılan övgüler hem platform kurallarını hem tüketici yorumlarına ilişkin kuralları bozabilir. Ayrıntı: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`).
+- **Ekşi Sözlük, forumlar, Reddit, Discord, Telegram grupları:** Bağlantıdan çok anılma getirir. Kendi kimliğinle katıl ve şirketle bağını açıkla; sahte hesaplarla yazılan övgüler hem platform kurallarını hem tüketici yorumlarına ilişkin kuralları bozabilir. Ayrıntı: `pazarlama:topluluk-pazarlama`.
 - **Türkçe Vikipedi:** Kendi şirketin hakkında madde yazmak veya maddelere kendi siteni eklemek Vikipedi'nin çıkar çatışması kurallarıyla çelişir ve çoğu zaman geri alınır. Vikipedi'de görünmenin yolu, bağımsız kaynaklarda (haber, akademik yayın) yer almaktır.
 
 ## Türkiye kontrol listesi

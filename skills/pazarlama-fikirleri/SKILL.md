@@ -243,7 +243,7 @@ Kampanya fikirleri (77, 80, 84) Türkiye takvimine göre planlanır: Ramazan ve 
 | Etkileyici iş birlikleri (55, 126) | `pazarlama:etkileyici-pazarlama` |
 | Teklif, bonus, dönem kampanyası (77-86) | `pazarlama:teklif-tasarimi` |
 | Lansman (78-82) | `pazarlama:lansman` |
-| Topluluk (35-38, 61) | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Topluluk (35-38, 61) | `pazarlama:topluluk-pazarlama` |
 | Ortak pazarlama ve entegrasyon ortakları (56-63) | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
 | Etkinlikler ve fuarlar (65-72) | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
 | Basın ve halkla ilişkiler (59, 73-76) | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |

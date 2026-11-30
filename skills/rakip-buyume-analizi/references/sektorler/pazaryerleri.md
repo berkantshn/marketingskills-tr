@@ -79,7 +79,7 @@ Bu rehberi iki veya çok taraflı pazaryerleri ve gig (iş başı çalışma) pl
 | Boş arama sonuçlarında aday toplama veya bekleme listesi | `pazarlama:acilir-pencereler`, `pazarlama:donusum-optimizasyonu` |
 | Alıcının ana riskini kaldıran bir garanti | `pazarlama:teklif-tasarimi` |
 | Kazancı öne çıkaran arz toplama reklamları (kazanç iddiaları kanıtlanabilir olmalı) | `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi` |
-| Elde tutma ve ağızdan ağıza yayılma için arz tarafı topluluğu | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Elde tutma ve ağızdan ağıza yayılma için arz tarafı topluluğu | `pazarlama:topluluk-pazarlama` |
 | Hedefin bir pazaryerinde satıcı olarak nasıl öne çıktığını kendi mağazana uygulamak | `pazarlama:pazaryeri-listeleme` |
 
 ## Sorulacak ölçütler

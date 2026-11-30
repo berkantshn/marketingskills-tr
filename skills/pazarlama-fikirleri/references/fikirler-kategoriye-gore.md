@@ -190,11 +190,11 @@ ABD şirketlerinin adı geçen örnekler "global örnek"tir; Türkiye'de aynı s
 
 35. **Topluluk pazarlaması** (Community Marketing): Ürünün çevresinde topluluk kur ve besle: Slack grupları, Discord sunucuları, Facebook grupları.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de topluluklar çoğu zaman WhatsApp ve Telegram gruplarında toplanır. WhatsApp grubunda üyelerin telefon numaraları birbirine görünür; büyük topluluklarda duyuru kanalı veya numarayı göstermeyen bir platform seç. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`.
-    - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+    - Skill: `pazarlama:topluluk-pazarlama`
 
 36. **Quora pazarlaması** (Quora Marketing): İlgili sorulara gerçek uzmanlıkla cevap ver; ürünü yalnız doğal düştüğü yerde an.
     - Durum: **Uyarlanarak uygulanabilir.** Türkçe kitle küçüktür (30. fikir). Aynı yaklaşımı Türkçe soru sorulan forumlarda ve topluluklarda uygula; şirketle bağını gizleme (38. fikir).
-    - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+    - Skill: `pazarlama:topluluk-pazarlama`
 
 37. **Forumlardan dil araştırması** (Reddit Keyword Research): Kitlenin kullandığı gerçek dili Reddit'ten çıkar; acı noktalarını ve isteklerini keşfet.
     - Durum: **Uyarlanarak uygulanabilir.** Türkçe karşılıkları Ekşi Sözlük, Şikayetvar, pazaryeri ürün yorumları, Google yorumları ve sektör forumlarıdır. Kişi adı veya profil bağlantısıyla toplu veri toplamak (kazıma) KVKK sorusu doğurur: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`.
@@ -202,7 +202,7 @@ ABD şirketlerinin adı geçen örnekler "global örnek"tir; Türkiye'de aynı s
 
 38. **Forum ve topluluk pazarlaması** (Reddit Marketing): İlgili topluluklarda samimi biçimde yer al; önce değer ver.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de Reddit yerine Türkçe forumlar ve Ekşi Sözlük gibi platformlar öne çıkar. Şirket çalışanının kimliğini gizleyerek ürünü övmesi örtülü reklam riski taşır; bağını açıkça söyle. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (örtülü reklam).
-    - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+    - Skill: `pazarlama:topluluk-pazarlama`
 
 39. **LinkedIn kitlesi** (LinkedIn Audience): B2B erişim için LinkedIn'de kişisel marka kur. Düşünce liderliği otorite getirir.
     - Durum: **Türkiye'de uygulanabilir.** Türkiye'de B2B sosyal medyanın ana kanalıdır.
@@ -304,7 +304,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 61. **Ortak Slack kanalları** (Shared Slack Channels): İş ortakları ve müşterilerle ortak kanallar aç.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de B2B müşteriyle iletişim çoğu zaman WhatsApp grubunda yürür; kurumsal müşteride Slack veya Microsoft Teams. Kanala müşteri kişisel verisi taşınıyorsa erişimi sınırla.
-    - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+    - Skill: `pazarlama:topluluk-pazarlama`
 
 62. **Satış ortaklığı programı** (Affiliate Program): Tavsiye edenlere yapılandırılmış komisyon programı.
     - Durum: **Uyarlanarak uygulanabilir.** Bireylere yapılan komisyon ödemelerinin vergi ve belge düzeni ile komisyonlu bağlantının reklam olarak belirtilmesi teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, `references/reklam-ve-etkileyici.md`.
@@ -316,7 +316,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 64. **Topluluk sponsorluğu** (Community Sponsorship): İlgili topluluklara, bültenlere veya yayınlara sponsor ol.
     - Durum: **Uyarlanarak uygulanabilir.** Sponsorlu içerik reklam olduğu anlaşılacak biçimde işaretlenir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (örtülü reklam).
-    - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+    - Skill: `pazarlama:topluluk-pazarlama`
 
 ---
 
@@ -550,11 +550,11 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 116. **Hibe ve destek programı** (Grants as Marketing): Müşterilere veya topluluk üyelerine hibe ver.
      - Durum: **Uyarlanarak uygulanabilir.** Seçimi önceden ilan edilen ölçütlerle yap (kura değil); bireylere yapılan ödemelerin vergi ve belge düzeni teyit listesindedir, mali müşavirle kur. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`. Ücretsiz ürün kredisi vermek nakit hibeden daha basittir.
-     - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+     - Skill: `pazarlama:topluluk-pazarlama`
 
 117. **Ürün yarışmaları** (Product Competitions): Ürününün kullanıldığı yarışmalara sponsor ol.
      - Durum: **Uyarlanarak uygulanabilir.** Kazananı jüri ve ilan edilen ölçütler belirlerse çekiliş izni kural olarak gerekmez; kura varsa gerekir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` (izin gerekmeyen durumlar).
-     - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+     - Skill: `pazarlama:topluluk-pazarlama`
 
 118. **Ünlüden kişisel video** (Cameo Marketing): Orijinal pakete göre Cameo gibi servislerden ünlülere kişiye özel mesaj kaydettir.
      - Durum: **Uyarlanarak uygulanabilir.** Türk ünlülerine bu tür servislerde ulaşılıp ulaşılamayacağını kontrol et; çoğu durumda ünlüyle veya menajeriyle doğrudan anlaşma gerekir. Paylaşım reklam etiketi taşır ve kişinin görüntüsünü kullanma iznini sözleşmeye yaz. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/telif-ve-marka.md`.
@@ -633,7 +633,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 134. **Sertifika programları** (Certifications): Uzmanlığı belgeleyen sertifika programları oluştur.
      - Durum: **Türkiye'de uygulanabilir.** Belge, resmî kurum onayı veya akreditasyon izlenimi vermesin; "[Marka] sertifikası" gibi neyi belgelediği açık bir ad kullan. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (yanıltmama).
-     - Skill: `pazarlama:ilk-kullanim`, `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+     - Skill: `pazarlama:ilk-kullanim`, `pazarlama:topluluk-pazarlama`
 
 135. **Pazarlama olarak destek** (Support as Marketing): Olağanüstü destek, müşterinin anlattığı hikâyelere dönüşür.
      - Durum: **Türkiye'de uygulanabilir.** Türkiye'de Şikayetvar'daki hızlı ve çözümlü cevaplar destek kalitesini herkese gösterir.
@@ -641,7 +641,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 136. **Geliştirici ilişkileri** (Developer Relations): Geliştirici topluluklarıyla ilişki kur.
      - Durum: **Türkiye'de uygulanabilir.** Türkçe belge, örnek kod ve yerel geliştirici buluşmaları fark yaratır.
-     - Skill: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+     - Skill: `pazarlama:topluluk-pazarlama`
 
 ---
 

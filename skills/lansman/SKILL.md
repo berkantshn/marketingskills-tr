@@ -59,7 +59,7 @@ Kanal senin (kitle olmasa da). Algoritma veya platform kuralı araya girmeden do
 **Kitleye göre 1-2 tanesiyle başla:**
 - Sektörde nitelikli Türkçe içerik azsa → blog
 - İnsanlar doğrudan haber almak istiyorsa → e-posta (ticari ileti onayıyla, aşağıda "Bekleme listesi")
-- Etkileşim önemliyse → topluluk (`pazarlama:topluluk-pazarlama`, henüz yayımlanmadıysa orijinal paketteki `community-marketing`)
+- Etkileşim önemliyse → topluluk (`pazarlama:topluluk-pazarlama`)
 
 **Global örnek, Superhuman:** Orijinal pakete göre talebi yalnız davetle girilen bir bekleme listesi ve birebir kurulum görüşmeleriyle yarattı; her yeni kullanıcıya canlı demo yapıldı. Bu, ayrıcalık hissi ve ağızdan ağıza yayılma yarattı; hepsi sahip olunan ilişkiler üzerinden.
 
@@ -262,7 +262,7 @@ Türkiye'deki müşteriye ulaşmak için yerel yayınlara ve topluluklara git. R
 
 Form veya başvuru göndermek haber yapılacağı anlamına gelmez; yayın haber değerine kendisi karar verir. Haber değeri taşıyan bir şey götür: yeni ürün, yatırım, ilk büyük müşteri, özgün veri. Ücretli tanıtım yazısı reklam olduğu anlaşılacak biçimde yayımlanır (örtülü reklam yasağı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, hukuki tavsiye değildir). Basın bülteni, gazeteci listesi ve medya ilişkileri: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`). Diğer teknoloji yayınlarının adresleri: `tools/TURKIYE.md` → "Girişim medyası ve dizinleri".
 
-**Topluluklar:** Sektörünün Türkçe toplulukları (Discord, Telegram ve WhatsApp grupları, LinkedIn grupları, meetup'lar, sektör dernekleri) lansmanda Product Hunt'tan daha nitelikli kitle getirebilir. Önce katkı ver, sonra duyur; grup kurallarına uy, toplu özel mesaj atma. Ekşi Sözlük ve forumlarda markanın kendini müşteri gibi göstermesi örtülü reklam riskidir. Ayrıntı: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`). Webinar ve meetup ile lansman: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`).
+**Topluluklar:** Sektörünün Türkçe toplulukları (Discord, Telegram ve WhatsApp grupları, LinkedIn grupları, meetup'lar, sektör dernekleri) lansmanda Product Hunt'tan daha nitelikli kitle getirebilir. Önce katkı ver, sonra duyur; grup kurallarına uy, toplu özel mesaj atma. Ekşi Sözlük ve forumlarda markanın kendini müşteri gibi göstermesi örtülü reklam riskidir. Ayrıntı: `pazarlama:topluluk-pazarlama`. Webinar ve meetup ile lansman: `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`).
 
 Medya kapıları, duyuru zamanlaması ve basına giden metnin ayrıntısı: [references/turkiye-lansman-rehberi.md](references/turkiye-lansman-rehberi.md).
 
