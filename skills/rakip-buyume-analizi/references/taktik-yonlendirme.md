@@ -58,7 +58,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Terk edilen sepet veya terk edilen kayıt akışı (Huni çözümleme) | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | Test (quiz) veya webinar hunisi (Huni çözümleme) | `pazarlama:lead-miknatisi`, `pazarlama:etkinlikler`* | Lead toplama varlığı döngüsü (lead-capture-asset loop) |
 | Rakip adlarına verilen reklamlar (Huni çözümleme) | `pazarlama:reklam-yonetimi`, `pazarlama:karsilastirma-sayfalari` | Ücretli arama sorgusu kazıma döngüsü (paid-search query-mining loop) |
-| Bir sektör rehberinden gelen sektöre özgü taktik | Rehberin adını verdiği skill | Rehberin taktiğinin gerektirdiği döngü, varsa |
+| Bir sektör rehberinden ([sektorler/](sektorler/), eşleme tablosu SKILL.md 1. aşamada) gelen sektöre özgü taktik | Rehberin adını verdiği skill; düzenlenmiş sektörlerde önce rehberin başındaki uyarı | Rehberin taktiğinin gerektirdiği döngü, varsa |
 
 Her taktiğin ölçütü de izlenmelidir. Kullanıcı bugün ölçemiyorsa isteme bir `pazarlama:analitik` adımı ekle.
 

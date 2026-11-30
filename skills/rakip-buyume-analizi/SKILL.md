@@ -106,40 +106,40 @@ node scripts/teardown.mjs detect hedef.example                 # olası sektör 
 
 Sektörü kullanıcıyla doğrula. Her sektör rehberi, o sektörde önemli olan sinyalleri, kaynakları, birinci elden kontrolleri, kopyalama sınırlarını, taktikleri ve ölçütleri ekler. Bir şirkete iki rehber gerekebilir (yerel hizmetler için bir pazaryeri: ikisini de yükle).
 
-Sektör rehberleri (`references/sektorler/*.md`, B ve C parçalarında eklenecek): bu dosyalar henüz pakette yoksa sektöre özgü kontrolleri bu skill'in genel aşamalarıyla yap ve oyun planının yöntem notlarına "sektör rehberi kullanılmadı" yaz. `detect` çıktısındaki paket adlarının Türkçe dosya karşılıkları:
+Sektör rehberleri `references/sektorler/` klasöründedir; her biri yöntemin yanında bir "Türkiye notu" (yerel kaynaklar ve kanallar) taşır, düzenlenmiş sektörlerde en başta bir uyarı vardır. Tabloda bağlantısı olmayan bir sektörün rehberi henüz pakette yoksa sektöre özgü kontrolleri bu skill'in genel aşamalarıyla yap ve oyun planının yöntem notlarına "sektör rehberi kullanılmadı" yaz. `detect` çıktısındaki paket adlarının Türkçe dosya karşılıkları:
 
 | Sektör | `detect` adı | Rehber dosyası |
 |---|---|---|
 | SaaS (ürün odaklı büyüme, satış odaklı, geliştirici araçları, yapay zekâ uygulamaları) | `saas` | `saas.md` |
-| E-ticaret ve doğrudan tüketiciye satış (DTC) | `ecommerce-dtc` | `e-ticaret-dtc.md` |
-| Tüketici donanımı ve kitle fonlaması | `consumer-hardware` | `tuketici-donanimi.md` |
-| Hızlı tüketim, gıda ve içecek | `cpg-food-beverage` | `hizli-tuketim-gida-icecek.md` |
+| E-ticaret ve doğrudan tüketiciye satış (DTC) | `ecommerce-dtc` | [e-ticaret-dtc.md](references/sektorler/e-ticaret-dtc.md) |
+| Tüketici donanımı ve kitle fonlaması | `consumer-hardware` | [tuketici-donanimi.md](references/sektorler/tuketici-donanimi.md) |
+| Hızlı tüketim, gıda ve içecek | `cpg-food-beverage` | [hizli-tuketim-gida-icecek.md](references/sektorler/hizli-tuketim-gida-icecek.md) |
 | Perakende ve çok kanallı satış | `retail` | `perakende.md` |
-| Franchise (şube büyümesi ve franchise satışı) | `franchising` | `franchise.md` |
+| Franchise (şube büyümesi ve franchise satışı) | `franchising` | [franchise.md](references/sektorler/franchise.md) |
 | Yerel ve ev hizmetleri | `local-services` | `yerel-hizmetler.md` |
 | Konut güneş enerjisi ve ev enerjisi | `solar-home-energy` | `gunes-ev-enerjisi.md` |
-| Sağlık | `healthcare` | `saglik.md` |
-| Bakım hizmetleri (yaşlı bakımı, evde bakım, çocuk bakımı) | `care-services` | `bakim-hizmetleri.md` |
-| Spor ve sağlıklı yaşam | `fitness-wellness` | `spor-saglikli-yasam.md` |
+| Sağlık | `healthcare` | [saglik.md](references/sektorler/saglik.md) |
+| Bakım hizmetleri (yaşlı bakımı, evde bakım, çocuk bakımı) | `care-services` | [bakim-hizmetleri.md](references/sektorler/bakim-hizmetleri.md) |
+| Spor ve sağlıklı yaşam | `fitness-wellness` | [spor-saglikli-yasam.md](references/sektorler/spor-saglikli-yasam.md) |
 | Hukuk ve mesleki hizmetler | `legal-professional-services` | `hukuk-mesleki-hizmetler.md` |
 | Gayrimenkul | `real-estate` | `gayrimenkul.md` |
-| Finans (bankacılık, kredi, kart, varlık yönetimi) | `finance` | `finans.md` |
+| Finans (bankacılık, kredi, kart, varlık yönetimi) | `finance` | [finans.md](references/sektorler/finans.md) |
 | Sigorta | `insurance` | `sigorta.md` |
-| Kripto ve web3 | `crypto-web3` | `kripto-web3.md` |
-| Şans oyunları ve bahis | `gambling-betting` | `sans-oyunlari-bahis.md` |
+| Kripto ve web3 | `crypto-web3` | [kripto-web3.md](references/sektorler/kripto-web3.md) |
+| Şans oyunları ve bahis | `gambling-betting` | [sans-oyunlari-bahis.md](references/sektorler/sans-oyunlari-bahis.md) |
 | Düzenlenmiş ürünler (alkol, tütün ve nikotin ürünleri, silah gibi) | `regulated-goods` | `duzenlenmis-urunler.md` |
 | Üretim ve sanayi | `manufacturing-industrial` | `uretim-sanayi.md` |
 | Lojistik ve taşımacılık | `logistics-transportation` | `lojistik-tasimacilik.md` |
-| Otomotiv | `automotive` | `otomotiv.md` |
-| Kamu teknolojisi ve kamu sektörü | `govtech-public-sector` | `kamu-teknolojisi.md` |
-| Ajanslar ve B2B hizmetler | `agencies-b2b-services` | `ajanslar-b2b-hizmetler.md` |
+| Otomotiv | `automotive` | [otomotiv.md](references/sektorler/otomotiv.md) |
+| Kamu teknolojisi ve kamu sektörü | `govtech-public-sector` | [kamu-teknolojisi.md](references/sektorler/kamu-teknolojisi.md) |
+| Ajanslar ve B2B hizmetler | `agencies-b2b-services` | [ajanslar-b2b-hizmetler.md](references/sektorler/ajanslar-b2b-hizmetler.md) |
 | Kâr amacı gütmeyen kuruluşlar | `nonprofit` | `kar-amaci-gutmeyen.md` |
 | Pazaryerleri | `marketplaces` | `pazaryerleri.md` |
 | Mobil uygulamalar ve mobil oyunlar | `mobile-apps-games` | `mobil-uygulama-oyun.md` |
-| PC ve konsol oyunları | `games-pc-console` | `pc-konsol-oyunlari.md` |
-| Eğitim | `education` | `egitim.md` |
+| PC ve konsol oyunları | `games-pc-console` | [pc-konsol-oyunlari.md](references/sektorler/pc-konsol-oyunlari.md) |
+| Eğitim | `education` | [egitim.md](references/sektorler/egitim.md) |
 | Konaklama ve seyahat | `hospitality-travel` | `konaklama-seyahat.md` |
-| Etkinlik ve eğlence | `events-entertainment` | `etkinlik-eglence.md` |
+| Etkinlik ve eğlence | `events-entertainment` | [etkinlik-eglence.md](references/sektorler/etkinlik-eglence.md) |
 | Medya ve içerik üreticileri | `media-creators` | `medya-icerik-ureticileri.md` |
 
 **Düzenlenmiş sektörler** (şans oyunları ve bahis, kripto, sağlık, alkol ve tütün gibi düzenlenmiş ürünler, finans, sigorta): Türkiye'de bu sektörlerde reklam ve pazarlama ciddi biçimde kısıtlıdır. Hedefin büyüme hamlelerini "biz de yapalım" diye okuma; her taktikten önce `pazarlama:pazarlama-mevzuati` skill'ine bak, konu orada yoksa hukukçuya danış (hukuki tavsiye değildir). Yasa dışı faaliyet yürüten (ör. lisanssız bahis) bir sitenin pazarlamasını örnek alınacak model olarak inceleme.
@@ -374,6 +374,8 @@ Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama 
 
 ## Uyarlama notları
 
-Evrensel bölümler (başlamadan önce, modlar, kanıt standardı, dokuz aşama, izleme modu, çıktı biçimi, sık hatalar, sorular, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu, `rakip-profilleri/` profilini okuma adımı eklendi. Değiştirilenler: çıktı klasörü `teardowns/` → `buyume-analizleri/` (aynı `<rakip-kisa-ad>`, eski klasörü okuma notu), dosya adları Türkçe (`playbook.md` → `oyun-plani.md`, `moves.csv` → `hamleler.csv`, `traffic.csv` → `trafik.csv`; betiğin okuduğu CSV sütun adları İngilizce kaldı); varsayılan ülke ABD → Türkiye; dolar tavanı "orijinal pakette 5 ABD doları, aracın para biriminde konuş" oldu; Observed/Inferred/Not found → Gözlem/Çıkarım/Bulunamadı, moves/plays/playbook → hamle/taktik/oyun planı. Eklenenler: "Türkiye'de kaynaklar ve betiğin sınırları" (spec §5.2: `filings`, `cfpb`, `fdic` yalnız ABD şirketleri; yerine KAP, Ticaret Sicili Gazetesi, Şikayetvar, iş ilanı siteleri, pazaryeri mağaza sayfaları, Wayback Machine yöntem olarak, ayrıntı `rakip-profili/references/turkiye-kaynaklari.md`'ye yönlendirildi; betiğin TL fiyat, Türkçe sektör tespiti, Türkçe şikâyet terimleri, iş ilanı panosu ve Shopify sınırları betiğin koduna bakılarak yazıldı), pazaryeri edinme satırı, düzenlenmiş sektör uyarısı, "Aldatma yok" ve "İftira yok, doğrulanmamış hikâye yok" kuralları (orijinalden sıkı: kullanım koşulları rakip kaydını yasaklıyorsa kaydolunmaz), "Mevzuat dokunan noktalar" (yalnız `pazarlama-mevzuati` bağlantılarıyla); kurgu aciliyete ilişkin ABD düzenleyici atfı ve ABD/AB karşılaştırmalı reklam notu Türk mevzuatı bağlantılarıyla değiştirildi; dolar örnekleri TL'ye çevrildi. Sektör paketleri tablosu `detect` adı → Türkçe dosya adı eşlemesine dönüştü; rehberler (`industries/` → `sektorler/`) B ve C parçalarında eklenecek. Referanslar Türkçe adlarla uyarlandı: `content-teardown` → `icerik-cozumlemesi`, `data-sources` → `veri-kaynaklari`, `funnel-hack` → `huni-cozumlemesi`, `go-inside` → `urunun-icinden`, `hidden-signals` → `gizli-sinyaller`, `landscape` → `rekabet-haritasi`, `play-routing` → `taktik-yonlendirme`, `playbook-template` → `oyun-plani-sablonu`, `team-voices` → `ekip-sesleri`, `timeline-analysis` → `zaman-cizelgesi-analizi`, `weak-spots` → `zayif-noktalar`. `scripts/teardown.mjs` değiştirilmeden kopyalandı; `evals/` taşınmadı; çıkarılan bölüm yok.
+Evrensel bölümler (başlamadan önce, modlar, kanıt standardı, dokuz aşama, izleme modu, çıktı biçimi, sık hatalar, sorular, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu, `rakip-profilleri/` profilini okuma adımı eklendi. Değiştirilenler: çıktı klasörü `teardowns/` → `buyume-analizleri/` (aynı `<rakip-kisa-ad>`, eski klasörü okuma notu), dosya adları Türkçe (`playbook.md` → `oyun-plani.md`, `moves.csv` → `hamleler.csv`, `traffic.csv` → `trafik.csv`; betiğin okuduğu CSV sütun adları İngilizce kaldı); varsayılan ülke ABD → Türkiye; dolar tavanı "orijinal pakette 5 ABD doları, aracın para biriminde konuş" oldu; Observed/Inferred/Not found → Gözlem/Çıkarım/Bulunamadı, moves/plays/playbook → hamle/taktik/oyun planı. Eklenenler: "Türkiye'de kaynaklar ve betiğin sınırları" (spec §5.2: `filings`, `cfpb`, `fdic` yalnız ABD şirketleri; yerine KAP, Ticaret Sicili Gazetesi, Şikayetvar, iş ilanı siteleri, pazaryeri mağaza sayfaları, Wayback Machine yöntem olarak, ayrıntı `rakip-profili/references/turkiye-kaynaklari.md`'ye yönlendirildi; betiğin TL fiyat, Türkçe sektör tespiti, Türkçe şikâyet terimleri, iş ilanı panosu ve Shopify sınırları betiğin koduna bakılarak yazıldı), pazaryeri edinme satırı, düzenlenmiş sektör uyarısı, "Aldatma yok" ve "İftira yok, doğrulanmamış hikâye yok" kuralları (orijinalden sıkı: kullanım koşulları rakip kaydını yasaklıyorsa kaydolunmaz), "Mevzuat dokunan noktalar" (yalnız `pazarlama-mevzuati` bağlantılarıyla); kurgu aciliyete ilişkin ABD düzenleyici atfı ve ABD/AB karşılaştırmalı reklam notu Türk mevzuatı bağlantılarıyla değiştirildi; dolar örnekleri TL'ye çevrildi. Sektör paketleri tablosu `detect` adı → Türkçe dosya adı eşlemesine dönüştü; rehberler `industries/` → `sektorler/` (aşağıya bak). Referanslar Türkçe adlarla uyarlandı: `content-teardown` → `icerik-cozumlemesi`, `data-sources` → `veri-kaynaklari`, `funnel-hack` → `huni-cozumlemesi`, `go-inside` → `urunun-icinden`, `hidden-signals` → `gizli-sinyaller`, `landscape` → `rekabet-haritasi`, `play-routing` → `taktik-yonlendirme`, `playbook-template` → `oyun-plani-sablonu`, `team-voices` → `ekip-sesleri`, `timeline-analysis` → `zaman-cizelgesi-analizi`, `weak-spots` → `zayif-noktalar`. `scripts/teardown.mjs` değiştirilmeden kopyalandı; `evals/` taşınmadı; çıkarılan bölüm yok.
+
+Sektör rehberleri: alfabetik ilk 16 rehber (`agencies-b2b-services`'ten `healthcare`'e) eklendi. Yöntem (tanıma, büyüme sürücüleri, sinyaller, içeriden bakma, kopyalama sınırları, taktikler, ölçütler) korundu; her birine "Türkiye notu" (yerel platformlar, veri kaynakları, tipik kanallar ve orijinal rehbere bağlantı veren "Yurt dışına satış yapıyorsan" satırı) eklendi. ABD'ye özgü kaynaklar (SEC, CFPB, FDIC, FDD, SBA, CMS, NPI, USAspending, GSA, NHTSA, FCC) "yalnız ABD" diye işaretlendi; Türkiye karşılıkları yöntem olarak verildi (KAP, Ticaret Sicili Gazetesi, Şikayetvar, EKAP, DMO kataloğu, ODMD bültenleri, BDDK sektör verisi, YÖK Atlas). ABD yasa ve düzenleyici atıfları çevrilmedi; yerine `pazarlama-mevzuati` referans bağlantıları, mevzuat skill'inin sessiz kaldığı yerde temkinli ifade konuldu. Düzenlenmiş rehberlerin (kripto-web3, finans, sans-oyunlari-bahis, saglik, bakim-hizmetleri; hizli-tuketim-gida-icecek içinde alkol, tütün ve takviye) başına "Türkiye'de düzenlenmiş alan" uyarısı eklendi: kripto için yalnız SPK'nın "Faaliyette Bulunanlar Listesi" sayfasının söyledikleri, bahis için yalnız 7258 sayılı Kanun metninin söyledikleri aktarıldı; bahis rehberi yetkili operatörlerin ve bahsin yasal olduğu yabancı pazarların analiziyle sınırlandı, yetkisiz sitelere kayıt ve oyun yasaklandı. Platform politikası ve araç iddiaları "orijinal pakete göre" işaretlendi; ABD şirket örneği yoktu, Türk şirketi örneği eklenmedi. Kalan 15 rehber sonraki parçada eklenecek; o zamana kadar tabloda bağlantısız kalır.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — reverse-engineer-marketing v1.2.0 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

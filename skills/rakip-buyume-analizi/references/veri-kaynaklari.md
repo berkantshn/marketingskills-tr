@@ -35,7 +35,7 @@ Her aşamanın kanıtı nereden gelir. Arama ve trafik verisinde skill belli bir
 | `subdomains <alan-adı>` | Sertifika kayıtlarından alt alan adları ve ilk görülme tarihleri; önizleme ve test adları süzülmüş | Çalışır |
 | `ads <ad> --domain <alan-adı>` | Şirket için Meta, Google, LinkedIn ve TikTok reklam kütüphanesi bağlantıları | Bağlantılar açılır; ülke filtresini Türkiye'ye elle ayarla |
 | `sc-ads <ad> --domain <alan-adı>` | ScrapeCreators üzerinden yayındaki Meta, Google ve TikTok reklamları (`SCRAPECREATORS_API_KEY` gerekir; `--dry-run` istekleri gösterir) | `--country TR` ver; kapsam kütüphaneye göre değişir |
-| `detect <alan-adı>` | Olası sektör paketleri ve gerekçeleri (betikler, sayfa metni, şema türleri) | Sayfa metni kalıpları İngilizce; Türkçe sitede sektörü elle belirle |
+| `detect <alan-adı>` | Olası sektör paketleri ve gerekçeleri (betikler, sayfa metni, şema türleri) | Sayfa metni kalıpları İngilizce; Türkçe sitede sektörü elle belirle. Paket adı → Türkçe rehber eşlemesi SKILL.md 1. aşamadaki tabloda, rehberler [sektorler/](sektorler/) klasöründe |
 | `shopify <alan-adı>` | Herkese açık Shopify kataloğu: oluşturulma tarihli ürünler, fiyat ve indirim işaretleri, çok satan sırası, kurulu uygulamalar | Yalnız Shopify mağazaları |
 | `experiments <alan-adı>` | İstemci tarafı test araçları ve okunabilir Optimizely ile GrowthBook yapılandırma adları | Çalışır |
 | `phones <adres>` | Sayfadaki telefon numaraları, çağrı takibi araçları ve tarayıcıda kontrol için UTM'li adresler | Çağrı takibi imzaları orijinal paketin araçlarıdır; WhatsApp bağlantılarına elle bak |

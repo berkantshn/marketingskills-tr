@@ -153,7 +153,7 @@ Bunlar taktik listesine girmez. Başka nedenlerle yine işe yaramayacak belirli 
 - **Açılan hesaplar ve alınan demolar:** [tarihleriyle, kimin adına]
 - **Kullanım koşulları nedeniyle atlanan adımlar:**
 - **Kullanılmayan komutlar:** [ör. `filings`, `cfpb`, `fdic` yalnız ABD şirketlerinde çalıştığı için; yerine kullanılan Türkiye kaynakları]
-- **Sektör rehberi:** [kullanılan rehber veya "kullanılmadı"]
+- **Sektör rehberi:** [kullanılan rehber, ör. `sektorler/e-ticaret-dtc.md`, veya "kullanılmadı"]
 - **Çıkarım iddiaları:**
 - **Veri maliyeti:** [toplam ve aşama başına, sağlayıcının para biriminde]
 ```
