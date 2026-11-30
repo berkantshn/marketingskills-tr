@@ -47,7 +47,7 @@ Sonuçları okumadan önce karıştırıcı etkenleri listele: kampanyalar, lans
 
 Elindekinin üç şeyden hangisi olduğunu söyle: **gözlem** ("değişiklikten sonra marka araması %18 arttı"), **ilişki** ("yapay zekâda daha çok anılan sayfalar daha çok doğrudan ziyaret aldı") veya **nedensel sonuç** ("kontrol sayfaları kıpırdamadı, müdahale edilen sayfalar arttı"). AEO raporlarının çoğu yalnız ilk ikisini destekler; bunu açıkça yaz.
 
-Panel ve beyana dayalı veride kişisel verileri koru: küçük grupları birleştirerek raporla, onay ve saklama kurallarına uy. KVKK aydınlatma ve açık rıza kuralları için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir). Farklı kanalların payını uzlaştırmak için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Panel ve beyana dayalı veride kişisel verileri koru: küçük grupları birleştirerek raporla, onay ve saklama kurallarına uy. KVKK aydınlatma ve açık rıza kuralları için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir). Farklı kanalların payını uzlaştırmak için `pazarlama:atif-modeli`.
 
 ---
 

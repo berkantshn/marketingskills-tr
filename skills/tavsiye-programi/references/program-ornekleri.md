@@ -171,7 +171,7 @@ Gelir ve maliyet için aynı kohortu ve gözlem penceresini kullan. Net gelir ia
 
 **Örnek marj kontrolü (kurgusal rakamlar):** Tavsiyeyle gelen 100.000 TL net gelir, %20 katkı marjıyla program maliyeti öncesi 20.000 TL katkı verir. Program maliyeti 30.000 TL ise getiri (20.000 - 30.000) / 30.000 = **−%33,3** olur; oysa "gelir eksi program maliyeti" oranı +%233,3 görünür. Gelir kâr değildir; bkz. [Google'ın yatırım getirisi açıklaması](https://support.google.com/google-ads/answer/1722066?hl=tr) (Türkçe; getiriyi net kârın maliyete oranı olarak tanımlar).
 
-Tavsiye atfı, tavsiyeyle gelen satışların hepsinin artımsal (program olmasa gelmeyecek) olduğunu kanıtlamaz. Karşı olguyu uygun bir kontrol grubu (holdout) veya savunulabilir başka bir tasarımla tahmin et. Elinde yalnız atfedilmiş satışlar varsa sonucu **atfedilmiş katkı getirisi** diye adlandır, artımsallık varsayımını yaz ve nedensel program getirisi iddia etme. Gözlenen nakit geri dönüşü, öngörülen yaşam boyu katkıdan ayır. Ayrıntı: `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Tavsiye atfı, tavsiyeyle gelen satışların hepsinin artımsal (program olmasa gelmeyecek) olduğunu kanıtlamaz. Karşı olguyu uygun bir kontrol grubu (holdout) veya savunulabilir başka bir tasarımla tahmin et. Elinde yalnız atfedilmiş satışlar varsa sonucu **atfedilmiş katkı getirisi** diye adlandır, artımsallık varsayımını yaz ve nedensel program getirisi iddia etme. Gözlenen nakit geri dönüşü, öngörülen yaşam boyu katkıdan ayır. Ayrıntı: `pazarlama:atif-modeli`.
 
 **Ayrı izle:**
 - Tavsiyeyle gelen müşteri başına maliyet (tavsiye CAC'si)

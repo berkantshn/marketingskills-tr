@@ -74,4 +74,4 @@ Bu, [b2b-ucretli-reklam-rehberi.md](b2b-ucretli-reklam-rehberi.md) içindeki ba�
 
 ---
 
-*Kaynak: Corey Haines, *Founding Marketing*, 7. bölüm ("Spend budget where customers spend their time"). Geri ödeme hedefleri ve Baremetrics'in ilk 3 ay ayrılma bulgusu pratisyenlerin bildirdiği değerlerdir; kendi kohort verine göre yeniden ayarla. CAC girdilerinin atfı için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`); ARPU ve paket yapısını belirlemek için `pazarlama:fiyatlandirma`.*
+*Kaynak: Corey Haines, *Founding Marketing*, 7. bölüm ("Spend budget where customers spend their time"). Geri ödeme hedefleri ve Baremetrics'in ilk 3 ay ayrılma bulgusu pratisyenlerin bildirdiği değerlerdir; kendi kohort verine göre yeniden ayarla. CAC girdilerinin atfı için `pazarlama:atif-modeli`; ARPU ve paket yapısını belirlemek için `pazarlama:fiyatlandirma`.*

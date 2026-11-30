@@ -305,7 +305,7 @@ Orijinal paket ABD e-ticaret markaları için şu kıyasları verir: e-posta abo
 - Dönüşüm atfı: SMS'ten gelen oturumlar, son tıklama geliri, destekli dönüşümler
 - Yaşam boyu değer (LTV) farkı: SMS onaylı müşteriler ile yalnız e-posta onaylılar (onay verenler zaten daha bağlı olabilir; farkın tamamını kanala yazma)
 
-Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli`.
 
 ### Neyi A/B test et
 - Gönderim saati (öğleden sonra / akşam)

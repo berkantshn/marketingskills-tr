@@ -307,7 +307,7 @@ Haftayı bir dakikalık paydaş özetiyle kapat: hedefe göre sonuçlar (yeşil/
 - UTM parametrelerini tutarlı kullan (Türkçe karakter kullanma; `pazarlama:analitik`)
 - Platform verisini GA4 ve sipariş paneliyle/CRM'le karşılaştır
 - Yalnız platform EBM'sine değil, karma müşteri edinme maliyetine bak
-- Modeller ve kanallar arası kredi: `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`)
+- Modeller ve kanallar arası kredi: `pazarlama:atif-modeli`
 
 ### Marka ve marka dışı (ayrı ölç)
 
@@ -425,7 +425,7 @@ Her platform için ayrı API yerine birkaç reklam hesabını tek bağlantıdan 
 - **`pazarlama:metin-yazarligi`**: açılış sayfası metni; **`pazarlama:metin-duzeltme`**: Türkçe metin denetimi
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti)
 - **`pazarlama:fiyatlandirma`**: geri ödeme hesabını belirleyen ARPU ve paket yapısı
-- **`pazarlama:atif-modeli`** (henüz yayımlanmadıysa orijinal paketteki `attribution`): karma müşteri edinme maliyeti girdileri ve kanallar arası kredi
+- **`pazarlama:atif-modeli`**: karma müşteri edinme maliyeti girdileri ve kanallar arası kredi
 - **`pazarlama:ab-testi`**: açılış sayfası testleri ve durdurma kuralları
 - **`pazarlama:yapisal-veri`**: ürün yapısal verisi ve Merchant Center feed alanları
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamlardan sonraki mesajlaşma kuralları

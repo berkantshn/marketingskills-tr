@@ -73,7 +73,7 @@ Ortak kohortunu düzenli incele: etkin olmayan ortakların malzemeye veya daha n
 
 Aktif yerleşimleri, kabul edilen dönüşümleri, tahsil edilen uygun geliri, kohort bazında iade ve kaybı, beklemede/ödenecek/ödenmiş komisyonları, toplam program maliyetini ve katkıyı raporla. Yeni müşterileri, mevcut müşterinin üst pakete geçişinden ve son anda kupon dokunuşlarından ayrı tut. Ham ortak tıklamalarını optimize etmek yerine edinme kalitesini tutundurmaya kadar izle.
 
-Mümkünse sınırlı bir ortak açılışını veya kontrol grubunu eşdeğer, uygulanmamış bir kohortla karşılaştır. Gözleme dayalı karşılaştırmaları ve atıf sınırlarını dürüstçe etiketle. Çerez veya kod atfı pay verir; ortak olmasa ne olacağını kanıtlayamaz. Ayrıntı: `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Mümkünse sınırlı bir ortak açılışını veya kontrol grubunu eşdeğer, uygulanmamış bir kohortla karşılaştır. Gözleme dayalı karşılaştırmaları ve atıf sınırlarını dürüstçe etiketle. Çerez veya kod atfı pay verir; ortak olmasa ne olacağını kanıtlayamaz. Ayrıntı: `pazarlama:atif-modeli`.
 
 ### Çıktı
 

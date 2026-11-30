@@ -257,7 +257,7 @@ Test tasarımı ve örneklem hesabı için `pazarlama:ab-testi`. Düşük trafik
 - Tavsiyeyle gelen müşterilerin LTV'si
 - Programın getirisi (ROI)
 
-Kanallar arası atıf ve tavsiyenin gerçekten ek müşteri getirip getirmediği için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`); davet olaylarının ölçümü için `pazarlama:analitik`.
+Kanallar arası atıf ve tavsiyenin gerçekten ek müşteri getirip getirmediği için `pazarlama:atif-modeli`; davet olaylarının ölçümü için `pazarlama:analitik`.
 
 ### Sık aktarılan bulgular
 
@@ -386,7 +386,7 @@ Uygulama için orijinalin [araç kaydı](https://github.com/coreyhaines31/market
 | Davet edilenin karşılandığı sayfa | `pazarlama:donusum-optimizasyonu` |
 | Tavsiye motivasyonu, ödül sunumu (100 kuralı) | `pazarlama:pazarlama-psikolojisi` |
 | Davet olaylarını ölçmek, UTM | `pazarlama:analitik`, `pazarlama:donusum-takibi` |
-| Atıf ve artımsallık | `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`) |
+| Atıf ve artımsallık | `pazarlama:atif-modeli` |
 | Etkileyicilerle iş birliği | `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`) |
 | İki markanın ortak kampanyası | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
 | Programı lansmanla duyurmak | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |

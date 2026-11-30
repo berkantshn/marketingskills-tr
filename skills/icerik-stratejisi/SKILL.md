@@ -346,7 +346,7 @@ Trafik var ama satış, kayıt veya indirme yoksa şu sırayla kontrol et:
 4. **Arama niyeti uyuşmazlığı:** Ticari bir sorguya (ör. "ön muhasebe programı") bilgi yazısıyla çıkılmış; ya da tersi. Sonuç sayfasının biçimine bak.
 5. **Bilgi kazancı yok:** İçerik ilk sonuçların tekrarı; sıralanmıyor veya sıralansa da güven vermiyor.
 6. **Dağıtım yok:** Yazı yayımlanıp bırakılmış; e-posta listesine, sosyal medyaya, ilgili topluluklara gitmemiş.
-7. **Ölçüm yok veya yanlış:** İçeriğin katkısı son tıklama raporunda görünmüyor (okur sonra markayı arayıp, WhatsApp'tan yazıp veya pazaryerinden alıp dönüşüyor). Ölçüm kurulumu için `pazarlama:analitik`, içeriğin katkısını görmek için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+7. **Ölçüm yok veya yanlış:** İçeriğin katkısı son tıklama raporunda görünmüyor (okur sonra markayı arayıp, WhatsApp'tan yazıp veya pazaryerinden alıp dönüşüyor). Ölçüm kurulumu için `pazarlama:analitik`, içeriğin katkısını görmek için `pazarlama:atif-modeli`.
 8. **Teknik sorun:** Sayfalar dizine girmiyor, yavaş veya yanlış sayfa sıralanıyor. `pazarlama:seo-denetimi`.
 
 Var olan yazıları güncellemek çoğu zaman yeni yazıdan daha hızlı sonuç verir: `pazarlama:metin-duzeltme` → `references/icerik-yenileme.md`.
@@ -418,7 +418,7 @@ Bir içerik stratejisi hazırlarken şunları ver:
 | Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` |
 | Hesaplayıcı ve ücretsiz araçlar | `pazarlama:ucretsiz-araclar` |
 | ORB kanal oyun planı ve lansman günü dağıtımı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
-| İçeriğin satışa katkısını görmek | `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`) |
+| İçeriğin satışa katkısını görmek | `pazarlama:atif-modeli` |
 | İçerikte veri, iddia, sponsorluk ve kampanya kuralları | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları
