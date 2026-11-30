@@ -380,7 +380,7 @@ Araçlar: CapCut, Descript, Captions, Premiere Pro. Otomatik Türkçe altyazıy�
 5. **CTA yok:** İzleyiciye ne yapacağını söyle.
 6. **Yorumları cevapsız bırakmak:** İlk saatteki etkileşim önemlidir.
 
-**Video kancaları, senaryo şablonu, yeni hesabı ısıtma, kademeli paylaşım sıklığı ve kazanan biçimi bulma:** [references/kisa-video.md](references/kisa-video.md). Videonun üretimi (çekim, kurgu, seslendirme, yapay zekâ ile video) `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`), görsel ve carousel tasarımı `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) işidir.
+**Video kancaları, senaryo şablonu, yeni hesabı ısıtma, kademeli paylaşım sıklığı ve kazanan biçimi bulma:** [references/kisa-video.md](references/kisa-video.md). Videonun üretimi (çekim, kurgu, seslendirme, yapay zekâ ile video) `pazarlama:video`, görsel ve carousel tasarımı `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) işidir.
 
 ---
 
@@ -418,7 +418,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Sosyal medyayı besleyen uzun metin, açılış sayfası | `pazarlama:metin-yazarligi` |
 | Ücretli sosyal reklam kampanyası ve bütçe | `pazarlama:reklam-yonetimi` |
 | Reklam kreatifi, reklam kancaları, dikey video ölçüleri | `pazarlama:reklam-kreatifi` |
-| Video üretimi | `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`) |
+| Video üretimi | `pazarlama:video` |
 | Görsel ve carousel tasarımı | `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) |
 | Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`) |
 | Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |

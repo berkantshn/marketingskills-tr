@@ -88,7 +88,7 @@ Türkiye'de WhatsApp müşteriyle konuşmanın varsayılan yeridir. Mesajla sat�
 - Başlık en çok 100, açıklama en çok 5.000 karakterdir ([YouTube: video ayarları](https://support.google.com/youtube/answer/57404), İngilizce). Ana kelimeyi başlığın başına koy.
 - Shorts en çok 3 dakikadır ([YouTube Shorts](https://support.google.com/youtube/answer/10059070), İngilizce); başlangıç uzunluğu için `kisa-video.md`.
 - Türkçe aramada karaktersiz yazımı da hesaba kat ("nasil yapilir"); kurallar `pazarlama:seo-denetimi` → `references/turkce-seo.md`.
-- Video üretimi, küçük resim ve seslendirme: `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+- Video üretimi, küçük resim ve seslendirme: `pazarlama:video`.
 
 ---
 

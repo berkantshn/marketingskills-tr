@@ -296,7 +296,7 @@ Bu oran bir başlangıç noktasıdır, duruma göre değiştir. Yeni bir blog te
 
 - **Blog yazısı:** Taslağa başlamadan **10 başlık seçeneği** yaz (işin çoğunu başlık yapar; en güçlüsünü seç). **Yaklaşık 5 düzeltme turu** planla (yapı, açıklık, kanıt, satır düzeltmesi, başlık ve SEO). Yazım için `pazarlama:metin-yazarligi`, düzeltme turları için `pazarlama:metin-duzeltme`.
 - **Uzun rehber:** Sütunun amiral gemisi. Konunun başvurulan kaynağı olacak kadar kapsamlı; içindekiler tablosu ve uydulara iç bağlantılarla kurulur. Uydulardan önce merkezi yaz.
-- **Video:** Önce açılışı (ilk saniyeleri) yaz; vaadi başa koy. Kısa kesitleri üretim anında planla: `pazarlama:sosyal-medya`; video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+- **Video:** Önce açılışı (ilk saniyeleri) yaz; vaadi başa koy. Kısa kesitleri üretim anında planla: `pazarlama:sosyal-medya`; video üretimi için `pazarlama:video`.
 - **Podcast:** Bir söyleşiden döküm, alıntı görselleri, kısa kesitler ve yazılı özet çıkar. Bölümü, parçalara bölüneceğini bilerek tasarla.
 - **E-posta:** Her gönderimde tek fikir; konu satırı başlıktır, birkaç tane yaz ve seç. Dizi ve yaşam döngüsü e-postaları için `pazarlama:eposta-akislari`. Ticari içerikli e-posta, SMS ve WhatsApp gönderimi onay ister: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir).
 

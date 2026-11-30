@@ -392,7 +392,7 @@ Reklam için dış ses mi lazım?
 
 ## Kodla video
 
-Şablonlu, veri güdümlü video reklamlar için videoyu istemden değil koddan üret. Her seferinde benzersiz video üreten yapay zekâ video üreticilerinin aksine, kodla video çerçeveleri şablonlardan ve veriden belirlenimci, markaya birebir uyan video çıkarır. Yaygın iki seçenek **Remotion** (React bileşenleri) ve **Hyperframes** (HTML dosyaları). Farkları ve seçim için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`); lisans ve güncel özellikler için projelerin belgeleri ([remotion.dev](https://www.remotion.dev/docs), [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction), İngilizce). Remotion'un ticari kullanım lisans koşullarını şirket büyüklüğüne göre belgesinden kontrol et.
+Şablonlu, veri güdümlü video reklamlar için videoyu istemden değil koddan üret. Her seferinde benzersiz video üreten yapay zekâ video üreticilerinin aksine, kodla video çerçeveleri şablonlardan ve veriden belirlenimci, markaya birebir uyan video çıkarır. Yaygın iki seçenek **Remotion** (React bileşenleri) ve **Hyperframes** (HTML dosyaları). Farkları ve seçim için `pazarlama:video`; lisans ve güncel özellikler için projelerin belgeleri ([remotion.dev](https://www.remotion.dev/docs), [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction), İngilizce). Remotion'un ticari kullanım lisans koşullarını şirket büyüklüğüne göre belgesinden kontrol et.
 
 **Uygun olduğu işler:** şablonlu reklam varyasyonları, kişiselleştirilmiş video, markayla tutarlı üretim
 
@@ -471,7 +471,7 @@ Her oran kendi yerleşimini ister: bir Hyperframes dosyası yalnız kendi oranı
 
 ### Başlarken
 
-Remotion komutları aşağıda; Hyperframes kurulumu için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+Remotion komutları aşağıda; Hyperframes kurulumu için `pazarlama:video`.
 
 ```bash
 # Yeni bir Remotion projesi oluştur

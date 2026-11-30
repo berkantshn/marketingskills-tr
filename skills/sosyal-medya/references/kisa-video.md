@@ -1,6 +1,6 @@
 # Kısa Video: Kancalar, Senaryo ve Strateji
 
-TikTok, Instagram Reels ve YouTube Shorts için kısa video üretmeye ayrıntılı başvuru. Süre ve dosya sınırları için [platform-sinirlari.md](platform-sinirlari.md); çekim, kurgu, seslendirme ve yapay zekâ ile video üretimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+TikTok, Instagram Reels ve YouTube Shorts için kısa video üretmeye ayrıntılı başvuru. Süre ve dosya sınırları için [platform-sinirlari.md](platform-sinirlari.md); çekim, kurgu, seslendirme ve yapay zekâ ile video üretimi için `pazarlama:video`.
 
 Kancalar "sen" hitabıyla yazıldı; marka "siz" diyorsa çevir. Her kalıbın içini belirli bir olgu, sayı veya hikâyeyle doldur; boş kalıp yapay zekâ kokar (`pazarlama:metin-yazarligi` → `references/yapay-zeka-kokusu.md`).
 

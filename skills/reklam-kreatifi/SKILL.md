@@ -140,7 +140,7 @@ Meta değerleri öneridir, sınır değildir; üst sınırlar, diğer yerleşiml
 
 **Yüzsüz hareketli video** (stilize afiş kareleri → görselden videoya hareket → metinden sese anlatım → kelime zamanlı altyazı; orijinal pakete göre video başına birkaç dolar ve yaklaşık 15 dakika) ve **telefon arayüzü görünümlü açılış videoları** (orijinalde iMessage sohbeti; Türkiye uyarlamasında WhatsApp sohbet görünümü) [hareketli-video-reklamlari.md](references/hareketli-video-reklamlari.md) ve [sohbet-gorunumlu-video-reklamlar.md](references/sohbet-gorunumlu-video-reklamlar.md) dosyalarında. Sohbet görünümünde varsayılan markasız bir mesajlaşma arayüzüdür; WhatsApp'ın logosu, birebir arayüzü ve sesleri Meta'nın marka unsurlarıdır. Uydurma bir sohbetin veya yapay zekâ cevabının gerçekmiş gibi sunulması yanıltıcıdır: canlandırma olduğunu belli et (aşağıda "İddialar ve mevzuat").
 
-**Görsel, video ve ses üretim araçları** (görsel üretimi, video üretimi, seslendirme, kodla video: Remotion veya Hyperframes, yerleşim ölçüleri, maliyet karşılaştırması, resmî belgeyle doğrulanmış Türkçe ses desteği): [uretken-araclar.md](references/uretken-araclar.md). Görsel ve video üretim iş akışı için `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) ve `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+**Görsel, video ve ses üretim araçları** (görsel üretimi, video üretimi, seslendirme, kodla video: Remotion veya Hyperframes, yerleşim ölçüleri, maliyet karşılaştırması, resmî belgeyle doğrulanmış Türkçe ses desteği): [uretken-araclar.md](references/uretken-araclar.md). Görsel ve video üretim iş akışı için `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) ve `pazarlama:video`.
 
 **Ölçekli üretim akışı:**
 1. Ana kreatifi yapay zekâ araçlarıyla üret (keşif, yüksek kalite).
@@ -432,7 +432,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti, kampanya)
 - **`pazarlama:ab-testi`**: kreatif testlerini istatistiksel titizlikle kurmak
 - **`pazarlama:pazarlama-psikolojisi`**: yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
-- **`pazarlama:gorsel`** (henüz yayımlanmadıysa orijinal paketteki `image`) ve **`pazarlama:video`** (henüz yayımlanmadıysa orijinal paketteki `video`): reklam görseli ve videosu üretimi
+- **`pazarlama:gorsel`** (henüz yayımlanmadıysa orijinal paketteki `image`) ve **`pazarlama:video`**: reklam görseli ve videosu üretimi
 - **`pazarlama:sosyal-medya`**: organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
 - **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
 - **`pazarlama:donusum-optimizasyonu`**: reklamın vaadini sürdüren açılış sayfası

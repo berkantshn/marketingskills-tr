@@ -54,7 +54,7 @@ Tavsiye bir ortak söylem işaretidir. Modellerin tarttığı girdiler çoğunlu
 | **Analist ve sektör raporları** (Gartner, Forrester; Türkiye'de sektör dernekleri ve araştırma şirketleri) | Yüksek otoriteli kategori çerçevesi; modeller analist kısa listelerini yansıtır | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | **Topluluklar ve forumlar** (Ekşi Sözlük, konu forumları, Reddit, Discord/Slack, Telegram grupları) | Kendiliğinden oluşan uygulayıcı tartışması çok okunur ve taklidi zordur | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | **Kazanılmış medya ve halkla ilişkiler** (haber siteleri, Webrazzi, Egirisim, sektör yayınları) | Konumlandırmanı kendi sitenin ötesinde tekrarlayan bağımsız kaynaklar | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
-| **Video ve podcast** | Giderek daha çok okunuyor; dökümler marka ve kategori ilişkisini taşır | `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`), `pazarlama:sosyal-medya` |
+| **Video ve podcast** | Giderek daha çok okunuyor; dökümler marka ve kategori ilişkisini taşır | `pazarlama:video`, `pazarlama:sosyal-medya` |
 
 Bir kendini öven rehbere daha yatırım yapmadan önce şu testi uygula: *Model alan adımızdaki her şeyi yok sayarsa, web'in geri kalanı bizi yine kısa listeye koyar mı?* Koymuyorsa öncelik o açıktır. AEO tartışması çoğu zaman "cevapta var mıyız?" sorusunda durur; daha iyi soru "tavsiye edilecek kadar güvenilir miyiz?"dir.
 
