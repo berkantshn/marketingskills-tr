@@ -260,7 +260,7 @@ Türkiye'deki müşteriye ulaşmak için yerel yayınlara ve topluluklara git. R
 | Egirisim ([egirisim.com](https://egirisim.com)) | 2012'den beri girişimcilik ve teknoloji odaklı yeni nesil medya | İletişim formunda "Haber / basın bülteni" ve "Girişimimi eklemek istiyorum" konuları, ayrı bir girişim başvurusu sayfası ([iletişim](https://egirisim.com/iletisim/)) |
 | Startups.watch ([startups.watch](https://startups.watch)) | Türkiye'deki ve Türk kurucuların dünyadaki girişimlerini kapsayan veri platformu | "Add Startup" ile girişim ekleme ve profil sahiplenme |
 
-Form veya başvuru göndermek haber yapılacağı anlamına gelmez; yayın haber değerine kendisi karar verir. Haber değeri taşıyan bir şey götür: yeni ürün, yatırım, ilk büyük müşteri, özgün veri. Ücretli tanıtım yazısı reklam olduğu anlaşılacak biçimde yayımlanır (örtülü reklam yasağı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, hukuki tavsiye değildir). Basın bülteni, gazeteci listesi ve medya ilişkileri: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`). Diğer teknoloji yayınlarının adresleri: `tools/TURKIYE.md` → "Girişim medyası ve dizinleri".
+Form veya başvuru göndermek haber yapılacağı anlamına gelmez; yayın haber değerine kendisi karar verir. Haber değeri taşıyan bir şey götür: yeni ürün, yatırım, ilk büyük müşteri, özgün veri. Ücretli tanıtım yazısı reklam olduğu anlaşılacak biçimde yayımlanır (örtülü reklam yasağı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, hukuki tavsiye değildir). Basın bülteni, gazeteci listesi ve medya ilişkileri: `pazarlama:halkla-iliskiler`. Diğer teknoloji yayınlarının adresleri: `tools/TURKIYE.md` → "Girişim medyası ve dizinleri".
 
 **Topluluklar:** Sektörünün Türkçe toplulukları (Discord, Telegram ve WhatsApp grupları, LinkedIn grupları, meetup'lar, sektör dernekleri) lansmanda Product Hunt'tan daha nitelikli kitle getirebilir. Önce katkı ver, sonra duyur; grup kurallarına uy, toplu özel mesaj atma. Ekşi Sözlük ve forumlarda markanın kendini müşteri gibi göstermesi örtülü reklam riskidir. Ayrıntı: `pazarlama:topluluk-pazarlama`. Webinar ve meetup ile lansman: `pazarlama:etkinlikler`.
 
@@ -389,7 +389,7 @@ Duyuruyu "sen" veya "siz" ile, işletme bilgisi dosyasındaki **Hitap** kararın
 | Uygulama lansmanı ve mağaza öne çıkarma | `pazarlama:uygulama-magazasi` |
 | Lansman fiyatı ve teklifi | `pazarlama:fiyatlandirma`, `pazarlama:teklif-tasarimi` |
 | Product Hunt ve dizin kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
-| Basın bülteni ve medya ilişkileri | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Basın bülteni ve medya ilişkileri | `pazarlama:halkla-iliskiler` |
 | Lansman için satış materyali | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Lansmanı da içeren yıllık plan | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
 | KVKK, İYS, indirim, çekiliş, reklam etiketi | `pazarlama:pazarlama-mevzuati` |

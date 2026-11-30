@@ -83,7 +83,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Gerçek fiyat ve teminat içeriğiyle branş ve il açılış sayfaları | `pazarlama:programatik-seo`, `pazarlama:seo-denetimi` |
 | Uyumlu onayla teklif terki takibi | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | İhtiyaç anına zaten sahip olan şirketlerle gömülü iş birlikleri | `pazarlama:ortak-pazarlama` |
-| Karşılaştırma ve "en iyi [branş] sigortası" listelerinde yer | `pazarlama:karsilastirma-sayfalari`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Karşılaştırma ve "en iyi [branş] sigortası" listelerinde yer | `pazarlama:karsilastirma-sayfalari`, `pazarlama:halkla-iliskiler` |
 | Teklifte ve yenilemede paket teklifi (hukukçu kontrolüyle) | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | Teminat tutarı ve maliyet hesaplayıcıları | `pazarlama:ucretsiz-araclar` |
 

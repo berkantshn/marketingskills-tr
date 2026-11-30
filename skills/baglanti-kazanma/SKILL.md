@@ -97,8 +97,6 @@ En üstten başla. İlk dördü çoğu site için en verimli iştir ve yeni içe
 | **Yorum platformları** | Orta | Yapay zekâ kısa listeleri için yüksek | `pazarlama:tavsiye-programi` |
 | **Topluluklar, forumlar, Ekşi Sözlük, Reddit** | Sürekli | Anılma, nadiren bağlantı | `pazarlama:topluluk-pazarlama`; kendi kimliğinle katıl |
 
-`pazarlama:halkla-iliskiler` henüz yayımlanmadıysa orijinal paketteki `public-relations` skill'ini kullan.
-
 Her taktiğin oyun planı (hedef nasıl bulunur, ne gönderilir) [references/taktikler.md](references/taktikler.md) dosyasında.
 
 ### Türkiye'de bağlantı kaynakları
@@ -228,7 +226,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Sayfanın sorununun otorite mi yoksa sayfanın kendisi mi olduğunu teşhis etmek | `pazarlama:seo-denetimi` |
 | Bağlantı kazandıran içerik biçimleri ve varlıklar | `pazarlama:icerik-stratejisi` |
 | Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` |
-| Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` |
 | Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
 | Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` |
 | Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` |

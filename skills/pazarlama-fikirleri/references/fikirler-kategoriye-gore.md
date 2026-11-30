@@ -296,7 +296,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
 
 59. **Haberlere uzman görüşü** (Article Quotes): Gazetecilere uzman görüşü ver. Orijinal pakete göre HARO gibi servisler uzmanla yazarı buluşturur.
     - Durum: **Uyarlanarak uygulanabilir.** Orijinalde anılan servisler İngilizce ve ABD medyasına yöneliktir. Türkiye'de sektör muhabirlerine ve editörlere doğrudan, haber değeri olan veri ve görüşle ulaş; gazeteci iletişim bilgisi kişisel veridir.
-    - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+    - Skill: `pazarlama:halkla-iliskiler`
 
 60. **Piksel paylaşımı** (Pixel Sharing): Tamamlayıcı şirketlerle yeniden pazarlama kitlelerini paylaş.
     - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Ziyaretçi ve müşteri kitlesini başka bir şirketle paylaşmak kişisel verinin üçüncü kişiye aktarılmasıdır; ayrı hukuki sebep, aydınlatma ve çoğu durumda açık rıza gerekir, araçlar yurt dışındaysa aktarım kuralları da eklenir. Piksel ve müşteri listesi yükleme konuları ayrıca teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/teyit-gerekenler.md`. Yerine kitle paylaşmadan ortak içerik veya ortak etkinlik yap (63, 65. fikirler).
@@ -362,15 +362,15 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 73. **Medya satın alma** (Media Acquisitions as Marketing): Alanındaki bültenleri, podcast'leri veya yayınları satın al.
     - Durum: **Uyarlanarak uygulanabilir.** Bülten satın alırken abonelerin ticari ileti onaylarının yeni sahibe geçip geçmediği ve İYS kaydı netleşmeden tanıtım gönderme; bu konu mevzuat skill'inde açıkça yer almıyor, hukukçuya danış. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`.
-    - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+    - Skill: `pazarlama:halkla-iliskiler`
 
 74. **Basında yer alma** (Press Coverage): Haber değeri olan hikâyeleri ilgili yayınlara anlat.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de girişim ve teknoloji medyası (Webrazzi, Egirisim, ShiftDelete.Net; adresler `tools/TURKIYE.md` → "Girişim medyası ve dizinleri"), sektör dergileri ve haber ajansları. Ücretli tanıtım yazısı reklam olduğu belli olacak biçimde yayımlanır (örtülü reklam yasağı).
-    - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+    - Skill: `pazarlama:halkla-iliskiler`
 
 75. **Yatırım duyurusu** (Fundraising PR): Yatırım turunu basında yer almak için kullan.
     - Durum: **Türkiye'de uygulanabilir.** Türk girişim medyası yatırım haberlerini düzenli yayımlar.
-    - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+    - Skill: `pazarlama:halkla-iliskiler`
 
 76. **Belgeseller** (Documentaries): Sektörünü veya müşterilerini anlatan belgesel içerik üret.
     - Durum: **Türkiye'de uygulanabilir.** Görüntüsü kullanılan kişilerden ve kullanılan müzik için yazılı izin al: `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md`.
@@ -526,7 +526,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 110. **Ödül pazarlaması** (Awards as Marketing): Markayı ölçüt koyan konuma taşıyan sektör ödülleri oluştur.
      - Durum: **Türkiye'de uygulanabilir.** Kazananı jüri ve önceden ilan edilen ölçütler belirlesin; kurayla belirlenen ödül çekiliş kurallarına girer (84. fikir).
-     - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+     - Skill: `pazarlama:halkla-iliskiler`
 
 111. **Meydan okuma kampanyaları** (Challenges as Marketing): Kendiliğinden yayılan meydan okumalar başlat.
      - Durum: **Uyarlanarak uygulanabilir.** Ödül varsa kazananı kura değil önceden ilan edilen ölçüt belirlesin; ölçüte dayalı yarışmaların sınır durumları teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. Tehlikeli davranışa özendiren meydan okumalardan kaçın.
@@ -566,7 +566,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 120. **Dikkat çekici gösteriler** (Marketing Stunts): Cesur, dikkat çeken pazarlama anları.
      - Durum: **Uyarlanarak uygulanabilir.** Kamusal alanda gösteri, afiş ve yapılara yansıtma gibi işler yerel izin gerektirebilir; bu konu mevzuat skill'inde yer almıyor, belediyeye ve hukukçuya danış. Rakibi hedef alan gösteri karşılaştırmalı reklam kuralına takılır (11. fikir).
-     - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+     - Skill: `pazarlama:halkla-iliskiler`
 
 121. **Gerilla pazarlama** (Guerrilla Marketing): Beklenmedik yerlerde, düşük maliyetli, sıra dışı pazarlama. Ayrıntılı inceleme: doğrudan posta için üç kural (ilgi, ilişki, isabetli hedefleme), yatırım getirisi disiplini ve vaka kütüphanesi [gerilla-pazarlama.md](gerilla-pazarlama.md) dosyasında.
      - Durum: **Uyarlanarak uygulanabilir.** Kargo ve kuryeyle hediye gönderimi Türkiye'de kolaydır; alıcının adres bilgisinin kaynağı ve kamusal alan izinleri ayrıntılı dosyada.
@@ -653,7 +653,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 138. **Podcast turu** (Podcast Tours): Hedef kitlene ulaşan birçok podcast'e konuk ol.
      - Durum: **Türkiye'de uygulanabilir.** Konukluk karşılığı ödeme varsa reklam açıklaması gerekebilir; podcast sahiplerine ilişkin açıklama sınırı teyit listesindedir.
-     - Skill: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+     - Skill: `pazarlama:halkla-iliskiler`
 
 139. **Müşteri dili** (Customer Language): Pazarlamada müşterinin kullandığı kelimelerin aynısını kullan.
      - Durum: **Türkiye'de uygulanabilir.** Türk müşteri sorunu çoğu zaman İngilizce terimle değil gündelik Türkçeyle anlatır ("iade", "kargo gecikti", "abonelik iptal olmuyor"); bu kelimeleri yorumlardan ve şikâyetlerden topla.

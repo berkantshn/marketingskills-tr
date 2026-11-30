@@ -115,7 +115,7 @@ Bütçesiz hareket ve çoğu zaman salondaki en yüksek getiri:
 Etkinlikler kanıt gücü en yüksek içeriğini üretir; bilinçli topla:
 
 - **İzin verilen her şeyi kaydet.** Konuşmalar, webinarlar, paneller. Kalıcı varlık kayıttır; canlı izleyici yalnız ilk seyircisidir. Konuk konuşmacının ve katılımcıların görüntüsü ile kaydın yeniden yayımlanması izin ister (aşağıdaki hukuki ayaklar).
-- **Yazıya dökülmüş kayıtlar yapay zekâ cevaplarında birikir.** Yayımlanan kayıtlar ve özet notlar yapay zekâ asistanlarınca taranır ve kaynak gösterilir; podcast konukluğundaki mantığın aynısı (`pazarlama:halkla-iliskiler`, henüz yayımlanmadıysa orijinal paketteki `public-relations`) ve YouTube metin katmanı (`pazarlama:yapay-zeka-seo`). Alıntılanacak cümleleri temiz söyle: şirket adını kategorinin yanında an, rakamları sesli söyle. Türkçe içerik açığı burada fırsattır: Türkçe yayımlanan kayıt ve özetler az olduğu için öne çıkma şansı yüksektir.
+- **Yazıya dökülmüş kayıtlar yapay zekâ cevaplarında birikir.** Yayımlanan kayıtlar ve özet notlar yapay zekâ asistanlarınca taranır ve kaynak gösterilir; podcast konukluğundaki mantığın aynısı (`pazarlama:halkla-iliskiler`) ve YouTube metin katmanı (`pazarlama:yapay-zeka-seo`). Alıntılanacak cümleleri temiz söyle: şirket adını kategorinin yanında an, rakamları sesli söyle. Türkçe içerik açığı burada fırsattır: Türkçe yayımlanan kayıt ve özetler az olduğu için öne çıkma şansı yüksektir.
 - Kaydı parçala: kısa videolar (`pazarlama:video`), her oturum için özet yazı (`pazarlama:icerik-stratejisi`), sosyal medya için alıntılar (`pazarlama:sosyal-medya`), satış ekibi için kanıtlar (`pazarlama:satis-destegi`, henüz yayımlanmadıysa orijinal paketteki `sales-enablement`).
 - Sosyal kanıt topla: etkinlikte alınan müşteri yorumları en doğal olanlardır. Yorumu adı veya fotoğrafıyla reklamda kullanacaksan ayrı izin gerekir (aşağıda).
 
@@ -178,7 +178,7 @@ Hepsinin ayrıntısı ve kaynağı `pazarlama:pazarlama-mevzuati` skill'indedir;
 | Etkinlik bir lansman anıysa (duyuru, Product Hunt, yayına alma) | `pazarlama:lansman` |
 | Ortak webinar ve ortak zirve: ortaklık işleyişi orada, etkinlik uygulaması burada | `pazarlama:ortak-pazarlama` |
 | Süreklilik taşıyan topluluk programları, topluluk buluşmaları | `pazarlama:topluluk-pazarlama` |
-| Podcast konukluğu, etkinlikte basın | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Podcast konukluğu, etkinlikte basın | `pazarlama:halkla-iliskiler` |
 | Kayıt gerektiren tekrar yayın ve etkinlik içeriğinin lead mıknatısına dönüşmesi | `pazarlama:lead-miknatisi` |
 | Hatırlatma ve takip e-postaları, SMS hatırlatmaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Etkinlik öncesi görüşme ayarlamak için soğuk erişim | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |

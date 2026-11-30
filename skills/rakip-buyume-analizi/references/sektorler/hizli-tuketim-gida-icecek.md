@@ -74,7 +74,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 | Taktik | Hangi skill'le |
 |---|---|
 | Çekim yaratan içerik üreticisi ve numune programı | `pazarlama:etkileyici-pazarlama`, `pazarlama:etkinlikler` |
-| Perakendeci lansman duyuruları ve halkla ilişkiler | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`), `pazarlama:lansman` |
+| Perakendeci lansman duyuruları ve halkla ilişkiler | `pazarlama:halkla-iliskiler`, `pazarlama:lansman` |
 | Arama için mağaza bulucu ve "nereden alınır" sayfaları | `pazarlama:programatik-seo`, `pazarlama:seo-denetimi` |
 | Kupon ve tariflerle e-posta toplama | `pazarlama:eposta-akislari`, `pazarlama:lead-miknatisi` |
 | Mağaza ziyaretini tetikleyen sosyal içerik biçimleri | `pazarlama:sosyal-medya`, `pazarlama:video` |

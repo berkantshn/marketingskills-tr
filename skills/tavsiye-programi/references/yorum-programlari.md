@@ -68,7 +68,7 @@ Teslimat şikâyeti henüz doğrulanmamışken örnek taslak:
 
 > Teslimatta yaşadığın sorunu yazdığın için teşekkürler. Ne olduğunu kontrol edip bir sonraki adımda yardımcı olmak istiyoruz. Sipariş numaranla [onaylı destek kanalı] üzerinden bize yazarsan konuyu özel olarak inceleyelim.
 
-Yayımlamadan önce yer tutucuları gerçek kanallarla değiştir ve hitabı (sen/siz) marka sesine uydur. Zaten yetki verilmiş cevap kapsamına uy; yoksa incelenmek üzere taslak ver. İnandırıcı bir güvenlik iddiasında kanıtı sakla ve sorumlu ekibe yönlendir; daha geniş kriz iletişimi `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) skill'ine aittir. Ekibin onaylamadığı bir düzeltmeyi vaat etme.
+Yayımlamadan önce yer tutucuları gerçek kanallarla değiştir ve hitabı (sen/siz) marka sesine uydur. Zaten yetki verilmiş cevap kapsamına uy; yoksa incelenmek üzere taslak ver. İnandırıcı bir güvenlik iddiasında kanıtı sakla ve sorumlu ekibe yönlendir; daha geniş kriz iletişimi `pazarlama:halkla-iliskiler` skill'ine aittir. Ekibin onaylamadığı bir düzeltmeyi vaat etme.
 
 ### Olası politika ihlalleri
 
@@ -106,4 +106,4 @@ API erişimi yapılandırılmışsa orijinalin [Trustpilot](https://github.com/c
 - **`pazarlama:musteri-arastirmasi`**: mevcut yorumlardan tema ve müşteri dili çıkar; araştırma seçimini davet elemesine çevirme.
 - **`pazarlama:donusum-optimizasyonu` / `pazarlama:metin-yazarligi`**: izinli kanıtı dönüşüm sayfalarında sun.
 - **`pazarlama:reklam-kreatifi` / `pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): onaylı referansları reklama ve satış malzemesine uyarla.
-- **`pazarlama:halkla-iliskiler`** (henüz yayımlanmadıysa orijinal paketteki `public-relations`): itibar sorunu tek tek cevap kapsamını aştığında kriz açıklamalarını koordine et.
+- **`pazarlama:halkla-iliskiler`*: itibar sorunu tek tek cevap kapsamını aştığında kriz açıklamalarını koordine et.

@@ -113,4 +113,4 @@ Modellerin tekrarladığı bir zayıflığı onarmak için onu herkesin önünde
 Aynı podcast bölümü, bu skill'in önermediği taktikleri de ortaya atıyor:
 
 - **Uydurma ödüller veya markanın kendi işlettiği ama bağımsız gibi sunulan "inceleme" siteleri.** Bunlar sahte anılmalardır. Gerçeğe aykırı veya kaynağı yanıltıcı yorumlar ve örtülü reklam Türkiye'de de reklam ve tüketici mevzuatına takılabilir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
-- **Çabuk eskiyen basın bülteni hileleri** (hangi ucuz dağıtım servisinin hangi yayınlara düştüğü gibi). Basın bülteni kullanıyorsan para ödemeden önce bültenin düşeceği sayfaların dizinde olup olmadığını kontrol et; yayınlar bunu haber vermeden değiştirir. Basın çalışması için `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`).
+- **Çabuk eskiyen basın bülteni hileleri** (hangi ucuz dağıtım servisinin hangi yayınlara düştüğü gibi). Basın bülteni kullanıyorsan para ödemeden önce bültenin düşeceği sayfaların dizinde olup olmadığını kontrol et; yayınlar bunu haber vermeden değiştirir. Basın çalışması için `pazarlama:halkla-iliskiler`.

@@ -8,7 +8,7 @@ Aşağıdaki kurum ve yayın türleri örnektir. Bir sitenin üye rehberi, spons
 
 | Tür | Örnek | Nasıl yaklaşılır |
 |---|---|---|
-| Ulusal haber siteleri ve gazeteler | Genel gündem, ekonomi ve teknoloji bölümleri | Haber değeri olan veri, araştırma veya hikâye; `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Ulusal haber siteleri ve gazeteler | Genel gündem, ekonomi ve teknoloji bölümleri | Haber değeri olan veri, araştırma veya hikâye; `pazarlama:halkla-iliskiler` |
 | Yerel gazeteler ve haber siteleri | İl ve ilçe haberleri | Yerel işletmeler için güçlü: yerel istihdam, yerel etkinlik, yerel veri ("İzmir'de kira artışı" gibi kendi verin) |
 | Girişim ve teknoloji medyası | Webrazzi, Egirisim, ShiftDelete.Net; adresler `tools/TURKIYE.md` "Girişim medyası ve dizinleri" bölümünde | Lansman, yatırım, büyük müşteri, veri raporu; ürün incelemesi için test hesabı |
 | Sektör dergileri ve portalları | Lojistik, e-ticaret, inşaat, turizm, gıda, sağlık, muhasebe gibi alanlarda yayın yapan siteler | Uzman yazısı, vaka çalışması, sektör verisi; sektör alıcılarına doğrudan ulaşır |

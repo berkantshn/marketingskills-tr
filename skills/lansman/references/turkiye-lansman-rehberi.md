@@ -88,7 +88,7 @@ Diğer teknoloji yayınları (ör. ShiftDelete.Net) ve adresleri: `tools/TURKIYE
 - Form veya başvuru haber garantisi değildir; yayın haber değerine kendisi karar verir.
 - Haber değeri: yeni ürünün çözdüğü somut sorun, yatırım, tanınmış bir müşteri, kendi verinden çıkan bir bulgu. "Yeni sürüm yayında" tek başına çoğu zaman haber değildir.
 - Ücretli içerik ve sponsorlu yazı reklam olduğu anlaşılacak biçimde yayımlanır; haber görünümlü ilan örtülü reklam riskidir. `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
-- Gazeteci iletişim bilgisi kişisel veridir; toplu e-posta listesi kurmadan önce `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) ve `references/kvkk.md`.
+- Gazeteci iletişim bilgisi kişisel veridir; toplu e-posta listesi kurmadan önce `pazarlama:halkla-iliskiler` ve `references/kvkk.md`.
 - Haberi lansman gününe yetiştirmek istiyorsan notu birkaç gün önce gönder ve yayın tarihini (ambargo) açıkça yaz; ambargoya uyulup uyulmayacağı yayının kararıdır.
 
 ---

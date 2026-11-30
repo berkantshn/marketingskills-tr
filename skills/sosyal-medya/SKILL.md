@@ -424,7 +424,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Topluluk kurma | `pazarlama:topluluk-pazarlama` |
 | Lansman gününde sosyal medya | `pazarlama:lansman` |
 | Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` |
-| Basın ve medya | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Basın ve medya | `pazarlama:halkla-iliskiler` |
 | Sosyal medyadan gelen kitleyi e-postayla beslemek | `pazarlama:eposta-akislari` |
 | WhatsApp'tan mesaj ve satış | `pazarlama:sms-ve-whatsapp` |
 | Etkileşimi neyin tetiklediği | `pazarlama:pazarlama-psikolojisi` |

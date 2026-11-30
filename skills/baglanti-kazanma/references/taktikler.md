@@ -96,7 +96,7 @@ Alıcılarının okuduğu editoryal sitelere yazmak. Amaç o kitleye erişmek ve
 - Yazarın gerçek uzmanlığı olan ve sitede eksik kalan konuları öner.
 - Bir editörün gönderileri incelediği, editoryal standardı olan sitelere yaz. Her konuda her yazıyı kabul eden "bize yazın" veya "misafir yazar ol" sayfalarını ve konuk yazı yeri satanları atla. Türkiye'de sektör dergilerinin ve meslek kuruluşlarının yayınları, girişim medyasının yorum köşeleri ve tanınmış sektör blogları iyi adaylardır.
 - Yazar kutusunda marka adı veya sade bir bağlantı ve okura yardım ettiği yerde en fazla bir metin içi bağlantı kullan. Konuk yazılarda anahtar kelime dolu çapa metni Google'ın adını verdiği bir bağlantı spam'i örneğidir.
-- Uzman görüşü talepleri ve derleme katkıları aynı taktiğin hafif hâlidir; gazeteci talepleri için `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`).
+- Uzman görüşü talepleri ve derleme katkıları aynı taktiğin hafif hâlidir; gazeteci talepleri için `pazarlama:halkla-iliskiler`.
 
 ## Devredilen taktikler
 
@@ -104,7 +104,7 @@ Bu taktiklerin kendi skill'leri var. Onları kullan, sonuçları burada say.
 
 | Taktik | Skill | Bağlantı ve kaynak gösterilme açısından kattığı |
 |---|---|---|
-| Veriye dayalı dijital PR, gündeme bağlanma (newsjacking), gazeteci talepleri, basın bülteni | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) | Haber sitelerinden ve sektör basınından editoryal bağlantılar; en yüksek tavan ve en çok emek |
+| Veriye dayalı dijital PR, gündeme bağlanma (newsjacking), gazeteci talepleri, basın bülteni | `pazarlama:halkla-iliskiler` | Haber sitelerinden ve sektör basınından editoryal bağlantılar; en yüksek tavan ve en çok emek |
 | Podcast konukluğu | `pazarlama:halkla-iliskiler` | Bölüm notu bağlantıları ve yapay zekâ motorlarının erişebildiği dökümler |
 | Girişim, SaaS, yapay zekâ ve MCP rehberleri, yerel rehberler | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) | İlgili bağlantılardan bir temel ve keşfedilme |
 | Google Yorumları, Şikayetvar, pazaryeri yorumları; global B2B için G2 ve Capterra | `pazarlama:tavsiye-programi` | Yapay zekâ motorlarının kısa listeler için kaynak gösterdiği yorum sayfaları. Gerçeğe aykırı yorum yazdırmak yasaktır; bkz. `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir) |

@@ -82,7 +82,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Şartları açık, iki taraflı nakit tavsiye programı | `pazarlama:tavsiye-programi` |
 | Niyetli aramalarda sıralanan faiz, taksit ve birikim hesaplayıcıları | `pazarlama:ucretsiz-araclar`, `pazarlama:programatik-seo` |
 | Tam başvurudan önce teklif gösteren ön değerlendirme adımı | `pazarlama:kayit-akisi`, `pazarlama:donusum-optimizasyonu` |
-| Karşılaştırma ve "en iyi X" listelerine girmek | `pazarlama:baglanti-kazanma`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Karşılaştırma ve "en iyi X" listelerine girmek | `pazarlama:baglanti-kazanma`, `pazarlama:halkla-iliskiler` |
 | YMYL aramaları için yetkin ve gözden geçirilmiş içerik | `pazarlama:icerik-stratejisi`, `pazarlama:seo-denetimi` |
 | Bitiş tarihi açık, süreli bonus veya faiz kampanyası | `pazarlama:teklif-tasarimi`, `pazarlama:lansman` |
 | Yeni hesabı ilk para yatırmaya veya ilk kullanıma taşıyan yaşam döngüsü e-postaları | `pazarlama:eposta-akislari`, `pazarlama:ilk-kullanim` |

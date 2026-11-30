@@ -158,4 +158,4 @@ Hikâye gerçek olmalı, rakamlar ölçülmüş olmalı. Gönderi biçimleri ve 
 
 ## 9. Basına kısa haber notu
 
-Türk girişim medyasına gidecek metin, kim, ne, ne zaman, neden ve bir rakam (gerçekse) ile başlayan, en fazla birkaç paragraflık bir nottur; görseller ve kurucu iletişim bilgisi eklenir. Basın bülteni yapısı ve gazeteciyle iletişim: `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`). Medya kapıları: [turkiye-lansman-rehberi.md](turkiye-lansman-rehberi.md).
+Türk girişim medyasına gidecek metin, kim, ne, ne zaman, neden ve bir rakam (gerçekse) ile başlayan, en fazla birkaç paragraflık bir nottur; görseller ve kurucu iletişim bilgisi eklenir. Basın bülteni yapısı ve gazeteciyle iletişim: `pazarlama:halkla-iliskiler`. Medya kapıları: [turkiye-lansman-rehberi.md](turkiye-lansman-rehberi.md).
