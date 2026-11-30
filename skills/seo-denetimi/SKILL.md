@@ -2,7 +2,7 @@
 name: seo-denetimi
 description: "SEO denetimi ve teşhisi: site neden Google'da çıkmıyor, organik trafik neden düştü, bir sayfa neden sıralama almıyor; teknik SEO, taranma ve dizine ekleme, Google güncellemeleri, sayfa içi SEO, title ve meta description, Core Web Vitals (LCP, INP, CLS), canonical, hreflang, yönlendirme (301), site haritası, robots.txt, yerel SEO. Türkiye'ye göre: Türkçe karakterli URL ve slug (ı→i), karaktersiz aramalar, İ/ı sorunu, hreflang tr / tr-TR, KVKK çerez bandının hıza etkisi, ikas, Ticimax, IdeaSoft, T-Soft ve Shopify sitelerinde teknik kontroller. 'SEO'm kötü', 'Google'da çıkmıyoruz', 'organik trafik düştü', 'sayfa dizine eklenmiyor', 'Search Console hata veriyor', 'site taşıdık sıralama düştü', 'canonical doğru mu', 'title'ları düzelt', 'SEO denetimi yap' gibi isteklerde tetiklenir. Yapısal veri için pazarlama:yapisal-veri, yapay zekâ aramaları için pazarlama:yapay-zeka-seo, çok sayıda sayfa üretmek için pazarlama:programatik-seo."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: seo-audit
   upstream_version: 2.2.10
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

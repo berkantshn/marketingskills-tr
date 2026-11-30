@@ -2,7 +2,7 @@
 name: uygulama-magazasi
 description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): uygulama adı, alt başlık, anahtar kelime alanı, kısa ve uzun açıklama, ekran görüntüleri, önizleme videosu, puan ve yorumlar. Mağaza sayfasını denetler, 100 üzerinden puanlar, rakiplerle karşılaştırır ve öncelikli eylem planı çıkarır. Türkiye'ye göre: Türkçe anahtar kelime araştırması (öğrenci/ogrenci gibi Türkçe karaktersiz yazımlar, ekler), Türkiye mağaza vitrini ve Türkçe yerelleştirme, Türkçe yorumlara cevap, Huawei AppGallery notu. 'Uygulamam mağazada çıkmıyor', 'neden kimse indirmiyor', 'uygulamanın adına ne yazayım', 'anahtar kelime alanını doldur', 'ekran görüntülerini nasıl sıralayayım', 'rakip uygulamayla karşılaştır', 'kötü yorumlara nasıl cevap vereyim', 'ASO', 'App Store optimization', 'app store listing', 'keywords field', 'Google Play store listing' gibi isteklerde tetiklenir. Uygulama içi abonelik ekranı için pazarlama:odeme-duvari, fiyat için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: aso
   upstream_version: 2.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -42,7 +42,7 @@ Mağaza sayfası için en çok şu bölümler işe yarar:
 
 ## App Store Connect erişimi varsa
 
-Herkese açık sayfa, alışveriş yapanın gördüğünü gösterir. Kullanıcının kendi Apple uygulaması için App Store Connect, sayfada olmayanları tutar: ülkeye ve puana göre bütün yorumlar, puan dağılımı, Apple'ın yorum özetleri, haftalık karşılaştırmalar ve her dildeki tam mağaza metni (tanıtım metni dahil).
+Herkese açık sayfa, alışveriş yapanın gördüğünü gösterir. Kullanıcının kendi Apple uygulaması için App Store Connect, sayfada olmayanları tutar: ülkeye ve puana göre bütün yorumlar, puan dağılımı, Apple'ın yorum özetleri, haftalık karşılaştırmalar ve her dildeki tam mağaza metni (tanıtım metni dâhil).
 
 Uygulama kullanıcınınsa ve `asc` komutu kurulu ve oturum açılmışsa ([App Store Connect CLI rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/app-store-connect-cli.md) (İngilizce)), kullanıcıdan dışa aktarım istemeden önce oradan oku:
 
@@ -162,7 +162,7 @@ Kullanıcı rakip bağlantısı verirse veya karşılaştırma isterse:
 1. Aynı kategorideki 2-3 güçlü rakibin sayfasını **Türkiye vitrininden** çek
 2. Her birini aynı ölçütlerle puanla
 3. Kullanıcının uygulamasının zayıf ve güçlü olduğu yerleri gösteren bir tablo kur
-4. Anahtar kelime boşluklarını bul: rakiplerin hedeflediği ama kullanıcının hedeflemediği terimler (Türkçe karaktersiz yazımlar dahil)
+4. Anahtar kelime boşluklarını bul: rakiplerin hedeflediği ama kullanıcının hedeflemediği terimler (Türkçe karaktersiz yazımlar dâhil)
 
 Rakip belirtilmemişse kullanıcıdan 2-3 tane iste veya kategorideki ilk uygulamaları aramayı öner. Rakip adını kendi anahtar kelime alanına veya metnine yazmayı önerme: Apple başka uygulama ve şirket adlarına izin vermiyor ([kaynak](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information), İngilizce); Türkiye'de karşılaştırmalı reklamda rakibin adına yer verilmemesi kuralı da var. Kısa özet ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
 

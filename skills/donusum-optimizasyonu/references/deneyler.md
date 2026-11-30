@@ -80,10 +80,10 @@ Rakibi adıyla anan karşılaştırmalar koşullara bağlıdır: `pazarlama:paza
 | Paket sayısı | 2, 3 veya 4 görünür seçenek |
 | Fiyat çapası | Paket sırasıyla beklentiyi çapalamak |
 | Kurumsal paket | Fiyatı göstermek mi, "Bize ulaş" mı |
-| KDV gösterimi (B2B) | "+KDV" mi, KDV dahil mi; hangisi daha az soru getiriyor |
+| KDV gösterimi (B2B) | "+KDV" mi, KDV dâhil mi; hangisi daha az soru getiriyor |
 | Taksit vurgusu | Yıllık planda aylık taksit tutarı mı, toplam tutar mı öne çıksın (toplam ve taksit sayısı her durumda görünür kalır) |
 
-Tüketiciye gösterilen fiyat KDV dahil ve TL'dir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da gösterilir: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
+Tüketiciye gösterilen fiyat KDV dâhil ve TL'dir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da gösterilir: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
 
 ### Fiyat sayfası deneyimi
 
@@ -216,7 +216,7 @@ Ayrıntı: [odeme-sayfasi.md](odeme-sayfasi.md).
 | Test | Hipotez |
 |------|---------|
 | Menü ve filtreleme | İlgili içeriği bulmayı kolaylaştırmak |
-| Arama | Belirli kaynağı bulmak (Türkçe karaktersiz aramalar dahil) |
+| Arama | Belirli kaynağı bulmak (Türkçe karaktersiz aramalar dâhil) |
 | Öne çıkan kaynaklar | En iyi içeriği vurgulamak |
 | Düzen | Izgara mı, liste mi |
 | Konu paketleri | Temaya göre gruplanmış kaynaklar |
@@ -269,7 +269,7 @@ Aciliyet ve kıtlık mesajları gerçek bir bitiş tarihine veya gerçek stoka d
 | Kullanım örnekleri | Müşteriler nasıl kullanıyor |
 | Öncesi / sonrası | Etkiyi görselleştirmek |
 | Video tanıtım | Özellik turu |
-| Etkileşimli demo | Kayıt olmadan denemek |
+| Etkileşimli demo | Kaydolmadan denemek |
 
 ### Dönüşüm yolu
 

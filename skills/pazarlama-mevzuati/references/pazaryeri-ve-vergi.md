@@ -13,7 +13,7 @@ Kısaltmalar (Yönetmelikteki gibi): **ETHS** = elektronik ticaret hizmet sağla
 
 ## 1. Pazaryerindeki satışlarda %1 vergi kesintisi (e-ticaret stopajı)
 
-1/1/2025'ten itibaren pazaryerleri (ve 6563 kapsamındaki aracı hizmet sağlayıcılar), satıcılara aracılık ettikleri satışlar nedeniyle yaptıkları ödemelerden gelir veya kurumlar vergisi kesintisi yapar. Oran, 9284 sayılı Cumhurbaşkanı Kararı ile belirlenmiştir (Resmî Gazete 22/12/2024-32760'ta yayımlandığı doğrulandı); ikincil kaynaklar oranı **%1** olarak aktarır, ancak oran resmî metinden doğrulanamadı (`teyit-gerekenler.md` madde 28). Kesinti matrahına KDV ve konaklama vergisi dahil edilmez; pazaryerinin komisyonu düşülerek satıcıya net ödeme yapılması matrahı küçültmez. Vergi mükellefiyeti olmayanlara, vergiden muaf esnafa, basit usul mükelleflerine ve GVK mükerrer 20/B istisnasından yararlananlara, istisna kapsamındaki faaliyetleri için yapılan ödemelerde kesinti yapılmaz; ticari olmayan kişisel eşya satışları, satıcının kendi EFT-POS cihazıyla veya kapıda nakit tahsil edilen satışlar da kesinti dışıdır. Mükellefiyet durumu belirsizse pazaryeri kesinti yapar; satıcı iade için vergi dairesine başvurabilir.
+1/1/2025'ten itibaren pazaryerleri (ve 6563 kapsamındaki aracı hizmet sağlayıcılar), satıcılara aracılık ettikleri satışlar nedeniyle yaptıkları ödemelerden gelir veya kurumlar vergisi kesintisi yapar. Oran, 9284 sayılı Cumhurbaşkanı Kararı ile belirlenmiştir (Resmî Gazete 22/12/2024-32760'ta yayımlandığı doğrulandı); ikincil kaynaklar oranı **%1** olarak aktarır, ancak oran resmî metinden doğrulanamadı (`teyit-gerekenler.md` madde 28). Kesinti matrahına KDV ve konaklama vergisi dâhil edilmez; pazaryerinin komisyonu düşülerek satıcıya net ödeme yapılması matrahı küçültmez. Vergi mükellefiyeti olmayanlara, vergiden muaf esnafa, basit usul mükelleflerine ve GVK mükerrer 20/B istisnasından yararlananlara, istisna kapsamındaki faaliyetleri için yapılan ödemelerde kesinti yapılmaz; ticari olmayan kişisel eşya satışları, satıcının kendi EFT-POS cihazıyla veya kapıda nakit tahsil edilen satışlar da kesinti dışıdır. Mükellefiyet durumu belirsizse pazaryeri kesinti yapar; satıcı iade için vergi dairesine başvurabilir.
 
 - Kaynak: 9284 sayılı Cumhurbaşkanı Kararı (RG 22/12/2024-32760, GVK md. 94 ve KVK md. 15, 30 kapsamında tevkifat oranlarını değiştiren karar) — https://www.resmigazete.gov.tr/eskiler/2024/12/20241222.htm . Kesinti oranı, matrah ve istisna ayrıntıları resmî metinden doğrulanmadı.
 - Doğrulama: yalnız kararın varlığı ve tarihi, 2026-11-30; oran ve ayrıntılar doğrulanmadı
@@ -28,7 +28,7 @@ Satıcı (ETHS), yazılı veya elektronik ortamda olumlu irade beyanını almad�
 
 ## 3. Satıcının görünür bilgileri
 
-Kendi sitesinden satış yapan satıcı, ana sayfadan doğrudan ulaşılabilen "iletişim" başlığı altında şunları bulundurur: tacir için ticaret unvanı, MERSİS numarası ve merkez adresi (esnaf için adı-soyadı, vergi kimlik numarası ve adres); KEP adresi, e-posta, telefon ve varsa işletme adı ile tescilli marka; bağlı olduğu meslek odası. Pazaryerinde satış yapan tacir veya esnaf, pazaryerinin kendisine ayırdığı alanda unvan, işletme adı veya tescilli markadan en az birini ve MERSİS ya da vergi kimlik numarasını gösterir.
+Kendi sitesinden satış yapan satıcı, ana sayfadan doğrudan ulaşılabilen "iletişim" başlığı altında şunları bulundurur: tacir için ticaret unvanı, MERSİS numarası ve merkez adresi (esnaf için adı-soyadı, vergi kimlik numarası ve adres); KEP adresi, e-posta, telefon ve varsa işletme adı ile tescilli marka; bağlı olduğu meslek odası. Pazaryerinde satış yapan tacir veya esnaf, pazaryerinin kendisine ayırdığı alanda ünvan, işletme adı veya tescilli markadan en az birini ve MERSİS ya da vergi kimlik numarasını gösterir.
 
 - Kaynak: Elektronik Ticaret Yönetmeliği md. 5/1-2 (RG 8/3/2025 ile değişik).
 - Doğrulama: 2026-11-30
@@ -49,9 +49,9 @@ Pazaryeri, aracılık ettiği mesafeli satışlarda tüketiciye ön bilgilendirm
 - Kaynak: Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 14/5 ve md. 28/B — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20435&MevzuatTur=7&MevzuatTertip=5
 - Doğrulama: 2026-11-30
 
-## 6. Fiyatlar KDV dahil
+## 6. Fiyatlar KDV dâhil
 
-Tüketiciye gösterilen etiket ve reklam fiyatları tüm vergiler dahil olmalıdır. Kurumsal (B2B) tekliflerde KDV'nin dahil mi hariç mi olduğunu açıkça yazmak karışıklığı önler.
+Tüketiciye gösterilen etiket ve reklam fiyatları tüm vergiler dâhil olmalıdır. Kurumsal (B2B) tekliflerde KDV'nin dâhil mi hariç mi olduğunu açıkça yazmak karışıklığı önler.
 
 - Kaynak: 6502 sayılı Kanun md. 54/1; Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 13/2.
 - Doğrulama: 2026-11-30

@@ -161,7 +161,7 @@ Aynı şeyi tekrar etmemek için bir sayfada panel, arayüz, portal ve merkez di
 | **Fazladan "bir" ve zamir** (Sınırlı) | "Sizin işiniz için hızlı bir şekilde bir çözüm." | "İşine hızlı çözüm." ("bir şekilde" çoğu zaman atılır) |
 | **Birebir çeviri kalıplar** (Yasak) | "Çekinmeden bizimle iletişime geçin." "Keyfini çıkarın." "Harika bir gün geçirin!" "Deneyimleyin." | "Sorun olursa WhatsApp'tan yaz." Ya da hiçbir şey: sayfa CTA ile bitebilir |
 | **Uzun isim tamlaması zinciri** (Sınırlı) | "Müşteri memnuniyeti odaklı hizmet kalitesi artırma süreci." | "Şikâyetleri aynı gün cevaplıyoruz." |
-| **Hitap karışıklığı** (Yasak) | "Hesabını oluştur" başlığının altında "Şifrenizi girin". | Bağlam dosyasındaki hitapla baştan sona aynı. Düğme, form etiketi, hata metni ve çerez bandı dahil |
+| **Hitap karışıklığı** (Yasak) | "Hesabını oluştur" başlığının altında "Şifrenizi girin". | Bağlam dosyasındaki hitapla baştan sona aynı. Düğme, form etiketi, hata metni ve çerez bandı dâhil |
 | **Değişkene ve marka adına ek** (Sınırlı) | "{ad}'ın siparişi", "{ürün}'ü indir". | Cümleyi değişken eksiz kalacak biçimde kur: "Siparişin hazır, {ad}" |
 
 Yazım ve noktalama (de/da, ki, -mi, kesme işareti, büyük harf, sayı ve tarih yazımı) için `pazarlama:metin-duzeltme`.

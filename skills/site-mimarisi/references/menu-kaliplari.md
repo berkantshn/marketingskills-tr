@@ -97,7 +97,7 @@ Uygun olduğu yer: çoğu site. Bağlantıları 3-5 konulu sütuna ayır.
 │  Güvenlik        Webinarlar        İş ortakları   Kullanım     │
 │                                                   Koşulları    │
 │                                                                │
-│  [Logo]  © 2026 Şirket Unvanı                                  │
+│  [Logo]  © 2026 Şirket Ünvanı                                  │
 │  Sosyal: [Instagram] [LinkedIn] [YouTube] [X]                  │
 │  [Çerez tercihleri]                                            │
 │                                                                │
@@ -117,7 +117,7 @@ Uygun olduğu yer: çoğu site. Bağlantıları 3-5 konulu sütuna ayır.
 │                                                                │
 │  Müşteri hizmetleri: [telefon]  [WhatsApp]                     │
 │  Ödeme: [kart logoları] [taksit] [havale/EFT] [kapıda ödeme]   │
-│  [Logo]  © 2026 Şirket Unvanı  ·  [Çerez tercihleri]           │
+│  [Logo]  © 2026 Şirket Ünvanı  ·  [Çerez tercihleri]           │
 └────────────────────────────────────────────────────────────────┘
 ```
 

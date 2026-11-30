@@ -2,7 +2,7 @@
 name: metin-yazarligi
 description: "Sayfa metnini yazma veya baştan yazma: ana sayfa, açılış sayfası (landing page), fiyat, özellik, ürün ve hakkımızda sayfası; hangi başlık, vaat ve mesajla açılacağına karar verme. Önce girdiyi teşhis eder (boş istek, sesi olan taslak, nokta düzeltme) ve yalnız gerekeni değiştirir. İddialar kanıtlanabilir olmalı; yazılmayan iddia için hangi kanıtın gerektiği söylenir. Türkiye'ye göre: sen/siz hitabı, Türkçe başlık ve değer önerisi örnekleri, 'en iyi', 'en ucuz', 'ücretsiz', indirim ve karşılaştırma iddialarında reklam mevzuatı, yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok). 'Ana sayfa metni yaz', 'şu başlığı düzelt', 'değer önerimiz ne olmalı', 'sayfamın metni çok yapay', 'buton metni öner', 'landing page metni', 'copywriting', 'headline', 'hero', 'CTA' gibi isteklerde tetiklenir. Düzeltme için pazarlama:metin-duzeltme, e-postalar için pazarlama:eposta-akislari, teklifin kendisi için pazarlama:teklif-tasarimi, sayfa yapısı için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: copywriting
   upstream_version: 2.3.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -242,7 +242,7 @@ Sağ sütundaki her sayı ve süre gerçek olmalı; değilse kalıbı koru, raka
 
 **Birincil CTA**
 - Eylem bildiren düğme metni
-- Ne alacağını söyler: "Ücretsiz denemeyi başlat", "Kayıt ol"dan iyidir
+- Ne alacağını söyler: "Ücretsiz denemeyi başlat", "Kaydol"dan iyidir
 
 ### Temel bölümler
 
@@ -262,7 +262,7 @@ Sağ sütundaki her sayı ve süre gerçek olmalı; değilse kalıbı koru, raka
 ## CTA metni
 
 **Zayıf CTA'lar (kaçın):**
-- Gönder, Kayıt ol, Daha fazla bilgi, Tıklayınız, Hemen başla, Keşfet
+- Gönder, Kaydol, Daha fazla bilgi, Tıklayınız, Hemen başla, Keşfet
 
 **Güçlü CTA'lar:**
 - Ücretsiz denemeyi başlat
@@ -300,7 +300,7 @@ Düğmede "ücretsiz" yazıyorsan ve deneme sonunda otomatik ücretlendirme, kar
 - Ziyaretçinin doğru paketi seçmesine yardım et
 - "Hangisi bana uygun?" kaygısını karşıla ("5 kişiye kadar ekipler için")
 - Önerilen paketi belirgin yap
-- Fiyat KDV dahil mi hariç mi, her fiyatın yanında açık; taksit ve havale/EFT seçeneği varsa yaz. Paket yapısının kendisi için `pazarlama:fiyatlandirma`
+- Fiyat KDV dâhil mi hariç mi, her fiyatın yanında açık; taksit ve havale/EFT seçeneği varsa yaz. Paket yapısının kendisi için `pazarlama:fiyatlandirma`
 
 ### Özellik sayfası
 - Özellik → fayda → sonuç zincirini kur
@@ -351,7 +351,7 @@ Sayfa metni de reklamdır. Aşağıdakiler yalnız kısa özettir; kaynak, ayrı
 - **Kanıtlanabilirlik:** Reklam veren iddialarının doğruluğunu kanıtlamakla yükümlüdür. "En iyi", "en ucuz", "en hızlı", "Türkiye'nin 1 numarası", "%30 daha hızlı" gibi ölçülebilir iddialar yayın döneminde geçerli bir belge ister. Belge yoksa iddiayı yazma; kanıt yolunu söyle. → `references/reklam-ve-etkileyici.md`
 - **Karşılaştırma:** Rakiple karşılaştırma ancak sıkı koşullarla yapılabilir: rakibin adı, markası ve logosu metinde geçmez, karşılaştırma objektif ve doğrulanabilir özellikler üzerinden yapılır, rakip kötülenmez. Güvenli yol, rakip yerine eski yöntemle ("Excel", "defter", "elle takip") kıyaslamaktır. → `references/reklam-ve-etkileyici.md`
 - **"Ücretsiz", "bedava":** Koşula bağlıysa (kart bilgisi, sepet tutarı, deneme sonunda ücretli plana geçiş) koşul ana mesajda açıkça yazılır. Teslimat dışında ödeme gerektiren bir şeye "bedava" denmez. Deneme sonrası ücretli geçiş için ayrıca → `references/tuketici-ve-abonelik.md`. Genel kural → `references/reklam-ve-etkileyici.md`
-- **Fiyat ve taksit:** Tüketiciye fiyat vergiler dahil ve TL gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da okunur büyüklükte görünür. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
+- **Fiyat ve taksit:** Tüketiciye fiyat vergiler dâhil ve TL gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da okunur büyüklükte görünür. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
 - **İndirim:** "Önceki fiyat" rastgele seçilemez, mevzuattaki kurala göre belirlenir; indirim ilanında başlangıç ve bitiş tarihi gerekir. "%70'e varan indirim" gibi ifadeler gerçek ürün dağılımını yansıtmalı. → `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek olmayan "son gün", "yalnız bugün", "son 3 ürün" haksız ticari uygulama sayılabilir. → `references/reklam-ve-etkileyici.md`
 - **Yasal hakkı avantaj gibi sunma:** Cayma ve iptal hakkını "size özel güvence" diye pazarlama; kendi ek garantini yasal haktan ayrı yaz. → `references/reklam-ve-etkileyici.md`

@@ -279,7 +279,9 @@ Kaynak (bu bölümdeki bütün kurallar): [Noktalama İşaretleri (Açıklamalar
 **Kural (düzeltme işareti):** Yazılışları aynı, anlamları ve okunuşları farklı kelimeleri ayırmak için uzun ünlünün üzerine konur (hala / hâlâ, hal / hâl). Arapça ve Farsça kökenli kelimelerde ince "g, k"den sonra gelen "a, u" üzerine konur (kâğıt, dükkân). Nispet eki "-î"yi belirtmek için konur ve türemiş kelimelerde de korunur (resmî, askerî, millîleştirmek).
 Kaynak: [Düzeltme İşareti](https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/)
 
-**Sözlükte doğrulanan yazımlar** ([sozluk.gov.tr](https://sozluk.gov.tr/), Kasım 2026): "kâr" (kazanç) ile "kar" ayrı maddelerdir; "dâhil" (içinde) ile "dahil" (karışma) ayrı maddelerdir; "yapay zekâ", "şikâyet", "e-posta", "internet", "her şey", "birçok", "birkaç".
+**Sözlükte doğrulanan yazımlar** ([sozluk.gov.tr](https://sozluk.gov.tr/), Kasım 2026): "kâr" (kazanç) ile "kar" ayrı maddelerdir; "dâhil" (içinde) ile "dahil" (karışma) ayrı maddelerdir; madde başı "ünvan"dır (birleşik: "ticari ünvan"), "unvan" sözlükte madde olarak yoktur; "kaydolmak" bitişik yazılır, "kayıt olmak" sözlükte yoktur (düğmede "Kaydol"); "yapay zekâ", "şikâyet", "e-posta", "internet", "her şey", "birçok", "birkaç".
+
+**Mevzuat terimi istisnası (ünvan):** 6102 sayılı Türk Ticaret Kanunu bu terimi "ticaret unvanı" diye yazar ([kanun metni, mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6102.doc), madde 39). Kanundaki terimi anarken ("ticaret unvanı") kanunun yazımını koru; bunun dışındaki her metinde sözlükteki "ünvan" yazımını kullan (şirket ünvanı, iş ünvanı, uzman ünvanı).
 
 **Kural (bitişik yazılanlar):** Belirsizlik sıfat ve zamirleri bitişik yazılır: birçok, birkaç, herhangi, hiçbir, hiçbiri. "Birbiri" de bitişiktir.
 Kaynak: [Bitişik Yazılan Birleşik Kelimeler](https://tdk.gov.tr/icerik/yazim-kurallari/bitisik-yazilan-birlesik-kelimeler/)
@@ -295,6 +297,8 @@ Kaynak: [Yazım Kılavuzu (deneme sürümü), Bazı Kelime ve Eklerin Yazılış
 | Bir çok ürün, bir kaç gün | Birçok ürün, birkaç gün |
 | Hiç bir ek ücret | Hiçbir ek ücret |
 | Herşey dahil, KDV dahil | Her şey dâhil, KDV dâhil ("dahil" sözlükte "karışma" anlamındadır) |
+| Şirket unvanı, iş unvanı | Şirket ünvanı, iş ünvanı (kanun terimi "ticaret unvanı" hariç) |
+| Kayıt ol | Kaydol |
 | Kar marjı (kazanç anlamında) | Kâr marjı |
 | Resmi tatil | Resmî tatil |
 | Hala bekliyorsan (henüz anlamında) | Hâlâ bekliyorsan |

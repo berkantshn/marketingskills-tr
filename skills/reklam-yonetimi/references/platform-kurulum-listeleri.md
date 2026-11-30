@@ -13,7 +13,7 @@ Başlıca reklam platformları için kurulum kontrol listeleri. Etiket, piksel, 
 
 ## Türkiye'de her platformda ortak hazırlık
 
-- [ ] Fatura bilgileri işletmenin resmî unvanı ve vergi numarasıyla girildi; reklam faturasına eklenen KDV ve ülke ek ücretleri bütçe planında (SKILL.md, "Bütçe, para birimi, fatura ve vergi"; ayrıntı için muhasebeci)
+- [ ] Fatura bilgileri işletmenin resmî ünvanı ve vergi numarasıyla girildi; reklam faturasına eklenen KDV ve ülke ek ücretleri bütçe planında (SKILL.md, "Bütçe, para birimi, fatura ve vergi"; ayrıntı için muhasebeci)
 - [ ] Hesap para birimi TRY ve saat dilimi Türkiye (İstanbul) seçildi
 - [ ] Çerez bandı ve onay yönetimi kurulu; reklam etiketleri onaydan önce çalışmıyor (`pazarlama:donusum-takibi`; hukuki çerçeve `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, hukuki tavsiye değildir)
 - [ ] Müşteri listesi yüklenecekse aydınlatma metni ve gerekiyorsa açık rıza hazır (aynı referans)

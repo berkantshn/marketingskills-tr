@@ -2,7 +2,7 @@
 name: yapay-zeka-seo
 description: "Yapay zekâ cevaplarında kaynak gösterilmek ve tavsiye edilmek: ChatGPT, Perplexity, Google AI Overviews ve AI Mode, Gemini, Copilot, Claude. AEO (yanıt motoru optimizasyonu), GEO (üretken motor optimizasyonu), yapay zekâ görünürlüğü, LLM SEO, llms.txt, /pricing.md, robots.txt'te GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended ayarı, sorgu dağıtımı (query fan-out), yapay zekânın markan hakkında yanlış bilgi vermesi, yapay zekâdan gelen trafiği ölçme. Türkiye'ye göre: Türkçe içerik açığı, Türkçe soru kalıpları ve karaktersiz yazım, Ekşi Sözlük, Şikayetvar ve pazaryeri yorumları gibi yerel kaynaklar, tr/en çok dilli siteler. 'ChatGPT bizi önermiyor', 'yapay zekâ rakibimizi gösteriyor', 'AI Overviews'ta nasıl çıkarız', 'Perplexity'de kaynak olmak', 'llms.txt gerekli mi', 'GPTBot'u engelleyelim mi', 'ChatGPT fiyatımızı yanlış söylüyor', 'yapay zekâ trafiği ölçme' gibi isteklerde tetiklenir. Klasik SEO için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: ai-seo
   upstream_version: 2.12.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -28,7 +28,7 @@ Bu skill'de **kaynak gösterilmek** (citation: sayfanın cevabın kaynağı olar
 | Yapay zekâ fiyatımızı, özelliğimizi veya sınırlarımızı yanlış mı söylüyor? Yanlışın kaynağını nasıl buluruz? | [cevap-dogrulugu.md](references/cevap-dogrulugu.md) |
 | Yapay zekâdan gelen trafik çok az görünüyor. Gecikmeli ziyaretleri, marka aramasını ve satışa etkisini nasıl ölçeriz? | [yapay-zeka-atif.md](references/yapay-zeka-atif.md) |
 | Bir motor kaynak gösterdiği sayfa biçimlerini mi değiştirdi? Liste ve karşılaştırma içeriğine yatırım sürmeli mi? Gerçek değişimi ölçüm gürültüsünden nasıl ayırırız? | [bicim-oynakligi.md](references/bicim-oynakligi.md) |
-| Bir yapay zekâ ajanı sitemizi neden okuyamıyor? Bot erişimi, keşif dosyaları, HTML engeli; ajan kullanıcı adına kayıt olabilir veya satın alabilir mi? | [ajan-hazirligi.md](references/ajan-hazirligi.md) |
+| Bir yapay zekâ ajanı sitemizi neden okuyamıyor? Bot erişimi, keşif dosyaları, HTML engeli; ajan kullanıcı adına kaydolabilir veya satın alabilir mi? | [ajan-hazirligi.md](references/ajan-hazirligi.md) |
 | Claude Code veya Cursor "bunu yayına al" denince hangi aracı seçiyor? Ajanın iş ortasında kurduğu araç nasıl oluruz? | [ajan-varsayilanlari.md](references/ajan-varsayilanlari.md) |
 | LinkedIn gönderisi, makalesi veya şirket sayfası yapay zekâda nasıl kaynak olur? | [linkedin-kaynak-gosterilme.md](references/linkedin-kaynak-gosterilme.md) |
 | OKF paketine ne girer, yerleşik bir şart mı yoksa deneme mi? | [okf.md](references/okf.md) |
@@ -252,7 +252,7 @@ Yapay zekâ sayfa değil pasaj çeker. Her temel iddia tek başına anlaşılan 
 **Princeton GEO çalışması** (Aggarwal ve ark., KDD 2024) dokuz yöntemi karşılaştırdı. Orijinal paketin makalenin Tablo 1'inden türettiği oranlara göre en büyük artışlar uzman alıntısı (+%41), istatistik (+%31), akıcılık (+%28) ve kaynak göstermekten (+%27) geldi; anahtar kelime doldurma görünürlüğü düşürdü (-%8). Çalışma İngilizce sorgularla yapıldı; Türkçede aynı etki doğrulanmadı. Tam tablo ve sıraya göre değişen etki: [icerik-kaliplari.md](references/icerik-kaliplari.md).
 
 - **İstatistik ve veri:** Kaynaklı, tarihli sayılar; özetin değil özgün araştırmanın kaynağı; derlenmiş veriden çok kendi verin. Türkiye verisi için TÜİK, BDDK, BTK gibi resmî kaynaklara ve sektör derneklerinin raporlarına bağlantı ver.
-- **Uzman atfı:** Uzmanlığı belli yazarlar, unvan ve kurumuyla uzman alıntıları, "[Kaynak]'a göre" çerçevesi, yazar biyografileri.
+- **Uzman atfı:** Uzmanlığı belli yazarlar, ünvan ve kurumuyla uzman alıntıları, "[Kaynak]'a göre" çerçevesi, yazar biyografileri.
 - **Güncellik işaretleri:** Görünür "Son güncelleme: [tarih]"; rekabetçi konularda en az üç ayda bir yenileme; eskimiş bilgiyi güncelleme veya kaldırma.
 - **E-E-A-T:** İlk elden deneyim, genel değil ayrıntılı bilgi, şeffaf kaynak ve yöntem, konuya uygun yazar uzmanlığı.
 

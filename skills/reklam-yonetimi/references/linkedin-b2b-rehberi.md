@@ -4,9 +4,9 @@ LinkedIn reklamları için işletme kuralları: teklif, kitle boyutlandırma, ö
 
 ## LinkedIn'in Türkiye B2B'deki yeri
 
-Türkiye'de LinkedIn, unvan, şirket ve sektöre göre hedefleme gereken B2B işlerde kullanılır: kurumsal yazılım ve SaaS, profesyonel hizmetler, işe alım ve işveren markası, ihracat yapan üreticiler ve yabancı alıcıya ulaşmak isteyen firmalar. Bununla birlikte birkaç gerçeği hesaba kat; bunlar genel gözlemdir, sayı içermez ve kendi kitlen için doğrulanmalıdır:
+Türkiye'de LinkedIn, ünvan, şirket ve sektöre göre hedefleme gereken B2B işlerde kullanılır: kurumsal yazılım ve SaaS, profesyonel hizmetler, işe alım ve işveren markası, ihracat yapan üreticiler ve yabancı alıcıya ulaşmak isteyen firmalar. Bununla birlikte birkaç gerçeği hesaba kat; bunlar genel gözlemdir, sayı içermez ve kendi kitlen için doğrulanmalıdır:
 
-- **Kitleler küçük kalabilir.** Dar bir unvan + sektör + Türkiye kombinasyonu aşağıdaki asgari büyüklüklerin altına düşebilir. Her kurulumdan önce Kampanya Yöneticisi'nin tahmini kitle büyüklüğüne bak.
+- **Kitleler küçük kalabilir.** Dar bir ünvan + sektör + Türkiye kombinasyonu aşağıdaki asgari büyüklüklerin altına düşebilir. Her kurulumdan önce Kampanya Yöneticisi'nin tahmini kitle büyüklüğüne bak.
 - **Herkes LinkedIn'de aktif değil.** KOBİ sahipleri, esnaf ve bazı sektörlerdeki karar vericiler Instagram, WhatsApp ve Google aramasında daha kolay bulunabilir. LinkedIn'i tek kanal değil, isabet katmanı olarak düşün ([b2b-ucretli-reklam-rehberi.md](b2b-ucretli-reklam-rehberi.md), kanal seçimi; [kitle-hedefleme.md](kitle-hedefleme.md)).
 - **Dil kararı ayrı kampanya ister.** Türkçe ve İngilizce reklamı aynı kampanyada karıştırma; ihracat kitlesini ayrı kampanyada, kendi dilinde hedefle.
 - **Müşterilerine sor.** Kendi alıcılarının LinkedIn'i ne kadar kullandığını satış ekibinden ve müşteri görüşmelerinden öğren; bu, her genel ölçütten değerlidir.
@@ -15,7 +15,7 @@ Türkiye'de LinkedIn, unvan, şirket ve sektöre göre hedefleme gereken B2B iş
 
 - Teklif ilerlemesi
 - Kitle boyutlandırma kuralları
-- İş fonksiyonları ve unvanlar
+- İş fonksiyonları ve ünvanlar
 - Kitle bölme kuralları
 - Erişim oranına dayalı ölçekleme
 - Huni aşamasına göre ölçütler
@@ -41,12 +41,12 @@ Zamanlama notu: orijinal pakete göre LinkedIn'in reklam günü UTC gece yarıs�
 - **Çok küçük hedef pazar (~30 binin altında ulaşılabilir kitle):** huni üstü/altı ayrımını atla; bütün kitleyi tüm huni katmanlarıyla doyuran tek bir kampanya çalıştır. Türkiye'yi hedefleyen niş B2B kitlelerde sık görülür.
 - **Yeniden hedefleme:** segment başına kabaca 1 bin-5 bin kişilik kitleler (site ziyaretçileri, videonun %50'sinden fazlasını izleyenler) işe yarar; 300'ün altı yayına girmez.
 
-## İş fonksiyonları ve unvanlar
+## İş fonksiyonları ve ünvanlar
 
-Unvan hedeflemesi isabetlidir ama küçük ve pahalıdır. Orijinal pakete göre **iş fonksiyonu + kıdem** hedeflemesi, benzer etkileşimle ulaşılabilir kitleyi genellikle üç katına çıkarır ve erişimi belirgin biçimde ucuzlatır; bedeli, ilk ~2 ay her hafta bir "negatif unvan" hariç tutma turudur (negatif anahtar kelime gibi: demografi raporunda beliren alakasız unvanları hariç tut). Türkiye'de üyeler unvanlarını Türkçe, İngilizce veya karışık yazabilir ("Satın Alma Müdürü", "Purchasing Manager", "Satınalma Md."); unvan hedeflemesinde ve hariç tutmada iki dili de kontrol et.
+Ünvan hedeflemesi isabetlidir ama küçük ve pahalıdır. Orijinal pakete göre **iş fonksiyonu + kıdem** hedeflemesi, benzer etkileşimle ulaşılabilir kitleyi genellikle üç katına çıkarır ve erişimi belirgin biçimde ucuzlatır; bedeli, ilk ~2 ay her hafta bir "negatif ünvan" hariç tutma turudur (negatif anahtar kelime gibi: demografi raporunda beliren alakasız ünvanları hariç tut). Türkiye'de üyeler ünvanlarını Türkçe, İngilizce veya karışık yazabilir ("Satın Alma Müdürü", "Purchasing Manager", "Satınalma Md."); ünvan hedeflemesinde ve hariç tutmada iki dili de kontrol et.
 
 Platform tuzakları (orijinal pakete göre; Kampanya Yöneticisi'nde doğrula):
-- **Unvan hedeflemesi ile kıdem hedeflemesi birlikte kullanılamaz.** Giriş seviyesini hariç tutmak yalnız fonksiyon/kıdem hedeflemesinde çalışır.
+- **Ünvan hedeflemesi ile kıdem hedeflemesi birlikte kullanılamaz.** Giriş seviyesini hariç tutmak yalnız fonksiyon/kıdem hedeflemesinde çalışır.
 - **İş Geliştirme fonksiyonu birçok genel müdür, pazarlama direktörü ve yönetici ortağı içerir.** Üst yönetime satıyorsan bu fonksiyonu topluca hariç tutma; kıdem hariç tutmalarıyla süz.
 - **Audience Expansion'ı (kitle genişletme) KAPALI** tut (bütçenin anlamlı bir kısmını sessizce ideal müşteri dışındaki üyelere harcar) ve B2B lead toplamada **LinkedIn Audience Network'ü KAPALI** tut.
 

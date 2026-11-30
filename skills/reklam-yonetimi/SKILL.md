@@ -2,7 +2,7 @@
 name: reklam-yonetimi
 description: "Google Ads, Meta (Facebook ve Instagram), LinkedIn ve TikTok'ta ücretli reklamı planlama, yürütme ve düzeltme; ayrıca reklam üzerine karar soruları: reklama değer mi, hangi kanal ve bütçe dağılımı, EBM/CPA neden yükseldi, kampanya kapatılsın mı korunsun mu. ROAS, Performance Max (PMax), Google Alışveriş ve Merchant Center, Meta Andromeda, WhatsApp'a tıklatan reklamlar, hesap denetimi, haftalık kontrol. 'Reklama ne kadar bütçe ayırayım', 'küçük bütçeyle Google Ads', 'Meta reklamlarım pahalandı', 'bu kampanyayı kapatayım mı', 'Instagram reklamı mı Google mı', 'PMax açalım mı' gibi isteklerde tetiklenir. Türkiye'ye göre: TL bütçe ve enflasyon, küçük bütçe stratejisi, reklam faturasına eklenen KDV ve ek ücretler, Reklam Kurulu ve rakip markası kuralları. Sonunda olguları, hipotezleri ve eksik veriyi ayır; olmayan girdiyi EKSİK diye yaz, tahmin etme. Reklam metni için pazarlama:reklam-kreatifi, piksel ve CAPI için pazarlama:donusum-takibi, açılış sayfası için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: ads
   upstream_version: 2.7.9
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -81,7 +81,7 @@ Küçük bütçenin asıl sorunu tutar değil, **algoritmaya yetecek veriyi üre
 | **Google PMax / Demand Gen / YouTube** | Ürün feed'i olan e-ticaret, video, yeniden pazarlama | Feed ve takip sağlamsa, arama kazançları tükenmişse |
 | **Meta (Facebook, Instagram)** | Talep yaratma, görsel ürünler, yerel hizmet, WhatsApp'tan satış | Talep yaratacaksan ve kreatif üretebiliyorsan; Türkiye'de çoğu tüketici markası için ilk durak |
 | **TikTok** | Genç kitle, kısa video, keşif | Düzenli dikey video üretebiliyorsan |
-| **LinkedIn** | B2B, karar vericiler | Unvan ve şirket hedeflemesi önemliyse, sepet tutarı yüksekse; Türkiye'de kitleler küçüktür |
+| **LinkedIn** | B2B, karar vericiler | Ünvan ve şirket hedeflemesi önemliyse, sepet tutarı yüksekse; Türkiye'de kitleler küçüktür |
 | **X (Twitter)** | Gündem, haber, teknoloji kitlesi | Kitlen X'te aktifse, zamanlı içerikte |
 
 Türkiye notu: Instagram ve WhatsApp birçok kategoride satışın ana yolu; LinkedIn B2B'de kullanılır ama tek başına yetmeyebilir; X daha çok gündem mecrasıdır. Bunlar genel gözlemdir, kendi kitlenin nerede olduğunu müşterilerine sorarak doğrula.
@@ -169,7 +169,7 @@ Ayrıntılı şablonlar ve başlık formülleri: [reklam-metni-sablonlari.md](re
 
 ## Kitleyi anlamak ve hedeflemek
 
-Kitleni derinden tanımak hâlâ ücretli reklamdaki en yüksek kaldıraçlı iştir: demografi, unvanlar, acı noktaları, korkular, umutlar, kullandıkları kelimeler, kimi takip ettikleri, neleri denedikleri, neden başarısız oldukları, ne satın aldıkları. **Toplayabildiğin her tanımlayıcıyı topla.**
+Kitleni derinden tanımak hâlâ ücretli reklamdaki en yüksek kaldıraçlı iştir: demografi, ünvanlar, acı noktaları, korkular, umutlar, kullandıkları kelimeler, kimi takip ettikleri, neleri denedikleri, neden başarısız oldukları, ne satın aldıkları. **Toplayabildiğin her tanımlayıcıyı topla.**
 
 Değişen, orijinal pakete göre bu bilgiyi **nerede kullandığın.** Reklam algoritmaları doğru kişiyi bulmakta çok iyileştiği için bütün kitle tanımlayıcılarını platformun *hedefleme filtrelerine* tıkıştırmak, aynı tanımlayıcıları *kreatife* (başlık, metin, görsel, kanca, örnek) beslemekten kötü çalışıyor. Disiplin: **kitle bilgisi → önce kreatif, sonra hedefleme filtreleri.** Oran platforma göre değişir.
 
@@ -180,7 +180,7 @@ Değişen, orijinal pakete göre bu bilgiyi **nerede kullandığın.** Reklam al
 | **Meta** (Andromeda dönemi) | **%80+** | %20 | Geniş + özgül kreatif kazanıyor; ilgi yığmak artık zarar veriyor. Bkz. aşağıdaki Andromeda bölümü. |
 | **Google Arama** | %40 | **%60** | Anahtar kelime hâlâ baskın sinyal; eşleme türleri, niyet katmanları ve negatifler performansı belirler. |
 | **Google PMax / Demand Gen** | **%70** | %30 | Kitle sinyalleri tavsiye niteliğinde, kesin değil; kreatif ve ürün feed'i kalitesi baskın. |
-| **LinkedIn** | %40 | **%60** | Unvan, şirket ve sektör filtreleri gerçek isabet sağlıyor; kreatif tıklamayı, firmografi *doğru kişiyi* getiriyor. |
+| **LinkedIn** | %40 | **%60** | Ünvan, şirket ve sektör filtreleri gerçek isabet sağlıyor; kreatif tıklamayı, firmografi *doğru kişiyi* getiriyor. |
 | **TikTok** | **%70** | %30 | Meta'ya yakın model; geniş hedefleme + doğal görünen kreatif. |
 | **X** | %50 | %50 | İlgi ve takipçi hedeflemesi hâlâ anlamlı; rekabet düşük olduğu için kreatif farklılaşma kaldıraçlı. |
 
@@ -407,7 +407,7 @@ Orijinal paketin araç listesi: [tools registry](https://github.com/coreyhaines3
 |----------|------------------|:---:|---------------------|
 | **Google Ads** | Arama niyeti, yüksek niyetli trafik | ✓ | [google-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/google-ads.md) |
 | **Meta Ads** | Talep yaratma, görsel ürünler, tüketici | ✓ (resmî, salt okunur başla) | [meta-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/meta-ads.md) |
-| **LinkedIn Ads** | B2B, unvan hedeflemesi | - | [linkedin-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/linkedin-ads.md) |
+| **LinkedIn Ads** | B2B, ünvan hedeflemesi | - | [linkedin-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/linkedin-ads.md) |
 | **TikTok Ads** | Genç kitle, video | - | [tiktok-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tiktok-ads.md) |
 
 Takip kurulumu için `pazarlama:donusum-takibi`; araç kılavuzları: [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md), [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md) (İngilizce).

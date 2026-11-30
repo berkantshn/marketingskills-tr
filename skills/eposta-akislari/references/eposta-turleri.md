@@ -125,7 +125,7 @@ Uygulama içi yükseltme ekranları için `pazarlama:odeme-duvari`.
 **Metin yaklaşımı**:
 - Büyümesini takdir et (olumlu çerçeve)
 - Üst paketin neyi açtığını göster
-- Değeri maliyete göre sayıyla göster (TL, KDV dahil)
+- Değeri maliyete göre sayıyla göster (TL, KDV dâhil)
 - Kolay yükseltme yolu
 
 ---
@@ -294,7 +294,7 @@ Anket seçenekleri ve nedene göre teklif eşlemesi: `pazarlama:abone-kaybi`. İ
 **İleti türü**: Bilgilendirme (paket yükseltme önerisi eklenirse ticari)
 
 **İçerik**:
-- Yenileme tarihi ve tutarı (KDV dahil)
+- Yenileme tarihi ve tutarı (KDV dâhil)
 - Yenilemenin neleri kapsadığı
 - Ödeme bilgisini veya paketi nasıl güncelleyeceği, nasıl iptal edeceği
 - Fiyat veya özelliklerde değişiklik (varsa)

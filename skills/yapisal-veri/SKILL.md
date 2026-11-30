@@ -2,7 +2,7 @@
 name: yapisal-veri
 description: "Yapısal veri (structured data, schema markup, JSON-LD) eklemek, düzeltmek ve doğrulamak; bir sayfaya hangi schema.org türünün uyduğu, bir işaretlemenin Google'da zengin sonuç (rich result) getirip getirmeyeceği. Product/Offer ve Merchant listing (fiyat TRY, KDV dâhil fiyat, üstü çizili fiyat, kargo ve iade politikası, GTIN/barkod), yorum ve yıldız puanı (Review, AggregateRating), LocalBusiness (Türkiye adresi: il, ilçe, posta kodu, +90 telefon), Organization, BreadcrumbList, Article, SoftwareApplication, Event, FAQPage (Google artık SSS zengin sonucu göstermiyor), Search Console yapısal veri hataları. 'Ürün sayfama schema ekle', 'Google'da yıldızlar görünmüyor', 'fiyat arama sonucunda çıksın', 'JSON-LD yaz', 'zengin sonuç testi hata veriyor', 'SSS şeması hâlâ işe yarıyor mu', 'işletmemin adresi Google'da doğru görünsün', 'Search Console'da Ürün hatası' gibi isteklerde tetiklenir. Genel SEO denetimi için pazarlama:seo-denetimi, yapay zekâ aramaları için pazarlama:yapay-zeka-seo."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: schema
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

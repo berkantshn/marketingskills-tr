@@ -95,7 +95,7 @@ Türkçe eklemeli bir dil olduğu için aynı içerik İngilizceden daha az keli
 
 **Karakter kodlaması.** Türkçe karakterlerin (ç, ğ, ı, İ, ö, ş, ü) konu satırında ve önizlemede bozulmadığını test gönderimiyle kontrol et. Özellikle eski e-posta araçları ve CSV ile içe aktarılan listelerde "Ä±" gibi bozulmalar görülür; dosyayı UTF-8 olarak kaydet.
 
-**Tarih, saat, tutar.** "5 Aralık Cuma", "20.00", "1.249,90 TL" biçimlerini kullan. Tutarlar KDV dahil yazılır.
+**Tarih, saat, tutar.** "5 Aralık Cuma", "20.00", "1.249,90 TL" biçimlerini kullan. Tutarlar KDV dâhil yazılır.
 
 ---
 

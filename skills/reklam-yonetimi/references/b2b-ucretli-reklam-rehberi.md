@@ -78,7 +78,7 @@ Akıllı teklif neye "dönüşüm" dersen ona göre optimize eder. Ona ham form 
 
 1. **Çevrimdışı dönüşüm döngüsünü kapat.** CRM aşama değişikliklerini (pazarlama nitelikli lead (MQL) → satış nitelikli lead (SQL) → fırsat → kazanılan satış) reklam platformlarına geri gönder: Google'da GCLID ile çevrimdışı içe aktarma, Meta'da Conversions API ile yaşam döngüsü olayları, LinkedIn'de dönüşüm API'si. Bir B2B reklam hesabındaki tek en etkili hamle budur: algoritma form doldurma yerine satış hattı satın almaya başlar. Kurulum: `pazarlama:donusum-takibi`. Telefon ve WhatsApp'tan gelen lead'leri de aynı döngüye bağla, yoksa en iyi lead'lerin görünmez kalır.
 2. **Dönüşümlere farklı değer ver.** Demo talebi bir e-kitap indirmesi değildir.
-3. **Çevrimdışı veri akana kadar her hafta bir insan lead kalitesini okusun:** yalnız lead maliyetine değil, unvanlara ve şirketlere bak.
+3. **Çevrimdışı veri akana kadar her hafta bir insan lead kalitesini okusun:** yalnız lead maliyetine değil, ünvanlara ve şirketlere bak.
 
 Platformun bildirdiği dönüşümleri her ay CRM'le uzlaştır. Uyuşmadıklarında **CRM kazanır**.
 

@@ -2,7 +2,7 @@
 name: reklam-kreatifi
 description: "Reklam kreatifi yazmak veya değerlendirmek: Google Ads, Meta (Facebook ve Instagram), LinkedIn ve TikTok için başlık, ana metin, açıklama ve varyasyonlar; hangi reklamın, kancanın (hook) veya açının yayınlanacağı ya da kapatılacağı; kreatif yorulduğunda yeni açılar. 'Instagram reklamı için metin yaz', 'Google Ads başlıkları', 'Reels reklamına kanca', 'reklamlarım yoruldu, yeni açı lazım', 'hangi reklamı kapatayım', 'UGC senaryosu', 'statik reklam fikirleri', 'müşteriye kreatif onay sayfası' gibi isteklerde tetiklenir. Türkiye'ye göre: Türkçe karakter sayımı, sen/siz tutarlılığı, taksit ve KDV dâhil fiyat, WhatsApp'a tıklatan reklam metni, karşılaştırmalı reklam, 'ücretsiz' ve etkileyici (influencer) etiketi kuralları. Test hipotezi ölçütü, karşılaştırmayı ve beklenen yönü adlandırır. 'X değil, Y' gibi yapay zekâ kokusu yok. Kampanya stratejisi ve bütçe için pazarlama:reklam-yonetimi, açılış sayfası için pazarlama:metin-yazarligi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: ad-creative
   upstream_version: 2.13.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

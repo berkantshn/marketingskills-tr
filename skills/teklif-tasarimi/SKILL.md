@@ -2,7 +2,7 @@
 name: teklif-tasarimi
 description: "Teklifin kendisini tasarlama ve güçlendirme: değer denklemi, bonus ve hediye yığını, para iade garantisi, dürüst aciliyet ve kıtlık, taksit ve ödeme planı, paket/set, ücretsiz kargo eşiği, ek satış (upsell). Hizmet, danışmanlık, kurs, koçluk, dijital ürün, yüksek tutarlı B2B ve e-ticaret kampanyaları için; self-servis SaaS'ta önce pazarlama:fiyatlandirma. Türkiye'ye göre: indirim ve önceki fiyat kuralı, çekiliş izni, cayma hakkı ve garanti, taksit, havale/EFT indirimi, bayram, Efsane Cuma, 11.11 ve yılbaşı kampanya takvimi. 'Teklifim neden satmıyor', 'teklifimi nasıl güçlendiririm', 'kursuma ne bonus ekleyeyim', 'para iade garantisi vermeli miyim', 'geri sayım sayacı koyalım mı', 'Efsane Cuma kampanyası', '2 al 1 öde mi hediye mi', 'ücretsiz kargo sınırı', 'offer', 'value stack', 'upsell' gibi isteklerde tetiklenir. Fiyat ve paketler için pazarlama:fiyatlandirma, sayfa için pazarlama:donusum-optimizasyonu, metin için pazarlama:metin-yazarligi, uygulama içi yükseltme için pazarlama:odeme-duvari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: offers
   upstream_version: 1.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

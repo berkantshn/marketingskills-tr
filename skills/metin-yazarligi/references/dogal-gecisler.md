@@ -240,4 +240,4 @@ Bu ifadeler yapay zekâyla üretilmiş Türkçe içerikte aşırı sık görül�
 - "Bunun yanı sıra, ..." / "Buna ek olarak, ..." (paragraf başlarında tekrar tekrar)
 - "Unutmamak gerekir ki, ..."
 
-Karşıtlık açılışları ve olumsuzlama listeleri gibi yapısal kalıplar dahil tam kara liste için bkz. [yapay-zeka-kokusu.md](yapay-zeka-kokusu.md).
+Karşıtlık açılışları ve olumsuzlama listeleri gibi yapısal kalıplar dâhil tam kara liste için bkz. [yapay-zeka-kokusu.md](yapay-zeka-kokusu.md).

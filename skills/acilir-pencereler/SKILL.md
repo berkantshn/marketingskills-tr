@@ -2,7 +2,7 @@
 name: acilir-pencereler
 description: "Açılır pencere (popup, pop-up), modal, yandan kayan panel (slide-in), sabit bant (sticky bar) ve duyuru bandı (banner) kurma ve iyileştirme; bir pencerenin işe yarayıp yaramayacağı, ziyaretçiyi rahatsız edip etmeyeceği ve ne zaman çıkacağı. Çıkış niyeti (exit intent), e-posta ve SMS toplama, ilk sipariş indirimi, ücretsiz kargo ve kampanya bandı, kaydırma ve süre tetikleyicileri, sıklık sınırı, mobil pencereler. Türkiye'ye göre: KVKK çerez bandıyla çakışma, aydınlatma metni, İYS için ayrı ve işaretsiz ticari ileti onayı, sahte aciliyet ve çark/çekiliş pencereleri, Google'ın araya giren pencere yönergesi. 'Sitemize pop-up koyalım mı', 'pop-up ne zaman çıksın', 'çıkış pop-up'ı', 'bülten pop-up'ı', 'e-posta toplayan pencere', 'indirim kodu pop-up'ı', 'ücretsiz kargo bandı', 'pop-up müşteriyi kaçırır mı', 'popup SEO'ya zarar verir mi', 'çarkıfelek pop-up' gibi isteklerde tetiklenir. Pencere dışındaki form ve sayfalar için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: popups
   upstream_version: 2.0.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -431,7 +431,7 @@ Yerleşim, tetikleyici, mesaj, kişiselleştirme ve sıklık deneylerinin tam li
 - **`pazarlama:donusum-optimizasyonu`**: Penceredeki formu ve çevresindeki sayfayı iyileştirmek
 - **`pazarlama:teklif-tasarimi`**: Pencerede sunulacak teklifin kendisi
 - **`pazarlama:metin-yazarligi`**: Pencere ve bant metni
-- **`pazarlama:eposta-akislari`**: Pencereden kayıt olanlara giden karşılama ve sepet dizileri
+- **`pazarlama:eposta-akislari`**: Pencereden kaydolanlara giden karşılama ve sepet dizileri
 - **`pazarlama:sms-ve-whatsapp`**: Telefon numarası toplayan pencereler, SMS ve WhatsApp onayı
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, İYS, indirim, reklam ve çekiliş kuralları
 - **`pazarlama:kayit-akisi`**: Kayıt formu ve onay kutuları

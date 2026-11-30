@@ -49,7 +49,7 @@ Paketleri giriş fiyatının katı olarak tasarladıysan (bkz. `paket-yapisi.md`
 
 ## Fiyat güncellemesini duyurmak
 
-İyi bir duyuru beş şeyi söyler: **ne değişiyor, ne zaman, neden, sana etkisi ne, seçeneklerin ne.** Kısa tut, özür dileyen ya da süslü bir dil kullanma, yeni fiyatı KDV dahil mi hariç mi olduğuyla birlikte yaz.
+İyi bir duyuru beş şeyi söyler: **ne değişiyor, ne zaman, neden, sana etkisi ne, seçeneklerin ne.** Kısa tut, özür dileyen ya da süslü bir dil kullanma, yeni fiyatı KDV dâhil mi hariç mi olduğuyla birlikte yaz.
 
 Enflasyon güncellemesi ile değer zammını ayır. Enflasyon güncellemesinde gerekçe kısa ve dürüsttür ("maliyetlerimiz arttı"); değer zammında son dönemde eklenenleri somut olarak say.
 
@@ -61,7 +61,7 @@ Konu: [Ay] ayından itibaren [Paket] fiyatı değişiyor
 Merhaba [Ad],
 
 [Tarih] tarihinden itibaren [Paket] paketinin aylık fiyatı [eski fiyat] TL'den
-[yeni fiyat] TL'ye çıkıyor (KDV dahil).
+[yeni fiyat] TL'ye çıkıyor (KDV dâhil).
 
 Neden: Sunucu ve yazılım maliyetlerimiz son bir yılda belirgin biçimde arttı.
 Fiyatı en son [ay yıl] tarihinde güncellemiştik; fiyatları yılda bir kez,
@@ -96,7 +96,7 @@ Fiyat kararını müşterinin ödediği tutara göre değil, sana kalan tutara g
 
 | Kalem | Kendi site / abonelik | Pazaryeri | App Store / Google Play |
 |---|---|---|---|
-| Müşterinin ödediği (KDV dahil) | | | |
+| Müşterinin ödediği (KDV dâhil) | | | |
 | − KDV | | | (mağaza düşer) |
 | − Ödeme altyapısı komisyonu | iyzico, PayTR, Param veya sanal POS | (pazaryeri tahsil eder) | (mağaza tahsil eder) |
 | − Taksit vade farkı (sen üstlendiysen) | | (pazaryeri kampanyasına bağlı) | — |
@@ -108,7 +108,7 @@ Fiyat kararını müşterinin ödediği tutara göre değil, sana kalan tutara g
 | Net / liste fiyatı oranı | | | |
 
 Notlar:
-- Komisyonun KDV dahil tutar üzerinden mi hesaplandığı, komisyon faturasındaki KDV'nin nasıl indirileceği gibi muhasebe ayrıntılarını mali müşavirle netleştir.
+- Komisyonun KDV dâhil tutar üzerinden mi hesaplandığı, komisyon faturasındaki KDV'nin nasıl indirileceği gibi muhasebe ayrıntılarını mali müşavirle netleştir.
 - Pazaryeri ödemelerinden yapılan vergi kesintisini komisyon gibi bir gider satırına yazma; vergi tarafında nasıl değerlendirileceğini mali müşavirine sor. Yine de nakit akışını etkiler: `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`.
 - Komisyon ve hizmet bedeli oranları sık değişir; her pazaryerinin satıcı panelinden ve mağazaların geliştirici sayfalarından güncel oranı al. Bu skill oran tahmin etmez.
 - Son satırdaki oran kanallar arasında fiyat farkı koyup koymayacağına karar vermeni sağlar.
@@ -156,7 +156,7 @@ Diğer seçenekler:
 
 - **Kanal bazında fiyat**: Komisyon farkını yansıtmak için kendi sitede ve pazaryerinde farklı fiyat kullanmak yaygındır. Pazaryerinin satıcı sözleşmesinde fiyatla ilgili kurallar olup olmadığını kontrol et. İndirim gösterirken her kanal yalnız kendi fiyat geçmişine bakar; bir kanaldaki fiyat başka kanaldaki indirim için referans olamaz: `references/indirim-ve-fiyat.md`.
 - **Ücretsiz kargo eşiği**: Ortalama sepet tutarının biraz üstüne koyulduğunda sepeti büyütür. Enflasyonla ortalama sepet de büyür; eşiği fiyat güncellemeleriyle birlikte gözden geçir, yoksa eşik zamanla herkesin geçtiği bir sınıra dönüşür ve kargo maliyetini sen üstlenirsin.
-- **Kargo dahil fiyat**: Ürün fiyatına kargo gömmek ile kargoyu ayrı göstermek arasında seçim yaparken net gelir şablonundaki kargo satırına bak. Teslim giderlerinin reklamda nasıl gösterileceği için `references/reklam-ve-etkileyici.md`.
+- **Kargo dâhil fiyat**: Ürün fiyatına kargo gömmek ile kargoyu ayrı göstermek arasında seçim yaparken net gelir şablonundaki kargo satırına bak. Teslim giderlerinin reklamda nasıl gösterileceği için `references/reklam-ve-etkileyici.md`.
 - Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel).
 
 ---

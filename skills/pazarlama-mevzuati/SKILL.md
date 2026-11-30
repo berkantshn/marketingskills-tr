@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -31,7 +31,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
 | Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
-| İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dahil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
+| İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dâhil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
 | Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
 | Pazaryeri satışında vergi kesintisi (e-ticaret stopajı), rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
 | Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri vb.) | `references/teyit-gerekenler.md` |
@@ -45,7 +45,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | Influencer açıklama kuralları <!-- abd-bilincli --> (FTC) | Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği md. 23/A → `references/reklam-ve-etkileyici.md` |
 | Abonelik iptal kuralları (click-to-cancel) | 6502 md. 52, Abonelik Sözleşmeleri Yönetmeliği → `references/tuketici-ve-abonelik.md` |
 | Sweepstakes kuralları | Milli Piyango İdaresi çekiliş izni → `references/cekilis-ve-kampanya.md` |
-| Sales tax | KDV dahil fiyat gösterimi ve pazaryeri vergi kesintisi → `references/indirim-ve-fiyat.md`, `references/pazaryeri-ve-vergi.md` |
+| Sales tax | KDV dâhil fiyat gösterimi ve pazaryeri vergi kesintisi → `references/indirim-ve-fiyat.md`, `references/pazaryeri-ve-vergi.md` |
 
 ## En sık sorulan noktalar (kısa cevap + dosya)
 

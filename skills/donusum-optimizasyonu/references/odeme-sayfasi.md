@@ -24,7 +24,7 @@ Mevzuatla ilgili her nokta kısa bir özettir; kaynak ve ayrıntı `pazarlama:pa
 
 - **Misafir alışveriş varsayılan olsun.** Üyelik, siparişten sonra tek adımla önerilir ("Bilgilerini kaydedelim mi? Yalnız şifre belirle"). Ödemeden önce zorunlu üyelik, sepet terkinin bilinen nedenlerinden biridir. Kayıt akışı için `pazarlama:kayit-akisi`.
 - **Tek sayfa mı, adım adım mı:** İkisi de çalışabilir; önemli olan kullanıcının nerede olduğunu ve kaç adım kaldığını bilmesi. Adım adım akışta adımları adlandır ("Teslimat", "Ödeme", "Onay") ve geri dönünce girilen bilgiler kaybolmasın.
-- **Sipariş özeti her adımda görünür olsun:** ürünler, ara toplam, kargo, varsa kapıda ödeme bedeli ve indirim, KDV dahil genel toplam. Mobilde özet daraltılabilir ama genel toplam hep görünür kalmalı.
+- **Sipariş özeti her adımda görünür olsun:** ürünler, ara toplam, kargo, varsa kapıda ödeme bedeli ve indirim, KDV dâhil genel toplam. Mobilde özet daraltılabilir ama genel toplam hep görünür kalmalı.
 - **Sürpriz yok:** Genel toplam, kullanıcının sepette gördüğü tutardan ödeme adımında habersizce yükselmemeli.
 - **Siteden çıkaran öğeleri azalt:** Ödeme adımlarında üst menüyü, kampanya bantlarını ve "ilginizi çekebilir" ürünlerini sadeleştir.
 
@@ -89,11 +89,11 @@ Türkiye'de kartlı ödemede 3D Secure (bankanın SMS ile gönderdiği şifreyle
 
 Yüksek tutarlı alışverişte, kurumsal alıcılarda ve kartını internette kullanmak istemeyen müşterilerde hâlâ tercih edilir.
 
-- Banka adı, IBAN ve alıcı unvanını "Kopyala" düğmeleriyle göster; IBAN'ı dörtlü gruplar halinde yaz.
+- Banka adı, IBAN ve alıcı ünvanını "Kopyala" düğmeleriyle göster; IBAN'ı dörtlü gruplar halinde yaz.
 - Açıklamaya yazılacak sipariş numarasını öne çıkar ("Açıklama alanına yalnız sipariş numaranı yaz: 104582").
 - Ödemenin ne kadar süre içinde beklendiğini ve süre geçerse siparişe ne olacağını yaz; hatırlatmayı sipariş e-postasında ve SMS'te tekrarla (sipariş bildirimi olarak, içine kampanya koymadan: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`).
 - Ödemeyi elle eşleştirmek gecikmeye yol açar; bankanın veya altyapının sunduğu otomatik eşleştirme seçeneklerini araştır.
-- **Havale indirimi:** "Havale/EFT ile ödemede ek indirim" kararı ödeme yöntemleri arasındaki maliyet farkına dayanır. Net gelire etkisini `pazarlama:fiyatlandirma` ile hesapla. İndirimin nasıl gösterileceği (önceki fiyat, KDV dahil tutar) için `references/indirim-ve-fiyat.md`'ye bak; havale indiriminin indirim ilanı kurallarıyla ilişkisini hukukçuna teyit ettir.
+- **Havale indirimi:** "Havale/EFT ile ödemede ek indirim" kararı ödeme yöntemleri arasındaki maliyet farkına dayanır. Net gelire etkisini `pazarlama:fiyatlandirma` ile hesapla. İndirimin nasıl gösterileceği (önceki fiyat, KDV dâhil tutar) için `references/indirim-ve-fiyat.md`'ye bak; havale indiriminin indirim ilanı kurallarıyla ilişkisini hukukçuna teyit ettir.
 
 ### Kapıda ödeme
 
@@ -124,7 +124,7 @@ Genel form ilkeleri için [formlar.md](formlar.md). Ödeme sayfasına özgü nok
 - Üye müşteride kayıtlı adresleri kart görünümünde listele, yeni adres eklemeyi tek dokunuşa indir.
 
 ### Fatura
-- "Bireysel" ve "Kurumsal" seçimi. Kurumsal alanları (firma unvanı, vergi dairesi, vergi numarası) yalnız "Kurumsal" seçilince göster.
+- "Bireysel" ve "Kurumsal" seçimi. Kurumsal alanları (firma ünvanı, vergi dairesi, vergi numarası) yalnız "Kurumsal" seçilince göster.
 - T.C. kimlik numarasını yalnız gerçekten gerekiyorsa ve nedenini yazarak iste ("Faturan için gerekli"); ne zaman zorunlu olduğunu ve e-Arşiv / e-Fatura ayrımını mali müşavirine sor. Kişisel veriyi amaçla sınırlı tutma ilkesi için `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`), e-belge eşikleri için `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
 - Vergi numarası alanında sayı klavyesi aç ve hane sayısını yazarken denetle.
 
@@ -153,7 +153,7 @@ Logolarla dolu bir alt bilgi (footer), gerçek ve doğrulanabilir bilgilerin yer
 **Örnek düzen ("sen" hitabıyla):**
 
 ```
-Genel toplam (KDV dahil): 1.249,90 TL
+Genel toplam (KDV dâhil): 1.249,90 TL
 
 [ ] Ön Bilgilendirme Formu'nu ve Mesafeli Satış Sözleşmesi'ni okudum, onaylıyorum.
 

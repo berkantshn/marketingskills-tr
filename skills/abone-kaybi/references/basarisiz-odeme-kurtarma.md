@@ -321,7 +321,7 @@ Kart saklama ve tekrarlayan tahsilat ürününün belgesinde şunları ara: ret 
 Kaynaklar: https://developer.apple.com/app-store/subscriptions/ ve https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions (İngilizce)
 
 - Yenileme başarısız olduğunda Apple aboneliği 60 gün boyunca kurtarmaya çalışır. Bu sürede erişimi durdurduysan, sorun çözülünce erişimi geri açman gerekir.
-- **Ek süre (Billing Grace Period):** App Store Connect'te uygulamanın Abonelikler bölümünden açılır; 3, 16 veya 28 gün seçilir. Bu sürede abone erişimini korur; abonelik ek süre içinde kurtarılırsa ücretli hizmet günlerinde ve gelirinde kesinti olmaz. Haftalık aboneliklerde ek süre en fazla 6 gün olur. Tüm yenilemelere mi (ücretsiz tekliften ücretliye geçişler dahil), yalnız ücretliden ücretliye yenilemelere mi uygulanacağını seçebilirsin. Önce test ortamında (sandbox) aç ve dene.
+- **Ek süre (Billing Grace Period):** App Store Connect'te uygulamanın Abonelikler bölümünden açılır; 3, 16 veya 28 gün seçilir. Bu sürede abone erişimini korur; abonelik ek süre içinde kurtarılırsa ücretli hizmet günlerinde ve gelirinde kesinti olmaz. Haftalık aboneliklerde ek süre en fazla 6 gün olur. Tüm yenilemelere mi (ücretsiz tekliften ücretliye geçişler dâhil), yalnız ücretliden ücretliye yenilemelere mi uygulanacağını seçebilirsin. Önce test ortamında (sandbox) aç ve dene.
 - iOS 16.4 ve iPadOS 16.4'ten itibaren yenileme başarısız olduğunda uygulama açılışında kullanıcının ödeme yöntemini güncelleyebileceği bir sistem ekranı çıkar; istersen StoreKit ile geciktirebilir veya bastırabilirsin.
 - Yenilemenin başarısız olduğunu App Store sunucu bildirimlerindeki `DID_FAIL_TO_RENEW` türüyle, StoreKit yenileme durumuyla veya App Store Server API ile öğrenirsin.
 
@@ -435,4 +435,4 @@ Kurtarılan gelir / araç maliyeti:        6-15 kat
 Araç maliyeti düşüldükten sonra:         5-14 kat
 ```
 
-6-15 kat, kurtarılan nakdin araç maliyetine bölümüdür. Araç maliyeti düşüldüğünde 5-14 kat olur (`(30 - 5) / 5 = 5`; `(30 - 2) / 2 = 14`); işçilik ve ödeme komisyonları buna dahil değil. %60 hedefini kendi başlangıç çizginle doğrula. Türkiye'de sanal POS komisyonu ve tahsilat başına ücretler altyapıya göre değişir; net hesabı kendi sözleşmenle yap.
+6-15 kat, kurtarılan nakdin araç maliyetine bölümüdür. Araç maliyeti düşüldüğünde 5-14 kat olur (`(30 - 5) / 5 = 5`; `(30 - 2) / 2 = 14`); işçilik ve ödeme komisyonları buna dâhil değil. %60 hedefini kendi başlangıç çizginle doğrula. Türkiye'de sanal POS komisyonu ve tahsilat başına ücretler altyapıya göre değişir; net hesabı kendi sözleşmenle yap.

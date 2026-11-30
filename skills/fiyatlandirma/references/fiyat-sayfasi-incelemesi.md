@@ -10,7 +10,7 @@ Yayındaki bir fiyat sayfasını puanlamanın ve öncelikli düzeltmeler çıkar
 
 Alıcılar sitene gelmeden önce ChatGPT, Perplexity ve Claude'a giderek daha sık *"en iyi [kategori] aracı hangisi, ne kadar tutuyor?"* diye soruyor. Fiyatın bir görselin içinde kalmışsa, yalnız JavaScript ile oluşuyorsa veya sayfanın metninde yoksa, metin çeken bir ajan onu çoğu zaman okuyamaz. Bazı ajanlar JavaScript'i çalıştırır veya görüntüden okumaya (OCR) başvurur, ama çoğu bunu yapmaz; buna güvenme. Her paketi "Bize ulaşın" olan bir sayfa da ajana aktarabileceği hiçbir herkese açık rakam bırakmaz. Ajan fiyatını okuyamazsa, fiyatını *okuyabildiği* rakibi önerir ve onun fiyatını aktarır. Bu eksen, fiyat sayfası açısından `pazarlama:yapay-zeka-seo` ve `pazarlama:yapisal-veri` skill'lerinin tamamlayıcısıdır. Hiçbiri alıntılanmayı *garanti etmez*, ama bir çekicinin ayrıştıramadığı sayfanın alıntılanma ihtimali çok düşer.
 
-**30 saniyelik test, "yapıştırma testi":** Fiyat sayfasının adresini **web'de gezinebilen** bir yapay zekâya (Perplexity, aramalı ChatGPT veya web erişimli Claude) ver ya da sayfanın *görünen* metnini yapıştır ve *"Paketler ve fiyatlar neler?"* diye sor. Doğru ve eksiksiz cevaplayamıyorsa, sayfanı aynı yolla çeken ajanlar da zorlanır. Bu bir sezgisel testtir, her ajanın başarısız olacağının kanıtı değildir (bazıları JavaScript çalıştırır veya görüntüden okur); ama açık bir ıskalama düzeltmeye değer gerçek bir bulgudur. Türkiye'de ayrıca şuna bak: Ajan fiyatı KDV dahil mi hariç mi aktardı, taksitli tutarı toplam fiyat sandı mı?
+**30 saniyelik test, "yapıştırma testi":** Fiyat sayfasının adresini **web'de gezinebilen** bir yapay zekâya (Perplexity, aramalı ChatGPT veya web erişimli Claude) ver ya da sayfanın *görünen* metnini yapıştır ve *"Paketler ve fiyatlar neler?"* diye sor. Doğru ve eksiksiz cevaplayamıyorsa, sayfanı aynı yolla çeken ajanlar da zorlanır. Bu bir sezgisel testtir, her ajanın başarısız olacağının kanıtı değildir (bazıları JavaScript çalıştırır veya görüntüden okur); ama açık bir ıskalama düzeltmeye değer gerçek bir bulgudur. Türkiye'de ayrıca şuna bak: Ajan fiyatı KDV dâhil mi hariç mi aktardı, taksitli tutarı toplam fiyat sandı mı?
 
 ## Puan cetveli
 
@@ -25,7 +25,7 @@ Her boyutu **Geçer / Kısmen / Eksik** (veya sayı istiyorsan 1-5) diye puanla.
 | 3 | **Bilişsel yük** | Alıcı 30 saniyenin altında karar verebiliyor | Çok fazla paket (5+), açıklanmamış jargon, karar felci |
 | 4 | **Güven sinyalleri** | CTA'nın yakınında logolar, müşteri yorumları, güvenlik/uyum bilgisi, garanti | Kanıt yok; güven içeriği ilk ekranın çok altında |
 | 5 | **Fiyat psikolojisi** | Önerilen/çapa paket, mantıklı çapalama, küsuratlı ve yuvarlak fiyatta tutarlılık | Önerilen paket yok; en yüksek fiyat en sonda gizli; rastgele fiyat sonları |
-| 6 | **Şeffaflık** | Gerçek fiyat görünüyor; neyin dahil neyin hariç olduğu net; sürpriz ücret yok; KDV dahil/hariç yazıyor; taksitte toplam fiyat görünüyor | Her pakette "Bize ulaşın"; gizli aşım ücretleri; kullanım limitleri yazılmamış; "+KDV" küçük harflerle saklı |
+| 6 | **Şeffaflık** | Gerçek fiyat görünüyor; neyin dâhil neyin hariç olduğu net; sürpriz ücret yok; KDV dâhil/hariç yazıyor; taksitte toplam fiyat görünüyor | Her pakette "Bize ulaşın"; gizli aşım ücretleri; kullanım limitleri yazılmamış; "+KDV" küçük harflerle saklı |
 
 ### Eksen 2: Yapay zekâ ajanlarına hazırlık (yeni bakış)
 
@@ -46,7 +46,7 @@ Her boyutu **Geçer / Kısmen / Eksik** (veya sayı istiyorsan 1-5) diye puanla.
 4. **10 boyutun hepsini** Geçer/Kısmen/Eksik diye, her biri için tek satırlık gerekçeyle puanla.
 5. **Düzeltmeleri** etki × emeğe göre sırala. Yapay zekâya hazırlık eksikleri çoğu zaman *etkisi yüksek, emeği düşük* işlerdir (fiyatı metne koy, Offer şeması ekle); önce bunları öne çıkar.
 
-Fiyat gösteriminde mevzuat açısından dikkat edilecek noktalar (KDV dahil fiyat, taksitli fiyatta toplam tutar, üstü çizili fiyat, "ücretsiz" ifadesinin koşulları) incelemenin parçası değil ama bulursan not et ve `pazarlama:pazarlama-mevzuati` (`references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`) skill'ine yönlendir.
+Fiyat gösteriminde mevzuat açısından dikkat edilecek noktalar (KDV dâhil fiyat, taksitli fiyatta toplam tutar, üstü çizili fiyat, "ücretsiz" ifadesinin koşulları) incelemenin parçası değil ama bulursan not et ve `pazarlama:pazarlama-mevzuati` (`references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`) skill'ine yönlendir.
 
 ## Çıktı şablonu
 
@@ -81,7 +81,7 @@ Fiyat gösteriminde mevzuat açısından dikkat edilecek noktalar (KDV dahil fiy
 - **Yalnız onay işaretli tablolar**: Özellik farkları yalnız bir görseldeki veya ikon yazı tipindeki ✓/✗ sütunlarında. Gerçek limitleri ve içerikleri kelimelerle yaz.
 - **Yalnız JavaScript ile oluşan sayfa / giriş duvarı**: Fiyat ancak bir etkileşimden veya girişten sonra görünüyorsa çekicilerin çoğu onu görmez (yalnız JavaScript çalıştıran ajanlar görebilir).
 - **Engellenmiş yapay zekâ *arama* botları**: Yapay zekâ *cevaplarını* besleyen tarayıcılar eğitim tarayıcıları değil, arama ajanlarıdır: OpenAI'ın `OAI-SearchBot`'u, Anthropic'in `Claude-SearchBot` / `Claude-User`'ı, Perplexity'nin `PerplexityBot`'u. `GPTBot`'u engellemek yalnız model *eğitiminden* çıkmak demektir, ChatGPT aramasından değil; robots.txt'in gerçekte hangi botları engellediğini kontrol et. (Bot erişimi `pazarlama:yapay-zeka-seo`'nun alanıdır, oraya devret.)
-- **Belirsiz KDV**: Fiyatın yanında KDV dahil mi hariç mi yazmıyor ya da "+KDV" notu yalnız dipnotta. Hem müşteri hem ajan yanlış rakamı aktarır.
+- **Belirsiz KDV**: Fiyatın yanında KDV dâhil mi hariç mi yazmıyor ya da "+KDV" notu yalnız dipnotta. Hem müşteri hem ajan yanlış rakamı aktarır.
 
 ## İlgili
 - `pazarlama:yapisal-veri`: Paketlerinin ve fiyatlarının makinece okunması için Product/Offer JSON-LD.

@@ -161,11 +161,11 @@ Büyüme ve ücretli reklamda düzenli olarak iyi giden, UGC ve içerik üretici
 **Biçim:** belgeli bir uzman (mühendis, diyetisyen, mali müşavir, usta) ürünü uzmanlığının gücüyle sunar veya önerir.
 
 ```
-[ kamerada uzman (unvanı açık) · alanındaki problem · bu ürünün neden doğru cevap olduğu ]
+[ kamerada uzman (ünvanı açık) · alanındaki problem · bu ürünün neden doğru cevap olduğu ]
 ```
 
-- **Ne zaman:** güvenin kapı olduğu, çok rekabetçi nişler (takviye, cilt bakımı, sağlık, düzenlenmiş her şey); unvanın UGC'nin yapamadığı iknayı yaptığı yerler. Üretici UGC'sinin ötesinde doğrulama ve kreatif çeşitliliği ekler.
-- **Mekanizma:** uzman gerçek, iddialar doğru ve kanıtlı olmalı; bu biçim mevzuat riskine en yakın olanıdır. Sağlık, tıp ve finans iddialarını hukuk incelemesinden geçir; unvan uydurma, uzmanın ağzına söz koyma. Skill'in dayanaklı girdiler kurallarına sıkı sıkıya uyar.
+- **Ne zaman:** güvenin kapı olduğu, çok rekabetçi nişler (takviye, cilt bakımı, sağlık, düzenlenmiş her şey); ünvanın UGC'nin yapamadığı iknayı yaptığı yerler. Üretici UGC'sinin ötesinde doğrulama ve kreatif çeşitliliği ekler.
+- **Mekanizma:** uzman gerçek, iddialar doğru ve kanıtlı olmalı; bu biçim mevzuat riskine en yakın olanıdır. Sağlık, tıp ve finans iddialarını hukuk incelemesinden geçir; ünvan uydurma, uzmanın ağzına söz koyma. Skill'in dayanaklı girdiler kurallarına sıkı sıkıya uyar.
 - **Türkiye notu:** hekim, diş hekimi, eczacı gibi sağlık meslek mensuplarının reklamda yer alması ayrıca sıkı kurallara bağlıdır; uzmanı ve iddiayı yayından önce bir hukukçuya kontrol ettir.
 
 ### Biçim 8: VSL (video satış mektubu) · S

@@ -2,7 +2,7 @@
 name: donusum-optimizasyonu
 description: "Sayfa ve formlardan daha fazla dönüşüm almak için CRO (dönüşüm oranı optimizasyonu): ana sayfa, açılış sayfası (landing page), fiyat sayfası, ürün ve özellik sayfası, potansiyel müşteri (lead), iletişim ve teklif formları, e-ticarette sepet ve ödeme sayfası. Türkiye'ye göre: taksit tablosu, havale/EFT ve kapıda ödeme, ücretsiz kargo eşiği, iade, iletişim ve satıcı bilgisi gibi güven işaretleri, ön bilgilendirme ve mesafeli satış sözleşmesi onayının sadeleştirilmesi, mobil ağırlıklı trafik. 'Sayfam neden satış yapmıyor', 'ziyaretçi var ama sipariş yok', 'ödeme sayfasında bırakıyorlar', 'sepette kalıyor', 'kimse form doldurmuyor', 'teklif formunu kısalt', 'şu sayfaya bak, ne değiştireyim', 'bu alanı kaldırayım mı', 'landing page', 'CRO', 'conversion rate', 'checkout', 'lead form' gibi isteklerde tetiklenir. Kayıt akışı için pazarlama:kayit-akisi, kayıt sonrası için pazarlama:ilk-kullanim, açılır pencereler için pazarlama:acilir-pencereler, testin kurulumu için pazarlama:ab-testi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: cro
   upstream_version: 2.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -92,7 +92,7 @@ Sayı ve süre içeren her başlık gerçek ve kanıtlanabilir olmalı; reklamda
 - Tek ve net bir birincil eylem var mı?
 - Kaydırmadan görünüyor mu (mobilde de)?
 - Düğme metni yalnız eylemi değil, değeri de anlatıyor mu?
-  - Zayıf: "Gönder", "Kayıt ol", "Daha fazla bilgi"
+  - Zayıf: "Gönder", "Kaydol", "Daha fazla bilgi"
   - Güçlü: "Ücretsiz denemeyi başlat", "Raporumu gönder", "Fiyatları gör", "Teklifimi hazırla"
 - E-ticarette "Sepete ekle" düğmesi fiyat, taksit bilgisi ve beden/renk seçimiyle aynı bakışta görünüyor mu?
 
@@ -188,7 +188,7 @@ Her öneride **yasal adımları dokunulmaz** say: ön bilgilendirme ve teyit, KV
 - Paketlerin net karşılaştırması
 - Önerilen paketin işaretlenmesi ("En çok tercih edilen")
 - "Hangi paket bana uygun?" kaygısını karşılama
-- Fiyatlar KDV dahil mi hariç mi, açıkça; tüketiciye satışta fiyat KDV dahil ve TL gösterilir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir). B2B'de "+KDV" yazıyorsan bunu her fiyatın yanında yaz.
+- Fiyatlar KDV dâhil mi hariç mi, açıkça; tüketiciye satışta fiyat KDV dâhil ve TL gösterilir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir). B2B'de "+KDV" yazıyorsan bunu her fiyatın yanında yaz.
 - Yıllık planda taksit veya havale/EFT seçeneği varsa fiyat tablosunda göster
 - Fiyat ve paket yapısının kendisi için `pazarlama:fiyatlandirma`
 
@@ -257,13 +257,13 @@ Gerçek cihazda test et: yalnız üst segment iPhone'da değil, kitlenin gerçek
 Dönüşüm önerisi verirken en sık takılınan noktalar aşağıda. Her biri yalnız kısa bir özettir; kaynak ve ayrıntı `pazarlama:pazarlama-mevzuati` referanslarındadır. Kullanıcıya bir mevzuat noktası aktarırken kaynağı ve doğrulama tarihini o dosyadan al. Bu bilgiler hukuki tavsiye değildir.
 
 - **Ön bilgilendirme ve teyit:** Ödeme sayfasında kaldırılamaz, sadeleştirilebilir. Kabul edilen ödeme araçları ve gönderim kısıtları sipariş öncesinde belirtilir. → `references/tuketici-ve-abonelik.md`
-- **Fiyat gösterimi:** Tüketiciye fiyat vergiler dahil ve TL gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da okunur büyüklükte görünür; tüketicinin ödeyeceği teslim giderleri bildirilir. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
+- **Fiyat gösterimi:** Tüketiciye fiyat vergiler dâhil ve TL gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da okunur büyüklükte görünür; tüketicinin ödeyeceği teslim giderleri bildirilir. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
 - **"Ücretsiz" ve ücretsiz kargo:** "Ücretsiz" denilen şey bir koşula bağlıysa (ör. sepet tutarı), koşul ana mesajda açıkça yazılır. → `references/reklam-ve-etkileyici.md`
 - **İndirim ve üstü çizili fiyat:** Önceki fiyat, mevzuatta belirlenen dönem içinde aynı kanalda uygulanan en düşük fiyata göre belirlenir; indirim ilanında başlangıç ve bitiş tarihi gerekir. → `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek bir bitiş tarihi olmayan geri sayım, sürekli sıfırlanan sayaç, gerçeğe aykırı "son 3 ürün" ve "yalnız bugün" söylemleri haksız ticari uygulama sayılabilir. → `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md`
 - **Yorumlar ve puanlar:** Yalnız satın alanların yorumları; olumsuzlar da yayınlanır; satın alması doğrulanmamış yorum reklamda kullanılmaz. → `references/reklam-ve-etkileyici.md`
 - **Yasal hakkı avantaj gibi sunma:** Cayma ve iptal hakkını "bize özel güvence" diye pazarlama. → `references/reklam-ve-etkileyici.md`
-- **Satıcı bilgileri:** Kendi sitesinden satış yapan satıcının unvan, adres ve iletişim bilgilerini ana sayfadan ulaşılan bir "İletişim" alanında göstermesi gerekir. → `references/pazaryeri-ve-vergi.md`
+- **Satıcı bilgileri:** Kendi sitesinden satış yapan satıcının ünvan, adres ve iletişim bilgilerini ana sayfadan ulaşılan bir "İletişim" alanında göstermesi gerekir. → `references/pazaryeri-ve-vergi.md`
 - **ETBİS kaydı:** Kayıt ve bildirim yükümlülüğünün ayrıntıları doğrulanmadı; sitede nasıl gösterileceğini kesin söyleme. ETBİS portalı (https://etbis.ticaret.gov.tr) karekod uygulamasının sonlandırıldığını duyurmuş; eski "ETBİS karekodu" rozetini güven işareti olarak önerme. → `references/teyit-gerekenler.md`
 - **Formda kişisel veri ve onaylar:** Yalnız amaç için gerekli alanları iste; aydınlatma metni ayrı bağlantı, açık rıza gerekiyorsa ayrı ve boş kutu; ticari ileti onayı ayrı, işaretsiz ve satın almaya bağlanmamış bir kutu. → `references/kvkk.md`, `references/iys-ticari-ileti.md`
 - **Çerez bandı:** Reklam ve davranışsal reklam çerezleri rızadan önce çalışmaz; "Reddet" seçeneği "Kabul et" kadar görünür olmalı. Çerez bandında yapılacak dönüşüm testleri bu dengeyi bozamaz. → `references/kvkk.md`
@@ -324,7 +324,7 @@ Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu 
 
 Potansiyel müşteri formundan sonraki adımı şirket verisiyle zenginleştirme (enrichment) belirliyorsa orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Geçerli başvuruları koru, zenginleştirme sorgusunu bekleme süresiyle sınırla ve nitelik belirsiz kaldığında işe yarar bir yedek yol sun.
 
-Alan kararları, çok adımlı formlar, hata yönetimi, formda KVKK ve ticari ileti onayı ve forma özel deneyler dahil ayrıntılı form rehberi: [references/formlar.md](references/formlar.md).
+Alan kararları, çok adımlı formlar, hata yönetimi, formda KVKK ve ticari ileti onayı ve forma özel deneyler dâhil ayrıntılı form rehberi: [references/formlar.md](references/formlar.md).
 
 ## Uyarlama notları
 

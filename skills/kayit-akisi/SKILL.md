@@ -2,7 +2,7 @@
 name: kayit-akisi
 description: "Kayıt (signup), üyelik ve deneme başlatma akışlarını iyileştirir: formda hangi alan ve adımların kalkacağı, deneme için kart istenip istenmeyeceği, Google / Apple ile giriş ve kurumsal SSO, hesap oluşmadan önceki terk. Türkiye'ye göre: telefonla kayıt ve SMS doğrulama kodu (+90 numara biçimi, Türk SMS sağlayıcıları), e-Devlet ile giriş beklentisinin olmadığı notu, T.C. kimlik numarası istememe, kayıt formunda KVKK aydınlatması ile açık rızanın ve ticari ileti onayının ayrı kutularda tutulması, sen/siz hitabıyla Türkçe form ve hata metinleri. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'üyelik sayfası', 'telefonla kayıt ekleyelim mi', 'SMS doğrulama ekranı', 'deneme için kart isteyelim mi', 'Google ile giriş', 'formda çok alan var', 'signup', 'registration', 'sign up flow', 'trial signup', 'SSO', 'social login', 'signup drop-off' gibi isteklerde tetiklenir. Kayıttan sonrası için pazarlama:ilk-kullanim, hesap açmayan potansiyel müşteri formları için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: signup
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -62,7 +62,7 @@ Her alan dönüşümü düşürür. Her alan için sor:
 **Alanların tipik önceliği:**
 - Zorunlu: E-posta (veya telefon), şifre (veya şifresiz giriş)
 - Çoğu zaman gerekli: Ad soyad
-- Genellikle ertelenebilir: Şirket, unvan, ekip büyüklüğü, telefon, adres, vergi numarası
+- Genellikle ertelenebilir: Şirket, ünvan, ekip büyüklüğü, telefon, adres, vergi numarası
 
 Az alan aynı zamanda az kişisel veri demektir. Kullanmayacağın veriyi toplamamak hem terki azaltır hem de KVKK açısından daha güvenli bir başlangıçtır (aşağıdaki KVKK bölümü).
 
@@ -171,7 +171,7 @@ Kayıtta T.C. kimlik numarası isteme. Kullanıcı bunu fazla ve riskli bir veri
 Kayıt formu çoğu zaman işletmenin ilk kişisel veri topladığı yerdir. Kısa özet:
 
 - **Aydınlatma ve açık rıza ayrı şeylerdir.** Aydınlatma metni, veriyi toplarken bilgi vermek içindir ve formda ayrı bir bağlantı olarak durur. Açık rıza gerekiyorsa ayrı, boş başlayan bir kutuyla alınır. "Aydınlatma metnini okudum, onaylıyorum" diye tek kutuda birleştirme ve kutuyu önceden işaretleme.
-- **Ticari ileti onayı kendi kutusudur.** Kampanya e-postası veya SMS'i için onay; KVKK metninden ve üyelik sözleşmesinden ayrı, işaretsiz bir kutudur. Üyelik veya satın alma bu onaya bağlanamaz: "Kampanyaları almayı kabul etmeden kayıt olamazsın" kurgusu kurma.
+- **Ticari ileti onayı kendi kutusudur.** Kampanya e-postası veya SMS'i için onay; KVKK metninden ve üyelik sözleşmesinden ayrı, işaretsiz bir kutudur. Üyelik veya satın alma bu onaya bağlanamaz: "Kampanyaları almayı kabul etmeden kaydolamazsın" kurgusu kurma.
 - **Az alan, az risk.** Kullanmayacağın veriyi toplama; telefonu, doğum tarihini, T.C. kimlik numarasını "belki lazım olur" diye isteme.
 
 Sade bir kayıt formunun alt kısmı ("sen" hitabıyla):

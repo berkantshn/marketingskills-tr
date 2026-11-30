@@ -2,7 +2,7 @@
 name: ilk-kullanim
 description: "Yeni kullanıcının ilk kullanım deneyimi (onboarding) ve aktivasyon: kayıttan sonraki ilk oturumda ne olmalı, aha anı (ürünün işe yaradığının hissedildiği an) nasıl bulunur ve öne çekilir, değere ulaşma süresi, kurulum kontrol listesi, boş ekranlar, ürün turu, bildirim izninin ne zaman isteneceği, takılıp kalan kullanıcıyı geri kazanma. Türkiye'ye göre: hoş geldin formunda KVKK aydınlatması ile açık rızanın ayrı tutulması, ilk kullanım e-postasında bilgilendirme ve ticari ileti ayrımı, sen/siz hitabıyla Türkçe boş ekran, kontrol listesi ve hata metinleri. 'Kullanıcılar kayıt olup bir daha girmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük', 'kurulum adımlarını sadeleştir', 'boş ekran metni yaz', 'onboarding', 'activation', 'aha moment', 'time to value', 'empty state', 'onboarding checklist', 'product tour' gibi isteklerde tetiklenir. Kayıt formunun kendisi için pazarlama:kayit-akisi, ilk kullanım e-postaları için pazarlama:eposta-akislari."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: onboarding
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -97,7 +97,7 @@ Akışı tasarlamadan önce bir **aktivasyon modeli** seç (freemium, ücretsiz 
 Sonradan kalmayla ilişkili erken değer eylemlerini, tanımlı bir kohort (aynı dönemde kaydolan kullanıcı grubu) ve zaman çizelgesiyle bul:
 
 1. Kaydı sıfır noktası say; bir erken aktivasyon penceresi ve ondan sonra gelen ayrı bir elde tutma sonucu tanımla. Örneğin ilk yedi gündeki eylemler ve dördüncü haftadaki geri dönüş; pencereleri ürünün kullanım sıklığına göre seç.
-2. Elde tutma penceresinin sonuna kadar izlenebilmiş bütün uygun kayıtları dahil et. Henüz olgunlaşmamış yeni kohortları ayrı göster; onları kaybedilmiş sayma, paydayı yalnız aktive olmuş kullanıcılarla da sınırlama.
+2. Elde tutma penceresinin sonuna kadar izlenebilmiş bütün uygun kayıtları dâhil et. Henüz olgunlaşmamış yeni kohortları ayrı göster; onları kaybedilmiş sayma, paydayı yalnız aktive olmuş kullanıcılarla da sınırlama.
 3. Yalnız erken pencerede kaydedilen eylemleri karşılaştır. Elde tutma penceresindeki davranışı dışarıda bırak: dördüncü haftadaki geri dönüş, aynı anda dördüncü hafta elde tutmasının erken göstergesi olamaz.
 4. Güçlü ilişkili olayları ve sıklık eşiklerini aday hipotez say. Sayıları, belirsizliği ve edinme kanalı / ürün segmentlerini raporla; tanımı benimsemeden önce sonraki olgun bir kohortta doğrula.
 5. Bir ilk kullanım müdahalesinin sonraki elde tutmayı veya müşteriye dönüşümü artırıp artırmadığını test et. Tek başına ilişki, kullanıcıyı o eyleme zorlamanın kalmayı sağladığını kanıtlamaz.

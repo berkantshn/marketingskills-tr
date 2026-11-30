@@ -161,7 +161,7 @@ Princeton GEO çalışması (Aggarwal ve ark., KDD 2024; GEO-bench) dokuz optimi
 
 | Yöntem | Görünürlük etkisi | Nasıl uygulanır |
 |---|:---:|---|
-| **Alıntı ekle** | +%41 | Adı ve unvanı belli uzman alıntısı |
+| **Alıntı ekle** | +%41 | Adı ve ünvanı belli uzman alıntısı |
 | **İstatistik ekle** | +%31 | Kaynaklı, belirli sayılar |
 | **Akıcılık** | +%28 | Okunabilirlik ve akış |
 | **Kaynak göster** | +%27 | Bağlantılı, otoriteli kaynaklar |
@@ -193,7 +193,7 @@ Türkiye verisi için TÜİK, BDDK, BTK, Ticaret Bakanlığı gibi resmî kaynak
 Adı belli uzman atfı güvenilirlik ekler ve kaynak gösterilme olasılığını artırır.
 
 ```markdown
-"[Uzmanın doğrudan sözü]," diyor [Uzman adı], [Kurum]'da [Unvan]. [1 cümlelik bağlam veya yorum].
+"[Uzmanın doğrudan sözü]," diyor [Uzman adı], [Kurum]'da [Ünvan]. [1 cümlelik bağlam veya yorum].
 ```
 
 **Örnek (gerçek alıntı değildir):**
@@ -282,7 +282,7 @@ Farklı içerik alanları farklı otorite işaretlerinden yararlanır.
 
 ### Sağlık içeriği
 - Hakemli çalışmalara yayın bilgileriyle atıf yap
-- Uzman unvanlarını yaz (Dr., Uzm. Dr., Dyt., Fzt. vb.)
+- Uzman ünvanlarını yaz (Dr., Uzm. Dr., Dyt., Fzt. vb.)
 - Çalışmanın sınırlarını ve bağlamını belirt
 - "Son inceleme" tarihi ekle
 - Sağlık Bakanlığı ve TİTCK gibi resmî kaynaklara bağlantı ver; sağlık beyanlı reklam kuralları sıkıdır, `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)

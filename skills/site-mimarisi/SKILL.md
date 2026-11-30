@@ -2,7 +2,7 @@
 name: site-mimarisi
 description: "Site mimarisi: web sitesini sıfırdan planlamak veya yeniden düzenlemek; hangi sayfalar gerekli, bir sayfa nereye konmalı, sayfa hiyerarşisi, menü (üst menü, mega menü, alt bilgi), içerik haritası (breadcrumb), URL yapısı, iç bağlantı (iç linkleme), site altyapısı veya site kurucu seçimi ve altyapı taşıma (migration). Türkiye'ye göre: e-ticarette kategori ve URL yapısı, ikas, Ticimax, IdeaSoft, T-Soft ve Shopify'da URL ve 301 yönlendirme, Türkçe menü adları ve slug'lar, il/ilçe sayfaları, KVKK aydınlatma metni, çerez politikası, mesafeli satış sözleşmesi, ön bilgilendirme formu, iade ve iletişim sayfalarının yeri. 'Sitemde hangi sayfalar olmalı', 'menüyü nasıl düzenleyeyim', 'kategori yapısı nasıl olmalı', 'URL yapısı', 'site haritası çiz', 'Ticimax'ten ikas'a geçiyoruz', 'siteye blog eklemek istiyorum', 'hangi site kurucuyu seçeyim', 'taşırken trafik kaybetmeyelim' gibi isteklerde tetiklenir. XML site haritası ve SEO denetimi için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: site-architecture
   upstream_version: 2.1.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -195,7 +195,7 @@ Bu sayfalar içerik değil, mimarinin parçasıdır: planda baştan yer almalı,
 | Mesafeli satış sözleşmesi ve ön bilgilendirme formu | Siteden veya uygulamadan tüketiciye satış yapılıyorsa | Ödeme adımında, sipariş onayından önce o siparişin bilgileriyle gösterilir ve onaylatılır; genel şablon ayrıca alt bilgiden okunabilir | `references/tuketici-ve-abonelik.md` |
 | İade, değişim ve cayma hakkı | Satış yapılıyorsa | Alt bilgi (Yardım sütunu), ürün sayfasından ve sipariş sonrası e-postalardan bağlantı | `references/tuketici-ve-abonelik.md` |
 | Abonelik koşulları ve iptal yolu | Abonelik satılıyorsa (SaaS, uygulama, kutu abonelik) | Fiyatlar sayfası, ödeme adımı ve hesap ayarlarında; iptal yolu hesap içinde kolay bulunur olmalı | `references/tuketici-ve-abonelik.md` |
-| İletişim ve satıcı bilgileri | Kendi sitesinden satış yapan satıcı | Ana sayfadan doğrudan ulaşılabilen bir "İletişim" sayfası; unvan, adres, iletişim kanalları gibi zorunlu bilgiler burada toplanır | `references/pazaryeri-ve-vergi.md` |
+| İletişim ve satıcı bilgileri | Kendi sitesinden satış yapan satıcı | Ana sayfadan doğrudan ulaşılabilen bir "İletişim" sayfası; ünvan, adres, iletişim kanalları gibi zorunlu bilgiler burada toplanır | `references/pazaryeri-ve-vergi.md` |
 | Gizlilik politikası | Mobil uygulama varsa: Google Play her uygulamada Play Console'da ve uygulama içinde gizlilik politikası bağlantısı ister ([Google Play kullanıcı verileri politikası](https://support.google.com/googleplay/android-developer/answer/10144311), İngilizce); App Store Connect iOS ve macOS uygulamaları için gizlilik politikası adresini zorunlu tutar ([App Store Connect uygulama bilgileri](https://developer.apple.com/help/app-store-connect/reference/app-information/app-information), İngilizce) | Alt bilgide kalıcı bir URL; mağaza kaydı bu adrese bağlanır. Aydınlatma metniyle tutarlı olmalı (`pazarlama:uygulama-magazasi`) | `references/kvkk.md` |
 
 Referans dosyalarının tamamı `pazarlama:pazarlama-mevzuati` skill'indedir (örn. `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`). Madde, süre ve tutar bilgisi orada tutulur; burada yazma.

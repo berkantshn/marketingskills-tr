@@ -2,7 +2,7 @@
 name: abone-kaybi
 description: "Abone kaybını (churn) azaltma: müşteriler neden iptal ediyor, indirim mi dondurma mı sunmalı; iptal akışı, çıkış anketi, elde tutma teklifleri, abonelik dondurma, paket düşürme, başarısız ödeme kurtarma (dunning) ve risk sinyalleri. Türkiye'ye göre: iptalin kayıttan zor olamayacağı kuralı ve teklifin iptali engellememesi, kart son kullanma tarihi, limit yetersizliği, 3D Secure ve banka retlerinde iyzico/PayTR ile yeniden deneme ve kart güncelleme, App Store / Google Play ek süre (grace period) ve hesap bekletme, bilgilendirme ile ticari ileti farkı. 'Müşteriler aboneliği iptal ediyor', 'iptal akışı nasıl olmalı', 'giden müşteriye indirim vereyim mi', 'ödeme alınamadı e-postası', 'kart limiti yetersiz', 'abonelik dondurma', 'churn', 'cancel flow', 'save offer', 'dunning', 'failed payment', 'involuntary churn' gibi isteklerde tetiklenir. Geri kazanım e-postaları için pazarlama:eposta-akislari, uygulama içi yükseltme ekranları için pazarlama:odeme-duvari."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: churn-prevention
   upstream_version: 2.0.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

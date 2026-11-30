@@ -89,7 +89,7 @@ Az alan aynı zamanda az kişisel veri demektir. KVKK'nın genel ilkelerine gör
 - Kurumsal e-posta alan adından çıkarmayı düşün (gmail, hotmail, yandex gibi genel alan adlarında çıkarma)
 - Vergi numarası ve vergi dairesini forma koyma; fatura aşamasında iste
 
-### Unvan / rol
+### Ünvan / rol
 - Kategoriler önemliyse açılır liste
 - Yanıtlar çok çeşitliyse serbest metin
 - İsteğe bağlı yapmayı düşün

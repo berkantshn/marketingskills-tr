@@ -54,7 +54,7 @@ Her e-postanın yanında ileti türü yazıyor: **Bilgilendirme** onay gerektirm
 **E-posta 7: Dönüşüm (12-14. gün)** · Ticari
 - Konu: "Ücretli pakete geçmeye hazır mısın?"
 - Değeri özetle
-- Net teklif: fiyat KDV dahil ve TL olarak
+- Net teklif: fiyat KDV dâhil ve TL olarak
 - Gerçekse aciliyet (deneme bitiyor, kampanya tarihi)
 - Riski azalt (iade koşulu, deneme süresi). Tüketicinin zaten yasal hakkı olan cayma veya iptali "bize özel güvence" gibi sunma (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir).
 
@@ -183,7 +183,7 @@ Uygulama içi ilk kullanımla birlikte planla. E-posta destekler, aynısını te
 ## Sipariş sonrası dizisi (e-ticaret)
 
 **E-posta 1: Sipariş onayı (hemen)** · Bilgilendirme
-- Sipariş özeti, tutar (KDV dahil), teslimat adresi
+- Sipariş özeti, tutar (KDV dâhil), teslimat adresi
 - Tahmini teslim tarihi ve kargo firması
 - Fatura (e-Arşiv) bilgisi
 - Kampanya, kupon veya "bunları da beğenebilirsin" bloğu koyma

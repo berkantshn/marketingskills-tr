@@ -146,14 +146,14 @@ LinkedIn B2B'de Türkiye'de de kullanılıyor, ama kitleler ABD'ye göre küçü
 
 ### Göreve dayalı hedefleme
 
-**Unvanlar:**
+**Ünvanlar:**
 - Belirli ol ("Pazarlama" değil "Pazarlama Direktörü")
-- LinkedIn unvanları normalleştirir ama doğrula; Türkiye'de aynı rol Türkçe ve İngilizce unvanlarla yazılır ("Satın Alma Müdürü" / "Procurement Manager"), ikisini de ekle
-- İlgili unvanları birlikte ekle
-- Alakasız unvanları hariç tut
+- LinkedIn ünvanları normalleştirir ama doğrula; Türkiye'de aynı rol Türkçe ve İngilizce ünvanlarla yazılır ("Satın Alma Müdürü" / "Procurement Manager"), ikisini de ekle
+- İlgili ünvanları birlikte ekle
+- Alakasız ünvanları hariç tut
 
 **İş fonksiyonları:**
-- Unvanlardan geniş
+- Ünvanlardan geniş
 - Kıdemle birleştir
 - Bilinirlik kampanyaları için iyi
 
@@ -179,7 +179,7 @@ LinkedIn B2B'de Türkiye'de de kullanılıyor, ama kitleler ABD'ye göre küçü
 **Şirket adları (hesap bazlı pazarlama):**
 - Hedef şirket listesini yükle
 - Orijinal pakete göre en az 300 şirket öneriliyor; Türkiye'de bir sektördeki şirket sayısı buna yetmeyebilir, listeyi komşu sektörlerle genişlet
-- Eşleşme oranı değişir; Türkçe şirket adlarını unvan ekleriyle (A.Ş., Ltd. Şti.) ve LinkedIn sayfasındaki adla karşılaştır
+- Eşleşme oranı değişir; Türkçe şirket adlarını ünvan ekleriyle (A.Ş., Ltd. Şti.) ve LinkedIn sayfasındaki adla karşılaştır
 
 **Şirket büyüme hızı:**
 - Hızlı işe alım = bütçe var
@@ -192,7 +192,7 @@ LinkedIn B2B'de Türkiye'de de kullanılıyor, ama kitleler ABD'ye göre küçü
 | Kurumsal satış | Şirket büyüklüğü 1000+ + Başkan Yardımcısı/Üst Yönetici + Sektör |
 | KOBİ satışı | Şirket büyüklüğü 11-200 + Yönetici/Direktör + Fonksiyon |
 | Geliştirici araçları | Yetenekler + İş fonksiyonu + Şirket türü |
-| Hesap bazlı pazarlama | Şirket listesi + Karar verici unvanları |
+| Hesap bazlı pazarlama | Şirket listesi + Karar verici ünvanları |
 | Geniş bilinirlik | Sektör + Kıdem + Coğrafya |
 
 ---

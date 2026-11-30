@@ -147,7 +147,7 @@ Türkçe için iki not:
 ### Destekleyici bölümler
 
 **Müşteri yorumları**
-- Ad, unvan ve şirketle tam alıntı (kişiden yazılı izinle)
+- Ad, ünvan ve şirketle tam alıntı (kişiden yazılı izinle)
 - Mümkünse fotoğraf
 - Belirsiz övgü yerine somut sonuç
 - Biçimler: alıntı kartları, video, sosyal medya paylaşımı
@@ -201,7 +201,7 @@ Türkçe için iki not:
 
 **Fiyat önizlemesi**
 - Fiyat sayfası dışındaki sayfalarda da kısa bir ipucu
-- Başlangıç fiyatı: "Aylık 399 TL'den başlayan paketler" (KDV dahil mi hariç mi yaz; tutar örnektir)
+- Başlangıç fiyatı: "Aylık 399 TL'den başlayan paketler" (KDV dâhil mi hariç mi yaz; tutar örnektir)
 - Karar vericiyi bir adım ileri taşır
 
 **Garanti / riskin üstlenilmesi**
