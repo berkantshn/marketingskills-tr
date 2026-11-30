@@ -1,8 +1,8 @@
 ---
 name: pazarlama-mevzuati
-description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
+description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi), pazaryeri vergi kesintisi, telif ve marka (FSEK, SMK), düzenlenmiş sektör reklamları (bahis, kripto, finans, sağlık, alkol, avukat). 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı', 'bu müziği kullanabilir miyim', 'kripto reklamı yapılır mı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.1.2
+  version: 1.2.0
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -34,7 +34,9 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dâhil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
 | Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
 | Pazaryeri satışında vergi kesintisi (e-ticaret stopajı), rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
-| Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri vb.) | `references/teyit-gerekenler.md` |
+| Telif hakkı (fotoğraf, video, müzik, metin; lisans ve yazılı izin, çalışan ve ajans işleri, alıntı, yapay zekâ çıktıları), marka hakkı (başkasının markasını anmak, karşılaştırmada marka, alan adı ve anahtar kelime, kendi markanı tescil) | `references/telif-ve-marka.md` |
+| Düzenlenmiş sektörler: bahis ve şans oyunları, kripto varlıklar, kredi-banka-yatırım, sigorta, sağlık hizmetleri, ilaç ve sağlık beyanı, takviye edici gıda, alkol, tütün, ateşli silahlar, avukatlar ve diğer meslekler, emlak ve günlük kiralık konut, bağış ve yardım toplama | `references/sektorel-kisitlar.md` |
+| Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri, yapay zekâ çıktılarının telif durumu, sektörlerin ikincil düzenlemeleri vb.) | `references/teyit-gerekenler.md` |
 
 ## Orijinal paketteki ABD kavramlarının karşılıkları
 
@@ -62,7 +64,9 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
 - **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran %1, matrah satışın KDV hariç bedeli (Gelir Vergisi Genel Tebliği Seri No: 330). Muafiyet ve mahsup durumunu mali müşavirine sor. → `references/pazaryeri-ve-vergi.md`
-- **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. → `references/pazaryeri-ve-vergi.md`
+- **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. Marka sahibi, hakkı olmayanın markasını internette alan adı veya anahtar sözcük olarak kullanmasını da yasaklayabilir. → `references/pazaryeri-ve-vergi.md`, `references/telif-ve-marka.md`
+- **İnternette bulduğum fotoğrafı veya müziği kullanabilir miyim?** Kural olarak hayır: telif tescilsiz doğar ve kullanım izni yazılı olmalı, haklar tek tek sayılmalı. Müzikte besteci yanında icracı ve kayıt sahibinin izni de gerekir. Yapay zekâ çıktısının durumu doğrulanmadı. → `references/telif-ve-marka.md`
+- **Sağlık, kripto, alkol veya avukatlık hizmeti reklamı yapabilir miyim?** Sektöre göre tümden yasak (alkol, tütün, avukat), izne bağlı (kripto platformu, sigorta acenteliği, emlak, yardım toplama) veya sıkı kurallı (kredi reklamı, sağlık hizmeti tanıtımı, sağlık beyanı) olabilir. → `references/sektorel-kisitlar.md`
 
 ## Çıktı biçimi
 
