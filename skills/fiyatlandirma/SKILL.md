@@ -321,7 +321,7 @@ Bir miktar churn bekle ve kabul et. Gerekçeli bir artış yüzünden en çok ay
 - **Yuvarlak fiyat**: Premium konum için yuvarlak rakam
 - **Basamak eşiği**: Türkiye'de enflasyonla fiyatlar sık sık bir basamak atlar; 999 ile 1.000 arasındaki fark algıda 1 TL'den büyüktür. Güncellemede eşiği aşacaksan değeri de görünür biçimde artır.
 
-Fiyat psikolojisinin genel ilkeleri için `pazarlama:pazarlama-psikolojisi` (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`).
+Fiyat psikolojisinin genel ilkeleri için `pazarlama:pazarlama-psikolojisi`.
 
 ---
 
@@ -386,7 +386,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - **`pazarlama:yapay-zeka-seo`**: Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
 - **`pazarlama:yapisal-veri`**: Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
 - **`pazarlama:metin-yazarligi`**: Fiyat sayfası ve zam duyurusu metni
-- **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): Fiyat psikolojisi ilkeleri
+- **`pazarlama:pazarlama-psikolojisi`**: Fiyat psikolojisi ilkeleri
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Fiyat değişikliklerini test etme
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları

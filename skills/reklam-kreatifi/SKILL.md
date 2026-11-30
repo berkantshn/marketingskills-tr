@@ -431,7 +431,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 - **`pazarlama:metin-duzeltme`**: reklam metnini yayından önce Türkçe yazım ve üslup yönünden cilalamak
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti, kampanya)
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): kreatif testlerini istatistiksel titizlikle kurmak
-- **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
+- **`pazarlama:pazarlama-psikolojisi`**: yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
 - **`pazarlama:gorsel`** (henüz yayımlanmadıysa orijinal paketteki `image`) ve **`pazarlama:video`** (henüz yayımlanmadıysa orijinal paketteki `video`): reklam görseli ve videosu üretimi
 - **`pazarlama:sosyal-medya`** (henüz yayımlanmadıysa orijinal paketteki `social`): organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
 - **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
