@@ -6,7 +6,7 @@ Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge 
 
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Şu an Faz 0 hazır: iki skill ve kurulum altyapısı var. Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); ilk sürüm `v0.1.0` ile birlikte herkese açılacak.
+> **Yapım aşamasında.** Şu an Faz 0-1 hazır: 10 skill ve kurulum altyapısı var (abonelik ve mobil uygulama skill'leri dahil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); ilk sürüm `v0.1.0` ile birlikte herkese açılacak.
 
 ## Kimler için
 
@@ -100,6 +100,14 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 
 - "İşletme bilgilerimi hazırla" (`urun-pazarlama`)
 - "Instagram çekilişi yapmak istiyorum, nelere dikkat etmeliyim?" (`pazarlama-mevzuati`)
+- "Fiyatlarımı gözden geçir: aylık 99 TL, yıllık 799 TL planım var, nasıl yapılandırmalıyım?" (`fiyatlandirma`)
+- "Uygulamam için aylık/yıllık abonelik paywall ekranı tasarla" (`odeme-duvari`)
+- "App Store ve Google Play sayfamı arama sonuçlarında daha görünür yapmak istiyorum" (`uygulama-magazasi`)
+- "Uygulamama yeni giren kullanıcıların ilk deneyimini nasıl iyileştirebilirim?" (`ilk-kullanim`)
+- "Üyelik formum çok uzun, kayıt oranını artırmak için sadeleştirmek istiyorum" (`kayit-akisi`)
+- "Abonelerim çok iptal ediyor, vazgeçirme akışı kurmak istiyorum" (`abone-kaybi`)
+- "Yeni üyeler için 5 e-postalık bir karşılama serisi yaz" (`eposta-akislari`)
+- "Müşterilerime WhatsApp ve SMS ile kampanya duyurusu göndermek istiyorum" (`sms-ve-whatsapp`)
 
 ## Skill listesi
 
@@ -112,14 +120,14 @@ Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://gith
 |---|---|---|---|
 | `urun-pazarlama` | İşletme bilgi dosyasını hazırlar: ürün, hedef müşteri, rakipler, marka sesi | `product-marketing` | ✅ Hazır |
 | `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam ve çekiliş kurallarına kaynaklı başvuru | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
-| `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` | ⏳ Faz 1 |
-| `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` | ⏳ Faz 1 |
-| `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` | ⏳ Faz 1 |
-| `ilk-kullanim` | Yeni kullanıcının ilk deneyimi ve alışma süreci | `onboarding` | ⏳ Faz 1 |
-| `kayit-akisi` | Kayıt ve üyelik formlarını sadeleştirme | `signup` | ⏳ Faz 1 |
-| `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` | ⏳ Faz 1 |
-| `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` | ⏳ Faz 1 |
-| `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` | ⏳ Faz 1 |
+| `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` | ✅ Hazır |
+| `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` | ✅ Hazır |
+| `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` | ✅ Hazır |
+| `ilk-kullanim` | Yeni kullanıcının ilk deneyimi ve alışma süreci | `onboarding` | ✅ Hazır |
+| `kayit-akisi` | Kayıt ve üyelik formlarını sadeleştirme | `signup` | ✅ Hazır |
+| `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` | ✅ Hazır |
+| `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` | ✅ Hazır |
+| `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` | ✅ Hazır |
 | `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` | ⏳ Faz 2 |
 | `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` | ⏳ Faz 2 |
 | `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` | ⏳ Faz 2 |
@@ -192,6 +200,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phase 0 is ready (`urun-pazarlama`, `pazarlama-mevzuati`); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-1 are ready (10 skills: `urun-pazarlama`, `pazarlama-mevzuati` and the subscription/mobile-app skills); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
 
 Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.

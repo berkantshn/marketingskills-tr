@@ -1,6 +1,13 @@
 # PROGRESS
 
 ### [2026-11-30 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 1 (8 skill: fiyatlandirma, odeme-duvari, uygulama-magazasi, ilk-kullanim, kayit-akisi, abone-kaybi, eposta-akislari, sms-ve-whatsapp) tamamlandı. README durum tablosu (10 skill hazır), Deneme cümleleri ve CHANGELOG `[0.1.0] - 2026-11-30` hazırlandı; `plugin.json`'a bilerek sürüm eklenmedi, `marketplace.json` `metadata.version` 0.1.0. Gerçek oturum denemesi (3 cümle: abonelik paywall, SMS/WhatsApp, ASO): üçünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (önce bağlam soruları soruyor).
+- **Son Commit:** 47986b2 feat: add sms-ve-whatsapp skill adapted from sms
+- **Aktif Branch:** feature/faz-1
+- **Sıradaki İlk İş (Next Action):** Faz 2 planı (v0.1.0 kararlarından sonra: repoyu public yapma ve v0.1.0 tag'i için kullanıcı onayı).
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 1 PR'ı için bağımsız inceleme, güncellik kontrolü ve push/PR/merge adımları (Görev 15 Adım 3-6) bekliyor. Public öncesi karar: bilgisayar adı ve commit yazarı adı.
+
+### [2026-11-30 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 0 tamamlandı: doğrulama (`scripts/dogrula.py`), güncellik kontrolü (`scripts/guncellik_kontrol.py`), proje bazında yükleyici (`install.py`; yol zorunlu, tekrar çalıştırınca günceller), `pazarlama-mevzuati` (resmi kaynaklarla doğrulanmış; doğrulanamayanlar `teyit-gerekenler.md`'de) ve `urun-pazarlama` skill'leri, README. Bağımsız inceleme: mevzuat örneklemi 14 doğru / 0 yanlış; önemli bulgular düzeltildi. Plugin sürümü sabitlenmedi (kurulumlar commit'i izler). İndirimde referans fiyat süresi mallar için 10 gün (eski 30 gün bilgisi düzeltildi).
 - **Son Commit:** 5785439 chore: address minor review findings
 - **Aktif Branch:** feature/faz-0
