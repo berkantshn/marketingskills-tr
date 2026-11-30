@@ -426,7 +426,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 
 - **`pazarlama:reklam-yonetimi`**: kampanya stratejisi, hedefleme, bütçe ve optimizasyon; RSA çıktı kuralları; Meta karar sistemi
 - **`pazarlama:pazarlama-donguleri`** (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`): statik grup üretimini düzenli bir takvimde yürütmek (günlük kreatif döngüsü)
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): dayanaklı girdi arşivi için yorumları ve reklam yorumlarını kazmak
+- **`pazarlama:musteri-arastirmasi`**: dayanaklı girdi arşivi için yorumları ve reklam yorumlarını kazmak
 - **`pazarlama:metin-yazarligi`**: reklam trafiğinin indiği açılış sayfası metni; Türkçe yapay zekâ kokusu listesi
 - **`pazarlama:metin-duzeltme`**: reklam metnini yayından önce Türkçe yazım ve üslup yönünden cilalamak
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti, kampanya)

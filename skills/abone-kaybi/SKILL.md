@@ -147,7 +147,7 @@ Türkiye'de enflasyon nedeniyle zamlar sık olduğu için "fiyat arttı" seçene
 - "Neden bizi bırakıyorsun?" yerine "Daha iyi olmamıza yardım et" çerçevesi daha iyi çalışır
 - Seçenekleri müşterinin kendi kelimeleriyle yaz; destek kayıtlarındaki ve yorumlardaki ifadeleri kullan
 
-Anketten çıkan nedenleri derinlemesine anlamak için müşteri görüşmeleri: `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`).
+Anketten çıkan nedenleri derinlemesine anlamak için müşteri görüşmeleri: `pazarlama:musteri-arastirmasi`.
 
 ### Nedene göre teklif
 
@@ -479,7 +479,7 @@ Bu platformlar ağırlıkla uluslararası faturalama altyapılarıyla (Stripe, C
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı ve hitap kararı
 - **`pazarlama:eposta-akislari`**: İptal sonrası geri kazanım ve ödeme hatırlatma e-postaları
 - **`pazarlama:sms-ve-whatsapp`**: SMS ile ödeme hatırlatma
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): İptal nedenlerini görüşmelerle derinleştirmek
+- **`pazarlama:musteri-arastirmasi`**: İptal nedenlerini görüşmelerle derinleştirmek
 - **`pazarlama:analitik`**: Churn sinyali olaylarını kurmak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İptal akışı varyasyonlarını test etmek
 

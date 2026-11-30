@@ -220,7 +220,7 @@ Dikkat: Toptan veya bayi müşterilerinin fiyatı pazaryerindeki perakende fiyat
 - Yorum karşılığı indirim, hediye veya para; sahte yorum; yalnız olumlu yorum isteme yasaktır. Pazaryeri kuralı (Amazon bunu hesap askıya alma nedeni sayar) ve Türk mevzuatı birlikte geçerlidir: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
 - Olumsuz yoruma kısa, kibar, çözüm odaklı cevap ver.
 - Pazaryeri müşterisinin iletişim bilgilerini kendi kampanyaların için kullanma ve onu platform dışından arama: hem pazaryeri kuralını (Hepsiburada bunu cezalandırır) hem KVKK ve ticari ileti kurallarını ihlal eder. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`, `references/iys-ticari-ileti.md`). Hukuki tavsiye değildir.
-- Yorumları ve soruları müşteri araştırması kaynağı olarak toplamak için `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`).
+- Yorumları ve soruları müşteri araştırması kaynağı olarak toplamak için `pazarlama:musteri-arastirmasi`.
 
 ---
 
@@ -282,7 +282,7 @@ Kullanıcı mevcut bir kartı denetletmek isterse her boyuta 0-10 puan ver, ağ�
 - **`pazarlama:reklam-kreatifi`**: Reklam görselleri ve kreatifler
 - **`pazarlama:donusum-optimizasyonu`**: Kendi e-ticaret sitenin dönüşümü
 - **`pazarlama:yapisal-veri`**: Kendi sitende Product/Offer yapısal verisi
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): Yorum ve sorulardan müşteri içgörüsü
+- **`pazarlama:musteri-arastirmasi`**: Yorum ve sorulardan müşteri içgörüsü
 - **`pazarlama:rakip-profili`** (henüz yayımlanmadıysa orijinal paketteki `competitor-profiling`): Aynı kategorideki rakip mağazaların incelenmesi
 
 ## Kaynak notları
