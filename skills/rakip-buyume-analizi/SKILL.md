@@ -88,6 +88,9 @@ Güvenli kullanım:
 - Hassas iç servislerin bulunduğu şirket veya ev ağında, VPN açıkken ya da bulut sunucusunda çalıştırma.
 - Mümkünse içinde parola, anahtar veya bağlı klasör olmayan, iş bitince silinebilen bir sanal makinede veya kapsayıcıda (container) çalıştır.
 - Betik orijinal paketten değiştirilmeden kopyalandığı için düzeltme orijinal pakete bildirilmelidir; bildirimi kullanıcı onay verirse yap.
+
+Türkiye'deki sitelerde betiğin sınırları:
+
 - **Türkçe sayfalarda kısıtlı çalışanlar:** `history` yalnız $, € ve £ işaretli fiyatları okur; TL fiyatlar `no_prices` altında çıkar, o arşiv kopyalarını elle aç. `detect` İngilizce sayfa metnine bakar; Türkçe sitede sektörü kullanıcıyla elle belirle. `reviews` yorum hacmini ve aylık puanı doğru sayar ama `complaint_terms` Türkçe metinde güvenilmezdir (Türkçe harfler kelimeleri böler, durdurma listesi İngilizce); temaları elle oku. App Store Türkiye yorumları için `--country tr` ver.
 - **Kapsam dışı kalanlar:** `jobs` yalnız Greenhouse, Lever ve Ashby panolarını okur; Türk şirketlerinin ilanları çoğu zaman iş ilanı sitelerindedir, tarayıcıda oku. `shopify` yalnız Shopify mağazalarında çalışır; başka altyapıdaki veya yalnız pazaryerindeki mağazayı elle ya da mağaza sayfasından oku. `stack` ve `phones` imza listesi orijinal paketindir; Türkiye'de yaygın araçlar listede olmayabilir, sayfa kaynağına elle bak.
 
