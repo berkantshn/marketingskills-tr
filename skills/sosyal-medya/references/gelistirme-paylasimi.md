@@ -25,7 +25,7 @@ Tipik istekler:
 - "Açıkta geliştirme güncellemesi"
 - "CSV dışa aktarmayı yeni birleştirdik, tweet atar mısın?"
 
-Kullanıcı içerik takvimi, sıklık veya platform stratejisi istiyorsa bu skill'in geri kalanını kullan. Değişiklik büyük bir lansmansa (yeni ürün, fiyat, Product Hunt günü) `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), tek gönderi için buraya dön.
+Kullanıcı içerik takvimi, sıklık veya platform stratejisi istiyorsa bu skill'in geri kalanını kullan. Değişiklik büyük bir lansmansa (yeni ürün, fiyat, Product Hunt günü) `pazarlama:lansman`, tek gönderi için buraya dön.
 
 ---
 

@@ -74,7 +74,7 @@ Onayla, kullanıcının gerçek kimliğiyle ve kullanıcının belirlediği bir 
 |---|---|
 | Giriş teklifi testi (fiyat, süre, ilk ders biçimi) | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | Giriş süresi boyunca e-posta ve SMS ile takip dizisi | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
-| Yeni şube için ön satış kampanyası | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:reklam-yonetimi` |
+| Yeni şube için ön satış kampanyası | `pazarlama:lansman`, `pazarlama:reklam-yonetimi` |
 | Katılımı ve tavsiyeyi artıran meydan okumalar | `pazarlama:tavsiye-programi`, `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | Ders programı ve yorumlarla şube sayfa ailesi | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
 | Uyumlu bir iptal akışında elde tutma teklifleri ve dondurma seçeneği | `pazarlama:abone-kaybi` |

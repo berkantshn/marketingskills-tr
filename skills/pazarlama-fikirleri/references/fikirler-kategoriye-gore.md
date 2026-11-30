@@ -386,11 +386,11 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 78. **Product Hunt lansmanı** (Product Hunt Launch): Planlı bir Product Hunt lansmanıyla erken benimseyenlere ulaş.
     - Durum: **Uyarlanarak uygulanabilir.** Product Hunt global kitleye ulaştırır; Türkiye'deki müşteriye satıyorsan Türk girişim medyası ve topluluklarla birlikte planla.
-    - Skill: `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`)
+    - Skill: `pazarlama:lansman`
 
 79. **Erken erişim karşılığı tavsiye** (Early-Access Referrals): Lansmanda arkadaşını getirene daha erken erişim ver.
     - Durum: **Uyarlanarak uygulanabilir.** Bekleme listesine yazılan kişiye sonradan tanıtım göndereceksen kayıtta ayrı ticari ileti onayı al: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`.
-    - Skill: `pazarlama:tavsiye-programi`, `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`)
+    - Skill: `pazarlama:tavsiye-programi`, `pazarlama:lansman`
 
 80. **Yeni yıl kampanyaları** (New Year Promotions): Yeni yıl taze bütçe ve hedef koyma enerjisi getirir.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de yeni yıl bütçesi B2B'de işe yarar; tüketicide yılbaşı hediye dönemi öne çıkar. Ramazan ve Kurban Bayramı, Sevgililer Günü, Anneler Günü, okul açılışı gibi dönemler de kampanya fırsatıdır: `pazarlama:icerik-stratejisi` → `references/turkiye-icerik-takvimi.md`.
@@ -398,11 +398,11 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 81. **Erken erişim fiyatı** (Early Access Pricing): Lansmana indirimli erken erişim paketleriyle başla.
     - Durum: **Uyarlanarak uygulanabilir.** "Erken erişime özel indirim" diye gösterilen fiyat indirim kurallarına girer; indirimsiz bir "kurucu üye fiyatı" olarak sunmak daha temiz olabilir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`.
-    - Skill: `pazarlama:fiyatlandirma`, `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`)
+    - Skill: `pazarlama:fiyatlandirma`, `pazarlama:lansman`
 
 82. **Product Hunt alternatifleri** (Product Hunt Alternatives): Orijinal pakete göre BetaList, Launching Next, AlternativeTo gibi platformlarda lansman yap.
     - Durum: **Uyarlanarak uygulanabilir.** Bu platformlar global kitleye yöneliktir; güncel kabul koşullarını kendi sayfalarından kontrol et. Türkiye'deki kitle için Türk girişim medyası ve dizinler.
-    - Skill: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`), `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`)
+    - Skill: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`), `pazarlama:lansman`
 
 83. **X'te takip et-paylaş çekilişi** (Twitter Giveaways): Takip veya paylaşım şartlı, etkileşim artıran çekilişler.
     - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Kazananın kurayla belirlendiği kampanya, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; izinsiz çekiliş düzenlemek ve duyurmak yasaktır. Sosyal medyadaki "takip et, paylaş, kazan" kurgularının ayrıntısı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. İzinsiz yol: şartı yerine getirenlerin tamamına hediye vermek (kapsam dışı durumlar aynı dosyada).

@@ -422,7 +422,7 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Görsel ve carousel tasarımı | `pazarlama:gorsel` |
 | Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
 | Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| Lansman gününde sosyal medya | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Lansman gününde sosyal medya | `pazarlama:lansman` |
 | Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` |
 | Basın ve medya | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Sosyal medyadan gelen kitleyi e-postayla beslemek | `pazarlama:eposta-akislari` |

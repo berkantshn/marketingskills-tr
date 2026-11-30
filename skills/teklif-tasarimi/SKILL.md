@@ -34,7 +34,7 @@ Teklif işi için en çok şu bölümler işe yarar:
 
 **Asıl iş tekliftir, sayfa değil.** Zayıf bir teklifin üstündeki daha iyi metin yavaş ve az kazandırır. Ortalama metinli güçlü bir teklif hemen dönüşür. "Daha iyi metne ihtiyacımız var" isteklerinin çoğu aslında "daha iyi bir teklife ihtiyacımız var" isteğidir.
 
-Bu paketteki diğer skill'ler teklifin *anlatımıyla* ilgilenir: `pazarlama:metin-yazarligi` satış sayfasını yazar, `pazarlama:donusum-optimizasyonu` dönüşüm yolunu iyileştirir, `pazarlama:fiyatlandirma` paket yapısını kurar, `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) çıkış anını planlar, `pazarlama:odeme-duvari` yükseltme ekranını şekillendirir. Bu skill daha derindeki soruyu sorar: **bunların altındaki teklif gerçekten iyi mi?**
+Bu paketteki diğer skill'ler teklifin *anlatımıyla* ilgilenir: `pazarlama:metin-yazarligi` satış sayfasını yazar, `pazarlama:donusum-optimizasyonu` dönüşüm yolunu iyileştirir, `pazarlama:fiyatlandirma` paket yapısını kurar, `pazarlama:lansman` çıkış anını planlar, `pazarlama:odeme-duvari` yükseltme ekranını şekillendirir. Bu skill daha derindeki soruyu sorar: **bunların altındaki teklif gerçekten iyi mi?**
 
 ### Bu skill'in en çok işe yaradığı yerler
 
@@ -201,7 +201,7 @@ Somut rakam, izinle adı verilebilen müşteri, somut sonuç ve gerçek takvim k
 - **`pazarlama:abone-kaybi`**: İptal anındaki elde tutma ve geri kazanma teklifleri
 - **`pazarlama:eposta-akislari`**: Teklifi ısıtan ve kampanyayı duyuran e-posta dizisi
 - **`pazarlama:sms-ve-whatsapp`**: Kampanya duyurusu ve sepet hatırlatma mesajları
-- **`pazarlama:lansman`** (henüz yayımlanmadıysa orijinal paketteki `launch`): Teklifin çıkış anı
+- **`pazarlama:lansman`**: Teklifin çıkış anı
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklifi satış görüşmesine taşıyan sunum ve tek sayfalık doküman
 - **`pazarlama:pazarlama-psikolojisi`**: Teklifin tutmasını veya geri tepmesini sağlayan bilişsel eğilimler
 - **`pazarlama:ab-testi`**: Teklif değişikliklerini test etme

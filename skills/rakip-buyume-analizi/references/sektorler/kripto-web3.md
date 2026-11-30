@@ -81,7 +81,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Kurucunun X'te açık geliştirme (build in public) güncellemeleri | `pazarlama:sosyal-medya` |
 | Kategorideki "nasıl yapılır" aramalarında sıralanan belgeler ve rehberler (yatırım tavsiyesi dili olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:programatik-seo` |
 | Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| Yeni özellik, zincir veya sezon için lansman dizisi | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Yeni özellik, zincir veya sezon için lansman dizisi | `pazarlama:lansman` |
 
 ## Sorulacak ölçütler
 

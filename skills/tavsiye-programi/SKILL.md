@@ -389,7 +389,7 @@ Uygulama için orijinalin [araç kaydı](https://github.com/coreyhaines31/market
 | Atıf ve artımsallık | `pazarlama:atif-modeli` |
 | Etkileyicilerle iş birliği | `pazarlama:etkileyici-pazarlama` |
 | İki markanın ortak kampanyası | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
-| Programı lansmanla duyurmak | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Programı lansmanla duyurmak | `pazarlama:lansman` |
 | Tavsiye edenin ayrılmasını önlemek, geri kazanım | `pazarlama:abone-kaybi` |
 | Yorum temalarını analiz etmek | `pazarlama:musteri-arastirmasi` |
 | İYS, KVKK, çekiliş, reklam etiketi, yorum kuralları | `pazarlama:pazarlama-mevzuati` |

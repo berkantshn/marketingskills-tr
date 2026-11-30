@@ -75,7 +75,7 @@ Bu rehberi dernekler, vakıflar, savunuculuk grupları ve üyelikle çalışan k
 | Taktik | Hangi skill'le |
 |---|---|
 | Bağış sayfasında varsayılan olarak düzenli bağış isteği | `pazarlama:donusum-optimizasyonu`, `pazarlama:teklif-tasarimi` |
-| Ramazan, kurban ve yıl sonu kampanya dizisi | `pazarlama:eposta-akislari`, `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Ramazan, kurban ve yıl sonu kampanya dizisi | `pazarlama:eposta-akislari`, `pazarlama:lansman` |
 | Etkinlikler ve doğum günleri için kişiden kişiye bağış | `pazarlama:tavsiye-programi`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
 | Son tarihli eşleştirme kampanyaları | `pazarlama:teklif-tasarimi` |
 | Dava ve konu aramalarında sıralanan içerik | `pazarlama:icerik-stratejisi`, `pazarlama:seo-denetimi` |

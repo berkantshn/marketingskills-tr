@@ -71,11 +71,11 @@ Bu rehberi PC ve konsol oyunları ile arkalarındaki stüdyolar ve yayıncılar 
 | Taktik | Hangi skill'le |
 |---|---|
 | Çıkıştan aylar önce yayında, kapak görseli test edilmiş "yakında" mağaza sayfası | `pazarlama:uygulama-magazasi`, `pazarlama:reklam-kreatifi` |
-| İstek listesi çağrısıyla biten bir Next Fest demosu | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:donusum-optimizasyonu` |
+| İstek listesi çağrısıyla biten bir Next Fest demosu | `pazarlama:lansman`, `pazarlama:donusum-optimizasyonu` |
 | Kademeye ve zamanlamaya göre içerik üreticisi anahtar kampanyası | `pazarlama:etkileyici-pazarlama` |
 | Çıkışta yorumları besleyen, Discord merkezli oyun testi | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | Kanal başına fragman ve kısa klip formülü | `pazarlama:video`, `pazarlama:sosyal-medya` |
-| Güncellemeyi veya ek içeriği yeniden çıkış gibi ele almak | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:eposta-akislari` |
+| Güncellemeyi veya ek içeriği yeniden çıkış gibi ele almak | `pazarlama:lansman`, `pazarlama:eposta-akislari` |
 
 ## Sorulacak ölçütler
 

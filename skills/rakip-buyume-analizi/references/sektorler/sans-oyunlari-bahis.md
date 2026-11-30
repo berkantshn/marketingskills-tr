@@ -78,7 +78,7 @@ Yalnız yetkili bir operatör için, ürünün yasal olduğu pazarda ve her biri
 
 | Taktik | Hangi skill'le |
 |---|---|
-| Yeni her pazar için tarihli teklif ve iş ortağı planıyla açılış el kitabı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:teklif-tasarimi` |
+| Yeni her pazar için tarihli teklif ve iş ortağı planıyla açılış el kitabı | `pazarlama:lansman`, `pazarlama:teklif-tasarimi` |
 | Şartları açık ve uyumlu bir ortaklık programı | `pazarlama:tavsiye-programi` |
 | Yerel takımlar ve etkinliklerle pazara özel açılış sayfaları | `pazarlama:programatik-seo`, `pazarlama:site-mimarisi` |
 | İzlenebilir kodlarla iş ortaklığı ve sponsorluk etkinleştirmeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:atif-modeli` |

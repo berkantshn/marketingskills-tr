@@ -73,7 +73,7 @@ Bu rehberi eğitim teknolojisi ürünleri, çevrim içi kurslar ve dönemli (koh
 |---|---|
 | Ana dönüşüm adımı olarak düzenli tanıtım toplantısı veya canlı atölye | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
 | Ücretli programa götüren ücretsiz mini kurs veya meydan okuma | `pazarlama:lead-miknatisi` |
-| Son tarihli ve burslu, döneme bağlı lansman | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:teklif-tasarimi` |
+| Son tarihli ve burslu, döneme bağlı lansman | `pazarlama:lansman`, `pazarlama:teklif-tasarimi` |
 | Yöntemi açık ve dürüst bir sonuçlar sayfası | `pazarlama:metin-yazarligi`, `pazarlama:urun-pazarlama` |
 | Gerçek müfredattan kurulan meslek veya beceri başına program sayfaları | `pazarlama:programatik-seo` |
 | E-posta, SMS ve WhatsApp ile danışman takip dizisi | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |

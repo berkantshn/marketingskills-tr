@@ -4,7 +4,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 
 **Döngüler hakkında:** Üçüncü sütundaki döngüler `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki döngülerdir. Türkçe adlar bu uyarlamanın çalışma adlarıdır; parantezdeki İngilizce ad orijinal paketteki karşılığıdır. Türkçe skill yayımlandığında oradaki adı esas al.
 
-**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:lansman` → `launch`, `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:topluluk-pazarlama` → `community-marketing`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:ortak-pazarlama` → `co-marketing`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`, `pazarlama:etkinlikler` → `events`.
+**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:halkla-iliskiler` → `public-relations`, `pazarlama:topluluk-pazarlama` → `community-marketing`, `pazarlama:dizin-kayitlari` → `directory-submissions`, `pazarlama:ortak-pazarlama` → `co-marketing`, `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`, `pazarlama:etkinlikler` → `events`.
 
 ## İçindekiler
 - Yönlendirme tablosu
@@ -27,7 +27,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Erişim getiren, rakam paylaşan kurucu gönderileri | `pazarlama:sosyal-medya` | İçerik yeniden kullanma döngüsü (content-repurposing loop) |
 | Bir kanalda kazanan bir içerik biçimi veya formülü | `pazarlama:sosyal-medya` (kısa video senaryoları ve gönderiler), üretim için `pazarlama:video` | Nişteki aykırı içerik döngüsü (niche-outlier loop) |
 | Ürünü anlatan üreticiler | `pazarlama:etkileyici-pazarlama` | Üretici keşif döngüsü (creator-scouting loop) |
-| Lansman, lansman haftası veya Product Hunt sıçraması | `pazarlama:lansman`* | Lansman tepki döngüsü (launch-reaction loop) |
+| Lansman, lansman haftası veya Product Hunt sıçraması | `pazarlama:lansman` | Lansman tepki döngüsü (launch-reaction loop) |
 | Basın veya podcast turları | `pazarlama:halkla-iliskiler`* | Gündem yakalama döngüsü (newsjacking loop) |
 | Kayıt getiren topluluk başlıkları | `pazarlama:topluluk-pazarlama`* | Topluluk etkileşim döngüsü (community-engagement loop) |
 | "X ile yapıldı" rozeti veya paylaşılan çıktı döngüsü | `pazarlama:tavsiye-programi` (döngü tasarımı), `pazarlama:kayit-akisi` (açılış adımı) | Tavsiye dürtme döngüsü (referral-nudge loop) |
