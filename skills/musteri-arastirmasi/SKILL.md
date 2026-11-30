@@ -376,7 +376,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Sonuçları işletme bağlamı dosyasına yazmak | `pazarlama:urun-pazarlama` |
 | Araştırmadan beslenen metin yazmak | `pazarlama:metin-yazarligi` |
 | Müşteri sesiyle bir sayfayı iyileştirmek | `pazarlama:donusum-optimizasyonu` |
-| Rakip karşılaştırma sayfası kurmak | `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`) |
+| Rakip karşılaştırma sayfası kurmak | `pazarlama:karsilastirma-sayfalari` |
 | Tek bir rakip için yapılandırılmış rakip dosyası | `pazarlama:rakip-profili` |
 | Ayrılma araştırmasından abone kaybını önleme stratejisi | `pazarlama:abone-kaybi` |
 | Araştırmadan beslenen ücretli reklam planı ve reklam kreatifi | `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi` |

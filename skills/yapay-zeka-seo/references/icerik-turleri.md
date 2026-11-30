@@ -77,7 +77,7 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 - Puan veya değerlendirmeli belirli ölçütler
 - Güncel fiyat ve özellik bilgisi (tarihiyle)
 - Rakip hakkındaki her bilgi doğru ve kanıtlanabilir olmalı; karşılaştırmalı reklam kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
-- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`); ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
+- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`; ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
 
 ---
 

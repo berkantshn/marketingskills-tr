@@ -54,7 +54,7 @@ Türkiye'de tüketici şikâyetlerinin toplandığı en bilinen platform. Kendi 
 **Ne çıkarılır:**
 
 - Tekrar eden hata biçimleri: senin ürününde de olabilecek riskler
-- Rakibin zayıf noktaları: karşılaştırma sayfası ve satış konuşması girdisi (`pazarlama:karsilastirma-sayfalari`, henüz yayımlanmadıysa orijinal paketteki `competitors`)
+- Rakibin zayıf noktaları: karşılaştırma sayfası ve satış konuşması girdisi (`pazarlama:karsilastirma-sayfalari`)
 - Güven itirazları: "iade edemedim", "aboneliği iptal edemiyorum" gibi kaygılar, kendi sayfanda baştan cevaplanmalı
 
 **Yanlılık:** Platform tanımı gereği şikâyet toplar; memnun müşteri burada görünmez. Sıklığı "müşterilerin çoğu böyle düşünüyor" diye okuma, "sorun olduğunda en çok şunlar oluyor" diye oku.

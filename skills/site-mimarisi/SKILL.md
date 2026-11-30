@@ -433,7 +433,7 @@ Sayfa ilişkilerini ve menü bölgelerini gösteren diyagram. Gerektiğinde men�
 - **`pazarlama:donusum-optimizasyonu`**: Tek tek sayfaların dönüşümü, sepet ve ödeme sayfası
 - **`pazarlama:yapisal-veri`**: İçerik haritası (BreadcrumbList) ve diğer yapısal veriler
 - **`pazarlama:metin-yazarligi`**: Menü, sayfa ve düğme metinleri
-- **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Karşılaştırma ve alternatif sayfaları, URL kalıpları
+- **`pazarlama:karsilastirma-sayfalari`**: Karşılaştırma ve alternatif sayfaları, URL kalıpları
 - **`pazarlama:lansman`** (henüz yayımlanmadıysa orijinal paketteki `launch`): Yapım veya taşıma sonrası yayına alma kontrolü
 - **`pazarlama:analitik`**: Yeni yapıda ölçüm ve çerez onayı
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, çerez, mesafeli satış, iade ve satıcı bilgileri

@@ -331,7 +331,7 @@ Her içerik aynı ölçüde kaynak gösterilmez ve biçim karışımı **oynakt�
 
 **Zayıf kalanlar:** Yapısız genel yazılar, form arkasındaki veya yalnız PDF olan içerik, tarihi ve yazarı olmayan her şey.
 
-**Kaynak gösterilmek tavsiye edilmek değildir.** Kaynak gösterilmek içeriğinin danışmaya değer bulunduğunu gösterir; kısa listeye girmek ise web genelindeki ortak söylemle (yorumlar, forumlar, analistler, basın) belirlenir ve büyük ölçüde kendi içeriğinden bağımsızdır. Kendini birinci sıraya koyan "en iyi [kategori]" listeleri yeni markalarda ters tepebilir: orijinal paketin aktardığı 100 sorguluk bir B2B çalışmasında (Lily Ray, Amsive, 2026) bu listelerin AI Overviews'ta kazandığı kaynak gösterilmelerin %69'u, yayımlayan markayı değil rakipleri öneren cevaplarda geldi. Görünürlük merdiveni (okunmak → kaynak gösterilmek → anılmak → tavsiye edilmek) ve ölçümü: [kaynak-ve-tavsiye.md](references/kaynak-ve-tavsiye.md). Karşılaştırma sayfaları kurmak için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`).
+**Kaynak gösterilmek tavsiye edilmek değildir.** Kaynak gösterilmek içeriğinin danışmaya değer bulunduğunu gösterir; kısa listeye girmek ise web genelindeki ortak söylemle (yorumlar, forumlar, analistler, basın) belirlenir ve büyük ölçüde kendi içeriğinden bağımsızdır. Kendini birinci sıraya koyan "en iyi [kategori]" listeleri yeni markalarda ters tepebilir: orijinal paketin aktardığı 100 sorguluk bir B2B çalışmasında (Lily Ray, Amsive, 2026) bu listelerin AI Overviews'ta kazandığı kaynak gösterilmelerin %69'u, yayımlayan markayı değil rakipleri öneren cevaplarda geldi. Görünürlük merdiveni (okunmak → kaynak gösterilmek → anılmak → tavsiye edilmek) ve ölçümü: [kaynak-ve-tavsiye.md](references/kaynak-ve-tavsiye.md). Karşılaştırma sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`.
 
 ---
 
@@ -432,7 +432,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:metin-yazarligi`**: Hem okunur hem alıntılanabilir sayfa metni
 - **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
 - **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin üretileceği
-- **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Kaynak gösterilen karşılaştırma sayfaları
+- **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfası
 - **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)

@@ -337,7 +337,7 @@ Sayfada geçen süre, bağlama göre hemen çıkma oranı, oturum başına sayfa
 ### SaaS / abonelik
 - Ürün ve özellik sayfaları zayıf
 - Blog ürün sayfalarına bağlanmıyor
-- Karşılaştırma ve alternatif sayfaları eksik (`pazarlama:karsilastirma-sayfalari`, henüz yayımlanmadıysa orijinal paketteki `competitors`)
+- Karşılaştırma ve alternatif sayfaları eksik (`pazarlama:karsilastirma-sayfalari`)
 - Sözlük veya eğitim içeriği yok
 
 ### Mobil uygulama tanıtım sitesi

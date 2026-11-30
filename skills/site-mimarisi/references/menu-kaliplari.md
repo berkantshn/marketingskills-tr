@@ -156,7 +156,7 @@ Uygun olduğu yer: alt bilgiyi SEO için kullanan siteler (karşılaştırma say
 └────────────────────────────────────────────────────────────────┘
 ```
 
-Karşılaştırma sayfalarında rakip markasını kullanma ve karşılaştırmalı reklam kuralları için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`) ve `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Karşılaştırma sayfalarında rakip markasını kullanma ve karşılaştırmalı reklam kuralları için `pazarlama:karsilastirma-sayfalari` ve `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 ---
 

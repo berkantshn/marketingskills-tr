@@ -401,7 +401,7 @@ Arama sonucunda başlık ve açıklamanın ne kadarının göründüğü değiş
 - **`pazarlama:acilir-pencereler`**: Açılır pencere ve modal metni
 - **`pazarlama:teklif-tasarimi`**: Teklifin kendisi (indirim, garanti, paket, kampanya)
 - **`pazarlama:reklam-kreatifi`**: Reklam başlıkları ve görsel metinleri
-- **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Alternatif ve karşılaştırma sayfaları
+- **`pazarlama:karsilastirma-sayfalari`**: Alternatif ve karşılaştırma sayfaları
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Metin varyasyonlarını test etmek
 - **`pazarlama:fiyatlandirma`**: Fiyat ve paket yapısı
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası, müşteri dili ve sen/siz kararı
