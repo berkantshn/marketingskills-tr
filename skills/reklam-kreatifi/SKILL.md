@@ -140,7 +140,7 @@ Meta değerleri öneridir, sınır değildir; üst sınırlar, diğer yerleşiml
 
 **Yüzsüz hareketli video** (stilize afiş kareleri → görselden videoya hareket → metinden sese anlatım → kelime zamanlı altyazı; orijinal pakete göre video başına birkaç dolar ve yaklaşık 15 dakika) ve **telefon arayüzü görünümlü açılış videoları** (orijinalde iMessage sohbeti; Türkiye uyarlamasında WhatsApp sohbet görünümü) [hareketli-video-reklamlari.md](references/hareketli-video-reklamlari.md) ve [sohbet-gorunumlu-video-reklamlar.md](references/sohbet-gorunumlu-video-reklamlar.md) dosyalarında. Sohbet görünümünde varsayılan markasız bir mesajlaşma arayüzüdür; WhatsApp'ın logosu, birebir arayüzü ve sesleri Meta'nın marka unsurlarıdır. Uydurma bir sohbetin veya yapay zekâ cevabının gerçekmiş gibi sunulması yanıltıcıdır: canlandırma olduğunu belli et (aşağıda "İddialar ve mevzuat").
 
-**Görsel, video ve ses üretim araçları** (görsel üretimi, video üretimi, seslendirme, kodla video: Remotion veya Hyperframes, yerleşim ölçüleri, maliyet karşılaştırması, resmî belgeyle doğrulanmış Türkçe ses desteği): [uretken-araclar.md](references/uretken-araclar.md). Görsel ve video üretim iş akışı için `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) ve `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+**Görsel, video ve ses üretim araçları** (görsel üretimi, video üretimi, seslendirme, kodla video: Remotion veya Hyperframes, yerleşim ölçüleri, maliyet karşılaştırması, resmî belgeyle doğrulanmış Türkçe ses desteği): [uretken-araclar.md](references/uretken-araclar.md). Görsel ve video üretim iş akışı için `pazarlama:gorsel` ve `pazarlama:video`.
 
 **Ölçekli üretim akışı:**
 1. Ana kreatifi yapay zekâ araçlarıyla üret (keşif, yüksek kalite).
@@ -286,7 +286,7 @@ Kısa özet; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-
 - **"Ücretsiz", "bedava":** teslimat masrafı dışında bir ödeme gerektiriyorsa kullanılmaz; ücretsiz deneme veya kargo bir şarta bağlıysa şart ana mesajda yazılır.
 - **Fiyat, taksit, indirim:** fiyat KDV dâhil TL; taksit tutarı veriliyorsa toplam fiyat ve taksit sayısı da okunur olmalı; üstü çizili "önceki fiyat" için indirim kuralı (`indirim-ve-fiyat.md`). Sahte aciliyet ("son 2 ürün", "bugün bitiyor" gerçek değilse) yazma.
 - **Önce/sonra:** gerçek ve tipik sonucu göstermeli, rötuşla abartılmamalı; sağlık, kilo ve kozmetikte Meta ve Google'ın kendi politikaları da uygulanır ([Meta Reklam Standartları](https://transparency.meta.com/policies/ad-standards/), İngilizce).
-- **Etkileyici, ortaklık ve üretici içerikleri:** paylaşımın reklam olduğu ilk bakışta anlaşılmalı; "Reklam" veya "Tanıtım" ibaresi diğer etiketlerden önce gelir. Etkileyici programı için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+- **Etkileyici, ortaklık ve üretici içerikleri:** paylaşımın reklam olduğu ilk bakışta anlaşılmalı; "Reklam" veya "Tanıtım" ibaresi diğer etiketlerden önce gelir. Etkileyici programı için `pazarlama:etkileyici-pazarlama`.
 - **Canlandırmalar:** uydurma diyalog, sokak röportajı canlandırması, yapay zekâ avatarı veya sohbet görünümlü video gerçek bir müşteri deneyimi gibi sunulmaz; canlandırma olduğu belli edilir.
 - **Sağlık hizmetleri ve hassas sektörler:** sağlık hizmeti tanıtımında üstünlük, sonuç vaadi ve önce/sonra kullanma, uzmanı reklamda öne çıkarmadan önce hukukçuya danış; güvenli varsayılan: `pazarlama:reklam-yonetimi` → `references/rsa-cikti-kurallari.md`.
 
@@ -426,15 +426,15 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 
 - **`pazarlama:reklam-yonetimi`**: kampanya stratejisi, hedefleme, bütçe ve optimizasyon; RSA çıktı kuralları; Meta karar sistemi
 - **`pazarlama:pazarlama-donguleri`** (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`): statik grup üretimini düzenli bir takvimde yürütmek (günlük kreatif döngüsü)
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): dayanaklı girdi arşivi için yorumları ve reklam yorumlarını kazmak
+- **`pazarlama:musteri-arastirmasi`**: dayanaklı girdi arşivi için yorumları ve reklam yorumlarını kazmak
 - **`pazarlama:metin-yazarligi`**: reklam trafiğinin indiği açılış sayfası metni; Türkçe yapay zekâ kokusu listesi
 - **`pazarlama:metin-duzeltme`**: reklam metnini yayından önce Türkçe yazım ve üslup yönünden cilalamak
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti, kampanya)
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): kreatif testlerini istatistiksel titizlikle kurmak
-- **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
-- **`pazarlama:gorsel`** (henüz yayımlanmadıysa orijinal paketteki `image`) ve **`pazarlama:video`** (henüz yayımlanmadıysa orijinal paketteki `video`): reklam görseli ve videosu üretimi
-- **`pazarlama:sosyal-medya`** (henüz yayımlanmadıysa orijinal paketteki `social`): organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
-- **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
+- **`pazarlama:ab-testi`**: kreatif testlerini istatistiksel titizlikle kurmak
+- **`pazarlama:pazarlama-psikolojisi`**: yüksek performanslı kreatifin arkasındaki psikolojik ilkeler
+- **`pazarlama:gorsel`** ve **`pazarlama:video`**: reklam görseli ve videosu üretimi
+- **`pazarlama:sosyal-medya`**: organik içerik, sosyal dinleme, dönen gönderi çerçeveleri
+- **`pazarlama:etkileyici-pazarlama`**: ortaklık reklamları için üretici programı
 - **`pazarlama:donusum-optimizasyonu`**: reklamın vaadini sürdüren açılış sayfası
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamdan sonraki mesajlaşma
 - **`pazarlama:pazarlama-mevzuati`**: reklam, karşılaştırma, etkileyici, indirim ve KVKK kuralları

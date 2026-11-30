@@ -129,7 +129,7 @@ Türk kullanıcılar şikâyetlerini mağaza yorumlarının yanında Şikayetvar
 - Çözdüğün büyük bir şikâyeti "Yenilikler" metninde açıkça yaz ("Kayıt sırasında yaşanan çökmeyi düzelttik").
 - Apple'da özet puanı yeni sürümde sıfırlayabilirsin; Apple bunu idareli kullanmayı öneriyor ve yazılı yorumların silinmediğini belirtiyor. Büyük bir sorunu çözdüğün sürümde düşün, her sürümde değil.
 
-Kapsamlı kullanıcı araştırması için `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`).
+Kapsamlı kullanıcı araştırması için `pazarlama:musteri-arastirmasi`.
 
 ## Yasal sınırlar
 

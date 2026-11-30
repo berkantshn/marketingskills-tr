@@ -237,7 +237,7 @@ NPS (Net Promoter Score, tavsiye puanı): "Bizi bir arkadaşına tavsiye etme ol
 - Paylaşmayı kolaylaştır (kişiye özel bağlantı)
 - Hem onun hem davet ettiği kişinin ne kazanacağını göster
 
-Program tasarımı için `pazarlama:tavsiye-programi` (henüz yayımlanmadıysa orijinal paketteki `referrals`).
+Program tasarımı için `pazarlama:tavsiye-programi`.
 
 ---
 

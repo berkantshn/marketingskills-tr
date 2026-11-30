@@ -28,7 +28,7 @@ Senin üstündeki üç sonucu aç ve her biri için kazanmasının somut nedenin
 - **Biçim.** Sorgunun istediği tablo, adımlar, hesaplayıcı veya ürün ızgarası onlarda var.
 - **Bağlantılar.** Hem kendi sitelerinin içinden hem dışarıdan daha çok ve daha güçlü sayfadan bağlantı alıyorlar.
 
-Bir neden adlandıramıyorsan tahminle yeniden yazma. Açık büyük olasılıkla sayfa içinde değil otoritededir; çözüm içerik değil bağlantıdır (`pazarlama:baglanti-kazanma`, henüz yayımlanmadıysa orijinal paketteki `link-building`).
+Bir neden adlandıramıyorsan tahminle yeniden yazma. Açık büyük olasılıkla sayfa içinde değil otoritededir; çözüm içerik değil bağlantıdır (`pazarlama:baglanti-kazanma`).
 
 ## Açığı kapatan en küçük değişikliği yap
 

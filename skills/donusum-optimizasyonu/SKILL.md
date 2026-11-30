@@ -22,7 +22,7 @@ Aşağıdaki konularda öneri vermeden önce ilgili referansı yükle. İlk teş
 |---|---|---|
 | Potansiyel müşteri, iletişim, demo veya teklif formunda terk; alanlar, hata denetimi, mobil formlar, formda KVKK ve ticari ileti onayı | [formlar.md](references/formlar.md) | Alan kararları, form düzeni, hata metinleri, güven, ölçüm ve forma özel deneyler |
 | E-ticaret sepeti ve ödeme sayfası: taksit, havale/EFT, kapıda ödeme, ücretsiz kargo eşiği, adres ve fatura formu, güven işaretleri, ön bilgilendirme onayı, 3D Secure | [odeme-sayfasi.md](references/odeme-sayfasi.md) | Türk ödeme sayfasının parçaları, örnek metinler, ödeme sayfası ölçümü |
-| Ana sayfa, fiyat, ürün, demo, açılış, özellik veya içerik sayfası için deney fikirleri | [deneyler.md](references/deneyler.md) | Sayfa türüne göre hipotezler ve site geneli deneyler; testin tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`) |
+| Ana sayfa, fiyat, ürün, demo, açılış, özellik veya içerik sayfası için deney fikirleri | [deneyler.md](references/deneyler.md) | Sayfa türüne göre hipotezler ve site geneli deneyler; testin tasarımı için `pazarlama:ab-testi` |
 
 ## Başlamadan önce
 
@@ -209,7 +209,7 @@ Her öneride **yasal adımları dokunulmaz** say: ön bilgilendirme ve teyit, KV
 ### Blog yazısı
 - Yazının konusuyla uyumlu, bağlama oturan CTA'lar
 - Doğal duraklama noktalarında metin içi CTA'lar
-- İçerik yükseltmesi (yazıya özel kontrol listesi, şablon) için `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`)
+- İçerik yükseltmesi (yazıya özel kontrol listesi, şablon) için `pazarlama:lead-miknatisi`
 
 ### Mobil uygulama tanıtım sayfası
 - Kullanıcının cihazına göre doğru mağaza düğmesi (iOS'ta App Store, Android'de Google Play)
@@ -305,7 +305,7 @@ Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu 
 - **`pazarlama:ilk-kullanim`**: Kayıttan sonra aktivasyon
 - **`pazarlama:acilir-pencereler`**: Açılır pencereleri stratejinin parçası olarak düşünüyorsan
 - **`pazarlama:metin-yazarligi`**: Sayfanın metni baştan yazılacaksa
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Önerilen değişiklikleri doğru test etmek
+- **`pazarlama:ab-testi`**: Önerilen değişiklikleri doğru test etmek
 - **`pazarlama:odeme-duvari`**: Uygulama içi ödeme ve yükseltme ekranları
 - **`pazarlama:fiyatlandirma`**: Fiyat, paket, taksit ve havale indiriminin net gelire etkisi
 - **`pazarlama:teklif-tasarimi`**: Ücretsiz kargo, indirim ve kampanya kurgusu

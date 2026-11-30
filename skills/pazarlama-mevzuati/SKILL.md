@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.1.1
+  version: 1.1.2
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -57,7 +57,7 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Google Analytics veya reklam çerezleri için onay gerekir mi?** Reklam ve davranışsal reklam çerezleri açık rıza ister ve rıza çerezden önce alınır; amaçla sınırlı birinci taraf analitik çerezleri açık rıza dışında değerlendirilebilir. Yurt dışı aktarım ayrıca değerlendirilir. → `references/kvkk.md`
 - **Üstü çizili fiyatı neye göre yazarım?** Mal satışında indirimden önceki 10 gün içinde, aynı kanalda uygulanan en düşük fiyat. → `references/indirim-ve-fiyat.md`
 - **Influencer paylaşımına ne yazmalı?** "Reklam" veya "Tanıtım" ifadesi ve reklam verenin adı veya belirlenen açıklamalardan biri; ilk ekranda, diğer etiketlerden önce. → `references/reklam-ve-etkileyici.md`
-- **Rakiple karşılaştırma yapabilir miyim?** Koşullu olarak evet, ama rakibin adı veya logosu kullanılmadan ve iddialar bağımsız belgeyle kanıtlanarak. → `references/reklam-ve-etkileyici.md`
+- **Rakiple karşılaştırma yapabilir miyim?** Koşullu olarak evet, ama rakibin adı, markası, logosu veya diğer ayırt edici unsurları kullanılmadan (kendi sitendeki sayfalar dâhil) ve iddialar bağımsız belgeyle kanıtlanarak. → `references/reklam-ve-etkileyici.md`
 - **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`

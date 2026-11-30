@@ -60,12 +60,12 @@ Orijinal pakete göre etkileşimi büyük dil modelleri doğrudan okumaz, ama Yo
 
 - **Kaynak gösterilme çıtası düşük olabilir.** Orijinal paketin aktardığı canlı bir kontrolde, 8 günlük ve 100'den az izlenmeli bir video, Google AI Overview'da "best email marketing software" (en iyi e-posta pazarlama yazılımı) için kaynak gösterilen ilk kaynaktı (İngilizce sorgu, global örnek). Ana terimlerde taze ve iyi etiketlenmiş videolar test etmeye değer.
 - **Demolarını kilitleme.** Ürün demolarını form arkasına koymak yerine anahtar kelimeyi başa alan başlıklarla herkese açık yayımla ("[Kategori] programı demo – [Marka]", ör. "Ön muhasebe programı demo – [Marka]").
-- **Sponsorlu içerik üreticisi videolarının getirisini ölçmek zordur.** Orijinal paket ABD'de sponsorlu video başına on binlerce dolarlık fiyatlar ve getiriyi kanıtlamanın güvenilir bir yolunun olmadığını aktarıyor. Türkiye'de fiyatlar farklıdır ama ölçüm sorunu aynıdır. Bütçeyi bir atıf planıyla ayır ([kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md) içindeki beyana dayalı atıf: "Bizi nereden duydunuz?" alanı) ya da hiç ayırma. Sponsorlu videonun reklam olduğunun açıkça belirtilmesi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir); iş birliği süreci için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+- **Sponsorlu içerik üreticisi videolarının getirisini ölçmek zordur.** Orijinal paket ABD'de sponsorlu video başına on binlerce dolarlık fiyatlar ve getiriyi kanıtlamanın güvenilir bir yolunun olmadığını aktarıyor. Türkiye'de fiyatlar farklıdır ama ölçüm sorunu aynıdır. Bütçeyi bir atıf planıyla ayır ([kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md) içindeki beyana dayalı atıf: "Bizi nereden duydunuz?" alanı) ya da hiç ayırma. Sponsorlu videonun reklam olduğunun açıkça belirtilmesi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir); iş birliği süreci için `pazarlama:etkileyici-pazarlama`.
 
 ## İlgili
 
 - "Modeller metin katmanını okur" mantığı podcast'ler için de geçerli: bölümler dökümlenir ve bölüm notları yayımlanır; bu yüzden podcast konukluğu yapay zekâ cevaplarında birikerek değer kazanan bir kazanılmış medyadır. Bkz. `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) içindeki podcast konukluğu hazırlığı.
-- Videoların kendisini üretmek için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).
+- Videoların kendisini üretmek için `pazarlama:video`.
 
 ---
 

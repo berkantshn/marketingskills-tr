@@ -50,11 +50,11 @@ Tavsiye bir ortak söylem işaretidir. Modellerin tarttığı girdiler çoğunlu
 
 | Kanal | Neden tavsiyeyi etkiler | İlgili skill |
 |---|---|---|
-| **Yorum platformları** (Google Yorumları, Şikayetvar, pazaryeri ve uygulama mağazası yorumları; B2B SaaS'ta G2, Capterra, TrustRadius) | Modellerin meşruiyet kanıtı saydığı üçüncü taraf doğrulaması | `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`) |
+| **Yorum platformları** (Google Yorumları, Şikayetvar, pazaryeri ve uygulama mağazası yorumları; B2B SaaS'ta G2, Capterra, TrustRadius) | Modellerin meşruiyet kanıtı saydığı üçüncü taraf doğrulaması | `pazarlama:musteri-arastirmasi` |
 | **Analist ve sektör raporları** (Gartner, Forrester; Türkiye'de sektör dernekleri ve araştırma şirketleri) | Yüksek otoriteli kategori çerçevesi; modeller analist kısa listelerini yansıtır | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | **Topluluklar ve forumlar** (Ekşi Sözlük, konu forumları, Reddit, Discord/Slack, Telegram grupları) | Kendiliğinden oluşan uygulayıcı tartışması çok okunur ve taklidi zordur | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | **Kazanılmış medya ve halkla ilişkiler** (haber siteleri, Webrazzi, Egirisim, sektör yayınları) | Konumlandırmanı kendi sitenin ötesinde tekrarlayan bağımsız kaynaklar | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
-| **Video ve podcast** | Giderek daha çok okunuyor; dökümler marka ve kategori ilişkisini taşır | `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`), `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) |
+| **Video ve podcast** | Giderek daha çok okunuyor; dökümler marka ve kategori ilişkisini taşır | `pazarlama:video`, `pazarlama:sosyal-medya` |
 
 Bir kendini öven rehbere daha yatırım yapmadan önce şu testi uygula: *Model alan adımızdaki her şeyi yok sayarsa, web'in geri kalanı bizi yine kısa listeye koyar mı?* Koymuyorsa öncelik o açıktır. AEO tartışması çoğu zaman "cevapta var mıyız?" sorusunda durur; daha iyi soru "tavsiye edilecek kadar güvenilir miyiz?"dir.
 
@@ -84,7 +84,7 @@ Teşhisi ayrıntılı sınıflarla yap; yöneticilere üç üst grupla raporla. 
 **Sonra karışımı izle:**
 
 - **Motorlar şirket sitelerini zaten gösteriyor ama seninkinde bilgi eksik:** Önce sahip olunan içeriği güçlendir. Belirli, güncel bilgiyi o bilginin sahibi olması gereken sayfada yaz.
-- **Editoryal veya kurumsal kaynaklar baskın:** Kazanılmış haber ve analist raporlarına girmeyi hedefle. `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`) kaynak gösterilen sayfaları bir hedef listesine çevirir.
+- **Editoryal veya kurumsal kaynaklar baskın:** Kazanılmış haber ve analist raporlarına girmeyi hedefle. `pazarlama:baglanti-kazanma` kaynak gösterilen sayfaları bir hedef listesine çevirir.
 - **Topluluklar belirgin katkı veriyor:** Dürüstçe ve kendi adınla katılabileceğin yerlerde katıl. Motorların göstermediği toplulukları atla.
 - **Rakip sayfaları kaynak gösteriliyor:** Eksik olan bilgi ve çerçeve için oku; kopyalama.
 - **Motorlar ayrışıyor:** Motor başına plan yap. Karışık bir ortalama zıt davranışları gizleyebilir.

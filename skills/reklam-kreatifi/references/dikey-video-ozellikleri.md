@@ -70,7 +70,7 @@ text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 
 ### Belirlenimcilik (kodla üretiyorsan)
 
-Çıktılar yeniden üretilebilir olmalı: çıktı alırken saat (`Date.now()`), `Math.random()` veya ağ isteği yok. Aynı girdi → her seferinde aynı MP4. (Remotion, Hyperframes veya bir ffmpeg hattı için de geçerli; çerçeve seçimi için `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).)
+Çıktılar yeniden üretilebilir olmalı: çıktı alırken saat (`Date.now()`), `Math.random()` veya ağ isteği yok. Aynı girdi → her seferinde aynı MP4. (Remotion, Hyperframes veya bir ffmpeg hattı için de geçerli; çerçeve seçimi için `pazarlama:video`.)
 
 ---
 
@@ -258,4 +258,4 @@ Büyüme ve ücretli reklamda düzenli olarak iyi giden, UGC ve içerik üretici
 
 ---
 
-*Dikey video kuralları (güvenli alan bandı, altyazı tarifi, otomatik boyutlandırma, organik ve gömülü ses) ile ilk üç üretici biçimi, orijinal pakete göre Daniel Hangan'ın `reelclaw-templates` projesinden damıtıldı (HeyGen'in HyperFrames'i üzerine kurulu; TikTok Sans, SIL OFL 1.1 lisansıyla dağıtılıyor); kalıplar kaynağıyla anıldı, kod alınmadı. Katmanlı biçim kütüphanesi (konuşkan anlatıcı, soruşturma, Davut ile Golyat, otorite, VSL ve katman mantığı) Dara Denney'nin Meta kreatif türleri sıralamasından; kurucu/organik vlog yapıları, üç çekimli çekim sistemi ve 0,5-1 saniyelik kesme formülü Oren John'un vlog ve konuşma rehberlerinden uyarlandı; kaynaklar anıldı, anlatım yeniden yazıldı. Güvenli alan sayıları resmî değerlerle uygulayıcı bandının birleşimidir; güncel uygulama arayüzüne göre yeniden doğrula. Bunları üretmek için çerçeve ve araç seçimi: `pazarlama:video` (henüz yayımlanmadıysa orijinal paketteki `video`).*
+*Dikey video kuralları (güvenli alan bandı, altyazı tarifi, otomatik boyutlandırma, organik ve gömülü ses) ile ilk üç üretici biçimi, orijinal pakete göre Daniel Hangan'ın `reelclaw-templates` projesinden damıtıldı (HeyGen'in HyperFrames'i üzerine kurulu; TikTok Sans, SIL OFL 1.1 lisansıyla dağıtılıyor); kalıplar kaynağıyla anıldı, kod alınmadı. Katmanlı biçim kütüphanesi (konuşkan anlatıcı, soruşturma, Davut ile Golyat, otorite, VSL ve katman mantığı) Dara Denney'nin Meta kreatif türleri sıralamasından; kurucu/organik vlog yapıları, üç çekimli çekim sistemi ve 0,5-1 saniyelik kesme formülü Oren John'un vlog ve konuşma rehberlerinden uyarlandı; kaynaklar anıldı, anlatım yeniden yazıldı. Güvenli alan sayıları resmî değerlerle uygulayıcı bandının birleşimidir; güncel uygulama arayüzüne göre yeniden doğrula. Bunları üretmek için çerçeve ve araç seçimi: `pazarlama:video`.*

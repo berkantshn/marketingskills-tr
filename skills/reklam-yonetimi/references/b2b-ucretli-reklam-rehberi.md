@@ -106,7 +106,7 @@ Satış görüşmelerini kim yapıyorsa her lead'i puanlar (en fazla 9) ve geldi
 
 ## Ölçüm olgunluğu kontrolü
 
-Harcamayı ölçeklemeden önce kendini her biri için 1-3 arası puanla: karma satış hattı panosu; kanal bazında pano; dönüşüm takibi (1 = yok, 2 = yalnız piksel, 3 = çevrimdışı dönüşümler akıyor); web analitiği; yazılı ve üzerinde anlaşılmış bir atıf süreci. 15 üzerinden ~6'nın altındaysan bütçe eklemeden önce görünürlüğü düzelt: kör uçuyorsun ve her optimizasyon tahmin. Önce en düşük puanı düzelt. Ölçüm planı: `pazarlama:analitik`; atıf: `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Harcamayı ölçeklemeden önce kendini her biri için 1-3 arası puanla: karma satış hattı panosu; kanal bazında pano; dönüşüm takibi (1 = yok, 2 = yalnız piksel, 3 = çevrimdışı dönüşümler akıyor); web analitiği; yazılı ve üzerinde anlaşılmış bir atıf süreci. 15 üzerinden ~6'nın altındaysan bütçe eklemeden önce görünürlüğü düzelt: kör uçuyorsun ve her optimizasyon tahmin. Önce en düşük puanı düzelt. Ölçüm planı: `pazarlama:analitik`; atıf: `pazarlama:atif-modeli`.
 
 ## Kanal seçimi
 

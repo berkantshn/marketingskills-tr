@@ -434,7 +434,7 @@ Kullanım koşullarının kabul biçimini (kutu mu, düğme altı cümle mi) dö
 - Kayıt verisine göre kişiselleştirilmiş karşılama
 - Kayıttan sonra otomatik giriş mi, tekrar giriş mi
 
-Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 ---
 
@@ -458,7 +458,7 @@ Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orij
 
 - **`pazarlama:ilk-kullanim`**: Kayıttan sonra olanlar, aktivasyon, kart isteme ödünleşimi
 - **`pazarlama:donusum-optimizasyonu`**: Hesap açmayan formlar ve kayıt sayfasına gelen açılış sayfası
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Kayıt akışı değişikliklerini test etmek
+- **`pazarlama:ab-testi`**: Kayıt akışı değişikliklerini test etmek
 - **`pazarlama:odeme-duvari`**: Mobil uygulamada abonelik ekranı ve mağaza üzerinden deneme
 - **`pazarlama:fiyatlandirma`**: Deneme süresi, ücretsiz plan ve paket kararları
 - **`pazarlama:eposta-akislari`**: Doğrulama ve hoş geldin e-postaları

@@ -42,7 +42,7 @@ Dört ayrı itirazı kapatan dört bonus, dört genel "ekstra"dan çok daha iyi 
 2. Kendi satış sayfanı yüksek sesle oku, aklına gelen her şüpheyi yaz.
 3. Yakın zamanda alan 3 müşteriye sor: "Neredeyse almaktan vazgeçirecek şey neydi?"
 
-Cevaplar 3-6 itiraz etrafında toplanır. Her biri için bir bonus kur. Müşteri araştırması yöntemi için `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`).
+Cevaplar 3-6 itiraz etrafında toplanır. Her biri için bir bonus kur. Müşteri araştırması yöntemi için `pazarlama:musteri-arastirmasi`.
 
 ---
 

@@ -213,7 +213,7 @@ Birden fazla planı olan üründe paket düşürme en güçlü kurtarmadır:
 İptal nedeni "başka bir araca geçiyorum" ise:
 
 1. **Hangi rakip olduğunu sor** (isteğe bağlı, zorlama)
-2. **Karşılaştırma göster** (varsa; bkz. `pazarlama:karsilastirma-sayfalari`, henüz yayımlanmadıysa orijinal paketteki `competitors`)
+2. **Karşılaştırma göster** (varsa; bkz. `pazarlama:karsilastirma-sayfalari`)
 3. **Geçiş teklifi ver** ("3 ay boyunca onların fiyatından alırsın")
 4. **Geri bildirim görüşmesi iste** ("Neyi eksik yaptığımızı anlamak için 15 dakika")
 

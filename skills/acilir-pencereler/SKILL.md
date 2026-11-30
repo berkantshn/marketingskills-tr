@@ -144,7 +144,7 @@ Pencere işi için en çok şu bölümler işe yarar:
 - Somut, elle tutulur bir vaat
 - En az alan (e-posta, belki ad)
 - Anında teslim beklentisi: indirme bağlantısını ekranda da ver
-- İçeriğin kendisini planlamak için `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`)
+- İçeriğin kendisini planlamak için `pazarlama:lead-miknatisi`
 
 ### İndirim ve kampanya penceresi
 **Amaç:** ilk satın alma veya dönüşüm
@@ -396,7 +396,7 @@ Birden fazla pencere öneriyorsan:
 - Çakışma kuralları: birbirleriyle ve çerez bandıyla nasıl çakışmayacakları
 
 ### Test hipotezleri
-Beklenen sonuçlarıyla A/B testi fikirleri. Testin tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Beklenen sonuçlarıyla A/B testi fikirleri. Testin tasarımı için `pazarlama:ab-testi`.
 
 ---
 
@@ -435,8 +435,8 @@ Yerleşim, tetikleyici, mesaj, kişiselleştirme ve sıklık deneylerinin tam li
 - **`pazarlama:sms-ve-whatsapp`**: Telefon numarası toplayan pencereler, SMS ve WhatsApp onayı
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, İYS, indirim, reklam ve çekiliş kuralları
 - **`pazarlama:kayit-akisi`**: Kayıt formu ve onay kutuları
-- **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Pencerede tanıtılacak lead magnet'i planlamak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Pencere varyantlarını test etmek
+- **`pazarlama:lead-miknatisi`**: Pencerede tanıtılacak lead magnet'i planlamak
+- **`pazarlama:ab-testi`**: Pencere varyantlarını test etmek
 - **`pazarlama:analitik`**: Pencere olaylarını ölçmek
 
 ## Uyarlama notları

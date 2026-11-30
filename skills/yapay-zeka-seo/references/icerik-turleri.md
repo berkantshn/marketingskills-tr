@@ -77,7 +77,7 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 - Puan veya değerlendirmeli belirli ölçütler
 - Güncel fiyat ve özellik bilgisi (tarihiyle)
 - Rakip hakkındaki her bilgi doğru ve kanıtlanabilir olmalı; karşılaştırmalı reklam kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
-- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`); ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
+- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`; ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
 
 ---
 
@@ -87,7 +87,7 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 
 **Optimize et:**
 - Gerçekten hizmet verdiğin her temel sektör veya segment için bir sayfa; sektöre özgü iş akışları, entegrasyonlar, mevzuat ve müşteri kanıtıyla
-- Temel segmentlerle başla. Her sayfa segmente özgü gerçek değer katıyorsa çok sayfa sorun değildir; yalnız sektör adını değiştiren şablon sayfalar ölçekli içerik politikasının hedefidir (`pazarlama:programatik-seo`, henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`)
+- Temel segmentlerle başla. Her sayfa segmente özgü gerçek değer katıyorsa çok sayfa sorun değildir; yalnız sektör adını değiştiren şablon sayfalar ölçekli içerik politikasının hedefidir (`pazarlama:programatik-seo`)
 - Üçüncü taraf profillerindeki segment diliyle uyumlu ol (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md))
 
 ---

@@ -1,6 +1,6 @@
 # Ödeme Duvarı Deney Fikirleri
 
-Ödeme duvarını iyileştirmek için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız dönüşüme göre seçme; ziyaretçi başına gelire, iadeye ve yükseltme sonrası churn'e de bak. Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Ödeme duvarını iyileştirmek için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız dönüşüme göre seçme; ziyaretçi başına gelire, iadeye ve yükseltme sonrası churn'e de bak. Test tasarımı için `pazarlama:ab-testi`.
 
 ## İçindekiler
 - Tetikleme ve zamanlama deneyleri (ne zaman gösterilir, tetikleme türü)
@@ -79,7 +79,7 @@
 - Gerçek bir döneme bağlı süreli teklif (Efsane Cuma / Black Friday, Yılbaşı, Ramazan, okul açılışı veya deneme bitişi) ile teklifsiz
 - Ücretsiz kullanım süresine göre sadakat indirimi
 - Bir üst pakete geçen mevcut ücretli kullanıcılara yükseltme indirimi
-- Arkadaşını getirene indirim (tavsiye programı için `pazarlama:tavsiye-programi`, henüz yayımlanmadıysa orijinal paketteki `referrals`)
+- Arkadaşını getirene indirim (tavsiye programı için `pazarlama:tavsiye-programi`)
 - Riski üstlenme (memnuniyet garantisi, uzatılmış deneme) ile indirim. Tüketicinin kanundan gelen cayma ve iptal haklarını kendi "garantin" gibi sunma: `references/reklam-ve-etkileyici.md`
 
 ---

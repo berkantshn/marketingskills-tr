@@ -1,6 +1,6 @@
 # Açılır Pencere Deney Fikirleri
 
-Pencere, bant ve yandan kayan panel için test edilecek fikirler. Her deneyde tek bir şeyi değiştir, mobil ve masaüstünü ayrı oku. Testin tasarımı, örneklem büyüklüğü ve süresi için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Pencere, bant ve yandan kayan panel için test edilecek fikirler. Her deneyde tek bir şeyi değiştir, mobil ve masaüstünü ayrı oku. Testin tasarımı, örneklem büyüklüğü ve süresi için `pazarlama:ab-testi`.
 
 Deneyler şu sınırları aşmaz:
 

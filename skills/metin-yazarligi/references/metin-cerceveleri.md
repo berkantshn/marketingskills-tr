@@ -180,7 +180,7 @@ Türkçe için iki not:
 - Mevcut durumla karşılaştırma: Excel tabloları, defter, elle takip, WhatsApp'ta dağınık yazışmalar
 - Kategoriyle karşılaştırma: "klasik muhasebe programları", "genel amaçlı proje araçları"
 - Tablo veya yan yana düzen
-- **Türkiye'de reklamda rakibin adı, markası ve logosu kullanılmaz;** karşılaştırma objektif, doğrulanabilir özellikler üzerinden ve belgeyle yapılır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir). Alternatif ve karşılaştırma sayfaları için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`).
+- **Türkiye'de reklamda rakibin adı, markası ve logosu kullanılmaz;** karşılaştırma objektif, doğrulanabilir özellikler üzerinden ve belgeyle yapılır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir). Alternatif ve karşılaştırma sayfaları için `pazarlama:karsilastirma-sayfalari`.
 
 **Entegrasyonlar / iş ortakları**
 - Bağlandığın araçların logoları (pazaryerleri, e-ticaret altyapıları, e-Fatura entegratörleri, ödeme altyapıları)

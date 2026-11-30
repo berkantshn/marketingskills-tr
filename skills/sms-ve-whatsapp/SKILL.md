@@ -305,7 +305,7 @@ Orijinal paket ABD e-ticaret markaları için şu kıyasları verir: e-posta abo
 - Dönüşüm atfı: SMS'ten gelen oturumlar, son tıklama geliri, destekli dönüşümler
 - Yaşam boyu değer (LTV) farkı: SMS onaylı müşteriler ile yalnız e-posta onaylılar (onay verenler zaten daha bağlı olabilir; farkın tamamını kanala yazma)
 
-Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği için `pazarlama:atif-modeli`.
 
 ### Neyi A/B test et
 - Gönderim saati (öğleden sonra / akşam)
@@ -315,7 +315,7 @@ Kurulum için `pazarlama:analitik`; hangi kanala ne kadar kredi verileceği içi
 - CTA ("Siparişi tamamla" / "Sepete dön" / "Son gün")
 - SMS / WhatsApp şablonu (onaylı ortak kitlede)
 
-Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Test tasarımı için `pazarlama:ab-testi`.
 
 ---
 
@@ -398,10 +398,10 @@ Türkiye'deki SMS sağlayıcıları ve WhatsApp Business: `tools/TURKIYE.md` →
 - **`pazarlama:teklif-tasarimi`**: Hoş geldin kodu, sepet indirimi, geri kazanım teklifi
 - **`pazarlama:acilir-pencereler`**: Sitede telefon numarası ve onay toplayan pencereler
 - **`pazarlama:metin-yazarligi`**: Ölçekli SMS metni ve SMS'in bağlandığı sayfalar
-- **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Onay karşılığı teşvik ("listeye katıl, indirim kazan")
+- **`pazarlama:lead-miknatisi`**: Onay karşılığı teşvik ("listeye katıl, indirim kazan")
 - **`pazarlama:reklam-yonetimi`**: WhatsApp'a tıklatan reklamlar
 - **`pazarlama:analitik`**: UTM ve dönüşüm ölçümü
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): SMS'e özgü test tasarımı
+- **`pazarlama:ab-testi`**: SMS'e özgü test tasarımı
 
 ## Uyarlama notları
 

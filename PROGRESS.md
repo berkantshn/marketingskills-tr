@@ -1,5 +1,12 @@
 # PROGRESS
 
+### [2026-12-01 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 3 (17 skill: musteri-arastirmasi, rakip-profili, karsilastirma-sayfalari, pazarlama-psikolojisi, icerik-stratejisi, programatik-seo, baglanti-kazanma, lead-miknatisi, ucretsiz-araclar, tavsiye-programi, ab-testi, atif-modeli, sosyal-medya, video, gorsel, etkileyici-pazarlama, rakip-buyume-analizi) içerik olarak tamamlandı. README durum tablosu (41 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.3.0] - 2026-12-01` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.3.0. Gerçek oturum denemesi sonuçları `.superpowers/sdd/2026-11-30-marketingskills-tr-faz3/task-22-report.md` içinde.
+- **Son Commit:** 1f156f8 fix: address phase 3 review findings
+- **Aktif Branch:** feature/faz-3
+- **Sıradaki İlk İş (Next Action):** `v0.3.0` (private; kullanıcı fazlar arasında onay beklenmemesini istedi) ve Faz 4 — ilk iş mevzuat skill'ine `telif-ve-marka.md` (FSEK/SMK) ve `sektorel-kisitlar.md`.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 3 incelemesi: 23 bilgiden 22 doğru, 1 yanlış (kendi sitedeki karşılaştırma sayfası da reklam sayılır; düzeltildi); TDK madde başı "ünvan" (kanun terimi "ticaret unvanı" kalır). Karşılaştırmalı içerikte Türkiye için rakip adı/markası/logosu kullanılmaz. `rakip-buyume-analizi/scripts/teardown.mjs` orijinalden birebir kopya ve üç güvenlik riski taşıyor (SKILL.md'de Güvenlik notu var); orijinal pakete bildirim kullanıcı onayı bekliyor. Teyit listesi 54 maddeye çıktı. Deneme oturumları kullanıcının genel ayarlarındaki ek çalışma klasörü yüzünden başka bir projeyi okuyabiliyor.
+
 ### [2026-11-30 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 2 (14 skill: donusum-optimizasyonu, metin-yazarligi, metin-duzeltme, teklif-tasarimi, acilir-pencereler, yapisal-veri, seo-denetimi, site-mimarisi, analitik, donusum-takibi, yapay-zeka-seo, reklam-yonetimi, reklam-kreatifi, pazaryeri-listeleme) tamamlandı. README durum tablosu (24 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.2.0] - 2026-11-30` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.2.0. Gerçek oturum denemesi (4 cümle: dönüşüm, yapısal veri, reklam, pazaryeri): dördünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (Trendyol, TL, taksit, KVKK/çerez onayı).
 - **Son Commit:** 709aff0 chore: address minor phase 2 review findings

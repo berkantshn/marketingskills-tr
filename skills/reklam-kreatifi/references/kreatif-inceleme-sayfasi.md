@@ -74,7 +74,7 @@ Aşağıdaki örnek hayalî bir kahve markasıdır; gerçek bir proje değildir.
 
 ### Kare panosu = dönen reklamın anlatı yayı
 
-Bir konseptin `frames` dizisi onun hikâye panosudur. Her kareyi içeriğiyle değil, *yaptığı işle* etiketle: `Kanca`, `Problem`, `Sonuçlar`, `Çağrı`. Bu, dönen reklam çerçeveleriyle aynı anlatı yayı düşüncesidir: kanıt öncelikli bir konsept kelimenin tam anlamıyla Kanca → Problem → Mekanizma → Sonuçlar → Bağlam → Çağrı'dır. Beş yeniden kullanılabilir dönen reklam yayı (değer yığını, problem-kanıt, ipucu listesi, isyan seslenmesi, demo turu) için `pazarlama:sosyal-medya` (henüz yayımlanmadıysa orijinal paketteki `social`) içindeki carousel çerçeveleri referansına bak ve kareleri yazmadan önce açıya uyan yayı seç.
+Bir konseptin `frames` dizisi onun hikâye panosudur. Her kareyi içeriğiyle değil, *yaptığı işle* etiketle: `Kanca`, `Problem`, `Sonuçlar`, `Çağrı`. Bu, dönen reklam çerçeveleriyle aynı anlatı yayı düşüncesidir: kanıt öncelikli bir konsept kelimenin tam anlamıyla Kanca → Problem → Mekanizma → Sonuçlar → Bağlam → Çağrı'dır. Beş yeniden kullanılabilir dönen reklam yayı (değer yığını, problem-kanıt, ipucu listesi, isyan seslenmesi, demo turu) için `pazarlama:sosyal-medya` içindeki carousel çerçeveleri referansına bak ve kareleri yazmadan önce açıya uyan yayı seç.
 
 ### Görseller ve yer tutucular
 

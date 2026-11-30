@@ -338,7 +338,7 @@ Her öneride tam, kopyalanıp yapıştırılabilir ve geçerli bir JSON-LD bloğ
 
 - **`pazarlama:seo-denetimi`**: Yapısal veri incelemesi dâhil genel SEO denetimi
 - **`pazarlama:yapay-zeka-seo`**: Yapay zekâ aramalarında görünürlük; yapısal veri içeriğin makinece anlaşılmasına yardım eder
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Şablonla çok sayıda sayfaya işaretleme üretmek
+- **`pazarlama:programatik-seo`**: Şablonla çok sayıda sayfaya işaretleme üretmek
 - **`pazarlama:site-mimarisi`**: İçerik haritası ve gezinme yapısını planlamak
 - **`pazarlama:fiyatlandirma`**: Fiyat sayfası ve paketler; işaretlenecek fiyatların kendisi
 - **`pazarlama:uygulama-magazasi`**: App Store ve Google Play mağaza sayfası

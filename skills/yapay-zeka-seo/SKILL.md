@@ -112,7 +112,7 @@ Google'ın yapay zekâ özellikleri yalnız kullanıcının yazdığı soruyu ce
 - Yapay zekâ eş anlamlıları ve anlam denkliğini anlar; uzun kuyruk varyantlardan çok konu otoritesi önemlidir.
 - Ana konuyu alt sorularıyla birlikte eksiksiz cevaplayan bir sayfa, dar sorgu başına sayfalardan daha sık bulunur.
 
-**Eylem:** İçerik planlarken yapay zekânın dağıtacağı 5-10 ilişkili sorguyu çıkar ve içeriğinin (ya da sitenin bütününün) bunları karşıladığından emin ol; her bilgi ailesi için tek bir sahip sayfa olsun (matris: [icerik-kaliplari.md](references/icerik-kaliplari.md)). ChatGPT de sorgu dağıtır; arka plan sorgularını tarayıcı geliştirici araçlarıyla görme yöntemi ve 5.6 sürümüyle "en iyi / karşılaştırma" kalıplarından `site:` ve "resmî" aramalarına kayış: [bicim-oynakligi.md](references/bicim-oynakligi.md). İçerik planı için `pazarlama:icerik-stratejisi` (henüz yayımlanmadıysa orijinal paketteki `content-strategy`).
+**Eylem:** İçerik planlarken yapay zekânın dağıtacağı 5-10 ilişkili sorguyu çıkar ve içeriğinin (ya da sitenin bütününün) bunları karşıladığından emin ol; her bilgi ailesi için tek bir sahip sayfa olsun (matris: [icerik-kaliplari.md](references/icerik-kaliplari.md)). ChatGPT de sorgu dağıtır; arka plan sorgularını tarayıcı geliştirici araçlarıyla görme yöntemi ve 5.6 sürümüyle "en iyi / karşılaştırma" kalıplarından `site:` ve "resmî" aramalarına kayış: [bicim-oynakligi.md](references/bicim-oynakligi.md). İçerik planı için `pazarlama:icerik-stratejisi`.
 
 ---
 
@@ -278,7 +278,7 @@ Yapay zekâ hem senin sitenden hem de senden söz eden yerlerden kaynak gösteri
 - Kategorindeki podcast'lere konuk ol (`pazarlama:halkla-iliskiler`, henüz yayımlanmadıysa orijinal paketteki `public-relations`)
 - Sahte veya bedeli gizlenmiş yorum, forum yazısı ve tanıtım kullanma; örtülü reklam ve tüketici yorumu kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
 
-Bağlantı ve anılma kazanmak için `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`).
+Bağlantı ve anılma kazanmak için `pazarlama:baglanti-kazanma`.
 
 ---
 
@@ -331,7 +331,7 @@ Her içerik aynı ölçüde kaynak gösterilmez ve biçim karışımı **oynakt�
 
 **Zayıf kalanlar:** Yapısız genel yazılar, form arkasındaki veya yalnız PDF olan içerik, tarihi ve yazarı olmayan her şey.
 
-**Kaynak gösterilmek tavsiye edilmek değildir.** Kaynak gösterilmek içeriğinin danışmaya değer bulunduğunu gösterir; kısa listeye girmek ise web genelindeki ortak söylemle (yorumlar, forumlar, analistler, basın) belirlenir ve büyük ölçüde kendi içeriğinden bağımsızdır. Kendini birinci sıraya koyan "en iyi [kategori]" listeleri yeni markalarda ters tepebilir: orijinal paketin aktardığı 100 sorguluk bir B2B çalışmasında (Lily Ray, Amsive, 2026) bu listelerin AI Overviews'ta kazandığı kaynak gösterilmelerin %69'u, yayımlayan markayı değil rakipleri öneren cevaplarda geldi. Görünürlük merdiveni (okunmak → kaynak gösterilmek → anılmak → tavsiye edilmek) ve ölçümü: [kaynak-ve-tavsiye.md](references/kaynak-ve-tavsiye.md). Karşılaştırma sayfaları kurmak için `pazarlama:karsilastirma-sayfalari` (henüz yayımlanmadıysa orijinal paketteki `competitors`).
+**Kaynak gösterilmek tavsiye edilmek değildir.** Kaynak gösterilmek içeriğinin danışmaya değer bulunduğunu gösterir; kısa listeye girmek ise web genelindeki ortak söylemle (yorumlar, forumlar, analistler, basın) belirlenir ve büyük ölçüde kendi içeriğinden bağımsızdır. Kendini birinci sıraya koyan "en iyi [kategori]" listeleri yeni markalarda ters tepebilir: orijinal paketin aktardığı 100 sorguluk bir B2B çalışmasında (Lily Ray, Amsive, 2026) bu listelerin AI Overviews'ta kazandığı kaynak gösterilmelerin %69'u, yayımlayan markayı değil rakipleri öneren cevaplarda geldi. Görünürlük merdiveni (okunmak → kaynak gösterilmek → anılmak → tavsiye edilmek) ve ölçümü: [kaynak-ve-tavsiye.md](references/kaynak-ve-tavsiye.md). Karşılaştırma sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`.
 
 ---
 
@@ -385,7 +385,7 @@ Google'ın rehberi bunları açıkça anıyor; hem klasik aramada hem yapay zek�
 
 1. **"Yapay zekâ için" ayrı içerik yazmak.** Aynı içerik hem insana hem yapay zekâya hizmet etmeli. Yapay zekâya yönelik varyantlar ölçekli içerik kötüye kullanımı spam politikasına girer.
 2. **Sayfayı yapay zekâ yemi parçalara bölmek.** Normal paragraf ve başlık yapısını kullan.
-3. **Sıralama oyunu için toplu üretim.** Yapay zekâyla üretilmiş içerik, Google'ın temel kurallarına ve spam politikalarına uyuyorsa sorun değildir; ince varyantları toplu üretmek sorundur. Çok sayfa üretmek için `pazarlama:programatik-seo` (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`).
+3. **Sıralama oyunu için toplu üretim.** Yapay zekâyla üretilmiş içerik, Google'ın temel kurallarına ve spam politikalarına uyuyorsa sorun değildir; ince varyantları toplu üretmek sorundur. Çok sayfa üretmek için `pazarlama:programatik-seo`.
 4. **Sahte anılma peşine düşmek.** Kaynak uydurma, ödül uydurma, sahibi olduğun "bağımsız" inceleme sitesi kurma, Ekşi Sözlük, Şikayetvar, forum veya Vikipedi'ye toplu yazı basma. Sahte veya bedeli gizlenmiş yorum ve tanıtım Türkiye'de reklam ve tüketici mevzuatına da takılabilir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir). Yalnız gerçek katılım.
 5. **Her yapay zekâ ajanını aynı ayar saymak.** `GPTBot`, `ClaudeBot` ve `Google-Extended`, `OAI-SearchBot`, `Claude-SearchBot` ve `PerplexityBot`'tan farklı belgelenmiş amaçlara sahiptir. Keşif, kullanıcı getirmesi, eğitim ve dayanak için ayrı karar ver.
 6. **Ana içeriği çizilmeyen JavaScript'in arkasına saklamak.** Hem temel arama hem ajanlar içeriği görmeli.
@@ -430,12 +430,12 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:yapisal-veri`**: Yapay zekânın içeriği anlamasına yardım eden yapısal veri
 - **`pazarlama:analitik`**: Yapay zekâ asistanlarından gelen trafiği GA4'te ayırmak
 - **`pazarlama:metin-yazarligi`**: Hem okunur hem alıntılanabilir sayfa metni
-- **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
-- **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin üretileceği
-- **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Kaynak gösterilen karşılaştırma sayfaları
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfası
+- **`pazarlama:baglanti-kazanma`**: Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
+- **`pazarlama:icerik-stratejisi`**: Hangi içeriğin üretileceği
+- **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
+- **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfası
 - **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
-- **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
+- **`pazarlama:lead-miknatisi`**: Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
 - **`pazarlama:pazarlama-mevzuati`**: Yorum, örtülü reklam, fiyat gösterimi ve KVKK kuralları (hukuki tavsiye değildir)
 
 ## Uyarlama notları

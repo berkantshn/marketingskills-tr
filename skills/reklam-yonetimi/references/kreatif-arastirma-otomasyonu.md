@@ -21,7 +21,7 @@ Temel bakış: ajandan stratejistin *yerine geçmesini* isteme. **Araştırmayı
 - Varsayımlara değil gerçek yorumlara dayanan personalar istiyorsun; ayrıca "reklamlarımızın hedeflediği *görünen* kişi ile gerçekte satın alan kişi" arasındaki açığı.
 - Kendi kendine çalışıp Slack'e (veya ekibin kullandığı kanala) düşen düzenli bir rakip/kreatif raporu kuruyorsun.
 
-Bu, *ücretli sosyal medya kreatif araştırması* kesitidir. Adres listesinden yapılandırılmış rakip dosyaları için `pazarlama:rakip-profili`, derin müşteri sesi analizi ve "yapılacak iş" (JTBD) için `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `competitor-profiling`, `customer-research`). Persona çıktısı `pazarlama:urun-pazarlama`'yı besler.
+Bu, *ücretli sosyal medya kreatif araştırması* kesitidir. Adres listesinden yapılandırılmış rakip dosyaları için `pazarlama:rakip-profili`, derin müşteri sesi analizi ve "yapılacak iş" (JTBD) için `pazarlama:musteri-arastirmasi`. Persona çıktısı `pazarlama:urun-pazarlama`'yı besler.
 
 ## Ön koşullar (bağlayıcılar, kesin bağlantılar)
 

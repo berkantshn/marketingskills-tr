@@ -278,7 +278,7 @@ Meta'da başlıkları hızla ele, kazananı sayfada kanıtla:
 
 1. Her biri için yeterli trafikle, yönetilebilir sayıda başlık hipotezini ele. Tıklama oranını nitelikli dönüşümler, maliyet ve örneklem büyüklüğüyle birlikte karşılaştır; tıklama oranı yüksek bir başlık almayan ziyaretçiler çekebilir.
 2. Görünen kazananı bir aday say. Optimize edilmiş teslimli sıradan reklam varyasyonları keşif amaçlıdır; nedensel bir reklam karşılaştırması için uygun bir rastgele reklam deneyi kullan. Çok varyant elerken çoklu karşılaştırma sorununu hesaba kat.
-3. Adayın vaadini doğru bir açılış sayfası varyantına yansıt, sonra değişmemiş sayfaya karşı yeni bir rastgele sayfa testi yap. Gelen reklamları ve trafik dağılımını varyantlar arasında sabit tut; ana dönüşüm metriğini, korkulukları, örneklem büyüklüğünü ve durdurma kuralını önceden belirle (`pazarlama:ab-testi`, henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+3. Adayın vaadini doğru bir açılış sayfası varyantına yansıt, sonra değişmemiş sayfaya karşı yeni bir rastgele sayfa testi yap. Gelen reklamları ve trafik dağılımını varyantlar arasında sabit tut; ana dönüşüm metriğini, korkulukları, örneklem büyüklüğünü ve durdurma kuralını önceden belirle (`pazarlama:ab-testi`).
 4. Gözlenen etkiyi ve belirsizliği raporla. Garanti bir asgari dönüşüm artışı yoktur; kanıt değiştirmeyi haklı çıkarmıyorsa orijinal sayfayı koru.
 
 Mesaj sürekliliği yararlı bir hipotezdir, ama bir reklam sonucu sayfayı değiştirmenin etkisini kanıtlamaz. Eleme sonucunu kanıt diye yeniden kullanmak yerine yeni ziyaretçilerle doğrula. Meta'nın reklam testlerinde rastgele ve karşılaştırılabilir gösterimi anlatan belgesi: [Meta: A/B testi hakkında](https://www.facebook.com/business/help/1738164643098669) (İngilizce). Sayfanın kendisi: `pazarlama:donusum-optimizasyonu`.
@@ -307,7 +307,7 @@ Haftayı bir dakikalık paydaş özetiyle kapat: hedefe göre sonuçlar (yeşil/
 - UTM parametrelerini tutarlı kullan (Türkçe karakter kullanma; `pazarlama:analitik`)
 - Platform verisini GA4 ve sipariş paneliyle/CRM'le karşılaştır
 - Yalnız platform EBM'sine değil, karma müşteri edinme maliyetine bak
-- Modeller ve kanallar arası kredi: `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`)
+- Modeller ve kanallar arası kredi: `pazarlama:atif-modeli`
 
 ### Marka ve marka dışı (ayrı ölç)
 
@@ -425,14 +425,14 @@ Her platform için ayrı API yerine birkaç reklam hesabını tek bağlantıdan 
 - **`pazarlama:metin-yazarligi`**: açılış sayfası metni; **`pazarlama:metin-duzeltme`**: Türkçe metin denetimi
 - **`pazarlama:teklif-tasarimi`**: reklamda öne çıkacak teklif (taksit, ücretsiz kargo, garanti)
 - **`pazarlama:fiyatlandirma`**: geri ödeme hesabını belirleyen ARPU ve paket yapısı
-- **`pazarlama:atif-modeli`** (henüz yayımlanmadıysa orijinal paketteki `attribution`): karma müşteri edinme maliyeti girdileri ve kanallar arası kredi
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): açılış sayfası testleri ve durdurma kuralları
+- **`pazarlama:atif-modeli`**: karma müşteri edinme maliyeti girdileri ve kanallar arası kredi
+- **`pazarlama:ab-testi`**: açılış sayfası testleri ve durdurma kuralları
 - **`pazarlama:yapisal-veri`**: ürün yapısal verisi ve Merchant Center feed alanları
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamlardan sonraki mesajlaşma kuralları
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill): pazaryeri ürün kartı ve marj hesabı
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): hesap bazlı pazarlamanın CRM tarafı; lead puanlama, yönlendirme, çevrimdışı dönüşüm döngüsü
-- **`pazarlama:musteri-arastirmasi`**, **`pazarlama:rakip-profili`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`, `competitor-profiling`): reklam metnini ve açıları besleyen müşteri sesi ve rakip dosyaları
-- **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı
+- **`pazarlama:musteri-arastirmasi`**, **`pazarlama:rakip-profili`**: reklam metnini ve açıları besleyen müşteri sesi ve rakip dosyaları
+- **`pazarlama:etkileyici-pazarlama`**: ortaklık reklamları için üretici programı
 - **`pazarlama:pazarlama-mevzuati`**: reklam, etkileyici, indirim, KVKK ve rakip markası kuralları
 - **`pazarlama:urun-pazarlama`**: bağlam dosyası (Ücretli reklam ve Öğrenilenler bölümleri)
 

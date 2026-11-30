@@ -112,7 +112,7 @@ Orijinal paketin aktardığı performans verisi için bkz. [kiyaslar.md](kiyasla
 - **Güven:** Apple %90 eşiğini öneriyor (Bayesçi yöntem)
 - Başlamış test değiştirilemez
 
-Türkiye vitrini küçük bir trafik üretir; test uzun sürebilir. Tek seferde tek büyük değişikliği test et. Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Türkiye vitrini küçük bir trafik üretir; test uzun sürebilir. Tek seferde tek büyük değişikliği test et. Test tasarımı için `pazarlama:ab-testi`.
 
 ## Uygulama içi etkinlikler (orijinal paketten)
 

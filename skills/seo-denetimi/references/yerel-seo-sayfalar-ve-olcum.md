@@ -10,7 +10,7 @@ Ofis olmadan hizmet kapsamı için: gerçek uygunluğu, kısıtları, yol veya s
 
 Örnek karar: Bir klima servisinin tek bir merkezi var ve komşu iki ilçeye de hizmet veriyor. Tek bir dürüst kapsam sayfası yetebilir. Ayrı ilçe sayfaları yalnız ek yararlı bilgi veya kanıtla (o ilçede yapılmış işler, ilçeye özgü servis süresi) gerekçelenir; iki ilçe de kendiliğinden ayrı bir İşletme Profili hak etmez.
 
-İl/ilçe sayfalarını ölçeklemeden önce kararlı bir veri kaynağını ve sayfalar arasında anlamlı farkları doğrula. Güncel [kapı sayfası kötüye kullanımı politikasını](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse) (İngilizce) kontrol et: Google, belirli il ve ilçeleri hedefleyip kullanıcıyı tek sayfaya yönlendiren sayfaları kapı sayfası örneği sayıyor. Gerekçeli şablonları `pazarlama:programatik-seo`'ya (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`), hiyerarşiyi `pazarlama:site-mimarisi`'ne yönlendir; önerilen varyantlar değer katmıyorsa sayfaları birleştir.
+İl/ilçe sayfalarını ölçeklemeden önce kararlı bir veri kaynağını ve sayfalar arasında anlamlı farkları doğrula. Güncel [kapı sayfası kötüye kullanımı politikasını](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse) (İngilizce) kontrol et: Google, belirli il ve ilçeleri hedefleyip kullanıcıyı tek sayfaya yönlendiren sayfaları kapı sayfası örneği sayıyor. Gerekçeli şablonları `pazarlama:programatik-seo`'ya, hiyerarşiyi `pazarlama:site-mimarisi`'ne yönlendir; önerilen varyantlar değer katmıyorsa sayfaları birleştir.
 
 ## Yerel yapısal veri
 

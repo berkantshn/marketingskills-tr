@@ -280,7 +280,7 @@ Düğme metnini sayfanın hitabıyla uyumlu yaz ("Teklifimi al" / "Teklifimi al�
 - Ek soruları indirmeden sonra sormayı düşün
 - Yalnız e-posta ile e-posta + ad arasında test et
 - İçeriğin teslim iletisi ve sonrasında gönderilecek e-postaların bilgilendirme mi ticari ileti mi sayılacağı teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`); doğrulanana kadar sonraki kampanya e-postaları için ayrı onay al
-- İçeriğin kendisi için `pazarlama:lead-miknatisi` (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`)
+- İçeriğin kendisi için `pazarlama:lead-miknatisi`
 
 ### İletişim formu
 - Temel: e-posta veya telefon, ad, mesaj
@@ -458,5 +458,5 @@ Aydınlatma bağlantısı ve ticari ileti onayı deney konusu değildir: kaldır
 - **`pazarlama:kayit-akisi`**: Hesap açtıran kayıt formları
 - **`pazarlama:acilir-pencereler`**: Açılır pencere içindeki formlar
 - **`pazarlama:donusum-optimizasyonu`**: Formun bulunduğu sayfa (bu skill'in ana dosyası)
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Form değişikliklerini test etmek
+- **`pazarlama:ab-testi`**: Form değişikliklerini test etmek
 - **`pazarlama:pazarlama-mevzuati`**: KVKK aydınlatması, açık rıza, ticari ileti onayı, çekiliş izni

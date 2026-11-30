@@ -54,7 +54,7 @@ Karar kuralları:
 
 - **ARAŞTIR her şeyi yener.** Takip şüpheliyse, çözülene kadar hiçbir performans kararı geçerli değildir.
 - **DÜZELT sorunu ve çözümü adlandırır.** "Performans düştü" bir DÜZELT değildir.
-- **TEST hipotezi, metriği ve durdurma kuralını adlandırır.** Durdurma kuralı olmayan bir test, kimsenin seçmediği kalıcı bir değişikliğe dönüşür. Test tasarımı: `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+- **TEST hipotezi, metriği ve durdurma kuralını adlandırır.** Durdurma kuralı olmayan bir test, kimsenin seçmediği kalıcı bir değişikliğe dönüşür. Test tasarımı: `pazarlama:ab-testi`.
 - **BEKLE de gerekçe ister.** Neden beklediğini ve kararı neyin değiştireceğini söyle.
 - **Hiçbir karar parayı kendi başına hareket ettirmez.** Bütçe, teklif, durum ve takip değişiklikleri onay için bir insana taslak olarak gider (mevcut durum → değişiklik → beklenen etki → geri alma).
 

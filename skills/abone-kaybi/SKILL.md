@@ -147,7 +147,7 @@ Türkiye'de enflasyon nedeniyle zamlar sık olduğu için "fiyat arttı" seçene
 - "Neden bizi bırakıyorsun?" yerine "Daha iyi olmamıza yardım et" çerçevesi daha iyi çalışır
 - Seçenekleri müşterinin kendi kelimeleriyle yaz; destek kayıtlarındaki ve yorumlardaki ifadeleri kullan
 
-Anketten çıkan nedenleri derinlemesine anlamak için müşteri görüşmeleri: `pazarlama:musteri-arastirmasi` (henüz yayımlanmadıysa orijinal paketteki `customer-research`).
+Anketten çıkan nedenleri derinlemesine anlamak için müşteri görüşmeleri: `pazarlama:musteri-arastirmasi`.
 
 ### Nedene göre teklif
 
@@ -419,7 +419,7 @@ Bir seferde tek değişken test et:
 
 Hiçbir varyant "İptale devam et"i gizlemeyi veya adım eklemeyi test etmez; bu bir test değil, kural ihlalidir.
 
-**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`). PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik`.
+**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi`. PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik`.
 
 ---
 
@@ -479,9 +479,9 @@ Bu platformlar ağırlıkla uluslararası faturalama altyapılarıyla (Stripe, C
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı ve hitap kararı
 - **`pazarlama:eposta-akislari`**: İptal sonrası geri kazanım ve ödeme hatırlatma e-postaları
 - **`pazarlama:sms-ve-whatsapp`**: SMS ile ödeme hatırlatma
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): İptal nedenlerini görüşmelerle derinleştirmek
+- **`pazarlama:musteri-arastirmasi`**: İptal nedenlerini görüşmelerle derinleştirmek
 - **`pazarlama:analitik`**: Churn sinyali olaylarını kurmak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İptal akışı varyasyonlarını test etmek
+- **`pazarlama:ab-testi`**: İptal akışı varyasyonlarını test etmek
 
 ## Uyarlama notları
 

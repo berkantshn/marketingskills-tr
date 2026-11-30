@@ -337,7 +337,7 @@ Deney önerirken şunlara bak:
 - Role veya hedefe göre kişiselleştirme
 - Destek ve yardımın erişilebilirliği
 
-Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 **Kapsamlı deney fikirleri için:** bkz. [references/deneyler.md](references/deneyler.md)
 
@@ -370,7 +370,7 @@ Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz y
 - **`pazarlama:eposta-akislari`**: İlk kullanım e-posta dizisi
 - **`pazarlama:odeme-duvari`**: İlk kullanım sırasında veya sonrasında ücretliye geçiş
 - **`pazarlama:fiyatlandirma`**: Deneme süresi, ücretsiz plan sınırları ve paket kararları
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İlk kullanım değişikliklerini test etmek
+- **`pazarlama:ab-testi`**: İlk kullanım değişikliklerini test etmek
 - **`pazarlama:pazarlama-mevzuati`**: KVKK aydınlatma ve açık rıza, İYS ve ticari ileti, deneme ve abonelik kuralları
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası ve hitap kararı
 

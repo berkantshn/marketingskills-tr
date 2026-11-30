@@ -35,13 +35,15 @@ Biçimi ve mecrası ne olursa olsun reklamın reklam olduğu açıkça anlaşıl
 
 Aynı ihtiyacı karşılayan veya aynı amaca yönelik rakip mal ve hizmetlerin karşılaştırmalı reklamı yapılabilir; ancak Yönetmelik koşullarının **tamamı** sağlanmalıdır. Öne çıkanlar:
 
-- Rakibin ürün adı, markası, logosu, ünvanı veya diğer ayırt edici unsurlarına **yer verilmez** (2018 değişikliği).
+- Rakibin ürün adı, markası, logosu, ticaret unvanı, işletme adı veya diğer ayırt edici unsurlarına **yer verilmez** (2018 değişikliği).
 - Aldatıcı olmamalı, haksız rekabete yol açmamalı, rakibi kötülememeli.
 - Tüketiciye fayda sağlayan, maddi, esaslı, doğrulanabilir ve tipik özellikler (fiyat dâhil) objektif olarak karşılaştırılmalı.
 - Karşılaştırmaya konu iddialar her durumda üniversite veya akredite ya da bağımsız test kuruluşlarından alınmış belgelerle kanıtlanmalı.
 
-- Kaynak: 6502 sayılı Kanun md. 61/5; Yönetmelik md. 8/1 ve md. 9/3.
-- Doğrulama: 2026-11-30
+**Kendi siten ve hesapların da reklam mecrasıdır.** Yönetmelik "ticari reklamı", reklam verenin bir mal veya hizmetin satışını sağlamak ya da hedef kitleyi bilgilendirmek veya ikna etmek için "herhangi bir mecrada" yaptığı pazarlama iletişimi niteliğindeki duyurular olarak tanımlar; "mecra" tanımı interneti açıkça sayar. Bu yüzden işletmenin kendi sitesindeki, ürününü öne çıkaran "Biz vs X" veya "X alternatifi" sayfası ve sosyal medya paylaşımı da ticari reklamdır; bu sayfalarda rakibin adı ve diğer ayırt edici unsurları yukarıdaki kurala göre yer almaz.
+
+- Kaynak: 6502 sayılı Kanun md. 61/5; Yönetmelik md. 4 (mecra, reklam veren ve ticari reklam tanımları), md. 8/1-a ve md. 9/3.
+- Doğrulama: 2026-12-01
 
 ## 5. Fiyat bilgisi içeren reklamlar
 
@@ -122,7 +124,7 @@ Reklam Kurulu, inceleme sonucunda durdurma, aynı yöntemle düzeltme, idari par
 ## Yayından önce kısa kontrol listesi
 
 - Her ölçülebilir iddianın (yüzde, "en", "1 numara") yayın tarihinde geçerli bir belgesi var mı?
-- Karşılaştırmada rakibin adı veya logosu geçiyor mu? (Geçmemeli.)
+- Karşılaştırmada rakibin adı, markası, logosu veya ticaret unvanı geçiyor mu? (Kendi sitende ve sosyal medya hesaplarında da geçmemeli.)
 - Fiyat KDV dâhil ve TL mi; taksitte toplam fiyat görünüyor mu?
 - "Son gün", "sınırlı süre" gerçekten öyle mi?
 - Influencer paylaşımında "Reklam" veya "Tanıtım" ibaresi ilk ekranda ve diğer etiketlerden önce mi?

@@ -47,7 +47,7 @@ Kayıt temizliği çelişen kimlikleri ve müşteriye yönelik bilgileri düzelt
 
 ## Yorum kazan ve yanıtla
 
-Gerçek deneyimi olan müşterilerden, tarafsız bir istekle ve doğru konumun yorum bağlantısıyla dürüst geri bildirim iste. Yalnız memnun müşterileri seçme, yorum satın alma, teşvik verme (indirim, hediye), belirli bir ifade isteme veya eleştiriyi kaldırma sözü verme. Google'ın kuralları diğer platformlardan farklıdır (bkz. `pazarlama:tavsiye-programi`, henüz yayımlanmadıysa orijinal paketteki `referrals`); güncel [Haritalar yorum politikasını](https://support.google.com/contributionpolicy/answer/7400114?hl=tr) oku (Türkçe). Türkiye'de sahte veya teşvikli yorum ve kendi sitendeki yorumların yayımlanma kuralları ayrıca tüketici ve reklam mevzuatına tabidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
+Gerçek deneyimi olan müşterilerden, tarafsız bir istekle ve doğru konumun yorum bağlantısıyla dürüst geri bildirim iste. Yalnız memnun müşterileri seçme, yorum satın alma, teşvik verme (indirim, hediye), belirli bir ifade isteme veya eleştiriyi kaldırma sözü verme. Google'ın kuralları diğer platformlardan farklıdır (bkz. `pazarlama:tavsiye-programi`); güncel [Haritalar yorum politikasını](https://support.google.com/contributionpolicy/answer/7400114?hl=tr) oku (Türkçe). Türkiye'de sahte veya teşvikli yorum ve kendi sitendeki yorumların yayımlanma kuralları ayrıca tüketici ve reklam mevzuatına tabidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
 
 Örnek istek: "[İşletme]'yi tercih ettiğin için teşekkürler. Deneyimini paylaşmak istersen buradan yorum bırakabilirsin: [konumun yorum bağlantısı]. Dürüst görüşün bizim için değerli." (Hitabı bağlam dosyasındaki sen/siz tercihine göre uyarla.)
 
@@ -65,7 +65,7 @@ Uygulama ayrıntılarını ilgili skill'e yönlendir:
 
 - **Bu skill'in geri kalanı (`pazarlama:seo-denetimi`):** tarama, dizine ekleme, yönlendirme, hız ve teknik teşhis.
 - **`pazarlama:site-mimarisi`**: konum hiyerarşisi (il → ilçe), menü ve iç bağlantılar.
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): gerçek veriyle desteklenen, gerekçeli bir sayfa kalıbını ölçeklemek.
+- **`pazarlama:programatik-seo`**: gerçek veriyle desteklenen, gerekçeli bir sayfa kalıbını ölçeklemek.
 - **`pazarlama:yapisal-veri`:** doğru ve herkese açık işletme bilgileri seçildikten sonra işaretleme (Türkiye adres biçimi: il, ilçe, posta kodu).
 - **`pazarlama:yapay-zeka-seo`**: isteğin parçasıysa yapay zekâ cevaplarında görünürlük.
 

@@ -425,8 +425,8 @@ Düzeltme yalnız yeni metin için değildir. Yayındaki sayfalar zamanla eskir:
 - **`pazarlama:donusum-optimizasyonu`**: Metnin ötesinde sayfa yapısı ve dönüşüm sorunları
 - **`pazarlama:eposta-akislari`**: E-posta akışları ve e-postaya özgü kokular
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası, müşteri dili, sen/siz kararı ve ses profili
-- **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): Bazı düzeltmelerin dönüşümü neden artırdığını anlamak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Metin varyasyonlarını test etmek
+- **`pazarlama:pazarlama-psikolojisi`**: Bazı düzeltmelerin dönüşümü neden artırdığını anlamak
+- **`pazarlama:ab-testi`**: Metin varyasyonlarını test etmek
 - **`pazarlama:pazarlama-mevzuati`**: Reklam iddiaları, "ücretsiz" ve indirim ifadeleri, fiyat gösterimi, müşteri yorumları
 
 ## Hangi iş hangi skill

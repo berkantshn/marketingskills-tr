@@ -47,7 +47,7 @@ Herkese açık sayfa, alışveriş yapanın gördüğünü gösterir. Kullanıc�
 Uygulama kullanıcınınsa ve `asc` komutu kurulu ve oturum açılmışsa ([App Store Connect CLI rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/app-store-connect-cli.md) (İngilizce)), kullanıcıdan dışa aktarım istemeden önce oradan oku:
 
 - Her komutu `--read-only` ile çalıştır. Denetim hiçbir şeyi değiştirmez.
-- Düşük puanlı yorumları ve yorum özetlerini çek; sayfanın zayıf noktalarına ve müşteri diline kanıt olarak kullan (bkz. `pazarlama:musteri-arastirmasi`, henüz yayımlanmadıysa orijinal paketteki `customer-research`). Türkiye vitrinindeki yorumları ayrıca süz.
+- Düşük puanlı yorumları ve yorum özetlerini çek; sayfanın zayıf noktalarına ve müşteri diline kanıt olarak kullan (bkz. `pazarlama:musteri-arastirmasi`). Türkiye vitrinindeki yorumları ayrıca süz.
 - Mağaza metnini çek; denetim kazınmış (scrape) metni değil gerçek metni puanlasın.
 - Yorum cevaplarını ve metin değişikliklerini kullanıcı için taslak olarak hazırla. Yalnız onay verdiğinde gönder: cevap herkese açıktır, metin değişikliği canlı sayfayı değiştirir.
 
@@ -321,8 +321,8 @@ _(Kademeye bağlı)_ işaretli maddeleri uygulamanın marka kademesine göre de�
 - **`pazarlama:donusum-optimizasyonu`**: Uygulama indirmeye yönlendiren web açılış sayfaları
 - **`pazarlama:reklam-kreatifi`**: App Store ve Google Play reklam görselleri
 - **`pazarlama:analitik`**: Yükleme kaynağı (attribution) ve uygulama içi olay takibi
-- **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): Mağaza metnine girecek kullanıcı dili ve ihtiyaçları
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Mağaza sayfası testlerinin tasarımı ve yorumlanması
+- **`pazarlama:musteri-arastirmasi`**: Mağaza metnine girecek kullanıcı dili ve ihtiyaçları
+- **`pazarlama:ab-testi`**: Mağaza sayfası testlerinin tasarımı ve yorumlanması
 
 ## Uyarlama notları
 

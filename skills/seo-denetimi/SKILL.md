@@ -337,7 +337,7 @@ Sayfada geçen süre, bağlama göre hemen çıkma oranı, oturum başına sayfa
 ### SaaS / abonelik
 - Ürün ve özellik sayfaları zayıf
 - Blog ürün sayfalarına bağlanmıyor
-- Karşılaştırma ve alternatif sayfaları eksik (`pazarlama:karsilastirma-sayfalari`, henüz yayımlanmadıysa orijinal paketteki `competitors`)
+- Karşılaştırma ve alternatif sayfaları eksik (`pazarlama:karsilastirma-sayfalari`)
 - Sözlük veya eğitim içeriği yok
 
 ### Mobil uygulama tanıtım sitesi
@@ -425,10 +425,10 @@ Türk e-ticaret altyapıları ve analitik servisleri için `tools/TURKIYE.md` ("
 ## İlgili skill'ler
 
 - **`pazarlama:yapay-zeka-seo`**: Yapay zekâ aramalarında görünürlük (AI Overviews, ChatGPT, Perplexity)
-- **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Otorite açığını bağlantı ve anılmalarla kapatmak
-- **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfasını şablonla üretmek
+- **`pazarlama:baglanti-kazanma`**: Otorite açığını bağlantı ve anılmalarla kapatmak
+- **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfasını şablonla üretmek
 - **`pazarlama:site-mimarisi`**: Sayfa hiyerarşisi, menü ve URL yapısı
-- **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin yazılacağı ve konu kümeleri
+- **`pazarlama:icerik-stratejisi`**: Hangi içeriğin yazılacağı ve konu kümeleri
 - **`pazarlama:yapisal-veri`**: Yapısal veri (schema) eklemek ve düzeltmek
 - **`pazarlama:donusum-optimizasyonu`**: Sayfanın sıralama almasından sonra dönüşüm getirmesi
 - **`pazarlama:acilir-pencereler`**: Pop-up ve çerez bandının sayfa deneyimine etkisi
