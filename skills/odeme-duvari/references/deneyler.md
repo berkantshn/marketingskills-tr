@@ -79,7 +79,7 @@
 - Gerçek bir döneme bağlı süreli teklif (Efsane Cuma / Black Friday, Yılbaşı, Ramazan, okul açılışı veya deneme bitişi) ile teklifsiz
 - Ücretsiz kullanım süresine göre sadakat indirimi
 - Bir üst pakete geçen mevcut ücretli kullanıcılara yükseltme indirimi
-- Arkadaşını getirene indirim (tavsiye programı için `pazarlama:tavsiye-programi`, henüz yayımlanmadıysa orijinal paketteki `referrals`)
+- Arkadaşını getirene indirim (tavsiye programı için `pazarlama:tavsiye-programi`)
 - Riski üstlenme (memnuniyet garantisi, uzatılmış deneme) ile indirim. Tüketicinin kanundan gelen cayma ve iptal haklarını kendi "garantin" gibi sunma: `references/reklam-ve-etkileyici.md`
 
 ---

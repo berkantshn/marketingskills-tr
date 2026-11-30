@@ -1,0 +1,165 @@
+# Türkiye'de Tavsiye ve Satış Ortaklığı Uygulaması
+
+Türkiye'de bir tavsiye veya ortaklık programını kurarken pratikte karşılaşılan konular: davet iletileri, çekiliş benzeri kurgular, ödül ve komisyonun ödenmesi, vergi ve belge, reklam etiketi, kişisel veri ve kampanya koşulları. Mevzuat bilgisi kısa özettir; kurallar, kaynaklar ve tarihler `pazarlama:pazarlama-mevzuati` skill'indedir. Hukuki ve mali tavsiye değildir.
+
+## İçindekiler
+- Davet iletileri: kim gönderiyor?
+- Kura, yarışma, herkese ödül: karar tablosu
+- Ödül ve komisyonun ödenmesi
+- Vergi ve belge: mali müşavire sorulacaklar
+- Reklam etiketi: ortak, etkileyici, müşteri
+- Kişisel veri
+- Kampanya koşulları sayfasında olması gerekenler
+- Mobil uygulamalar
+- Teyit gerektiren konular
+
+---
+
+## Davet iletileri: kim gönderiyor?
+
+| Kurgu | Göndereni | Risk | Öneri |
+|---|---|---|---|
+| Kullanıcı "WhatsApp'tan gönder" düğmesine basar, kendi telefonundan gönderir | Kullanıcı | Düşük; kişisel ileti | Varsayılan yol. Hazır mesajı kısa ve samimi yaz |
+| Kullanıcı bağlantıyı kopyalar, istediği yerde paylaşır | Kullanıcı | Düşük | Kopyala düğmesi + kısa açıklama |
+| Kullanıcı arkadaşının numarasını/e-postasını girer, sistem ileti gönderir | İşletme | Yüksek: onaysız ticari ileti olabilir; arkadaşın verisi aydınlatmasız işlenir | Kullanma. Kaçınılmazsa önce hukukçuya sor |
+| Kullanıcı rehberini yükler, sistem kişileri davet eder | İşletme | Çok yüksek: toplu onaysız ileti, rehber verisinin işlenmesi | Kullanma |
+| Mevcut müşteriye program duyurusu ve hatırlatma | İşletme | Ticari ileti | Yalnız İYS'de onayı olan alıcıya; ret yolu ve gönderen kimliği iletide |
+| Sipariş, kargo, fatura bildirimine davet kodu eklemek | İşletme | Bilgilendirme iletisi ticari iletiye döner | Davet alanını iletiye koyma, sitenin/uygulamanın içine koy |
+| Teşekkür sayfası, profil ekranı, uygulama içi istem | — | İleti değil | En güvenli yerleşim |
+| Uygulama bildirimi (push) ile davet hatırlatması | İşletme | Hangi kanal onayıyla değerlendirileceği netleşmedi | Teyit gelene kadar temkinli kullan |
+
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (onay, bilgilendirme iletisi, zorunlu bilgiler), `references/kvkk.md`, `references/teyit-gerekenler.md` (belirsiz ileti türleri, WhatsApp kanalı). Hukuki tavsiye değildir. Mesaj yazımı ve gönderim kurulumu için `pazarlama:eposta-akislari` ve `pazarlama:sms-ve-whatsapp`.
+
+---
+
+## Kura, yarışma, herkese ödül: karar tablosu
+
+| Kurgu | Kazanan nasıl belirleniyor | Çekiliş izni | Not |
+|---|---|---|---|
+| Her başarılı davete kredi, puan, indirim | Şartı sağlayan herkes kazanır | Kural olarak kapsam dışında kalabilir | En sade ve en güvenli yapı |
+| Kademeli ödül (3 davette X, 10 davette Y) | Şartı sağlayan herkes kazanır | Kapsam dışında kalabilir | Stok ve teslim koşullarını yaz |
+| Her davet bir çekiliş hakkı; ay sonunda kura | Kura | Gerekir (izin gelmeden duyurulmaz) | Duyuruda zorunlu ibareler; katılımcı bilgileri ve KVKK |
+| "Davet eden herkes büyük ödül çekilişine katılır" | Kura | Gerekir | Katılım ücretsiz olsa da |
+| "En çok davet eden ilk üç kişi" liderlik tablosu | Önceden ilan edilen şart | Kurgunun ayrıntısına göre değişir | Teyit et; eşitlik durumunda kura eklenirse izin gündeme gelir |
+| Nakit ödüllü kura | Kura | Durumu ayrıca teyit gerektirir | Güvenli yol: nakit dışı ödül |
+| Etkileyicinin duyurduğu davet yarışması | Kurgu neyse o | Kurguya göre | Paylaşımda reklam etiketi ayrıca gerekir |
+
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` (izin, kapsam dışı durumlar, zorunlu ibareler, sanal ortam şartları), `references/teyit-gerekenler.md` (sosyal medya çekilişleri, nakit ödül, küçük ödül istisnası). Belirsiz durumda başvuru yapmak güvenli yoldur. Hukuki tavsiye değildir.
+
+---
+
+## Ödül ve komisyonun ödenmesi
+
+### Yöntemler
+
+| Yöntem | Ne zaman | Kurulumda dikkat |
+|---|---|---|
+| Hesap kredisi / ücretsiz ay | SaaS, abonelik | Abonelik altyapısının kredi, kupon veya ücretsiz dönem desteğini kendi belgesinden kontrol et; faturada nasıl görüneceğini mali müşavire sor |
+| Premium süre, özellik açma | Mobil uygulama | Mağaza üzerinden satılan aboneliklerde ödülün nasıl verileceği mağaza kurallarına bağlı |
+| Mağaza puanı / cüzdan | E-ticaret | Yalnız kendi mağazanda harcanabilir tut; son kullanma, iade halinde geri alma ve nakde çevrilemezlik koşullarda yazsın |
+| İndirim kodu | E-ticaret, yerel hizmet | Kişiye özel ve tek kullanımlık kod sahteciliği azaltır; asgari sepet şartı varsa açıkça yaz |
+| Hediye çeki (kendi veya anlaşmalı marka) | Her kitle | Geçerlilik süresi, kullanım yeri; üçüncü taraf hediye çekinde tedarikçi şartları |
+| Ürün, promosyon hediye | Marka odaklı | Kargo, stok; hediyenin vergi ve belge tarafı |
+| Havale/EFT | Satış ortaklığı, B2B tavsiye | Ad-soyad/unvan, IBAN, vergi bilgisi; hangi belgeyle ödeneceği mali müşavirle |
+
+Banka, ödeme kuruluşu ve hediye çeki sağlayıcılarının ücretleri değişir ve sözleşmeye bağlıdır; burada tutar veya oran verilmez. Kendi sözleşmene bak.
+
+### Hakediş akışı
+
+1. **Beklemede:** Davet edilen şartı sağladı (ilk sipariş, ilk ödeme) ama iade, cayma veya iptal süresi dolmadı.
+2. **Onaylandı:** Süre doldu, sahtecilik kontrolü geçti.
+3. **Ödenecek:** Asgari ödeme eşiğine ulaşıldı, ödeme takviminde.
+4. **Ödendi:** Kredi tanımlandı veya para gönderildi; kayıt ve belge tamam.
+5. **Geri alındı / düzeltildi:** İade veya ters ibraz oldu; koşullardaki kurala göre.
+
+Bekleme süresini kendi iade ve cayma süreçlerine göre belirle; mesafeli satışta tüketicinin cayma hakkı vardır (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`, hukuki tavsiye değildir). Kullanıcıya ödülünün hangi aşamada olduğunu göster; "ödülüm nerede" destek taleplerinin çoğu bundan doğar.
+
+### Nakde çevrilebilen bakiye
+
+Başka yerlerde harcanabilen, başkasına aktarılabilen veya paraya çevrilebilen bir cüzdan bakiyesi, ödeme hizmetleri ve elektronik para mevzuatına dokunabilir. Bu konu `pazarlama-mevzuati` skill'inde yok. Güvenli yol: ödülü yalnız kendi ürününde harcanan kredi veya puan olarak vermek; nakde çevrilebilir cüzdan tasarlamadan önce hukukçuya sormak.
+
+---
+
+## Vergi ve belge: mali müşavire sorulacaklar
+
+Kişilere ödenen tavsiye ödülü ve ortaklık komisyonunun vergi ve belge tarafı, ortağın durumuna (şirket, şahıs işletmesi, serbest meslek, mükellefiyeti olmayan birey, içerik üreticisi) ve ödülün türüne (para, kredi, ürün, hediye çeki) göre değişebilir. Bu konu `pazarlama-mevzuati` skill'inde yer almıyor ve bu skill oran, eşik veya yöntem vermez. Programı açmadan önce mali müşavirine şunları sor:
+
+- Ortağa yapılacak ödeme hangi belgeyle yapılacak (fatura, serbest meslek makbuzu, gider pusulası veya başka)?
+- Ödemeden vergi kesintisi (stopaj) yapmamız gerekiyor mu; gerekiyorsa beyan ve ödeme bizim sorumluluğumuzda mı?
+- Ortak vergi mükellefi değilse ne olur? Belirli bir tutarı veya sıklığı aşınca durumu değişir mi?
+- Sosyal medya içerik üreticileri için öngörülen özel vergi düzenlemesi ortaklık komisyonlarına da uygulanır mı?
+- Müşteriye verilen kredi, puan, ücretsiz ay ve hediye çeki muhasebede ve KDV'de nasıl ele alınır?
+- Nakit tavsiye ödülü ile ürün veya hediye çeki ödülü arasında vergi açısından fark var mı?
+- Yurt dışındaki bir ortağa ödeme yaparsak ne değişir?
+
+Cevapları ortaklık koşullarındaki "vergi ve belge" maddesine işle ve ortaklara ödeme öncesinde hangi bilgileri (vergi numarası, IBAN, belge) istediğini açıkça yaz. Pazaryeri satışlarındaki vergi kesintisi ayrı bir konudur: `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`.
+
+---
+
+## Reklam etiketi: ortak, etkileyici, müşteri
+
+| Paylaşan | Durum | Öneri |
+|---|---|---|
+| Para veya ürün karşılığı paylaşan sosyal medya etkileyicisi | Reklam etiketi zorunlu | "Reklam" veya "Tanıtım" ibaresi, ilk ekranda, diğer etiketlerden önce; her paylaşımda tekrar |
+| Komisyonlu bağlantı kullanan blog, bülten, karşılaştırma, kupon sitesi | Örtülü reklam yasağı | Reklam veya komisyonlu tavsiye olduğu açıkça anlaşılmalı; bağlantının yakınında açıklama |
+| Davet koduyla ödül kazanan sıradan müşteri, kodunu herkese açık paylaşıyor | Kapsama girip girmediği teyit gerektirir | Ödül aldığını belirtmesini öner; kampanya koşullarına yaz |
+| Müşteri kodunu yalnız arkadaşına özelden gönderiyor | Kişisel ileti | Ek bir şey gerekmez |
+
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (etkileyici kuralları, örtülü reklam, ortak sorumluluk), `references/teyit-gerekenler.md` (kılavuzun güncel hâli, başka etiketlerin yeterliliği). Hukuki tavsiye değildir. Etkileyici sözleşmeleri ve denetimi için `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`).
+
+Ortaklara verilecek malzemedeki iddialar da reklamdır: doğrulanabilir iddiaların kanıtı reklam verende olmalı, rakip adı ve logosu karşılaştırmada kullanılmamalı, "son gün" gibi aciliyet ifadeleri gerçek olmalı.
+
+---
+
+## Kişisel veri
+
+- **Tavsiye kaydı:** Kimin kimi davet ettiği, davet kodu, dönüşüm bilgisi kişisel veridir; aydınlatma metninde amacı yazılmalı.
+- **Davet edilenin karşılama sayfası:** Tavsiye edenin adını göstermek istiyorsan ("Ayşe seni davet etti") tavsiye edenin bunu bildiğinden ve kabul ettiğinden emin ol.
+- **Ortak takip çerezleri ve pikseller:** Pazarlama amaçlı çerezler rıza gerektirebilir; ortaklık ağlarının etiketleri de bu kapsamda değerlendirilir. Pikseller için `references/teyit-gerekenler.md`.
+- **Ortakların bilgileri:** Kimlik, IBAN, vergi bilgisi; yalnız ödeme ve yasal yükümlülük için gereken kadarı, güvenli saklama.
+- **Sahtecilik kontrolleri:** IP, cihaz tanıma; ölçülü ve aydınlatmada belirtilmiş.
+- **Yurt dışındaki araçlar:** Tavsiye veya ortaklık aracı verileri yurt dışında işliyorsa yurt dışı aktarım kuralları.
+
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
+
+---
+
+## Kampanya koşulları sayfasında olması gerekenler
+
+Bu liste hukuki metin yerine geçmez; hukukçunun gözden geçireceği içerik başlıklarıdır:
+
+- Programı düzenleyen işletmenin kimliği ve iletişim bilgisi
+- Kim katılabilir (yaş, mevcut müşteri, çalışanlar, ortaklar)
+- Ödülün tam tanımı: tür, miktar, kime, ne zaman
+- Ödülün şartı: davet edilen ne yapmalı (ilk sipariş, ödeme, belirli süre kullanım)
+- Başlangıç ve bitiş tarihi; program değişirse ne olacağı
+- Hakediş, bekleme süresi, son kullanma tarihi
+- İade, cayma, iptal ve ters ibraz halinde ödülün durumu
+- Kendini tavsiye, sahte hesap ve kötüye kullanımın sonuçları
+- Sınırlar (kişi başı, dönem başı, ömür boyu)
+- Kişisel veri: aydınlatma metnine bağlantı
+- Ödülün nakde çevrilip çevrilemeyeceği
+- Vergi ve belge (mali müşavirin önerisiyle)
+- Kura içeriyorsa: çekiliş izni bilgisi ve zorunlu ibareler
+
+Ödülün kendisi ve teklif yapısı için `pazarlama:teklif-tasarimi`; sayfanın metni için `pazarlama:metin-yazarligi`.
+
+---
+
+## Mobil uygulamalar
+
+Uygulama içi kredi, premium süre veya özellik açma gibi ödüller ve uygulama içi davet istemleri App Store ve Google Play kurallarına tabidir. Özellikle mağaza üzerinden satılan aboneliklerde ödülün nasıl verileceği ve kullanıcıyı belirli bir işlem karşılığında ödüllendirmenin sınırları için mağazaların güncel resmî geliştirici kurallarına bak. Bu skill mağaza kurallarını özetlemez; `pazarlama:uygulama-magazasi` ve `pazarlama:odeme-duvari`.
+
+---
+
+## Teyit gerektiren konular
+
+Aşağıdakiler `pazarlama-mevzuati` skill'inde yer almıyor veya orada belirsiz olarak işaretli. Skill bu konularda kesin hüküm vermez; kullanıcıya "teyit gerektiriyor" der ve hukukçuya veya mali müşavire yönlendirir:
+
+- İşletmenin sisteminden, tavsiye edenin verdiği arkadaş iletişim bilgisine giden davet iletisinin İYS ve KVKK açısından durumu
+- Davet koduyla ödül kazanan sıradan müşterinin herkese açık paylaşımında reklam etiketi gerekip gerekmediği
+- Önceden ilan edilen şarta göre kazananı belirleyen "en çok davet eden" yarışmalarının çekiliş iznine tabi olup olmadığı
+- Kişilere ödenen tavsiye ödülü ve ortaklık komisyonunun vergi, kesinti ve belge düzeni
+- Çok katmanlı tavsiye ve alt ortak yapılarının piramit satış yasağıyla ilişkisi
+- Nakde çevrilebilen veya devredilebilen cüzdan bakiyesinin ödeme hizmetleri mevzuatıyla ilişkisi
+- Gerçek bir alıcının yorumu karşılığında teşvik vermenin tüketici ve reklam mevzuatındaki durumu

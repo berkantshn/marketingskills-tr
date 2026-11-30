@@ -139,7 +139,7 @@ Müşteriye verdiğin değeri en iyi yakalayan tek metrik. Odak, ekibi aynı yö
 ### Kobra etkisi (The Cobra Effect)
 Teşvikler geri teper ve amaçlananın tersini üretir.
 
-**Pazarlamada:** Teşvik yapılarını test et. Bir tavsiye ödülü, sistemi istismar eden düşük kaliteli tavsiyeler çekebilir. Tavsiye programı tasarımı için `pazarlama:tavsiye-programi` (henüz yayımlanmadıysa orijinal paketteki `referrals`).
+**Pazarlamada:** Teşvik yapılarını test et. Bir tavsiye ödülü, sistemi istismar eden düşük kaliteli tavsiyeler çekebilir. Tavsiye programı tasarımı için `pazarlama:tavsiye-programi`.
 
 ---
 

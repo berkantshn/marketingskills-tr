@@ -94,7 +94,7 @@ En üstten başla. İlk dördü çoğu site için en verimli iştir ve yeni içe
 | **Podcast konukluğu** | Orta | Orta, ayrıca dökümlerden yapay zekâ kaynakları | `pazarlama:halkla-iliskiler` |
 | **Veriye dayalı dijital PR ve gazeteci talepleri** | Yüksek | En yüksek tavan | `pazarlama:halkla-iliskiler` |
 | **Rehberler ve lansman siteleri** | Düşük | Yalnız temel | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
-| **Yorum platformları** | Orta | Yapay zekâ kısa listeleri için yüksek | `pazarlama:tavsiye-programi` (henüz yayımlanmadıysa orijinal paketteki `referrals`) |
+| **Yorum platformları** | Orta | Yapay zekâ kısa listeleri için yüksek | `pazarlama:tavsiye-programi` |
 | **Topluluklar, forumlar, Ekşi Sözlük, Reddit** | Sürekli | Anılma, nadiren bağlantı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`); kendi kimliğinle katıl |
 
 `pazarlama:halkla-iliskiler` henüz yayımlanmadıysa orijinal paketteki `public-relations` skill'ini kullan.
@@ -230,7 +230,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` |
 | Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
-| Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` (henüz yayımlanmadıysa orijinal paketteki `referrals`) |
+| Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` |
 | Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
 | Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
 | Kaynak karışımı, istem takibi ve yapay zekâ cevapları için site içi çalışma | `pazarlama:yapay-zeka-seo` |
