@@ -193,6 +193,24 @@ class TaramaTest(unittest.TestCase):
             self.assertEqual(dogrula.kisisel_bilgi_tara(f"{e}\n", "a.md", desen), [], e)
 
 
+    def test_eposta_yanlis_pozitifler_hata_vermez(self):
+        for metin in ("logo" + "@2x.png", "git" + "@github.com:x/y", "paket" + "@v1.2"):
+            self.assertEqual(dogrula.kisisel_bilgi_tara(f"{metin}\n", "a.md", []), [], metin)
+
+    def test_yerel_yol_hata_ornek_yol_serbest(self):
+        for yol in ("C:" + "\\Users\\biri\\proje", "D:" + "/Users" + "/biri/x", "/home" + "/biri/x",
+                    "/Users" + "/biri/x", "Roaming" + "\\AppData" + "\\Local"):
+            b = dogrula.kisisel_bilgi_tara(f"{yol}\n", "a.md", [])
+            self.assertEqual([x.seviye for x in b], ["hata"], yol)
+        for yol in ("C:" + "/Users/you/proje", "/home" + "/user/x", "/Users" + "/ornek/x"):
+            self.assertEqual(dogrula.kisisel_bilgi_tara(f"{yol}\n", "a.md", []), [], yol)
+
+    def test_abd_usd_ve_sondan_dolar(self):
+        self.assertEqual(len(dogrula.abd_kalinti_tara("Fiyat 5 USD\n", "a.md")), 1)
+        self.assertEqual(len(dogrula.abd_kalinti_tara("Sadece 29$ tutar\n", "a.md")), 1)
+        self.assertEqual(dogrula.abd_kalinti_tara("USDT yok sayılır\n", "a.md"), [])
+
+
 def repo_kur(kok: Path, esleme_skills, klasorler=()):
     (kok / "esleme.json").write_text(
         json.dumps({"kaynak_repo": "x/y", "skills": esleme_skills}), encoding="utf-8")

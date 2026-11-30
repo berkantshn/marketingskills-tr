@@ -26,7 +26,8 @@ SUSTURMA = "<!-- abd-bilincli -->"
 
 # (desen, açıklama); Stripe için ayrıca iyzico/PayTR kontrolü yapılır
 ABD_DESENLERI = [
-    (re.compile(r"\$\s?\d"), "dolar fiyatı"),
+    (re.compile(r"\$\s?\d|\d\s?\$"), "dolar fiyatı"),
+    (re.compile(r"\bUSD\b"), "USD"),
     (re.compile(r"\bTCPA\b"), "TCPA"),
     (re.compile(r"CAN-SPAM"), "CAN-SPAM"),
     (re.compile(r"\bFTC\b"), "FTC"),
@@ -39,6 +40,17 @@ ABD_DESENLERI = [
 EPOSTA_REGEX = re.compile(r"[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
 IZINLI_EPOSTALAR = {"noreply@anthropic.com"}
 IZINLI_ALANLAR = {"users.noreply.github.com", "example.com", "example.org", "example.net"}
+
+# Dosya adı gibi görünen "alan adı" sonekleri (logo@2x.png), git adresleri ve sürüm numaraları
+EPOSTA_DEGIL_SONEKLER = {"png", "jpg", "jpeg", "gif", "svg", "webp", "avif"}
+
+# Yerel yol sızıntısı (kişisel desen dosyası olmayan makinede de yakalansın diye yerleşik);
+# "you", "user", "kullanici", "ornek" gibi belgelerdeki örnek adlar serbest
+YEREL_YOL_REGEX = re.compile(
+    r"(?:[A-Za-z]:[\\/]+Users[\\/]+(?!(?:you|user|kullanici|ornek|adiniz)\b)[^\\/\s<]"
+    r"|/home/(?!(?:you|user|kullanici|ornek)\b)[a-z]"
+    r"|/Users/(?!(?:you|user|kullanici|ornek)\b)[A-Za-z]"
+    r"|AppData[\\/])")
 
 DESEN_DOSYASI = Path("yerel") / "kisisel-desenler.txt"
 ATLANAN_KLASORLER = {".git", "yerel", ".superpowers"}
@@ -64,7 +76,7 @@ def _tirnak_sil(deger: str):
 def frontmatter_oku(metin: str):
     """Küçük YAML alt kümesi ayrıştırıcısı. (frontmatter sözlüğü, gövde) döner."""
     metin = metin.replace("\r\n", "\n").replace("\r", "\n")
-    if metin.startswith("﻿"):
+    if metin.startswith("\ufeff"):
         metin = metin[1:]
     satirlar = metin.split("\n")
     if not satirlar or satirlar[0].strip() != "---":
@@ -214,6 +226,9 @@ def abd_kalinti_tara(metin: str, dosya: str) -> list:
 
 def _eposta_izinli(tam: str, alan: str) -> bool:
     tam, alan = tam.lower(), alan.lower()
+    son = alan.rsplit(".", 1)[-1]
+    if son in EPOSTA_DEGIL_SONEKLER or son.isdigit() or tam.startswith("git@"):
+        return True
     return (tam in IZINLI_EPOSTALAR or alan in IZINLI_ALANLAR
             or alan.endswith(".example") or alan.endswith(".users.noreply.github.com"))
 
@@ -231,6 +246,8 @@ def kisisel_bilgi_tara(metin: str, dosya: str, desenler: list) -> list:
         for m in EPOSTA_REGEX.finditer(satir):
             if not _eposta_izinli(m.group(0), m.group(1)):
                 bulgular.append(_hata(dosya, no, "izin listesi dışında e-posta adresi (değer gizlendi)"))
+        if YEREL_YOL_REGEX.search(satir):
+            bulgular.append(_hata(dosya, no, "yerel dosya yolu olabilir (değer gizlendi)"))
         for rx, ham in derlenmis:
             if rx.search(satir):
                 bulgular.append(_hata(dosya, no, "yerel kişisel desenle eşleşti (değer gizlendi)"))

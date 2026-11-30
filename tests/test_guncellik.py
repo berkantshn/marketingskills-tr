@@ -53,6 +53,12 @@ class GuncellikTesti(unittest.TestCase):
     def test_ag_hatasi_cikis_2(self):
         self.assertEqual(gk.main(["--dosya", "yok/olmayan/VERSIONS.md"]), 2)
 
+    def test_url_hatasi_cikis_2(self):
+        import urllib.error
+        from unittest import mock
+        with mock.patch("urllib.request.urlopen", side_effect=urllib.error.URLError("ağ yok")):
+            self.assertEqual(gk.main([]), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

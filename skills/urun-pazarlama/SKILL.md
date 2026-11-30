@@ -420,7 +420,7 @@ Değişiklik günlüğü belgenin nasıl değiştiğini kaydeder. **Öğrenilenl
 
 ## İpuçları
 
-- **Somut sor**: "Hangi problemi çözüyorsunuz?" yerine "Müşteriyi size getiren bir numaralı sıkıntı ne?" diye sor.
+- **Somut sor**: "Hangi problemi çözüyorsun?" yerine "Müşteriyi sana getiren bir numaralı sıkıntı ne?" diye sor.
 - **Birebir kelimeleri yakala**: Müşterinin dili, cilalanmış tanımlardan daha değerlidir.
 - **Örnek iste**: "Bir örnek verebilir misin?" sorusu daha iyi cevapların kapısını açar.
 - **İlerlerken doğrula**: Her bölümü özetle ve sonrakine geçmeden onaylat.

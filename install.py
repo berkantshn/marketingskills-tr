@@ -315,7 +315,9 @@ def main(argv: list[str] | None = None) -> int:
     if _katalog_ekli_mi(claude):
         print(f"Katalog zaten ekli: {KATALOG_AD}")
     else:
-        ok, cikti = run([claude, "plugin", "marketplace", "add", args.katalog])
+        # --scope project: katalog kaydı kullanıcı ayarlarına değil, yalnız bu projeye yazılır
+        ok, cikti = run([claude, "plugin", "marketplace", "add", args.katalog, "--scope", "project"],
+                        cwd=proje)
         if not ok:
             print(f"HATA: katalog eklenemedi: {cikti}")
             return 1
