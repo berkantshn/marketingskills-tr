@@ -26,7 +26,7 @@ Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/core
    ```
    python install.py
    ```
-3. Hangi projeye kurulacağını sorar; proje klasörünün yolunu yazın. Boş bırakırsanız bulunduğunuz klasör seçilir.
+3. Hangi projeye kurulacağını sorar; kurmak istediğiniz projenin klasör yolunu yazın. Boş bırakamazsınız; indirdiğiniz paketin kendi klasörü de kabul edilmez (beceriler paketin içine değil, sizin projenize kurulur).
 4. Sonunda Claude Code'u yeniden başlatın (ya da `/reload-plugins` yazın).
 
 Kurulum, skill'leri yalnızca seçtiğiniz projeye ekler. Başka projelerde plugin "kapalı" görünür ve çalışmaz.

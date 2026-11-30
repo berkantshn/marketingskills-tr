@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -47,6 +48,39 @@ class ProjeDogrulaTesti(unittest.TestCase):
         dosya = self.ev / "a.txt"
         dosya.write_text("x", encoding="utf-8")
         self.assertIsNotNone(install.proje_dogrula(dosya, self.ev))
+
+    def test_repo_klasoru_ve_alti_reddedilir(self):
+        kendi = self.ev / "indirilen-paket"
+        (kendi / "skills").mkdir(parents=True)
+        self.assertIsNotNone(install.proje_dogrula(kendi, self.ev, kendi))
+        self.assertIsNotNone(install.proje_dogrula(kendi / "skills", self.ev, kendi))
+
+    def test_kardes_klasor_kabul(self):
+        kendi = self.ev / "indirilen-paket"
+        kendi.mkdir()
+        proje = self.ev / "indirilen-paket-2"
+        proje.mkdir()
+        self.assertIsNone(install.proje_dogrula(proje, self.ev, kendi))
+
+    def test_varsayilan_kendi_klasor_gercek_repo(self):
+        self.assertIsNotNone(install.proje_dogrula(install.KENDI_KLASOR, self.ev))
+
+
+class ProjeSecTesti(unittest.TestCase):
+    def test_arguman_verilirse_kullanilir(self):
+        self.assertEqual(install._proje_sec("abc"), Path("abc"))
+
+    def test_bos_cevap_reddedilir(self):
+        with mock.patch.object(sys.stdin, "isatty", return_value=True),                 mock.patch("builtins.input", return_value="  "):
+            self.assertIsNone(install._proje_sec(None))
+
+    def test_yol_yazilirsa_kabul(self):
+        with mock.patch.object(sys.stdin, "isatty", return_value=True),                 mock.patch("builtins.input", return_value='"C:/x/y"'):
+            self.assertEqual(install._proje_sec(None), Path("C:/x/y"))
+
+    def test_etkilesimsizde_reddedilir(self):
+        with mock.patch.object(sys.stdin, "isatty", return_value=False):
+            self.assertIsNone(install._proje_sec(None))
 
 
 class AyarlaraGuncellemeYazTesti(unittest.TestCase):

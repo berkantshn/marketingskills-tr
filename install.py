@@ -126,8 +126,14 @@ def claude_bul() -> str | None:
     return str(editor) if editor else None
 
 
-def proje_dogrula(yol: Path, ev: Path) -> str | None:
-    """Sorun yoksa None, varsa Türkçe hata mesajı. Global kurulumu reddeder."""
+KENDI_KLASOR = Path(__file__).resolve().parent
+
+
+def proje_dogrula(yol: Path, ev: Path, kendi: Path | None = None) -> str | None:
+    """Sorun yoksa None, varsa Türkçe hata mesajı.
+
+    Global kurulumu ve yükleyicinin kendi klasörünü (indirilen paket) reddeder.
+    """
     if not yol.exists():
         return f"Klasör bulunamadı: {yol}"
     if not yol.is_dir():
@@ -140,6 +146,10 @@ def proje_dogrula(yol: Path, ev: Path) -> str | None:
     claude = ev_gercek / ".claude"
     if gercek == claude or claude in gercek.parents:
         return "Claude'un kendi ayar klasörü (.claude) seçilemez. Lütfen bir proje klasörü seç."
+    kendi_gercek = (kendi or KENDI_KLASOR).resolve()
+    if gercek == kendi_gercek or kendi_gercek in gercek.parents:
+        return ("Bu, indirdiğin beceri paketinin kendi klasörü; becerileri buraya kurmanın "
+                "anlamı yok. Kurmak istediğin projenin klasör yolunu yaz.")
     return None
 
 
@@ -207,15 +217,19 @@ def _proje_sec(arg: str | None) -> Path | None:
         print("HATA: Etkileşimsiz ortamda --proje <yol> vermelisin "
               "(yanlış klasöre kurulmasın diye şu anki klasör kullanılmaz).")
         return None
-    simdiki = Path.cwd()
+    # Varsayılan yok: şu anki klasör çoğu zaman indirilen paketin kendi klasörüdür
     try:
         cevap = input("Pazarlama becerilerini hangi projeye kurmak istiyorsun?\n"
-                      f"Proje klasörünün yolunu yaz (boş bırakırsan şu anki klasör: {simdiki}): ").strip()
+                      "Proje klasörünün yolunu yaz: ").strip()
     except EOFError:
         # Windows'ta NUL aygıtı da TTY gibi görünebilir; girdi yoksa sessizce cwd'ye düşme
         print("\nHATA: Girdi alınamadı; --proje <yol> ver.")
         return None
-    return Path(cevap.strip('"')).expanduser() if cevap else simdiki
+    cevap = cevap.strip('"').strip()
+    if not cevap:
+        print("HATA: Proje klasörünün yolunu yazmalısın; boş bırakılamaz.")
+        return None
+    return Path(cevap).expanduser()
 
 
 def main(argv: list[str] | None = None) -> int:
