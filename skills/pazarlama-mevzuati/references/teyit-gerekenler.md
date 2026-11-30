@@ -53,6 +53,7 @@ Her madde: belirsiz olan nokta, neden belirsiz olduğu, nereden teyit edileceği
 25. **ETBİS kaydı.** E-ticaret yapanların ETBİS'e kayıt ve bildirim yükümlülüğünün ayrıntıları (ilgili Tebliğ) açılamadı. Teyit: https://etbis.ticaret.gov.tr
 26. **KDV oranları ve dijital hizmet vergisi.** Ürün grubuna göre KDV oranları ve yabancı dijital platformlara uygulanan dijital hizmet vergisi bu çalışmanın kapsamında doğrulanmadı. Teyit: https://www.gib.gov.tr, mali müşavir.
 27. **Pazaryeri komisyon ve kampanya kuralları.** Her pazaryerinin satıcı panelinde yayımlanır, sık değişir. Skill'ler bu oranları tahmin etmez.
+28. **E-ticaret stopajı oranı ve ayrıntıları.** 9284 sayılı Cumhurbaşkanı Kararı Resmî Gazete'nin 22/12/2024 tarihli ve 32760 sayılı sayısında yayımlandı (doğrulandı); ancak kararın PDF metni okunamadı ve GİB sayfasına ulaşılamadı. Oranın %1 olduğu, 1/1/2025'ten geçerli olduğu, matrah ve istisna ayrıntıları yalnız ikincil kaynaklarda (mali müşavirlik bültenleri) görüldü. Teyit: Resmî Gazete 22/12/2024, GİB (https://www.gib.gov.tr), mali müşavir.
 
 ## İlk uyarlamadan kalan sorular
 

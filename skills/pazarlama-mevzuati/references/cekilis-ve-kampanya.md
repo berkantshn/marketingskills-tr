@@ -18,9 +18,9 @@ Karşılığı nakit olmayan piyango ve çekiliş düzenlemeye karar veren kişi
 
 ## 2. İzinsiz çekiliş suçtur; reklam da izinden sonra
 
-Milli Piyango İdaresi'ne göre idareden izin alınmadan piyango veya çekiliş düzenlemek **suç niteliğindedir** (320 sayılı KHK md. 52'ye atıfla). İdareden izin alınmadan çekilişin tanıtımı, ilanı ve reklamı yapılamaz ve kampanya başlatılamaz. Kurallara aykırı davranan düzenleyicilere iki yıl süreyle yeni izin verilmez; tekrarında süre iki katına çıkar.
+Milli Piyango İdaresi'ne göre idareden izin alınmadan piyango veya çekiliş düzenlemek **suç niteliğindedir** (320 sayılı KHK md. 52'ye atıfla). İdareden izin alınmadan çekilişin tanıtımı, ilanı ve reklamı yapılamaz ve kampanya başlatılamaz. Yönetmeliğin 8. maddesinde sayılan yasak fiil ve davranışlarda bulunan düzenleyicilere iki yıl süreyle piyango düzenleme izni verilmez; tekrarında bu süre iki katı olarak uygulanır.
 
-- Kaynak: Milli Piyango İdaresi, çekiliş izinleri sayfası — https://www.mpi.gov.tr/lottery ; Yönetmelik md. 15/1 ve md. 27/1.
+- Kaynak: Milli Piyango İdaresi, çekiliş izinleri sayfası — https://www.mpi.gov.tr/lottery (izin zorunluluğu ve Çekiliş Evi); iki yıllık izin yasağı ve tekerrür için Yönetmelik md. 27/1 ve md. 8 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10677&MevzuatTur=7&MevzuatTertip=5
 - Doğrulama: 2026-11-30
 
 ## 3. Başvuru yalnız elektronik: Çekiliş Evi

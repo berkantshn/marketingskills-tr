@@ -42,7 +42,7 @@ Kişi; verisinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme, si
 KVKK Çerez Rehberi'ne göre:
 
 - **Zorunlu çerezler** (oturum açma, form doldurma, gizlilik tercihinin hatırlanması gibi kullanıcının istediği hizmet için gerekli olanlar) açık rıza dışındaki hukuki sebeplere dayanabilir; pazarlama amacıyla kullanılmamalıdır.
-- **Birinci taraf analitik çerezler**, amacı yalnız sitenin kitlesini ölçmek ve işleyişini iyileştirmekle sınırlıysa açık rıza dışında değerlendirilebilir. Bunun için IP maskeleme gibi önlemler tavsiye edilir; siteler arası takip için kullanılmamalı ve veriler üçüncü taraflara iletilmemelidir.
+- **Birinci taraf analitik çerezler**, amacı yalnız sitenin hedef kitlesini ölçmekle sınırlıysa Rehber'e göre "Kriter B" (açık rıza gerektirmeyen çerezler) kapsamında değerlendirilebilir; Rehber bunu "düşünülmektedir" diyerek bağlayıcı olmayan bir görüş olarak ifade eder. Bunun için IP maskeleme gibi önlemler tavsiye edilir; siteler arası takip için kullanılmamalı ve veriler üçüncü taraflara iletilmemelidir.
 - **Reklam/pazarlama ve çevrim içi davranışsal reklam çerezleri** ile sosyal eklenti takip çerezleri açık rıza ister.
 - Siteye girmiş olmak, çerezlere açık rıza verildiği anlamına gelmez; rıza aktif bir eylemle alınır ve çerezler yerleştirilmeden **önce** alınmalıdır.
 - İyi uygulama örneği: siteye girişte çıkan panelde renk, büyüklük ve punto açısından eşit "Kabul et", "Reddet" ve "Tercihler" düğmeleri. Rıza her an kolayca geri alınabilmeli (ör. köşede küçük bir simge).
@@ -50,7 +50,7 @@ KVKK Çerez Rehberi'ne göre:
 - **Çerez duvarı** (tüm çerezlere onay vermeden siteyi göstermeyen uygulama) kişinin gerçek bir seçim yapmasını engelliyorsa, bu yolla alınan rıza geçerli açık rıza sayılmayabilir.
 - Siteye üçüncü taraf çerez yerleştirildiğinde hem site sahibi hem üçüncü taraf, bilgilendirme ve rıza almaktan sorumludur.
 
-- Kaynak: Çerez Rehberi bölüm 2.2.2, 5.9, 6, 7, 7.3, 7.3.1, 7.4 ve 10.2 — https://www.kvkk.gov.tr/Icerik/7353/Cerez-Uygulamalari-Hakkinda-Rehber
+- Kaynak: Çerez Rehberi bölüm 2.2.2, 5.9 (birinci taraf analitik, 2026-11-30'da PDF metninden okundu), 6, 7, 7.3, 7.3.1, 7.4 ve 10.2 — https://www.kvkk.gov.tr/Icerik/7353/Cerez-Uygulamalari-Hakkinda-Rehber
 - Doğrulama: 2026-11-30
 - Rehber kendi kapsamını çerezlerle sınırlar; piksel, parmak izi, local storage, beacon gibi teknolojiler için yönlendirme yapmaz (bölüm 1.2). Reklam pikselleri için bkz. `teyit-gerekenler.md`.
 

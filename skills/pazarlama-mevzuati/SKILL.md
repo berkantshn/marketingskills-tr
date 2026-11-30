@@ -33,7 +33,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
 | İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dahil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
 | Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
-| Pazaryeri satışında %1 vergi kesintisi, rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
+| Pazaryeri satışında vergi kesintisi (e-ticaret stopajı), rakip markaya arama reklamı yasağı, satıcı bilgileri, pazaryerinin sorumluluğu | `references/pazaryeri-ve-vergi.md` |
 | Doğrulanamayan veya yoruma açık konular (WhatsApp ve İYS, aylık abonelik yenilemesi, sosyal medya çekilişi, e-Fatura eşikleri vb.) | `references/teyit-gerekenler.md` |
 
 ## Orijinal paketteki ABD kavramlarının karşılıkları
@@ -61,7 +61,7 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
-- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri %1 gelir/kurumlar vergisi kesintisi. → `references/pazaryeri-ve-vergi.md`
+- **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran (ikincil kaynaklarda %1) resmî metinden doğrulanmadı, GİB'den teyit et. → `references/pazaryeri-ve-vergi.md`
 - **Rakibin markasını Google Ads'te anahtar kelime yapabilir miyim?** Rakibin tescilli markası ETBİS'e kayıtlı alan adının ana unsuruysa, izni olmadan yapamazsın. → `references/pazaryeri-ve-vergi.md`
 
 ## Çıktı biçimi
