@@ -2,7 +2,7 @@
 name: fiyatlandirma
 description: "Fiyat ve paket stratejisi: ne kadar fiyat konacağı, paket (tier) yapısı, değer ölçütü (value metric), kullanıcı başı mı kullanım bazlı mı, freemium mu ücretsiz deneme mi, ödeme isteği (willingness to pay) araştırması, fiyat sayfası incelemesi. Türkiye'ye göre: TL ve enflasyonda düzenli fiyat güncellemesi ve bunun müşteriye duyurulması, KDV dahil gösterim, taksit ve havale indirimi, yıllık plan indirimi, mağaza ve pazaryeri komisyonu sonrası net gelir, yurt dışına satanlar için bölgesel fiyat. 'Ne kadar fiyat koymalıyım', 'zam yapmalı mıyım', 'fiyatları enflasyona göre nasıl güncellerim', 'eski müşterilere zammı nasıl duyururum', 'paketlerimi nasıl ayırayım', 'yıllık planda ne kadar indirim', 'KDV dahil mi yazayım', 'uygulama abonelik fiyatı', 'pricing', 'pricing page', 'freemium', 'free trial', 'value metric' gibi isteklerde tetiklenir. Uygulama içi yükseltme ekranı için pazarlama:odeme-duvari, hizmet, kurs ve yüksek tutarlı B2B teklifleri için pazarlama:teklif-tasarimi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: pricing
   upstream_version: 2.1.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -249,7 +249,7 @@ Yıllık planın yenilenmesi için müşterinin açık onayı gerekebilir; sessi
 ### Yurt dışına satış yapıyorsan
 
 - Yurt dışı müşteriye TL fiyatı kurla çevirip gösterme; o pazarın alım gücüne göre ayrı fiyat belirle (dolar veya euro cinsinden). Alım gücü paritesine göre bölgesel fiyat, aynı ürünü farklı ülkelerde farklı fiyatla satmanın yaygın yoludur.
-- Uygulama mağazaları bir "temel ülke" fiyatından diğer ülkelerin fiyatını kurla türetebilir ve kur veya vergi değiştiğinde güncelleyebilir. Türkiye fiyatını elle belirlemediysen TL fiyatın senin kararın dışında değişebilir; ayarı kontrol et.
+- Uygulama mağazaları bir "temel ülke" fiyatından diğer ülkelerin fiyatını kurla türetebilir, ama sonrasında ne olacağı ürün türüne ve mağazaya göre değişir. Apple, uygulamanın ve tek seferlik uygulama içi satın almaların otomatik türetilmiş fiyatlarını vergi ve kur değiştikçe dönem dönem günceller; elle belirlediğin ülke fiyatlarına dokunmaz. **Otomatik yenilenen aboneliklerde ise Apple vergi veya kur nedeniyle fiyat değiştirmez**: KDV oranı değişirse senin eline geçen tutar değişir, bunu aboneye yansıtıp yansıtmamak senin kararındır. Google Play yerel fiyatları, fiyatı belirlediğin günün kuruyla türetir; kuru güncellemek için Play Console'da fiyatları sen yenilersin. İki mağazada da Türkiye fiyatını ayrıca belirleyip belirlemediğini kontrol et. Ayrıntı ve kaynaklar: `references/turkiye-fiyat-pratikleri.md`.
 - Yurt dışı tahsilat için Stripe veya Paddle gibi servisler kullanılır; Türkiye'deki satışlarda iyzico, PayTR gibi yerel altyapılarla karşılaştır.
 - Maliyetin dövizle (sunucu, yapay zekâ API'si) ama gelirin TL ise kur riski taşırsın. Türkiye'deki müşterilere döviz cinsinden veya dövize endeksli fiyat sunmayı düşünüyorsan, uygunluğunu önce mali müşavir veya hukukçuyla teyit et; bu konu `pazarlama:pazarlama-mevzuati` içinde henüz yer almıyor. Tüketiciye gösterilen fiyatın TL olması gerektiği için bkz. `references/reklam-ve-etkileyici.md`.
 
