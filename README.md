@@ -2,12 +2,191 @@
 
 Claude Code için Türkiye'ye uyarlanmış pazarlama becerileri (skill): e-ticaret, SEO, reklam, abonelik, mobil uygulama ve Türk mevzuatı (KVKK, İYS, Tüketici Kanunu).
 
+Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge dosyasıdır. Siz "fiyatlarımı gözden geçir" dersiniz; Claude ilgili skill'i açar ve o yönergeye göre çalışır.
+
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Skill'ler fazlar hâlinde ekleniyor. Durum tablosu ve kurulum talimatı ilk sürümle (v0.1.0) birlikte gelecek.
+> **Yapım aşamasında.** Şu an Faz 0 hazır: iki skill ve kurulum altyapısı var. Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); ilk sürüm `v0.1.0` ile birlikte herkese açılacak.
+
+## Kimler için
+
+- Küçük işletme sahipleri ve e-ticaret satıcıları (kendi site, Trendyol, Hepsiburada vb.)
+- SaaS ve abonelik ürünü yapanlar
+- Mobil uygulama geliştiricileri
+- Yazılımcı olmayanlar dahil: komut satırı bilmeniz gerekmez, Claude'a yaptırabilirsiniz.
+
+## Kurulum
+
+Önce [Claude Code](https://code.claude.com/docs/en/quickstart) ve [Python](https://www.python.org/downloads/) 3.9 veya üstü kurulu olmalı.
+
+### Yöntem 1: Kendiniz kurun
+
+1. Bu repoyu zip olarak indirip açın ya da klonlayın.
+2. Klasörde şunu çalıştırın:
+   ```
+   python install.py
+   ```
+3. Hangi projeye kurulacağını sorar; proje klasörünün yolunu yazın. Boş bırakırsanız bulunduğunuz klasör seçilir.
+4. Sonunda Claude Code'u yeniden başlatın (ya da `/reload-plugins` yazın).
+
+Kurulum, skill'leri yalnızca seçtiğiniz projeye ekler. Başka projelerde plugin "kapalı" görünür ve çalışmaz.
+
+Kullanabileceğiniz seçenekler:
+
+| Seçenek | Ne yapar |
+|---|---|
+| `--proje "<yol>"` | Kurulacak proje klasörünü sormadan verir |
+| `--kontrol` | Yalnız durumu gösterir, hiçbir şey yazmaz |
+| `--kaldir` | Plugin'i projeden kaldırır |
+| `--evet` | Onay sormaz |
+| `--guncelleme evet` / `hayir` | Otomatik güncelleme sorusunu sormadan cevaplar |
+
+### Yöntem 2: Claude'a yaptırın
+
+Bu repoyu indirin, Claude Code'u repo klasöründe açın ve şunu yazın:
+
+> Bu repoyu README'sine göre projeme kurmak istiyorum.
+
+#### Claude için adımlar
+
+Bu bölüm Claude içindir. Kullanıcı kurulumu istediğinde şunları sırayla yap:
+
+1. Kullanıcıya hangi projeye kurulacağını sor ve projenin klasör yolunu al. Tahmin etme.
+2. Repo klasöründe `python install.py --proje "<yol>"` komutunu çalıştır.
+3. Komutun çıktısındaki "MADE BY FALCREB" yazısını kullanıcıya bir kod bloğu içinde göster (komut çıktısı kullanıcıya görünmeyebilir):
+
+```
+███╗   ███╗ █████╗ ██████╗ ███████╗    ██████╗ ██╗   ██╗
+████╗ ████║██╔══██╗██╔══██╗██╔════╝    ██╔══██╗╚██╗ ██╔╝
+██╔████╔██║███████║██║  ██║█████╗      ██████╔╝ ╚████╔╝
+██║╚██╔╝██║██╔══██║██║  ██║██╔══╝      ██╔══██╗  ╚██╔╝
+██║ ╚═╝ ██║██║  ██║██████╔╝███████╗    ██████╔╝   ██║
+╚═╝     ╚═╝╚═╝  ╚═╝╚═════╝ ╚══════╝    ╚═════╝    ╚═╝
+
+███████╗ █████╗ ██╗      ██████╗██████╗ ███████╗██████╗
+██╔════╝██╔══██╗██║     ██╔════╝██╔══██╗██╔════╝██╔══██╗
+█████╗  ███████║██║     ██║     ██████╔╝█████╗  ██████╔╝
+██╔══╝  ██╔══██║██║     ██║     ██╔══██╗██╔══╝  ██╔══██╗
+██║     ██║  ██║███████╗╚██████╗██║  ██║███████╗██████╔╝
+╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚═════╝
+```
+
+4. Kurulum sırasında otomatik güncelleme sorulursa kullanıcıya sor, cevabına göre `--guncelleme evet` veya `--guncelleme hayir` ile çalıştır.
+5. Hata çıkarsa hatayı sade Türkçeyle anlat; sessizce geçme.
+6. Bitince kullanıcıdan Claude Code'u yeniden başlatmasını (ya da `/reload-plugins` yazmasını) iste ve bir sonraki bölümdeki ilk işi öner.
+
+### Otomatik güncelleme hakkında dürüst not
+
+Claude Code, üçüncü taraf kataloglarda otomatik güncellemeyi varsayılan olarak kapalı tutar. Kurulum betiği projenin `.claude/settings.json` dosyasına `autoUpdate: true` yazar, ancak bunun gerçekten işlediğini doğrulayamadık. Bu yüzden betik ayrıca, kendi Claude Code ayarlarınızda açmak isteyip istemediğinizi sorar. Hiçbirini kullanmazsanız güncellemek için iki yol var:
+
+- `python install.py` komutunu tekrar çalıştırın, ya da
+- Claude Code'da `/plugin` yazın, **Marketplaces** bölümünden bu katalogda otomatik güncellemeyi açın.
+
+## İlk iş: işletme bilgisi
+
+Kurulumdan sonra Claude'a şunu söyleyin:
+
+> İşletme bilgilerimi hazırla
+
+`urun-pazarlama` skill'i size ürününüzü, müşterinizi, rakiplerinizi ve satış kanallarınızı sorar; cevapları projenizde `.agents/urun-pazarlama.md` dosyasına yazar. Diğer skill'ler çalışmaya başlarken bu dosyayı okur; böylece her seferinde işletmenizi baştan anlatmanız gerekmez.
+
+## Deneme cümleleri
+
+Kurulumdan sonra bunları deneyebilirsiniz:
+
+- "İşletme bilgilerimi hazırla" (`urun-pazarlama`)
+- "Instagram çekilişi yapmak istiyorum, nelere dikkat etmeliyim?" (`pazarlama-mevzuati`)
+
+## Skill listesi
+
+Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketindeki karşılık adıdır. Tabloyu `esleme.json` dosyası belirler.
+
+- ✅ Hazır: yüklenir ve çalışır.
+- ⏳ Faz N: planlandı, henüz yayımlanmadı. Plugin'de bulunmaz.
+
+| Skill | Ne işe yarar | Orijinal | Durum |
+|---|---|---|---|
+| `urun-pazarlama` | İşletme bilgi dosyasını hazırlar: ürün, hedef müşteri, rakipler, marka sesi | `product-marketing` | ✅ Hazır |
+| `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam ve çekiliş kurallarına kaynaklı başvuru | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
+| `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` | ⏳ Faz 1 |
+| `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` | ⏳ Faz 1 |
+| `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` | ⏳ Faz 1 |
+| `ilk-kullanim` | Yeni kullanıcının ilk deneyimi ve alışma süreci | `onboarding` | ⏳ Faz 1 |
+| `kayit-akisi` | Kayıt ve üyelik formlarını sadeleştirme | `signup` | ⏳ Faz 1 |
+| `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` | ⏳ Faz 1 |
+| `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` | ⏳ Faz 1 |
+| `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` | ⏳ Faz 1 |
+| `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` | ⏳ Faz 2 |
+| `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` | ⏳ Faz 2 |
+| `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` | ⏳ Faz 2 |
+| `seo-denetimi` | Sitenin arama motoru sorunlarını bulma | `seo-audit` | ⏳ Faz 2 |
+| `yapisal-veri` | Arama sonuçlarında zengin görünüm için yapısal veri | `schema` | ⏳ Faz 2 |
+| `yapay-zeka-seo` | Yapay zeka arama araçlarında görünür olma | `ai-seo` | ⏳ Faz 2 |
+| `site-mimarisi` | Sayfa yapısı, menü ve iç bağlantı planı | `site-architecture` | ⏳ Faz 2 |
+| `analitik` | Ölçüm kurulumu ve rapor okuma | `analytics` | ⏳ Faz 2 |
+| `donusum-takibi` | Satış ve kayıtları reklam/analitik araçlarında izleme | `conversion-tracking` | ⏳ Faz 2 |
+| `reklam-yonetimi` | Ücretli reklam kampanyası kurma ve yönetme | `ads` | ⏳ Faz 2 |
+| `reklam-kreatifi` | Reklam görseli ve metni üretme, deneme | `ad-creative` | ⏳ Faz 2 |
+| `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` | ⏳ Faz 2 |
+| `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` | ⏳ Faz 2 |
+| `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | yok (Türkiye'ye özel) | ⏳ Faz 2 |
+| `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` | ⏳ Faz 3 |
+| `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` | ⏳ Faz 3 |
+| `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` | ⏳ Faz 3 |
+| `sosyal-medya` | Sosyal medya içerik ve paylaşım planı | `social` | ⏳ Faz 3 |
+| `video` | Pazarlama videosu fikri ve senaryosu | `video` | ⏳ Faz 3 |
+| `gorsel` | Pazarlama görselleri üretimi | `image` | ⏳ Faz 3 |
+| `etkileyici-pazarlama` | Influencer işbirlikleri | `influencer-marketing` | ⏳ Faz 3 |
+| `musteri-arastirmasi` | Müşteriyi dinleme ve araştırma | `customer-research` | ⏳ Faz 3 |
+| `rakip-profili` | Rakip profili çıkarma | `competitor-profiling` | ⏳ Faz 3 |
+| `karsilastirma-sayfalari` | Rakiple karşılaştırma ve alternatif sayfaları | `competitors` | ⏳ Faz 3 |
+| `rakip-buyume-analizi` | Rakibin büyüme yöntemlerini çözümleme | `reverse-engineer-marketing` | ⏳ Faz 3 |
+| `pazarlama-psikolojisi` | Satın alma davranışını etkileyen ilkeler | `marketing-psychology` | ⏳ Faz 3 |
+| `ab-testi` | A/B testi tasarlama ve sonuç okuma | `ab-testing` | ⏳ Faz 3 |
+| `atif-modeli` | Satışın hangi kanaldan geldiğini belirleme | `attribution` | ⏳ Faz 3 |
+| `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` | ⏳ Faz 3 |
+| `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` | ⏳ Faz 3 |
+| `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` | ⏳ Faz 3 |
+| `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` | ⏳ Faz 4 |
+| `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` | ⏳ Faz 4 |
+| `pazarlama-donguleri` | Kendini besleyen büyüme döngüleri | `marketing-loops` | ⏳ Faz 4 |
+| `pazarlama-kurulu` | Bir karar için çok açıdan değerlendirme | `marketing-council` | ⏳ Faz 4 |
+| `lansman` | Ürün ve özellik lansmanı | `launch` | ⏳ Faz 4 |
+| `dizin-kayitlari` | Ürün dizinlerine ve listelere kayıt | `directory-submissions` | ⏳ Faz 4 |
+| `halkla-iliskiler` | Basın ve medya ilişkileri | `public-relations` | ⏳ Faz 4 |
+| `etkinlikler` | Etkinlik ve fuar pazarlaması | `events` | ⏳ Faz 4 |
+| `topluluk-pazarlama` | Topluluk kurma ve yönetme | `community-marketing` | ⏳ Faz 4 |
+| `ortak-pazarlama` | Başka markalarla ortak kampanya | `co-marketing` | ⏳ Faz 4 |
+| `soguk-eposta` | Tanışmadığın kişilere satış e-postası | `cold-email` | ⏳ Faz 4 |
+| `musteri-adayi-bulma` | Potansiyel müşteri bulma | `prospecting` | ⏳ Faz 4 |
+| `satis-destegi` | Satış ekibi için sunum ve materyal | `sales-enablement` | ⏳ Faz 4 |
+| `gelir-operasyonlari` | Satış ve pazarlama süreçlerinin düzeni | `revops` | ⏳ Faz 4 |
+
+## Mevzuat uyarısı
+
+`pazarlama-mevzuati` skill'i bilgilendirme amaçlıdır; **hukuki tavsiye değildir.** Mevzuat sık değişir. Skill'in içindeki her bilgi bir doğrulama tarihiyle verilir; karar vermeden önce resmî metinleri (Resmî Gazete, ilgili kurumun sitesi) kontrol edin. Riskli ya da büyük kararlarda bir avukata danışın.
+
+## Bakım
+
+Orijinal paket sık güncelleniyor. Takip için:
+
+1. **Güncellik kontrolü:** `python scripts/guncellik_kontrol.py` orijinalin güncel sürüm listesini GitHub'dan okur ve bizimkiyle karşılaştırır. Orijinalde sürümü yükselen, yeni eklenen veya silinen skill'leri listeler. Hiçbir şeyi değiştirmez; geride kalan varsa çıkış kodu 1 olur.
+2. **Yeniden uyarlama:** Bir skill geride kaldıysa:
+   - Orijinali geçici bir klasöre klonlayın: `git clone https://github.com/coreyhaines31/marketingskills.git`
+   - İki commit arasındaki farkı görün: `git diff <eski-commit>..<yeni-commit> -- skills/<orijinal-ad>` (eski commit `esleme.json` içinde yazılıdır)
+   - Değişiklikleri Türkçe skill'e Türkiye'ye uyarlayarak işleyin, skill'in `version` değerini artırın, `metadata.upstream_*` alanlarını ve `esleme.json` kaydını güncelleyin.
+3. **Doğrulama:** `python scripts/dogrula.py` skill biçimini, yönlendirmeleri, `esleme.json` tutarlılığını, ABD kalıntılarını ve kişisel bilgi sızıntısını denetler. Testler için: `python -m unittest discover -s tests`.
 
 ## Lisans ve teşekkür
 
 [MIT](LICENSE). Orijinal paket: Copyright (c) 2025 Corey Haines. Türkiye uyarlaması: Copyright (c) 2026 FALCREB.
 
+Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; kendisine teşekkürler.
+
 **Made By FALCREB**
+
+## English summary
+
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phase 0 is ready (`urun-pazarlama`, `pazarlama-mevzuati`); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
+
+Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs; re-run the installer or enable it under `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.
