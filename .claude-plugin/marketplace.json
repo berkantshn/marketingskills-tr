@@ -1,0 +1,19 @@
+{
+  "name": "marketingskills-tr",
+  "owner": {
+    "name": "FALCREB",
+    "url": "https://github.com/berkantshn"
+  },
+  "metadata": {
+    "description": "Claude Code için Türkiye'ye uyarlanmış pazarlama becerileri",
+    "version": "0.1.0",
+    "repository": "https://github.com/berkantshn/marketingskills-tr"
+  },
+  "plugins": [
+    {
+      "name": "pazarlama",
+      "description": "Türkiye'ye uyarlanmış pazarlama becerileri: e-ticaret, SEO, reklam, abonelik, mobil uygulama, mevzuat (KVKK, İYS, Tüketici Kanunu). coreyhaines31/marketingskills uyarlaması.",
+      "source": "./"
+    }
+  ]
+}

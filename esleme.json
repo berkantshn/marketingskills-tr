@@ -1,0 +1,445 @@
+{
+  "kaynak_repo": "coreyhaines31/marketingskills",
+  "skills": [
+    {
+      "tr": "urun-pazarlama",
+      "upstream": "product-marketing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 0
+    },
+    {
+      "tr": "pazarlama-mevzuati",
+      "upstream": null,
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 0
+    },
+    {
+      "tr": "fiyatlandirma",
+      "upstream": "pricing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "odeme-duvari",
+      "upstream": "paywalls",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "uygulama-magazasi",
+      "upstream": "aso",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "ilk-kullanim",
+      "upstream": "onboarding",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "kayit-akisi",
+      "upstream": "signup",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "abone-kaybi",
+      "upstream": "churn-prevention",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "eposta-akislari",
+      "upstream": "emails",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "sms-ve-whatsapp",
+      "upstream": "sms",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 1
+    },
+    {
+      "tr": "donusum-optimizasyonu",
+      "upstream": "cro",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "metin-yazarligi",
+      "upstream": "copywriting",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "metin-duzeltme",
+      "upstream": "copy-editing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "seo-denetimi",
+      "upstream": "seo-audit",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "yapisal-veri",
+      "upstream": "schema",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "yapay-zeka-seo",
+      "upstream": "ai-seo",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "site-mimarisi",
+      "upstream": "site-architecture",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "analitik",
+      "upstream": "analytics",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "donusum-takibi",
+      "upstream": "conversion-tracking",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "reklam-yonetimi",
+      "upstream": "ads",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "reklam-kreatifi",
+      "upstream": "ad-creative",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "acilir-pencereler",
+      "upstream": "popups",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "teklif-tasarimi",
+      "upstream": "offers",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "pazaryeri-listeleme",
+      "upstream": null,
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 2
+    },
+    {
+      "tr": "icerik-stratejisi",
+      "upstream": "content-strategy",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "programatik-seo",
+      "upstream": "programmatic-seo",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "baglanti-kazanma",
+      "upstream": "link-building",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "sosyal-medya",
+      "upstream": "social",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "video",
+      "upstream": "video",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "gorsel",
+      "upstream": "image",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "etkileyici-pazarlama",
+      "upstream": "influencer-marketing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "musteri-arastirmasi",
+      "upstream": "customer-research",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "rakip-profili",
+      "upstream": "competitor-profiling",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "karsilastirma-sayfalari",
+      "upstream": "competitors",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "rakip-buyume-analizi",
+      "upstream": "reverse-engineer-marketing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "pazarlama-psikolojisi",
+      "upstream": "marketing-psychology",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "ab-testi",
+      "upstream": "ab-testing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "atif-modeli",
+      "upstream": "attribution",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "tavsiye-programi",
+      "upstream": "referrals",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "lead-miknatisi",
+      "upstream": "lead-magnets",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "ucretsiz-araclar",
+      "upstream": "free-tools",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 3
+    },
+    {
+      "tr": "pazarlama-plani",
+      "upstream": "marketing-plan",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "pazarlama-fikirleri",
+      "upstream": "marketing-ideas",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "pazarlama-donguleri",
+      "upstream": "marketing-loops",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "pazarlama-kurulu",
+      "upstream": "marketing-council",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "lansman",
+      "upstream": "launch",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "dizin-kayitlari",
+      "upstream": "directory-submissions",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "halkla-iliskiler",
+      "upstream": "public-relations",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "etkinlikler",
+      "upstream": "events",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "topluluk-pazarlama",
+      "upstream": "community-marketing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "ortak-pazarlama",
+      "upstream": "co-marketing",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "soguk-eposta",
+      "upstream": "cold-email",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "musteri-adayi-bulma",
+      "upstream": "prospecting",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "satis-destegi",
+      "upstream": "sales-enablement",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    },
+    {
+      "tr": "gelir-operasyonlari",
+      "upstream": "revops",
+      "upstream_version": null,
+      "upstream_commit": null,
+      "durum": "bekliyor",
+      "faz": 4
+    }
+  ]
+}

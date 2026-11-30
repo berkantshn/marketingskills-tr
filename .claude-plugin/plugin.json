@@ -1,0 +1,12 @@
+{
+  "name": "pazarlama",
+  "description": "Türkiye'ye uyarlanmış pazarlama becerileri (coreyhaines31/marketingskills uyarlaması). Made By FALCREB",
+  "version": "0.1.0",
+  "author": {
+    "name": "FALCREB"
+  },
+  "homepage": "https://github.com/berkantshn/marketingskills-tr",
+  "repository": "https://github.com/berkantshn/marketingskills-tr",
+  "license": "MIT",
+  "skills": "./skills"
+}
