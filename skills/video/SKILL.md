@@ -48,7 +48,7 @@ Bu skill **videonun nasıl üretileceğini** anlatır. Ne paylaşılacağı, kan
 | Ne paylaşılacağı, kısa video kancaları, senaryo şablonu, paylaşım sıklığı | `pazarlama:sosyal-medya` → `references/kisa-video.md` |
 | Video reklam: kreatif, dikey video ölçüleri ve güvenli alan, mesajlaşma görünümlü videolar | `pazarlama:reklam-kreatifi` → `references/dikey-video-ozellikleri.md`, `references/sohbet-gorunumlu-video-reklamlar.md` |
 | Üretken araçların ayrıntısı (model sürümleri, ses araçları, maliyet) | `pazarlama:reklam-kreatifi` → `references/uretken-araclar.md` |
-| Görsel, küçük resim (thumbnail), afiş | `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) |
+| Görsel, küçük resim (thumbnail), afiş | `pazarlama:gorsel` |
 | App Store ve Google Play önizleme videosu | `pazarlama:uygulama-magazasi` |
 | Videonun senaryosu ve mesajı | `pazarlama:metin-yazarligi` |
 | Gerçek kişi, ses, müzik ve iddialarda hukuki çerçeve | `pazarlama:pazarlama-mevzuati` |
@@ -431,7 +431,7 @@ Ajan son kurguyu birleştirir
 | `pazarlama:reklam-kreatifi` | Ücretli video reklam kreatifi, dikey video ölçüleri, üretken araçlar ve Türkçe ses desteği |
 | `pazarlama:metin-yazarligi` | Video senaryosu ve mesaj |
 | `pazarlama:pazarlama-psikolojisi` | Videoda kanca ve ikna |
-| `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`) | Küçük resim, afiş ve görsel üretimi |
+| `pazarlama:gorsel` | Küçük resim, afiş ve görsel üretimi |
 | `pazarlama:uygulama-magazasi` | App Store ve Google Play önizleme videoları |
 | `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`) | İçerik üreticileriyle video iş birlikleri |
 | `pazarlama:yapay-zeka-seo` | YouTube videolarının yapay zekâ yanıtlarında kaynak gösterilmesi |

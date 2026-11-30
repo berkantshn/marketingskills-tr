@@ -19,7 +19,7 @@ Carousel, kareler hâlinde doğranmış bir blog yazısı değildir. Her karenin
 Bütün çerçevelerde geçerli iki kural:
 
 - **1. kare küçük resimdir.** Akışta, arkasında carousel olduğunu kimse bilmeden tek başına yarışır. Tek başına akışı durduracak biçimde tasarla ve yaz.
-- **Carousel başına tek görsel şablon.** Bütün iç karelerde aynı yerleşim, yazı boyutu ve palet. Kareler arası çeşitlilik dağınık okunur; çerçeve sabit kalınca içerik değişir. Renkleri ve yazı tiplerini `.agents/marka.md` veya `.agents/tasarim.md` varsa oradan al; tasarım işi `pazarlama:gorsel` (henüz yayımlanmadıysa orijinal paketteki `image`).
+- **Carousel başına tek görsel şablon.** Bütün iç karelerde aynı yerleşim, yazı boyutu ve palet. Kareler arası çeşitlilik dağınık okunur; çerçeve sabit kalınca içerik değişir. Renkleri ve yazı tiplerini `.agents/marka.md` veya `.agents/tasarim.md` varsa oradan al; tasarım işi `pazarlama:gorsel`.
 
 ---
 
