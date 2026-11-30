@@ -20,65 +20,65 @@
     {
       "tr": "fiyatlandirma",
       "upstream": "pricing",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.1.7",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "odeme-duvari",
       "upstream": "paywalls",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.1.5",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "uygulama-magazasi",
       "upstream": "aso",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.1.0",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "ilk-kullanim",
       "upstream": "onboarding",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.5",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "kayit-akisi",
       "upstream": "signup",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.3",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "abone-kaybi",
       "upstream": "churn-prevention",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.0.7",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "eposta-akislari",
       "upstream": "emails",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.1.9",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {
       "tr": "sms-ve-whatsapp",
       "upstream": "sms",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "1.1.4",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 1
     },
     {

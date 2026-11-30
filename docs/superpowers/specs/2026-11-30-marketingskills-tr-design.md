@@ -35,7 +35,7 @@ Başarı: Bir kullanıcı repoyu bulup yükleyiciyi çalıştırır, istediği p
 
 **Anti-hedefler (teknik olarak çalışsa bile başarısızlık sayılır)**
 
-- **Uydurma hukuk:** Kaynağı (kanun/yönetmelik adı, madde, doğrulama tarihi) gösterilmeyen veya yanlış Türk mevzuatı bilgisi. Mevzuat iddiaları her zaman kaynaklı ve "hukuki tavsiye değildir" notlu olmalı.
+- **Uydurma hukuk:** Kaynağı (kanun/yönetmelik adı, madde, doğrulama tarihi) gösterilmeyen veya yanlış Türk mevzuatı bilgisi. Mevzuat iddiaları her zaman kaynaklı ve "hukuki tavsiye değildir" notlu olmalı. Mevzuat skill'i dışındaki skill'lerde kaynak, `pazarlama-mevzuati` referans dosyasına verilen bağlantıdır (bkz. §6.1 madde 5 değişikliği).
 - **Sadece çeviri:** ABD örneği, dolar fiyatı ve ABD yasası (TCPA, CAN-SPAM, FTC) Türkçeye çevrilip olduğu gibi bırakılırsa iş başarısızdır. Amaç Türkiye karşılığıyla değiştirmek.
 - **Kişisel veya işletme bilgisi sızması:** Repoda kullanıcının adı, e-postası, şirket, müşteri veya sunucu bilgisi olmamalı (FALCREB markası ve GitHub kullanıcı adı hariç).
 - **Lisans ihlali:** Corey Haines'in MIT telif satırının kaybolması.
@@ -206,6 +206,7 @@ Türkçe. Bölümler:
 3. Örnekleri Türkiye'den seç ve üç kitleye dengeli dağıt: e-ticaret satıcısı, SaaS/abonelik, mobil uygulama. Yerel hizmet işletmeleri de uygun yerlerde.
 4. Fiyat örnekleri TL. Enflasyon nedeniyle mutlak rakamlar hızla eskir: oran, kademe ve göreli ifadeler tercih edilir ("en ucuz paketin ~3 katı"). Mutlak TL gerekiyorsa "(Kasım 2026 itibarıyla)" gibi tarih notu düşülür.
 5. Mevzuat geçen her yer `pazarlama-mevzuati` skill'ine (§6.3) bağlantı verir. Kısa özet + kaynak + doğrulama tarihi verir, ayrıntıyı orada tutar.
+   - **Değişiklik (2026-11-30, Faz 1 kararı):** Mevzuat skill'i dışındaki skill'ler kısa, sayı içermeyen bir özet + `pazarlama:pazarlama-mevzuati` referans dosyasına bağlantı + "hukuki tavsiye değildir" yazar. Madde numarası, süre, tutar ve doğrulama tarihi yalnız `pazarlama-mevzuati/references/` içinde tutulur (tek doğru kaynak); bu maddedeki "kaynak" şartı referans bağlantısıyla karşılanır. Kullanıcıya cevapta kaynak ve tarih referans dosyasından aktarılır.
 6. Terminoloji: Türk pazarlamacıların gerçekten kullandığı terim tercih edilir. Yerleşmiş İngilizce terimler (paywall, churn, CRO, ASO, landing page, lead) korunur, ilk geçtiği yerde parantez içinde Türkçe açıklaması verilir.
 7. Orijinaldeki İngilizce "yapay zekâ kokusu" kuralları (copy-editing, emails, copywriting) Türkçe karşılıklarıyla yeniden yazılır: "sadece X değil, aynı zamanda Y", "X'in gücünü keşfedin", "hayatınızı kolaylaştıracak", gereksiz ünlem ve emoji, "siz/sen" karışıklığı vb.
 8. `description` Türkçe yazılır; tetikleyici cümleler Türk kullanıcının gerçekten yazacağı biçimde olur ("uygulamama abonelik ekranı", "neden kimse satın almıyor").

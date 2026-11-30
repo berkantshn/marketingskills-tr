@@ -23,6 +23,7 @@
 - LICENSE: MIT, iki satır: `Copyright (c) 2025 Corey Haines` ve `Copyright (c) 2026 FALCREB`.
 - Kişisel bilgi yasağı: izin listesi dışında e-posta adresi ve `yerel/kisisel-desenler.txt` (git'e girmez) desenleri geçemez. `berkantshn` ve `FALCREB` serbest. Repoya giren hiçbir dosya (script, test, belge) kullanıcıya özel desen içermez.
 - Mevzuat iddiası: kaynak (kanun/yönetmelik adı + madde veya resmi adres) + "Doğrulama: AAAA-AA-GG" + "hukuki tavsiye değildir". Ayrıntı yalnız `pazarlama-mevzuati` içinde, diğer skill'ler kısa özet + bağlantı verir.
+  - Değişiklik (2026-11-30, Faz 1 kararı): kaynak + doğrulama tarihi biçimi yalnız `pazarlama-mevzuati/references/` içinde uygulanır. Diğer skill'ler madde numarası, süre, tutar veya tarih yazmaz; kısa özet + `pazarlama:pazarlama-mevzuati` referans dosyası bağlantısı + "hukuki tavsiye değildir" verir (kaynak = referans bağlantısı).
 - Kullanıcı kuralları: README/yorum Türkçe; commit İngilizce conventional; her commit öncesi `python ~/.claude/scripts/gitleaks-tara.py .` (bulgu varsa dur); main'e doğrudan commit yalnız ilk yüklemede; sonrası branch + PR + `gh pr merge --merge --delete-branch`; push öncesi `git fetch` ile remote kontrol.
 - Testler: `python -m unittest discover -s tests -v`. Doğrulama: `python scripts/dogrula.py`. İkisi de her PR öncesi geçmeli.
 

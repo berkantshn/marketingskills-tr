@@ -98,14 +98,19 @@ class GuncellemeTesti(unittest.TestCase):
     def test_guncelle_iki_komutu_sirayla_calistirir(self):
         cagrilar = []
 
+        klasorler = []
+
         def sahte_run(cmd, timeout=300, cwd=None):
             cagrilar.append(cmd)
+            klasorler.append(cwd)
             return True, ""
 
         yeni = {"id": install.PLUGIN_ID, "version": "def456"}
         with mock.patch.object(install, "run", sahte_run),                 mock.patch.object(install, "_kurulu_mu", return_value=yeni):
             ok, ozet = install.guncelle("claude", Path("p"), {"version": "abc123"})
         self.assertTrue(ok)
+        # Proje kapsamlı katalog, iki komutta da proje klasöründen yönetilir
+        self.assertEqual(klasorler, [Path("p"), Path("p")])
         self.assertEqual(cagrilar[0][1:], ["plugin", "marketplace", "update", "marketingskills-tr"])
         self.assertEqual(cagrilar[1][1:], ["plugin", "update", "pazarlama@marketingskills-tr",
                                            "--scope", "project", "-y"])
@@ -123,6 +128,23 @@ class GuncellemeTesti(unittest.TestCase):
         self.assertFalse(ok)
         self.assertEqual(len(cagrilar), 1)
         self.assertIn("HATA", ozet)
+
+
+class KatalogEkliMiTesti(unittest.TestCase):
+    def test_listeyi_proje_klasorunden_okur(self):
+        klasorler = []
+
+        def sahte_run_json(cmd, cwd=None):
+            klasorler.append(cwd)
+            return [{"name": install.KATALOG_AD}]
+
+        with mock.patch.object(install, "run_json", sahte_run_json):
+            self.assertTrue(install._katalog_ekli_mi("claude", Path("p")))
+        self.assertEqual(klasorler, [Path("p")])
+
+    def test_katalog_yoksa_false(self):
+        with mock.patch.object(install, "run_json", return_value=[{"name": "baska"}]):
+            self.assertFalse(install._katalog_ekli_mi("claude", Path("p")))
 
 
 class AyarlaraGuncellemeYazTesti(unittest.TestCase):

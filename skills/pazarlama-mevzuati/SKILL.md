@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi) ve pazaryeri vergi kesintisi. 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'indirimli fiyatı nasıl göstermeliyim', 'abonelik iptali', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -27,7 +27,7 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 
 | Konu | Referans |
 |---|---|
-| Kişisel veri, aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
+| Kişisel veri, veri işleme ilkeleri (amaçla sınırlı ve ölçülü veri), aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
 | SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
 | Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
@@ -76,11 +76,19 @@ Bir mevzuat sorusuna cevap verirken:
 
 ## Diğer skill'ler bu skill'e nasıl bağlanır
 
-Diğer skill'ler mevzuat ayrıntısını kendi içinde tekrar etmez; bir cümlelik özet, kaynak ve doğrulama tarihi verir, ayrıntı için buraya yönlendirir. Biçim:
+Madde numarası, süre, oran, ceza tutarı ve doğrulama tarihi yalnız bu skill'in `references/` dosyalarında tutulur; tek doğru kaynak burasıdır. Diğer skill'ler mevzuat ayrıntısını kendi içinde tekrar etmez. Bir mevzuat noktasına geldiklerinde üç şey yazarlar:
 
-> Mal satışında indirimden önceki fiyat, indirimden önceki 10 gün içinde uygulanan en düşük fiyattır (Fiyat Etiketi Yönetmeliği md. 11/1; Doğrulama: 2026-11-30). Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`). Hukuki tavsiye değildir.
+1. Kuralın kısa, sayı içermeyen özeti ("mevzuattaki süre", "indirimden önceki dönem" gibi),
+2. `pazarlama:pazarlama-mevzuati` bağlantısı ve ilgili referans dosyası (bkz. `references/<dosya>.md`); kaynak, bu bağlantıdır,
+3. "Hukuki tavsiye değildir" notu.
 
-Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` (henüz yayımlanmadıysa orijinal paketteki `sms`) kullanılır.
+Madde numarası, süre, tutar veya doğrulama tarihi diğer skill'lere yazılmaz; mevzuat değiştiğinde yalnız buradaki dosya güncellenir. Biçim:
+
+> İndirim reklamındaki "önceki fiyat", mevzuatta belirlenen dönem içinde aynı kanalda uygulanan en düşük fiyata göre belirlenir. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`). Hukuki tavsiye değildir.
+
+Kullanıcıya cevap verirken Claude, kaynağı (kanun veya yönetmelik adı, madde) ve doğrulama tarihini ilgili referans dosyasındaki `Kaynak:` ve `Doğrulama:` satırlarından alıp aktarır; bunları kendisi üretmez.
+
+Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme` (henüz yayımlanmadıysa bu skill'deki `references/pazaryeri-ve-vergi.md` ile yetin), SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` kullanılır.
 
 ## Yapılmayacaklar
 

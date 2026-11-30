@@ -15,7 +15,16 @@ Kişisel veri, kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her
 - Kaynak: 6698 sayılı Kanun md. 3/1-a ve 3/1-d; Çerez Rehberi bölüm 7.1.
 - Doğrulama: 2026-11-30
 
-## 2. Veri işlemenin hukuki sebepleri
+## 2. Genel ilkeler: amaçla bağlantılı, sınırlı ve ölçülü veri
+
+Kişisel veri yalnız Kanunda ve diğer kanunlarda öngörülen usul ve esaslara uygun olarak işlenebilir. Veri işlerken şu ilkelere uymak zorunludur: hukuka ve dürüstlük kurallarına uygun olma; doğru ve gerektiğinde güncel olma; belirli, açık ve meşru amaçlar için işlenme; **işlendikleri amaçla bağlantılı, sınırlı ve ölçülü olma**; ilgili mevzuatta öngörülen veya işlendikleri amaç için gerekli olan süre kadar saklanma.
+
+Pazarlamada bunun anlamı: kayıt, kampanya veya anket formunda yalnız belirttiğin amaç için gerekli olan veriyi iste. "İleride lazım olur" diye toplanan alanlar (ör. kayıtta T.C. kimlik numarası veya doğum tarihi) bu ilkeyle çelişebilir. Formdaki her alanın amacı, aydınlatma metninde yazdığın amaçlarla örtüşmelidir. Belirli bir alanın gerekli olup olmadığı somut duruma göre değişir; emin değilsen hukukçuna sor.
+
+- Kaynak: 6698 sayılı Kanun md. 4/1-2 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5
+- Doğrulama: 2026-11-30
+
+## 3. Veri işlemenin hukuki sebepleri
 
 Kişisel veri kural olarak açık rıza olmadan işlenemez. Ancak Kanun açık rıza dışında şartlar da sayar: kanunlarda açıkça öngörülmesi, sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (ör. siparişin teslimi için adres), hukuki yükümlülük (ör. fatura), bir hakkın tesisi veya korunması, ilgili kişinin temel haklarına zarar vermemek kaydıyla veri sorumlusunun meşru menfaati. Pazarlama faaliyetinin hangi sebebe dayanacağı her durumda ayrıca değerlendirilmelidir.
 
@@ -23,21 +32,21 @@ Kişisel veri kural olarak açık rıza olmadan işlenemez. Ancak Kanun açık r
 - Doğrulama: 2026-11-30
 - 6563 kapsamındaki ticari ileti onayı ile KVKK açık rızasının ilişkisi için bkz. `teyit-gerekenler.md`.
 
-## 3. Aydınlatma yükümlülüğü
+## 4. Aydınlatma yükümlülüğü
 
 Veri toplanırken kişiye şunlar bildirilir: veri sorumlusunun kimliği, verilerin hangi amaçla işleneceği, kimlere ve hangi amaçla aktarılabileceği, toplama yöntemi ve hukuki sebebi, kişinin Kanun md. 11'deki hakları. Aydınlatma ile açık rıza **ayrı ayrı** yapılmalıdır; tek bir metinde "okudum, onaylıyorum" diye birleştirmek uygun kabul edilmez. Pek çok konuyu bir arada anlatan genel bir "Gizlilik Bildirimi" tek başına aydınlatma yapıldığı veya rıza alındığı anlamına gelmez.
 
 - Kaynak: 6698 sayılı Kanun md. 10; Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ md. 5/1-f (Çerez Rehberi bölüm 9 ve 10.2'de aktarıldığı şekliyle).
 - Doğrulama: 2026-11-30
 
-## 4. İlgili kişinin hakları ve 30 gün
+## 5. İlgili kişinin hakları ve 30 gün
 
 Kişi; verisinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme, silme veya yok etme, aktarıldığı üçüncü kişileri bilme, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz ve zararın giderilmesini isteme haklarına sahiptir. Veri sorumlusu başvuruyu en geç **otuz gün** içinde ve kural olarak ücretsiz sonuçlandırır.
 
 - Kaynak: 6698 sayılı Kanun md. 11 ve md. 13/2.
 - Doğrulama: 2026-11-30
 
-## 5. Çerezler: hangisi rıza ister
+## 6. Çerezler: hangisi rıza ister
 
 KVKK Çerez Rehberi'ne göre:
 
@@ -54,7 +63,7 @@ KVKK Çerez Rehberi'ne göre:
 - Doğrulama: 2026-11-30
 - Rehber kendi kapsamını çerezlerle sınırlar; piksel, parmak izi, local storage, beacon gibi teknolojiler için yönlendirme yapmaz (bölüm 1.2). Reklam pikselleri için bkz. `teyit-gerekenler.md`.
 
-## 6. Yurt dışına aktarım (analiz, reklam ve e-posta araçları)
+## 7. Yurt dışına aktarım (analiz, reklam ve e-posta araçları)
 
 Yurt dışındaki sunucularda çalışan araçlar (analiz, reklam, e-posta, CRM) çoğu zaman yurt dışına veri aktarımı demektir. 2/3/2024 tarihli 7499 sayılı Kanunla değişen md. 9'a göre aktarım şu sırayla mümkündür:
 
@@ -66,7 +75,7 @@ Yurt dışındaki sunucularda çalışan araçlar (analiz, reklam, e-posta, CRM)
 - Doğrulama: 2026-11-30
 - Yurt dışı aktarım yönetmeliğinin ayrıntıları ve standart sözleşme metinleri bu çalışmada açılamadı; bkz. `teyit-gerekenler.md`.
 
-## 7. VERBİS (Veri Sorumluları Sicili)
+## 8. VERBİS (Veri Sorumluları Sicili)
 
 Kişisel veri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan önce sicile kaydolmak zorundadır; Kurul objektif ölçütlerle istisna getirebilir. Kurul kararlarına göre, **yıllık çalışan sayısı 50'den az ve yıllık mali bilanço toplamı 100 milyon TL'den az** olan ve ana faaliyet konusu özel nitelikli kişisel veri işleme olmayan veri sorumluları kayıttan istisnadır (2018/87, 2023/1154 ile değişik). Ana faaliyeti özel nitelikli veri işleme olanlardan çalışan sayısı 10'dan az ve bilanço toplamı 10 milyon TL'den az olanlar da 4/9/2025 tarihli 2025/1572 sayılı kararla istisna kapsamına alındı. Kayıt adresi: https://verbis.kvkk.gov.tr
 
@@ -74,7 +83,7 @@ Kişisel veri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan ö
 - Doğrulama: 2026-11-30
 - İki ölçütün birlikte mi ayrı ayrı mı aranacağına ilişkin sonraki kurul kararı için bkz. `teyit-gerekenler.md`.
 
-## 8. Yaptırımlar
+## 9. Yaptırımlar
 
 Aydınlatma yükümlülüğünü, veri güvenliği yükümlülüklerini, Kurul kararlarını ve VERBİS kayıt-bildirim yükümlülüğünü yerine getirmeyenlere; 2024 değişikliğiyle ayrıca standart sözleşmeyi Kurum'a bildirmeyenlere idari para cezası öngörülür. Kurul'un cezalarına karşı idare mahkemesinde dava açılabilir.
 
@@ -84,6 +93,7 @@ Aydınlatma yükümlülüğünü, veri güvenliği yükümlülüklerini, Kurul k
 
 ## Pazarlama ekibi için kısa kontrol listesi
 
+- Formda yalnız belirtilen amaç için gerekli alanlar mı var; her alanın amacı aydınlatma metninde yazıyor mu?
 - Formda aydınlatma metni ayrı bir bağlantı olarak duruyor, açık rıza ayrı ve boş başlayan bir kutu ile mi alınıyor?
 - Ticari ileti izni (bkz. `iys-ticari-ileti.md`) KVKK onayından ayrı bir kutu mu?
 - Reklam ve pazarlama çerezleri, kullanıcı "Kabul et" demeden çalışmıyor mu? "Reddet" düğmesi "Kabul et" kadar görünür mü?
