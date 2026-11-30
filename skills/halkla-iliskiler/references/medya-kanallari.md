@@ -1,6 +1,6 @@
 # Medya Kanalları: Nereye Öneri Götürülür
 
-Yazılım, uygulama ve e-ticaret PR'ı için *nereye* öneri götürüleceğinin görüşlü bir listesi. Bu, gazeteci tarafıdır. Girişim, yazılım ve yapay zekâ dizinleri (Product Hunt, BetaList ve benzerleri) ayrı bir iştir: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`); farklı amaç, farklı kitle.
+Yazılım, uygulama ve e-ticaret PR'ı için *nereye* öneri götürüleceğinin görüşlü bir listesi. Bu, gazeteci tarafıdır. Girişim, yazılım ve yapay zekâ dizinleri (Product Hunt, BetaList ve benzerleri) ayrı bir iştir: `pazarlama:dizin-kayitlari`; farklı amaç, farklı kitle.
 
 ## Bu liste nasıl kullanılır
 
@@ -156,7 +156,7 @@ Finans, kripto ve sağlık gibi düzenlenmiş alanlarda Türkiye'deki tanıtım 
 
 ## Bu listede olmayanlar (ve nedeni)
 
-- **Product Hunt, BetaList, Indie Hackers:** dizinlerdir, basın değil. `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+- **Product Hunt, BetaList, Indie Hackers:** dizinlerdir, basın değil. `pazarlama:dizin-kayitlari`.
 - **Bülten dağıtım servisleri:** ayrı bir karar; [basin-bulteni.md](basin-bulteni.md).
 - **"Basında biz" rozet satıcıları:** ücretli "medya yayını" satan servisler. Değersiz ve zararlı; okuru yanıltır.
 - **Rastgele "konuk yazı" SEO bağlantı ağları:** Google bunları cezalandırır. Yapma (`pazarlama:baglanti-kazanma`).

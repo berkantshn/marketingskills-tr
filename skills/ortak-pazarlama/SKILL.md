@@ -402,7 +402,7 @@ Uygulama için orijinalin [araç kaydı](https://github.com/coreyhaines31/market
 | Etkileyiciyle ortak kampanya | `pazarlama:etkileyici-pazarlama` |
 | Uygulama mağazası listelemesi | `pazarlama:uygulama-magazasi` |
 | Pazaryeri listelemesi | `pazarlama:pazaryeri-listeleme` |
-| Entegrasyon ve iş ortağı dizinleri | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Entegrasyon ve iş ortağı dizinleri | `pazarlama:dizin-kayitlari` |
 | İş ortağına yönelik satış materyali | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Ortak tanıtım e-postaları | `pazarlama:eposta-akislari` |
 | KVKK, İYS, çekiliş, reklam, marka kullanımı | `pazarlama:pazarlama-mevzuati` |

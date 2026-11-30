@@ -422,7 +422,7 @@ Görselde hukuki risk çoğunlukla burada doğar. Kısa özet (hukuki tavsiye de
 | `pazarlama:seo-denetimi` | Görsel SEO (alt metin, dosya adı, geç yükleme) |
 | `pazarlama:yapisal-veri` | Ürün ve makale yapısal verisindeki görseller |
 | `pazarlama:uygulama-magazasi` | App Store ve Google Play ekran görüntüsü kuralları |
-| `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) | Product Hunt galerisi ve rehber listesi görselleri |
+| `pazarlama:dizin-kayitlari` | Product Hunt galerisi ve rehber listesi görselleri |
 | `pazarlama:pazarlama-mevzuati` | Kişisel veri, reklam, indirim görseli, telif ve marka (`references/telif-ve-marka.md`) |
 
 **[designskills](https://github.com/zstvns/design-skills) kütüphanesi kuruluysa** (İngilizce, ayrı bir paket) görsel işi oraya devret:

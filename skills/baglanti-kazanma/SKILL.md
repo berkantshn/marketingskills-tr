@@ -93,7 +93,7 @@ En üstten başla. İlk dördü çoğu site için en verimli iştir ve yeni içe
 | **Oda, dernek, üniversite ve belediye ilişkileri** | Orta | İlgili ve güvenilir | Gerçek üyelik, sponsorluk ve iş birliği; ayrıntı aşağıda |
 | **Podcast konukluğu** | Orta | Orta, ayrıca dökümlerden yapay zekâ kaynakları | `pazarlama:halkla-iliskiler` |
 | **Veriye dayalı dijital PR ve gazeteci talepleri** | Yüksek | En yüksek tavan | `pazarlama:halkla-iliskiler` |
-| **Rehberler ve lansman siteleri** | Düşük | Yalnız temel | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| **Rehberler ve lansman siteleri** | Düşük | Yalnız temel | `pazarlama:dizin-kayitlari` |
 | **Yorum platformları** | Orta | Yapay zekâ kısa listeleri için yüksek | `pazarlama:tavsiye-programi` |
 | **Topluluklar, forumlar, Ekşi Sözlük, Reddit** | Sürekli | Anılma, nadiren bağlantı | `pazarlama:topluluk-pazarlama`; kendi kimliğinle katıl |
 
@@ -227,7 +227,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Bağlantı kazandıran içerik biçimleri ve varlıklar | `pazarlama:icerik-stratejisi` |
 | Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` |
 | Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` |
-| Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` |
 | Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` |
 | Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` |
 | Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` |

@@ -106,7 +106,7 @@ Bu taktiklerin kendi skill'leri var. Onları kullan, sonuçları burada say.
 |---|---|---|
 | Veriye dayalı dijital PR, gündeme bağlanma (newsjacking), gazeteci talepleri, basın bülteni | `pazarlama:halkla-iliskiler` | Haber sitelerinden ve sektör basınından editoryal bağlantılar; en yüksek tavan ve en çok emek |
 | Podcast konukluğu | `pazarlama:halkla-iliskiler` | Bölüm notu bağlantıları ve yapay zekâ motorlarının erişebildiği dökümler |
-| Girişim, SaaS, yapay zekâ ve MCP rehberleri, yerel rehberler | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) | İlgili bağlantılardan bir temel ve keşfedilme |
+| Girişim, SaaS, yapay zekâ ve MCP rehberleri, yerel rehberler | `pazarlama:dizin-kayitlari` | İlgili bağlantılardan bir temel ve keşfedilme |
 | Google Yorumları, Şikayetvar, pazaryeri yorumları; global B2B için G2 ve Capterra | `pazarlama:tavsiye-programi` | Yapay zekâ motorlarının kısa listeler için kaynak gösterdiği yorum sayfaları. Gerçeğe aykırı yorum yazdırmak yasaktır; bkz. `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir) |
 | Ekşi Sözlük, forumlar, Reddit, Discord, Telegram ve WhatsApp toplulukları | `pazarlama:topluluk-pazarlama` | Motorların eriştiği başlıklarda anılmalar. Kendi kimliğinle katıl ve bağını açıkla; yerleştirilmiş yazılar ve sahte hesaplar platform kurallarını bozar ve silinir |
 | Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` | İş ortaklarının kitlesinden bağlantılar, ilgili karşılıklı bağlantılarla |

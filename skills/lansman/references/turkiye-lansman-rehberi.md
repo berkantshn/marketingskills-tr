@@ -99,4 +99,4 @@ Diğer teknoloji yayınları (ör. ShiftDelete.Net) ve adresleri: `tools/TURKIYE
 - Kitle farklıdır: Product Hunt global erken benimseyenleri, Türk medyası ve toplulukları Türkiye'deki müşteriyi getirir. Türkiye'ye satıyorsan asıl lansmanı Türkçe kanallarda yap; Product Hunt'ı İngilizce arayüzün ve global kitlenin hazır olduğu bir güne koy.
 - İkisini aynı güne koymak ekibi iki ayrı yorum akışı arasında böler. Küçük ekipte ayrı günler daha yönetilebilir.
 - Product Hunt'ta oy istemek ve oya bağlı hediye platform kuralına aykırıdır; Türkiye'de kurayla ödül ayrıca izne bağlıdır. Paylaşırken "deneyip yorum yazar mısın" de.
-- Liste hazırlığı ve diğer global lansman siteleri: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+- Liste hazırlığı ve diğer global lansman siteleri: `pazarlama:dizin-kayitlari`.

@@ -402,7 +402,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 82. **Product Hunt alternatifleri** (Product Hunt Alternatives): Orijinal pakete göre BetaList, Launching Next, AlternativeTo gibi platformlarda lansman yap.
     - Durum: **Uyarlanarak uygulanabilir.** Bu platformlar global kitleye yöneliktir; güncel kabul koşullarını kendi sayfalarından kontrol et. Türkiye'deki kitle için Türk girişim medyası ve dizinler.
-    - Skill: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`), `pazarlama:lansman`
+    - Skill: `pazarlama:dizin-kayitlari`, `pazarlama:lansman`
 
 83. **X'te takip et-paylaş çekilişi** (Twitter Giveaways): Takip veya paylaşım şartlı, etkileşim artıran çekilişler.
     - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Kazananın kurayla belirlendiği kampanya, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; izinsiz çekiliş düzenlemek ve duyurmak yasaktır. Sosyal medyadaki "takip et, paylaş, kazan" kurgularının ayrıntısı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. İzinsiz yol: şartı yerine getirenlerin tamamına hediye vermek (kapsam dışı durumlar aynı dosyada).
@@ -589,7 +589,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 125. **Uygulama pazaryerleri** (App Marketplaces): Orijinal pakete göre Salesforce AppExchange, Shopify App Store gibi uygulama pazaryerlerinde yer al.
      - Durum: **Uyarlanarak uygulanabilir.** Türkiye'deki müşteri için kullandığı e-ticaret altyapısının, pazaryerinin veya muhasebe yazılımının uygulama ve entegrasyon dizinine (varsa) bak; e-ticaret satıcısıysan Trendyol, Hepsiburada gibi pazaryerlerinin kendisi bir dağıtım kanalıdır.
-     - Skill: `pazarlama:pazaryeri-listeleme`, `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`)
+     - Skill: `pazarlama:pazaryeri-listeleme`, `pazarlama:dizin-kayitlari`
 
 126. **YouTube incelemeleri** (YouTube Reviews): YouTuber'ların ürününü incelemesini sağla.
      - Durum: **Uyarlanarak uygulanabilir.** Ücret veya ücretsiz ürün karşılığı yapılan inceleme reklam etiketi taşır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (sosyal medya etkileyicileri).
@@ -601,7 +601,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 128. **Yazılım dizinleri** (Source Platforms): G2, Capterra, GetApp ve benzeri dizinlere kaydol.
      - Durum: **Uyarlanarak uygulanabilir.** Bu dizinler global alıcıya ve yapay zekâ cevaplarına kaynak olarak değerlidir; Türkiye'deki alıcı yorum ve itibarı daha çok Şikayetvar, Google yorumları ve pazaryeri yorumlarında okur.
-     - Skill: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`)
+     - Skill: `pazarlama:dizin-kayitlari`
 
 129. **Yorum siteleri** (Review Sites): Yorum platformlarındaki varlığını aktif yönet.
      - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de Şikayetvar, Google İşletme Profili ve pazaryeri yorumları öne çıkar (adresler `tools/TURKIYE.md` → "Yorum ve itibar"). Sahte yorum yazdırmak yasaktır; teşvikli yorumun sınırı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları), `references/teyit-gerekenler.md`.

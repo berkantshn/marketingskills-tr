@@ -43,7 +43,7 @@ Kanıtın desteklediği kısıtı önceliklendir:
 
 Gerçek dünyadaki ad, herkese açık iletişim bilgileri, müşteriye yönelik saatler, profil kimliği ve eşleşen konum sayfası adresi için tek bir doğru kayıt oluştur. Müşteri gelmiyorsa özel çalışma adresini ayrı tut. Bir kayıt listesini doldurmak için gizli ev adresini asla yayımlama.
 
-Kayıt temizliği çelişen kimlikleri ve müşteriye yönelik bilgileri düzeltmelidir. Müşterilerin gerçekten kullandığı haritaları (Google Haritalar, Yandex Haritalar, Apple Haritalar), yerel rehberleri, meslek odası ve sektör listelerini önceliklendir. Yeni kayıt açmadan önce mevcutları düzelt ve gerçek yinelenenleri desteklenen yollarla birleştir. Bir yazılım ürününün dizin kampanyası için `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`); oradaki lansman ve teşvik kuralları Google'ın yerel yorum politikası değildir.
+Kayıt temizliği çelişen kimlikleri ve müşteriye yönelik bilgileri düzeltmelidir. Müşterilerin gerçekten kullandığı haritaları (Google Haritalar, Yandex Haritalar, Apple Haritalar), yerel rehberleri, meslek odası ve sektör listelerini önceliklendir. Yeni kayıt açmadan önce mevcutları düzelt ve gerçek yinelenenleri desteklenen yollarla birleştir. Bir yazılım ürününün dizin kampanyası için `pazarlama:dizin-kayitlari`; oradaki lansman ve teşvik kuralları Google'ın yerel yorum politikası değildir.
 
 ## Yorum kazan ve yanıtla
 

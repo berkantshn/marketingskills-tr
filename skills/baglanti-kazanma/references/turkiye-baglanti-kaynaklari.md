@@ -88,7 +88,7 @@ Belediyeler (`.bel.tr`), kalkınma ajansları, destek kuruluşları ve diğer ka
 
 - **Google İşletme Profili:** Yerel aramada ve haritada görünürlük; web sitesi alanını doldur. Yerel SEO için `pazarlama:seo-denetimi` (bkz. `references/yerel-seo.md`).
 - **Diğer haritalar:** Yandex Haritalar ve Apple Haritalar gibi servislerdeki işletme kayıtları tutarlı ad, adres ve telefon için önemlidir.
-- **Sektör rehberleri:** Konusu dar, düzenlenen ve gerçekten ziyaret edilen rehberler (ör. bir meslek odasının üye rehberi, bir sektör portalının firma listesi) temel bağlantılar sağlar. Herkesi kabul eden, içeriği olmayan "firma rehberi" sitelerine toplu kayıt yapma; Google düşük kaliteli rehberlere bağlantı eklemeyi bağlantı spam'i örnekleri arasında sayar. Rehber seçimi ve kayıt süreci için `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+- **Sektör rehberleri:** Konusu dar, düzenlenen ve gerçekten ziyaret edilen rehberler (ör. bir meslek odasının üye rehberi, bir sektör portalının firma listesi) temel bağlantılar sağlar. Herkesi kabul eden, içeriği olmayan "firma rehberi" sitelerine toplu kayıt yapma; Google düşük kaliteli rehberlere bağlantı eklemeyi bağlantı spam'i örnekleri arasında sayar. Rehber seçimi ve kayıt süreci için `pazarlama:dizin-kayitlari`.
 - **Pazaryeri mağaza sayfaları:** Trendyol, Hepsiburada, n11 gibi pazaryerlerinin mağaza sayfalarında dış siteye bağlantı verilip verilemeyeceği her pazaryerinin satıcı kurallarına bağlıdır; bağlantı aramadan önce kontrol et. Asıl değerleri, marka adıyla aramada ve yapay zekâ cevaplarında anılmadır. Mağaza düzeni için `pazarlama:pazaryeri-listeleme`.
 
 ## Topluluklar ve Türkçe Vikipedi

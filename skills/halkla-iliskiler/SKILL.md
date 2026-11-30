@@ -78,7 +78,7 @@ Dört mod var. Çoğu ekip birine yüklenir; en az üçünü çalıştır.
 
 **Basın bülteni yazmak ve nereye dağıtacağını seçmek** (kendi basın odan, Türkiye'deki dağıtım servisleri, haber ajansları, global dağıtım servisleri): [references/basin-bulteni.md](references/basin-bulteni.md). Bülten bir kayıttır; tek başına nadiren haber getirir.
 
-**Nereye öneri götürülür** (Türk medyası türleri, haber ajansları, girişim ve sektör medyası, podcast ve bültenler, yurt dışı medya): [references/medya-kanallari.md](references/medya-kanallari.md). Girişim ve yazılım dizinleri ayrı bir iştir: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+**Nereye öneri götürülür** (Türk medyası türleri, haber ajansları, girişim ve sektör medyası, podcast ve bültenler, yurt dışı medya): [references/medya-kanallari.md](references/medya-kanallari.md). Girişim ve yazılım dizinleri ayrı bir iştir: `pazarlama:dizin-kayitlari`.
 
 **Ayarlanmış bir podcast konukluğuna hazırlık:** [references/podcast-konuklugu.md](references/podcast-konuklugu.md). Bölümler yazıya dökülür ve yapay zekâ asistanlarınca kaynak gösterilir; iyi bir konukluk yıllarca yapay zekâ cevaplarında birikir, hazırlık bu yüzden yapay zekâ görünürlüğü işidir (`pazarlama:yapay-zeka-seo`).
 
@@ -222,7 +222,7 @@ Kısa özetler bilgi amaçlıdır, hukuki tavsiye değildir; kaynak ve ayrıntı
 | Yapay zekâ cevaplarında kaynak gösterilmek | `pazarlama:yapay-zeka-seo` |
 | Yorumlara cevap ve itibar sınıflandırması | `pazarlama:tavsiye-programi` |
 | Bülten ve öneri metninde dil, yapay zekâ kokusu | `pazarlama:metin-yazarligi` |
-| Girişim ve yazılım dizinleri | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Girişim ve yazılım dizinleri | `pazarlama:dizin-kayitlari` |
 | Müşteri adaylarına soğuk erişim | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
 | KVKK, ticari ileti, reklam, telif ve marka | `pazarlama:pazarlama-mevzuati` |
 

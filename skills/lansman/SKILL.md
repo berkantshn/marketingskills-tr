@@ -230,7 +230,7 @@ Ay ay dönemler ve sektör takvimi: `pazarlama:icerik-stratejisi` → `reference
 
 ## Product Hunt lansmanı
 
-Product Hunt erken benimseyenlere ulaşmak için güçlü olabilir; ama sihir değildir, hazırlık ister. Kitlesi globaldir; yalnız Türkiye'deki müşteriye satıyorsan Türk girişim medyası ve sektör topluluklarıyla birlikte planla. Liste hazırlığı, görseller ve diğer lansman siteleri (BetaList, Hacker News gibi) için ayrıntılı oyun planı: `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+Product Hunt erken benimseyenlere ulaşmak için güçlü olabilir; ama sihir değildir, hazırlık ister. Kitlesi globaldir; yalnız Türkiye'deki müşteriye satıyorsan Türk girişim medyası ve sektör topluluklarıyla birlikte planla. Liste hazırlığı, görseller ve diğer lansman siteleri (BetaList, Hacker News gibi) için ayrıntılı oyun planı: `pazarlama:dizin-kayitlari`.
 
 **Artıları:** teknolojiye yatkın erken benimseyen kitle, güvenilirlik artışı (özellikle günün ürünü olursa), olası basın haberi ve geri bağlantılar.
 **Eksileri:** iyi sıralanmak çok rekabetçi, trafik sıçraması kısa ömürlü, ciddi ön hazırlık gerekir.
@@ -388,7 +388,7 @@ Duyuruyu "sen" veya "siz" ile, işletme bilgisi dosyasındaki **Hitap** kararın
 | Sosyal medya duyuruları, geliştirme paylaşımı | `pazarlama:sosyal-medya` |
 | Uygulama lansmanı ve mağaza öne çıkarma | `pazarlama:uygulama-magazasi` |
 | Lansman fiyatı ve teklifi | `pazarlama:fiyatlandirma`, `pazarlama:teklif-tasarimi` |
-| Product Hunt ve dizin kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Product Hunt ve dizin kayıtları | `pazarlama:dizin-kayitlari` |
 | Basın bülteni ve medya ilişkileri | `pazarlama:halkla-iliskiler` |
 | Lansman için satış materyali | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Lansmanı da içeren yıllık plan | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |

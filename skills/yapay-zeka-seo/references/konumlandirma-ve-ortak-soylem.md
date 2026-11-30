@@ -62,7 +62,7 @@ Kurallar:
 - Bu, elindeki en ucuz değişikliklerden biri: zaten sahip olduğun profillerde bir öğleden sonralık düzenleme.
 - Türkçe ve İngilizce profiller aynı şeyi söylesin; biri eski konumlandırmada kaldıysa model ikisini karıştırabilir.
 
-Yorum toplama yöntemi için `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`). Yorum toplarken uyulacak kurallar için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları; hukuki tavsiye değildir).
+Yorum toplama yöntemi için `pazarlama:dizin-kayitlari`. Yorum toplarken uyulacak kurallar için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları; hukuki tavsiye değildir).
 
 ---
 

@@ -247,7 +247,7 @@ Kampanya fikirleri (77, 80, 84) Türkiye takvimine göre planlanır: Ramazan ve 
 | Ortak pazarlama ve entegrasyon ortakları (56-63) | `pazarlama:ortak-pazarlama` |
 | Etkinlikler ve fuarlar (65-72) | `pazarlama:etkinlikler` |
 | Basın ve halkla ilişkiler (59, 73-76) | `pazarlama:halkla-iliskiler` |
-| Dizinler ve lansman platformları (82, 128) | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Dizinler ve lansman platformları (82, 128) | `pazarlama:dizin-kayitlari` |
 | Tekrarlanan büyüme döngüleri | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
 | Hedef hesap listesi ve doğrudan posta hedefleri (121) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
 | Uygulama mağazası (124) | `pazarlama:uygulama-magazasi` |
