@@ -60,7 +60,7 @@ Bu rehberi yük komisyoncuları ve taşıma organizatörleri, 3PL ve e-ticaret d
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Yetki belgesi:** Türkiye'de eşya taşımacılığı ve taşıma organizatörlüğü faaliyetleri yetki belgesi düzenine bağlı olabilir; bir komisyoncu veya acente modelini, gerekli belge olmadan kopyalama. Hangi faaliyetin hangi belgeyi gerektirdiği mevzuat skill'inde işlenmiyor; Ulaştırma ve Altyapı Bakanlığı'nın güncel düzenlemesini ve hukukçuyu kontrol et.
+- **Yetki belgesi:** Türkiye'de eşya taşımacılığı ve taşıma organizatörlüğü faaliyetleri yetki belgesi düzenine bağlı olabilir; bir komisyoncu veya acente modelini, gerekli belge olmadan kopyalama. Hangi faaliyetin hangi belgeyi gerektirdiği mevzuat skill'inde işlenmiyor; Ulaştırma ve Altyapı Bakanlığı'nın güncel düzenlemesini ve hukukçuyu kontrol et. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **Yükü izinsiz devretme ve kimlik kullanımı:** Yükü izinsiz başka taşıyıcıya devretmek ve başka bir şirketin kimliğini kullanmak dolandırıcılık riski taşır; bunlara dayanan bir "kapasite kısayolunu" kopyalama.
 - **Sürücü alım ilanları:** Ücret iddiaları doğru olmalıdır; adaylara tanıtım SMS'i göndermek onay ister (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`), aday verileri kişisel veridir (`references/kvkk.md`).
 - **Gönderici iddiaları:** İhalelerde ve reklamlarda zamanında teslim ve hasar oranı iddiaları kanıt ister: `references/reklam-ve-etkileyici.md`.

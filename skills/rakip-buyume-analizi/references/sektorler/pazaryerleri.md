@@ -61,7 +61,7 @@ Bu rehberi iki veya çok taraflı pazaryerleri ve gig (iş başı çalışma) pl
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Çalışan mı, bağımsız mı:** Gig platformlarında arz tarafının çalışan mı bağımsız hizmet veren mi sayılacağı iş ve sosyal güvenlik hukukunun konusudur ve ülkeye göre değişir. Bir arz modelini kopyalamak bu riski de taşıyabilir; mevzuat skill'inde işlenmiyor, hukukçuya danış.
+- **Çalışan mı, bağımsız mı:** Gig platformlarında arz tarafının çalışan mı bağımsız hizmet veren mi sayılacağı iş ve sosyal güvenlik hukukunun konusudur ve ülkeye göre değişir. Bir arz modelini kopyalamak bu riski de taşıyabilir; mevzuat skill'inde işlenmiyor, hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **İzinler:** Bazı hizmetler ve kiralamalar izin ister; Türkiye'de konutların turizm amaçlı kiralanması izin belgesine bağlıdır ve izinsiz ilanlara aracılık eden platformlara da yaptırım öngörülmüştür ([konaklama-seyahat.md](konaklama-seyahat.md)). Taşınmaz ilanlarında platformların doğrulama yükümlülükleri vardır ([gayrimenkul.md](gayrimenkul.md)).
 - **Aracı hizmet sağlayıcı yükümlülükleri:** Türkiye'de pazaryerinin ön bilgilendirme, fiyat gösterimi, indirim ve yorum kurallarında satıcıyla birlikte sorumlulukları vardır; vergi kesintisi gibi yükümlülükler de doğar: `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`, `references/indirim-ve-fiyat.md`.
 - **Ücret gösterimi:** Fiyat vergiler dâhil toplam fiyat olarak gösterilir; ücret yapısını toplam fiyatla kopyala: `references/reklam-ve-etkileyici.md` (fiyat bilgisi içeren reklamlar).

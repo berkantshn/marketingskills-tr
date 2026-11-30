@@ -61,7 +61,7 @@ Onayla, kullanıcının gerçek kimliğiyle ve kullanıcının bütçesi içinde
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Ürün uygunluğu ve piyasaya arz:** Türkiye'de elektronik ve telsizli cihazların satışa sunulması uygunluk işaretleme ve ilgili kurumların kurallarına tabi olabilir. Ön siparişe başlamadan önce ürünün piyasaya arz şartlarını bir uzmandan veya ilgili kurumdan teyit et; mevzuat skill'i bu konuyu ayrıca işlemiyor.
+- **Ürün uygunluğu ve piyasaya arz:** Türkiye'de elektronik ve telsizli cihazların satışa sunulması uygunluk işaretleme ve ilgili kurumların kurallarına tabi olabilir. Ön siparişe başlamadan önce ürünün piyasaya arz şartlarını bir uzmandan veya ilgili kurumdan teyit et; mevzuat skill'i bu konuyu ayrıca işlemiyor. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **Teslim süresi ve ön sipariş:** Mesafeli satışta teslim süresi ve cayma hakkı kuralları ön sipariş tarihlerinin gerçek olmasını gerektirir: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`.
 - **Kitle fonlaması platform kuralları:** Platformların donanım projelerinde çalışan prototip ve görsel kuralları vardır (orijinal pakete göre Kickstarter, donanımda çalışan prototip ister ve bitmiş ürünle karıştırılabilecek gerçekçi görselleri yasaklar). Kampanya yapısını o kurallar içinde kopyala; platformun hangi ülkelerden proje kabul ettiğini güncel sayfasından kontrol et.
 - **Garanti:** Garanti belgesi ve satış sonrası hizmet kuralları için bir hukukçudan veya mali müşavirden teyit al; rakibin garanti dilini kopyalama.

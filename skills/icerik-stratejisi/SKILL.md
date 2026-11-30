@@ -129,7 +129,7 @@ Yüksek niyetli sorgular ve ürün benimsemesi birlikte gelir.
 - "Sosyal medya içerik takvimi şablonu", "stok takip excel şablonu", "teklif formu örneği" gibi aramaları hedefle
 - Şablon ürün olmadan da işe yaramalı
 - Ürünün şablonu nasıl kolaylaştırdığını göster
-- Hukuki belge şablonu (sözleşme, aydınlatma metni) yayımlayacaksan bir hukukçuya kontrol ettir ve "hukuki tavsiye değildir" notu ekle
+- Hukuki belge şablonu (sözleşme, aydınlatma metni) yayımlayacaksan bir hukukçuya kontrol ettir ve "hukuki tavsiye değildir" notu ekle (sorumluluk sorusu: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "İçerik takvimi sınır durumları")
 
 Şablon veya rehberi e-posta karşılığında veriyorsan: `pazarlama:lead-miknatisi`.
 

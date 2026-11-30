@@ -62,9 +62,9 @@ Bu rehberi bayiler ve bayi grupları, otomobil üreticileri ve distribütörler,
 ## Kopyalamayı sınırlayan kurallar
 
 - **Fiyat ve kampanya reklamı:** Reklamda gösterilen fiyat, indirim ve "kampanya" dili Türkiye'deki fiyat gösterimi ve indirim kurallarına tabidir: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`.
-- **Taşıt kredisi ve taksit reklamı:** Faiz oranı, taksit tutarı veya "sıfır faiz" içeren reklamlar finansal ürün reklamıdır; Türkiye'de ayrı ve sıkı kurallara tabi olabilir. Mevzuat skill'i bu konuyu ayrıca işlemiyor; kopyalamadan önce bir hukukçuya danış. Finans tarafı için [finans.md](finans.md).
+- **Taşıt kredisi ve taksit reklamı:** Faiz oranı, taksit tutarı veya "sıfır faiz" içeren reklamlar finansal ürün reklamıdır; Türkiye'de ayrı ve sıkı kurallara tabi olabilir. Mevzuat skill'i bu konuyu ayrıca işlemiyor; kopyalamadan önce bir hukukçuya danış. Finans tarafı için [finans.md](finans.md). Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 - **Marka ve ortak reklam kuralları:** Üretici veya distribütörün bayi reklamı için koyduğu kurallar, bayinin ne söyleyip gösterebileceğini sınırlar.
-- **İkinci el araç ticareti:** Türkiye'de ikinci el araç ticareti ayrı kurallara (yetki belgesi gibi) tabi olabilir; güncel durumu Ticaret Bakanlığı'ndan ve bir hukukçudan teyit et.
+- **İkinci el araç ticareti:** Türkiye'de ikinci el araç ticareti ayrı kurallara (yetki belgesi gibi) tabi olabilir; güncel durumu Ticaret Bakanlığı'ndan ve bir hukukçudan teyit et. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

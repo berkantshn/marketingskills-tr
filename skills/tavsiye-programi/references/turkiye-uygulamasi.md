@@ -76,7 +76,7 @@ Bekleme süresini kendi iade ve cayma süreçlerine göre belirle; mesafeli sat�
 
 ### Nakde çevrilebilen bakiye
 
-Başka yerlerde harcanabilen, başkasına aktarılabilen veya paraya çevrilebilen bir cüzdan bakiyesi, ödeme hizmetleri ve elektronik para mevzuatına dokunabilir. Bu konu `pazarlama-mevzuati` skill'inde yok. Güvenli yol: ödülü yalnız kendi ürününde harcanan kredi veya puan olarak vermek; nakde çevrilebilir cüzdan tasarlamadan önce hukukçuya sormak.
+Başka yerlerde harcanabilen, başkasına aktarılabilen veya paraya çevrilebilen bir cüzdan bakiyesi, ödeme hizmetleri ve elektronik para mevzuatına dokunabilir. Bu konu `pazarlama-mevzuati` skill'inde yalnız teyit listesinde (`references/teyit-gerekenler.md`, "Çok seviyeli tavsiye ve nakde çevrilebilir bakiye"). Güvenli yol: ödülü yalnız kendi ürününde harcanan kredi veya puan olarak vermek; nakde çevrilebilir cüzdan tasarlamadan önce hukukçuya sormak.
 
 ---
 
@@ -105,7 +105,7 @@ Cevapları ortaklık koşullarındaki "vergi ve belge" maddesine işle ve ortakl
 | Davet koduyla ödül kazanan sıradan müşteri, kodunu herkese açık paylaşıyor | Kapsama girip girmediği teyit gerektirir | Ödül aldığını belirtmesini öner; kampanya koşullarına yaz |
 | Müşteri kodunu yalnız arkadaşına özelden gönderiyor | Kişisel ileti | Ek bir şey gerekmez |
 
-Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (etkileyici kuralları, örtülü reklam, ortak sorumluluk), `references/teyit-gerekenler.md` (kılavuzun güncel hâli, başka etiketlerin yeterliliği). Hukuki tavsiye değildir. Etkileyici sözleşmeleri ve denetimi için `pazarlama:etkileyici-pazarlama`.
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (etkileyici kuralları, örtülü reklam, ortak sorumluluk), `references/teyit-gerekenler.md` ("Etkileyici kılavuzunun güncel hâli", "Reklam açıklama yükümlülüğünün sınırları"). Hukuki tavsiye değildir. Etkileyici sözleşmeleri ve denetimi için `pazarlama:etkileyici-pazarlama`.
 
 Ortaklara verilecek malzemedeki iddialar da reklamdır: doğrulanabilir iddiaların kanıtı reklam verende olmalı, rakip adı ve logosu karşılaştırmada kullanılmamalı, "son gün" gibi aciliyet ifadeleri gerçek olmalı.
 
@@ -154,12 +154,12 @@ Uygulama içi kredi, premium süre veya özellik açma gibi ödüller ve uygulam
 
 ## Teyit gerektiren konular
 
-Aşağıdakiler `pazarlama-mevzuati` skill'inde yer almıyor veya orada belirsiz olarak işaretli. Skill bu konularda kesin hüküm vermez; kullanıcıya "teyit gerektiriyor" der ve hukukçuya veya mali müşavire yönlendirir:
+Aşağıdakiler `pazarlama-mevzuati` skill'inin `references/teyit-gerekenler.md` dosyasında açık soru olarak duruyor (parantezde madde başlığı). Skill bu konularda kesin hüküm vermez; kullanıcıya "teyit gerektiriyor" der ve hukukçuya veya mali müşavire yönlendirir:
 
-- İşletmenin sisteminden, tavsiye edenin verdiği arkadaş iletişim bilgisine giden davet iletisinin İYS ve KVKK açısından durumu
-- Davet koduyla ödül kazanan sıradan müşterinin herkese açık paylaşımında reklam etiketi gerekip gerekmediği
-- Önceden ilan edilen şarta göre kazananı belirleyen "en çok davet eden" yarışmalarının çekiliş iznine tabi olup olmadığı
-- Kişilere ödenen tavsiye ödülü ve ortaklık komisyonunun vergi, kesinti ve belge düzeni
-- Çok katmanlı tavsiye ve alt ortak yapılarının piramit satış yasağıyla ilişkisi
-- Nakde çevrilebilen veya devredilebilen cüzdan bakiyesinin ödeme hizmetleri mevzuatıyla ilişkisi
-- Gerçek bir alıcının yorumu karşılığında teşvik vermenin tüketici ve reklam mevzuatındaki durumu
+- İşletmenin sisteminden, tavsiye edenin verdiği arkadaş iletişim bilgisine giden davet iletisinin İYS ve KVKK açısından durumu ("Mesaj türü sınır durumları")
+- Davet koduyla ödül kazanan sıradan müşterinin herkese açık paylaşımında reklam etiketi gerekip gerekmediği ("Reklam açıklama yükümlülüğünün sınırları")
+- Önceden ilan edilen şarta göre kazananı belirleyen "en çok davet eden" yarışmalarının çekiliş iznine tabi olup olmadığı ("Şarta bağlı tavsiye yarışmaları")
+- Kişilere ödenen tavsiye ödülü ve ortaklık komisyonunun vergi, kesinti ve belge düzeni ("Bireylere yapılan ödemelerde vergi ve belge")
+- Çok katmanlı tavsiye ve alt ortak yapılarının piramit satış yasağıyla ilişkisi ("Çok seviyeli tavsiye ve nakde çevrilebilir bakiye")
+- Nakde çevrilebilen veya devredilebilen cüzdan bakiyesinin ödeme hizmetleri mevzuatıyla ilişkisi ("Çok seviyeli tavsiye ve nakde çevrilebilir bakiye")
+- Gerçek bir alıcının yorumu karşılığında teşvik vermenin tüketici ve reklam mevzuatındaki durumu ("Gerçek yorumlar için teşvik")

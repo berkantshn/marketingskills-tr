@@ -60,8 +60,8 @@ Bu rehberi hedef insanlara bakım hizmeti veriyorsa yükle: yaşlı bakım ve hu
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Yönlendirme karşılığı ödeme:** Hasta veya bakım alanı yönlendirmesi karşılığında ödeme yapmak, sağlık hizmetlerinde ciddi hukuki risk taşıyabilir. Bu modeli kurmadan veya kopyalamadan önce bir hukukçuya danış; mevzuat skill'i bu konuyu ayrıca işlemiyor.
-- **İzin ve ünvan:** İzin almamış bir işletmenin kendini izin gerektiren bir ünvanla ("huzurevi", "kreş", "evde sağlık hizmeti" gibi) tanıtması sorun yaratabilir. Hedefin kullandığı ünvanı kendin kullanmadan önce gerekli izni teyit et.
+- **Yönlendirme karşılığı ödeme:** Hasta veya bakım alanı yönlendirmesi karşılığında ödeme yapmak, sağlık hizmetlerinde ciddi hukuki risk taşıyabilir. Bu modeli kurmadan veya kopyalamadan önce bir hukukçuya danış; mevzuat skill'i bu konuyu ayrıca işlemiyor. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+- **İzin ve ünvan:** İzin almamış bir işletmenin kendini izin gerektiren bir ünvanla ("huzurevi", "kreş", "evde sağlık hizmeti" gibi) tanıtması sorun yaratabilir. Hedefin kullandığı ünvanı kendin kullanmadan önce gerekli izni teyit et. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 - **Sağlık verisi ve gizlilik:** Sağlık bilgisi KVKK'da özel nitelikli kişisel veri sayılabilir; reklam piksellerine bu tür veri gitmemeli. Çocukların fotoğrafları ve hikâyeleri ebeveyn izni ister. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`.
 - **Yorumlar:** Aileler çoğu zaman bakım alan kişi adına yorum yazar. İndirim karşılığında yorum isteme ve satın alma doğrulaması olmayan yorumları reklamda kullanma: `references/reklam-ve-etkileyici.md` (yorum ve puan kuralları).
 - Bunlar özettir, hukuki tavsiye değildir.

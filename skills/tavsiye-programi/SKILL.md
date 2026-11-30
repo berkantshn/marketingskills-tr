@@ -165,16 +165,16 @@ Aşağıdakiler kısa özettir; kurallar ve kaynakları `pazarlama:pazarlama-mev
 ### Davet iletisini kim gönderiyor?
 
 - **Tavsiye eden kendi telefonundan veya e-postasından paylaşırsa** (paylaş düğmesi, kopyalanan bağlantı), ileti onun kişisel iletisidir.
-- **İşletmenin sistemi, tavsiye edenin girdiği arkadaş numarasına veya e-postasına ileti gönderirse**, gönderen işletme olur ve içerik tanıtım taşıdığı için ticari elektronik ileti sayılma riski yüksektir. Alıcının İYS'de onayı yoksa bu gönderim risklidir. Ayrıca arkadaşın iletişim bilgisi, ona aydınlatma yapılmadan işlenmiş olur (KVKK). Bu durum mevzuatta tek tek sayılmıyor; teyit gerektirir. Güvenli yol: arkadaş bilgisi toplama, paylaşımı tavsiye edene bırak.
+- **İşletmenin sistemi, tavsiye edenin girdiği arkadaş numarasına veya e-postasına ileti gönderirse**, gönderen işletme olur ve içerik tanıtım taşıdığı için ticari elektronik ileti sayılma riski yüksektir. Alıcının İYS'de onayı yoksa bu gönderim risklidir. Ayrıca arkadaşın iletişim bilgisi, ona aydınlatma yapılmadan işlenmiş olur (KVKK). Bu durum mevzuatta tek tek sayılmıyor; teyit gerektirir (`references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). Güvenli yol: arkadaş bilgisi toplama, paylaşımı tavsiye edene bırak.
 - **Mevcut müşterilere program duyurusu ve hatırlatmalar** ticari iletidir; yalnız İYS'de onayı olanlara gönderilir. "Siparişiniz kargoda" gibi bilgilendirme iletisine davet kodu eklemek, onu onay gerektiren ticari iletiye çevirir. Siteye veya uygulamaya konan davet alanı (teşekkür sayfası, profil ekranı) ileti değildir.
 
-Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`; belirsiz ileti türleri için `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`; belirsiz ileti türleri için `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir.
 
 ### Ödül kurayla mı veriliyor?
 
 - "Davet eden herkes çekilişe katılır", "her davet bir çekiliş hakkı" gibi kurgular, katılım ücretsiz olsa bile kural olarak Milli Piyango İdaresi'nden **çekiliş izni** ister; izin gelmeden duyurulmaz.
 - "Şartı sağlayan **herkese** ödül" (her başarılı davete 100 TL kredi) kurayla dağıtım değildir; bu tür kurgular izin kapsamı dışında kalabilir.
-- "En çok davet eden ilk üç kişi kazanır" gibi önceden ilan edilen şartlara göre seçim yapan yarışmaların durumu kurgunun ayrıntısına bağlıdır; teyit et.
+- Kazananların kura yerine önceden ilan edilen şartlara göre seçildiği yarışmalar mevzuat dosyasında izin gerektirmeyen durumlar arasında sayılır (`references/cekilis-ve-kampanya.md`, izin gerekmeyen durumlar bölümü). "En çok davet eden ilk üç kişi kazanır" gibi bir yarışmanın satışı artırma amacı taşıdığında da bu kapsamda kalıp kalmadığı ve eşitlikte kazananın kurayla belirlenmesi teyit bekliyor (`references/teyit-gerekenler.md`, "Şarta bağlı tavsiye yarışmaları"); eşitlikte kura kullanma.
 - Nakit ödüllü kampanyaların durumu ayrıca teyit gerektirir; güvenli yol nakit dışı ödül.
 
 Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
@@ -190,7 +190,7 @@ Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, 
 - Davet koduyla ödül kazanan sıradan bir müşterinin sosyal medya paylaşımının bu kapsama girip girmediği teyit gerektirir. Güvenli yol: kodu herkese açık paylaşacak müşteriye de ödül aldığını belirtmesini önermek.
 - Marka, ortak ve etkileyiciyle birlikte sorumludur; etiket kuralını sözleşmeye yaz ve yayından önce kontrol et.
 
-Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları"). Hukuki tavsiye değildir.
 
 ### Kişiye ödenen ödül ve komisyonda vergi
 

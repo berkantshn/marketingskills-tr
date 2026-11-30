@@ -63,7 +63,7 @@ Bu rehberi üreticiler, sanayiye mal ve hizmet satan B2B tedarikçiler, parça v
 ## Kopyalamayı sınırlayan kurallar
 
 - **İhracat kontrolleri:** Savunma ve çift kullanımlı ürünlerde teknik verinin yayımlanması veya yurt dışına gönderilmesi ihracat kontrolüne tabi olabilir. Kontrole tabi ürünler için CAD indirme taktiğini kopyalama; ilgili kurumların güncel düzenlemesini ve hukukçuyu kontrol et.
-- **Ürün iddiaları:** Güvenlik, performans ve belge iddiaları kanıt ister; CE, TSE ve diğer işaretlerin kullanım kuralları vardır. "Yerli üretim" ve benzeri menşe iddiaları gerçeğe dayanmalıdır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Menşe ve yerli malı belgelerine özgü kurallar mevzuat skill'inde işlenmiyor; hukukçuya danış.
+- **Ürün iddiaları:** Güvenlik, performans ve belge iddiaları kanıt ister; CE, TSE ve diğer işaretlerin kullanım kuralları vardır. "Yerli üretim" ve benzeri menşe iddiaları gerçeğe dayanmalıdır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Menşe ve yerli malı belgelerine özgü kurallar mevzuat skill'inde işlenmiyor; hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **Distribütör sözleşmeleri** doğrudan çevrim içi satışı veya fiyatı kısıtlayabilir; rakibin alıcıya doğrudan satış taktiği kullanıcının kendi kanal sözleşmelerini bozabilir. Bu sözleşmelerdeki kısıtların rekabet hukuku boyutu için hukukçu.
 - **Kamu sözleşmeleri:** Kamu idarelerinin adını veya logosunu "referansımız" diye kullanmadan önce sözleşmedeki tanıtım hükümlerini oku; orijinal pakete göre ABD'de birçok sözleşme bunu sınırlar.
 - Bunlar özettir, hukuki tavsiye değildir.

@@ -10,7 +10,7 @@ Bu dosya iki şey verir: kitleye göre Türkiye'de işe yarayabilecek lead magne
 
 ### E-ticaret
 
-E-ticarette en yaygın "lead magnet" ilk sipariş indirim kodudur. İşe yarar, ama marjı yer ve kişiyi indirim beklemeye alıştırır. İçerik temelli bir mıknatıs, aynı e-postayı indirim vermeden toplayabilir ve iade oranını da düşürebilir. İndirim kodu kullanacaksan pencere kurgusu için `pazarlama:acilir-pencereler`, teklifin kendisi için `pazarlama:teklif-tasarimi`; onay karşılığı indirim sunmanın mevzuattaki yeri teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`).
+E-ticarette en yaygın "lead magnet" ilk sipariş indirim kodudur. İşe yarar, ama marjı yer ve kişiyi indirim beklemeye alıştırır. İçerik temelli bir mıknatıs, aynı e-postayı indirim vermeden toplayabilir ve iade oranını da düşürebilir. İndirim kodu kullanacaksan pencere kurgusu için `pazarlama:acilir-pencereler`, teklifin kendisi için `pazarlama:teklif-tasarimi`; onay karşılığı indirim sunmanın mevzuattaki yeri teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları").
 
 | Fikir | Kategori | Neden işe yarar |
 |-------|----------|-----------------|
@@ -50,7 +50,7 @@ Uygulamada e-posta toplamak çoğu zaman ikinci plandadır; asıl hedef indirme,
 | Aylık bütçe tablosu şablonu | Kişisel finans (finans düzenlenmiş bir alandır; yatırım tavsiyesi verme) |
 | Bebek uyku ve beslenme takip kâğıdı | Ebeveyn uygulamaları |
 
-Uygulama içi bildirimle yapılan tanıtımın hangi onaya tabi olduğu teyit bekliyor (`references/teyit-gerekenler.md`). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`, uygulama içi ilk kullanım için `pazarlama:ilk-kullanim`.
+Uygulama içi bildirimle yapılan tanıtımın hangi onaya tabi olduğu teyit bekliyor (`references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`, uygulama içi ilk kullanım için `pazarlama:ilk-kullanim`.
 
 ### Yerel hizmet işletmeleri
 

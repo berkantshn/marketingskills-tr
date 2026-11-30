@@ -63,7 +63,7 @@ Netleştirilecekler:
 
 Üretici hesabından reklam yayınlamanın teknik kurulumu: `pazarlama:reklam-yonetimi` (Meta ortaklık reklamları: `references/meta-karar-sistemi.md`) ve `pazarlama:reklam-kreatifi` (`references/platform-ozellikleri.md`, `references/kreatif-inceleme-sayfasi.md`). Reklamda kullanılan üretici içeriği de reklamdır ve etiket kuralı geçerlidir.
 
-**Telif ve fikrî haklar:** Bu konu `pazarlama-mevzuati` skill'inde henüz yer almıyor. Kullanım hakkının nasıl devredileceği veya lisanslanacağı, kapsamının nasıl yazılacağı ve yazılı biçim şartları için hukukçuya danış.
+**Telif ve fikrî haklar:** Bu konu `pazarlama-mevzuati` skill'inde yalnız teyit listesinde yer alıyor (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"). Kullanım hakkının nasıl devredileceği veya lisanslanacağı, kapsamının nasıl yazılacağı ve yazılı biçim şartları için hukukçuya danış.
 
 ## Münhasırlık
 
@@ -78,7 +78,7 @@ Münhasırlık maddesinin geçerliliği ve sınırları için hukukçuya danış
 
 - Üreticinin adı, görüntüsü ve sesi kişisel veridir ve kişilik haklarıyla korunur. Reklamda ve uzun süreli kullanımda ayrı ve açık izin al, izni saklanabilir biçimde kaydet (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; adı ve fotoğrafıyla reklamda kullanım için hukuki sebep sorusu: `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
 - Ödeme için alınan kimlik, vergi ve banka bilgileri için aydınlatma yap; yalnız gereken bilgiyi iste, erişimi sınırla.
-- Üreticinin sesini veya görüntüsünü yapay zekâyla çoğaltmak, kurgu dışında değiştirmek veya yeni içerik üretmek ayrıca yazılı izin gerektirir; konu mevzuat skill'inde yok, hukukçuya danış. Video tarafı için `pazarlama:video`.
+- Üreticinin sesini veya görüntüsünü yapay zekâyla çoğaltmak, kurgu dışında değiştirmek veya yeni içerik üretmek ayrıca yazılı izin gerektirir; konu teyit listesinde (`references/teyit-gerekenler.md`, "Yapay zekâ üretimi içerik, ses ve yüz klonlama, kişilik hakları"), hukukçuya danış. Video tarafı için `pazarlama:video`.
 - Üretici reşit değilse sözleşme, izin ve ödeme velisiyle yürür; hukukçuya danış.
 
 ## Ödeme, belge ve vergi: mali müşavire sorulacaklar

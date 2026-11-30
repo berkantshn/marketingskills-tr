@@ -4,7 +4,7 @@ Bu rehberi hedef bir klinik, muayenehane, ağız ve diş sağlığı merkezi, de
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Türkiye'de sağlık hizmetlerinin, ilaçların, tıbbi cihazların ve sağlık beyanlı ürünlerin tanıtımı ve reklamı ciddi biçimde kısıtlanmıştır; kurallar hizmetin ve ürünün türüne göre değişir ve ilgili kurumlar (ör. Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu) tarafından belirlenir. Rakibin reklamlarını, öncesi-sonrası paylaşımlarını veya içerik üreticisi iş birliklerini "biz de yapalım" diye okuma: rakip kurallara aykırı davranıyor olabilir. Her taktikten önce `pazarlama:pazarlama-mevzuati` skill'ine bak; bu ürün ve hizmet kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
+> **Türkiye'de düzenlenmiş alan.** Türkiye'de sağlık hizmetlerinin, ilaçların, tıbbi cihazların ve sağlık beyanlı ürünlerin tanıtımı ve reklamı ciddi biçimde kısıtlanmıştır; kurallar hizmetin ve ürünün türüne göre değişir ve ilgili kurumlar (ör. Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu) tarafından belirlenir. Rakibin reklamlarını, öncesi-sonrası paylaşımlarını veya içerik üreticisi iş birliklerini "biz de yapalım" diye okuma: rakip kurallara aykırı davranıyor olabilir. Her taktikten önce `pazarlama:pazarlama-mevzuati` skill'ine bak; bu ürün ve hizmet kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır

@@ -185,7 +185,7 @@ Bir şey ne kadar uzun süre ayakta kaldıysa, o kadar uzun süre kalması olas�
 ### Varsayılan etkisi (Default Effect)
 İnsanlar önceden seçilmiş seçeneği kabul etme eğilimindedir. Varsayılanlar güçlüdür.
 
-**Pazarlamada:** Müşterinin seçmesini istediğin planı (ör. yıllık plan) önceden seçili göster. Sınır: varsayılan, müşterinin aleyhine bir şeyi sessizce eklememeli. Ticari ileti onayı ve açık rıza kutuları boş gelir; sepete müşterinin seçmediği ek ürün veya hizmet eklenmez; deneme sonrası ücretli geçiş açıkça yazılır. Mevzuat bağlantıları için yukarıdaki dürüstlük testi.
+**Pazarlamada:** Müşterinin seçmesini istediğin planı (ör. yıllık plan) önceden seçili göster. Sınır: varsayılan, müşterinin aleyhine bir şeyi sessizce eklememeli. Ticari ileti onayı ve açık rıza kutuları boş gelir; sepete müşterinin seçmediği ek ürün veya hizmet eklenmez (açık rıza kutusunun resmî dayanağı ve önceden eklenmiş ücretli ekler teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Önceden eklenmiş ücretli ekler ve işaretli kutular"); deneme sonrası ücretli geçiş açıkça yazılır. Mevzuat bağlantıları için yukarıdaki dürüstlük testi.
 
 ### Seçim paradoksu (Paradox of Choice)
 Çok fazla seçenek bunaltır ve felç eder. Daha az seçenek çoğu zaman daha çok karar demektir.
@@ -251,7 +251,7 @@ Bu modeller müşterinin kararını dürüst yollarla etkilemeye yardım eder.
 ### Otorite yanlılığı (Authority Bias)
 İnsanlar uzmanlara ve otorite figürlerine güvenir. Belgeler ve uzmanlık güven yaratır.
 
-**Pazarlamada:** Uzman onayları, sertifikalar, "basında biz" logoları ve düşünce liderliği içeriği kullan. Her belge ve "basında biz" logosu gerçek olmalı. Zorunlu ruhsat, izin veya kayıt belgesini rakiplerden üstünlük gibi sunma (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Sağlık, gıda takviyesi, finans ve sigorta gibi düzenlenmiş alanlarda Türkiye'de reklam ve uzman ya da "onaylı" iddiaları ciddi biçimde kısıtlıdır; kesin hüküm verme, kullanıcıyı `pazarlama:pazarlama-mevzuati`'ne ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
+**Pazarlamada:** Uzman onayları, sertifikalar, "basında biz" logoları ve düşünce liderliği içeriği kullan. Her belge ve "basında biz" logosu gerçek olmalı. Zorunlu ruhsat, izin veya kayıt belgesini rakiplerden üstünlük gibi sunma (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Sağlık, gıda takviyesi, finans ve sigorta gibi düzenlenmiş alanlarda Türkiye'de reklam ve uzman ya da "onaylı" iddiaları ciddi biçimde kısıtlıdır; kesin hüküm verme, kullanıcıyı `pazarlama:pazarlama-mevzuati`'ne (açık sorular: `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam") ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
 
 ### Sevme ve benzerlik (Liking / Similarity Bias)
 İnsanlar sevdikleri ve kendilerine benzeyen kişilere "evet" der.
@@ -301,7 +301,7 @@ Bir şeyin nasıl sunulduğu nasıl algılandığını değiştirir. Aynı olgu,
 ### Karşıtlık etkisi (Contrast Effect)
 Bir şey neyle karşılaştırıldığına göre farklı görünür.
 
-**Pazarlamada:** "Öncesi" durumunu açıkça göster; "sonrası" ile karşıtlık iyileşmeyi canlı kılar. Öncesi ve sonrası gerçek ve temsil edici olmalı. Sağlık, güzellik ve zayıflama gibi düzenlenmiş alanlarda öncesi/sonrası iddiaları Türkiye'de ciddi biçimde kısıtlıdır; kesin hüküm verme, `pazarlama:pazarlama-mevzuati`'ne ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
+**Pazarlamada:** "Öncesi" durumunu açıkça göster; "sonrası" ile karşıtlık iyileşmeyi canlı kılar. Öncesi ve sonrası gerçek ve temsil edici olmalı. Sağlık, güzellik ve zayıflama gibi düzenlenmiş alanlarda öncesi/sonrası iddiaları Türkiye'de ciddi biçimde kısıtlıdır; kesin hüküm verme, `pazarlama:pazarlama-mevzuati`'ne (açık sorular: `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam") ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
 
 ---
 

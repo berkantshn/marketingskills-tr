@@ -61,7 +61,7 @@ Bu rehberi eğitim teknolojisi ürünleri, çevrim içi kurslar ve dönemli (koh
 ## Kopyalamayı sınırlayan kurallar
 
 - **Sonuç ve kazanç iddiaları:** "Mezunlarımızın yüzde X'i işe girdi", "maaşını ikiye katla" gibi iddialar kanıt ister; rakibin sonuç dilini kendi yöntemin ve belgen olmadan kopyalama: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
-- **İzin, akreditasyon ve korunan ünvanlar:** "Üniversite", "diploma", "onaylı sertifika" gibi ifadeler ve izin gerektiren kurum türleri ayrı kurallara bağlı olabilir. Hedefin kullandığı ünvanı veya onay ifadesini kendin kullanmadan önce yetkili kurumdan teyit et; mevzuat skill'i bu konuyu ayrıca işlemiyor.
+- **İzin, akreditasyon ve korunan ünvanlar:** "Üniversite", "diploma", "onaylı sertifika" gibi ifadeler ve izin gerektiren kurum türleri ayrı kurallara bağlı olabilir. Hedefin kullandığı ünvanı veya onay ifadesini kendin kullanmadan önce yetkili kurumdan teyit et; mevzuat skill'i bu konuyu ayrıca işlemiyor. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 - **Ödeme kolaylıkları:** Taksit ve kredi içeren teklifler finansal ürün kurallarına dokunabilir; abonelik veya dönemli ödemelerde `references/tuketici-ve-abonelik.md`. Kredi tarafı için [finans.md](finans.md).
 - **Öğrenci verisi ve referanslar:** Öğrenci bilgisi kişisel veridir; adıyla veya fotoğrafıyla referans kullanımı ayrı izin ister (`references/kvkk.md`). Çocuklara yönelik profillemeye dayalı hedefli reklam kısıtlıdır (`references/reklam-ve-etkileyici.md`).
 - **İndirim ve son tarih:** "Erken kayıt" ve "son gün" kampanyalarının tarihleri gerçek olmalı: `references/indirim-ve-fiyat.md`.

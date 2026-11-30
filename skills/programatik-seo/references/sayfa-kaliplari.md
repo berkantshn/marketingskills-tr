@@ -131,7 +131,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Kategori ve filtre
 - Neden işe yaradıklarının analizi
 
-**Türkiye notu:** Başkalarının sitelerinden ve kampanyalarından alınan ekran görüntülerinin kullanım sınırı (telif ve marka hakları) bu pakette doğrulanmış değil; örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
+**Türkiye notu:** Başkalarının sitelerinden ve kampanyalarından alınan ekran görüntülerinin kullanım sınırı (telif ve marka hakları) bu pakette doğrulanmış değil (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
 
 **URL yapısı:** `/ornekler/[tur]/` veya `/[tur]-ornekleri/`
 
@@ -299,7 +299,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Özgün yorum veya derleme
 - Vikipedi'nin tekrarı olmaması
 
-**Türkiye notu:** Gerçek kişiler hakkındaki profiller kişisel veri işler; kamuya açık bilgi olsa da hangi bilginin hangi amaçla yayımlanabileceği KVKK ve kişilik hakları açısından değerlendirilmelidir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`). Kurum profillerini tercih et, kişiler hakkında doğrulanmamış bilgi yazma. Hukuki tavsiye değildir.
+**Türkiye notu:** Gerçek kişiler hakkındaki profiller kişisel veri işler; kamuya açık bilgi olsa da hangi bilginin hangi amaçla yayımlanabileceği KVKK ve kişilik hakları açısından değerlendirilmelidir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; açık soru: `references/teyit-gerekenler.md`, "Gerçek kişiler hakkında veri yayımlamak"). Kurum profillerini tercih et, kişiler hakkında doğrulanmamış bilgi yazma. Hukuki tavsiye değildir.
 
 **URL yapısı:** `/kisiler/[ad]/` veya `/sirketler/[ad]/`
 

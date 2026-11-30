@@ -59,7 +59,7 @@ Bu rehberi hedef franchise satarak büyüyorsa yükle: franchise şubeleri olan 
 ## Kopyalamayı sınırlayan kurallar
 
 - **Kazanç ve mali performans iddiaları:** "Yatırımını X ayda geri al", "aylık ciro Y TL" gibi iddialar kanıt ister; rakibin reklamdaki kazanç iddiasını kendi belgen olmadan kopyalama: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
-- **Franchise sözleşmesi ve bilgilendirme:** Türkiye'de franchise sözleşmeleri ve yatırımcıya verilecek bilgiler için ayrı düzenlemeler ve rekabet hukuku boyutu olabilir; mevzuat skill'i bu konuyu ayrıca işlemiyor, bir hukukçuya danış.
+- **Franchise sözleşmesi ve bilgilendirme:** Türkiye'de franchise sözleşmeleri ve yatırımcıya verilecek bilgiler için ayrı düzenlemeler ve rekabet hukuku boyutu olabilir; mevzuat skill'i bu konuyu ayrıca işlemiyor, bir hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **Aracılar:** Danışman ve portal kaynaklı satışlara ödeme yapmadan önce sözleşme şartlarını bir hukukçuyla kontrol et.
 - **Tüketici tarafı:** Kategorinin kendi kuralları geçerlidir (sağlık, gıda, ev hizmetleri); franchise alanların yerel reklamları da marka ve hukuk standartlarına uyar.
 - Bunlar özettir, hukuki tavsiye değildir.

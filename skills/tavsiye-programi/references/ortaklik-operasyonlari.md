@@ -45,7 +45,7 @@ Teklifi şunlarla hazırla: kitle uyumu, komisyon tabanı/oranı/süresi, uygunl
 
 Kullanıcının kabul ettiği politikayı ve platformun yeteneklerini kullan; aracın uygulayamayacağı bir takip kuralı vaat etme. Gerçek kupon ortakları kendiliğinden sahtekâr değildir. Ortak IP veya cihaz inceleme sinyalidir, kötüye kullanım kanıtı değildir. Kuralları tutarlı uygula ve kararların kanıtını sakla.
 
-**Alt ortaklar:** Ortağın getirdiği başka ortakların satışlarından da pay alması (çok katmanlı yapı), kazancın yeni katılımcı getirmeye dayandığı bir sisteme dönüşebilir. Türkiye'de bunun piramit satış yasağıyla ilişkisi sorulmalı; mevzuat skill'inde bu konu yok. Tek katmanla başla, çok katmanlı kurguyu hukukçuya sor.
+**Alt ortaklar:** Ortağın getirdiği başka ortakların satışlarından da pay alması (çok katmanlı yapı), kazancın yeni katılımcı getirmeye dayandığı bir sisteme dönüşebilir. Türkiye'de bunun piramit satış yasağıyla ilişkisi sorulmalı; mevzuat skill'inde bu konu yalnız teyit listesinde (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Çok seviyeli tavsiye ve nakde çevrilebilir bakiye"). Tek katmanla başla, çok katmanlı kurguyu hukukçuya sor.
 
 **Marka adına arama reklamı:** Ortağın senin markanla arama reklamı vermesine izin verip vermeyeceğini yaz. Rakip markasına reklam ise ayrı bir konudur: `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` (hukuki tavsiye değildir).
 

@@ -245,7 +245,7 @@ Türk e-ticaret altyapılarının (ikas, Ticimax, IdeaSoft, T-Soft, Shopify) A/B
 Kısa özet; kaynak ve ayrıntı `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` dosyasındadır. Hukuki tavsiye değildir.
 
 - Reklam ve pazarlama çerezleri açık rıza ister; rıza çerez yerleştirilmeden önce, aktif bir eylemle alınır. Birinci taraf analitik çerezleri için KVKK Çerez Rehberi bağlayıcı olmayan bir esneklik tanır; koşullarından biri verinin üçüncü taraflara iletilmemesidir.
-- A/B test araçlarının varyant atama ve ölçüm çerezlerinin hangi kategoriye girdiği mevzuat skill'inde ayrıca ele alınmıyor. Temkinli varsayılan: test aracını analitik çerezlerle aynı onay kapsamında çalıştır; aksi yönde bir kararı hukukçunla ver.
+- A/B test araçlarının varyant atama ve ölçüm çerezlerinin hangi kategoriye girdiği mevzuat skill'inde yalnız teyit listesinde (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Deney ve ürün analitiği araçlarının çerez kategorisi"). Temkinli varsayılan: test aracını analitik çerezlerle aynı onay kapsamında çalıştır; aksi yönde bir kararı hukukçunla ver.
 
 **Örneklem üzerindeki etkisi:**
 - Ölçülen örneklem, onay veren ziyaretçilerdir. Süreyi onay veren trafikle hesapla. Örnek: günde 1.000 ziyaretçi, kendi bandında ölçtüğün onay oranı %60 ise ölçülen kişi 600'dür. Kol başına 14.000 kişi gereken bir test 28 gün yerine yaklaşık 47 gün sürer.
@@ -262,7 +262,7 @@ Fiyat, gelire en çok dokunan ve en riskli test konusudur. Önce `pazarlama:fiya
 Aynı anda farklı tüketicilere farklı fiyat göstermeden önce bunları düşün (kısa özet; kaynak `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` ve `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir):
 - Gösterilen fiyat vergiler dâhil olmalı ve ödeme adımında aynı fiyat uygulanmalı. Etiketteki fiyatla tahsil edilen farklıysa tüketici lehine olan uygulanır.
 - Varyantta üstü çizili fiyat veya "indirim" ifadesi varsa indirim kuralları (önceki fiyat, tarih) o varyant için de geçerlidir.
-- Mevzuat, tüketicinin satın alma davranışı ve kişisel verileri analiz edilerek sunulan **kişiselleştirilmiş fiyatın** bu bilgiyle gösterilmesini istiyor. Rastgele atanan bir fiyat testinin bu kapsama girip girmediği mevzuat skill'inde açık değil; uygulamadan önce hukukçuna sor.
+- Mevzuat, tüketicinin satın alma davranışı ve kişisel verileri analiz edilerek sunulan **kişiselleştirilmiş fiyatın** bu bilgiyle gösterilmesini istiyor. Rastgele atanan bir fiyat testinin bu kapsama girip girmediği mevzuat skill'inde açık değil (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Rastgele fiyat testleri"); uygulamadan önce hukukçuna sor.
 - Ücretsiz kargo eşiği, kargo bedeli, kapıda ödeme bedeli ve havale indirimi de müşterinin ödediği tutarı değiştirir; aynı temkinle ele al.
 - Müşteriler fiyatları karşılaştırır, ekran görüntüsü paylaşır, şikâyet sitelerine yazar. Bunun itibar maliyetini hesaba kat.
 

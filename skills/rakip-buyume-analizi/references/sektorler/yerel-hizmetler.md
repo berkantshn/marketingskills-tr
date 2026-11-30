@@ -68,7 +68,7 @@ Hedef bir franchise zinciriyse [franchise.md](franchise.md), bir hizmet pazaryer
 - **İzin, yetki ve belge:** Bazı işler (ör. elektrik, doğalgaz tesisatı, yetkili servis) belge veya yetki ister; "yetkili", "garantili", "belgeli" iddiaları gerçeğe dayanmalıdır. Hangi işin hangi belgeyi gerektirdiği mevzuat skill'inde işlenmiyor; ilgili kurumlardan ve hukukçudan kontrol et.
 - **Taksit ve finansman reklamı:** Taksit tutarı verilen reklamda toplam fiyat ve taksit sayısı da gösterilir: `references/reklam-ve-etkileyici.md` (fiyat bilgisi içeren reklamlar). Kredi aracılığı içeren kurgular için [finans.md](finans.md).
 - **Arama ve SMS:** Tanıtım amaçlı arama ve SMS önceden onay ve İYS kaydı ister; her tanıtım iletisi için onay almak güvenli yoldur: `references/iys-ticari-ileti.md`.
-- **Kapıda ve iş yeri dışında satış:** Ev ziyaretinde imzalanan sözleşmelerde tüketicinin özel hakları olabilir; ayrıntı mevzuat skill'inde işlenmiyor, kopyalamadan önce hukukçu (`references/tuketici-ve-abonelik.md` genel tüketici kuralları için).
+- **Kapıda ve iş yeri dışında satış:** Ev ziyaretinde imzalanan sözleşmelerde tüketicinin özel hakları olabilir; ayrıntı mevzuat skill'inde işlenmiyor, kopyalamadan önce hukukçu (`references/tuketici-ve-abonelik.md` genel tüketici kuralları için). Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

@@ -6,7 +6,7 @@ Sigorta şirketleri ve acenteleri [sigorta.md](sigorta.md) rehberini de yükleme
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Bankacılık, kredi, kart, ödeme hizmetleri, yatırım ve sigorta ürünlerinin sunulması ve reklamı Türkiye'de izin ve ayrı mevzuatla düzenlenmiştir; yetkili kurumlar ürüne göre değişir (ör. BDDK, SPK, TCMB). Bir faiz oranını, "ilk yıl ücretsiz" iddiasını, karşılama bonusunu veya kredi reklamı yapısını kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; konu orada yoksa (bu ürün kuralları mevzuat skill'inde ayrıca işlenmiyor) bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
+> **Türkiye'de düzenlenmiş alan.** Bankacılık, kredi, kart, ödeme hizmetleri, yatırım ve sigorta ürünlerinin sunulması ve reklamı Türkiye'de izin ve ayrı mevzuatla düzenlenmiştir; yetkili kurumlar ürüne göre değişir (ör. BDDK, SPK, TCMB). Bir faiz oranını, "ilk yıl ücretsiz" iddiasını, karşılama bonusunu veya kredi reklamı yapısını kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; konu orada yoksa (bu ürün kuralları mevzuat skill'inde ayrıca işlenmiyor) bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır

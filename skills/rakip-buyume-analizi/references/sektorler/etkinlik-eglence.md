@@ -62,7 +62,7 @@ Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir ş
 ## Kopyalamayı sınırlayan kurallar
 
 - **Toplam fiyat gösterimi:** Bilet fiyatını zorunlu bedellerle birlikte ve baştan göster; fiyat gösterimi ve indirim kuralları için `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`.
-- **Bot ve ikinci el satış:** Satın alma sınırlarını aşmak ve biletin yüz değerinin üstünde yeniden satışı Türkiye'de kısıtlanmış olabilir; ikinci el satış modelini kopyalamadan önce bir hukukçudan teyit et (mevzuat skill'i bu konuyu ayrıca işlemiyor).
+- **Bot ve ikinci el satış:** Satın alma sınırlarını aşmak ve biletin yüz değerinin üstünde yeniden satışı Türkiye'de kısıtlanmış olabilir; ikinci el satış modelini kopyalamadan önce bir hukukçudan teyit et (mevzuat skill'i bu konuyu ayrıca işlemiyor). Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - **Kıtlık iddiaları:** "Son birkaç bilet" ve "tükendi" iddiaları doğru olmalı; sahte aciliyet kuralları: `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md`.
 - **Çekiliş ve hediye bilet:** Kurayla kazananın belirlendiği bilet çekilişleri izin gerektirebilir: `references/cekilis-ve-kampanya.md`.
 - **Sanatçı ve mekân sözleşmeleri:** Sanatçı, konuşmacı ve mekân sözleşmeleri çoğu zaman isim, logo ve kayıtların pazarlamada kullanımını sınırlar.

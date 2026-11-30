@@ -65,7 +65,7 @@ Bu rehberi yayıncılar, e-bültenler, podcast'ler, YouTube kanalları ve içeri
 - **Çekiliş ve hediye:** "Abone ol, kazan" veya "paylaş, kazan" kurguları izne tabi olabilir: `references/cekilis-ve-kampanya.md`.
 - **Platform kuralları:** Podcast platformu politikaları ve bülten platformlarının satın alınmış veya kiralanmış listeleri ve izinsiz içe aktarılan kişileri yasaklayan kuralları.
 - **Telif hakkı:** Klip, müzik veya başka bir üreticinin biçimini kelimesi kelimesine yeniden kullanmak telif ihlali olabilir; biçimden öğrenmek serbesttir, içerikten değil. Ayrıntı için hukukçu.
-- **Yayın düzenlemesi:** İnternet üzerinden yayın yapan bazı medya hizmetleri için Türkiye'de ayrı lisans ve içerik kuralları olabilir; mevzuat skill'inde işlenmiyor, ölçeklenen bir yayın modelini kopyalamadan önce hukukçuya danış.
+- **Yayın düzenlemesi:** İnternet üzerinden yayın yapan bazı medya hizmetleri için Türkiye'de ayrı lisans ve içerik kuralları olabilir; mevzuat skill'inde işlenmiyor, ölçeklenen bir yayın modelini kopyalamadan önce hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

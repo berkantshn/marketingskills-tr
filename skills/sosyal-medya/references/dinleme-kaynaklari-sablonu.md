@@ -4,7 +4,7 @@ Bu dosya, kullanıcının projesinde **`.agents/dinleme-kaynaklari.md`** olarak 
 
 Kullanmadığın bölümleri sil. Kısa ve güncel tut: eskimiş kaynak, hiç kaynak olmamasından kötüdür.
 
-**Kişisel veri notu:** Hedef hesaplar listesine yalnız herkese açık profesyonel veya marka hesaplarını yaz; sıradan müşterileri, şikâyet sahiplerini veya yorum yazanları buraya isimle ekleme. Bu dosya bir izleme listesi değil, kaynak listesidir. Kapsam ve sınırlar teyit gerektiriyor: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir).
+**Kişisel veri notu:** Hedef hesaplar listesine yalnız herkese açık profesyonel veya marka hesaplarını yaz; sıradan müşterileri, şikâyet sahiplerini veya yorum yazanları buraya isimle ekleme. Bu dosya bir izleme listesi değil, kaynak listesidir. Kapsam ve sınırlar teyit gerektiriyor: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md` ("Herkese açık paylaşım, yorum ve şikâyetleri toplamak"; hukuki tavsiye değildir).
 
 ---
 

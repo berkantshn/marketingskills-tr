@@ -69,7 +69,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 - **SMS ve uygulama bildirimi:** Tanıtım SMS'i ve e-postası İYS onayı ister; uygulama bildiriminin durumu açık bir sorudur: `references/iys-ticari-ileti.md`, `references/teyit-gerekenler.md`.
 - **Çekiliş ve hediye kampanyaları:** "Alışveriş yapana çekiliş" kurguları izne tabi olabilir: `references/cekilis-ve-kampanya.md`.
 - **Franchise satışı:** Franchise tanıtımı ve kazanç iddiaları için [franchise.md](franchise.md) ve hukukçu.
-- **Erişilebilirlik:** Orijinal pakete göre ABD'de perakende siteleri ve uygulamaları erişilebilirlik davalarıyla karşılaşır. Siteyi WCAG'e göre kur; Türkiye'deki erişilebilirlik yükümlülükleri mevzuat skill'inde işlenmiyor, hukukçuya danış.
+- **Erişilebilirlik:** Orijinal pakete göre ABD'de perakende siteleri ve uygulamaları erişilebilirlik davalarıyla karşılaşır. Siteyi WCAG'e göre kur; Türkiye'deki erişilebilirlik yükümlülükleri mevzuat skill'inde işlenmiyor, hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler
