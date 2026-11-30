@@ -56,7 +56,7 @@ OpenAI'nin belgesine göre ChatGPT'nin arama özelliklerinde siteleri gösteren 
 **Sitenin dışında nereye bakıyor:** Orijinal paketin aktardığına göre Profound'un Ağustos 2024-Haziran 2025 verisinde (680 milyon kaynak gösterilme) ChatGPT kaynaklarının %7,8'i Vikipedi, %1,8'i Reddit, %1,1'i Forbes'tu. Bu paylar o zamandan beri değişti: orijinal pakete göre ChatGPT'nin Ağustos 2026 getirme değişiklikleri Reddit'i neredeyse kaynak olmaktan çıkardı (kaynak oynaklığı [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında). Profound'un sonraki veri setinde kaynakların çoğu şirket sitelerine gitti ([kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md)); üçüncü taraf anılmalar ise tavsiyeleri şekillendirmeye devam ediyor. Türkçe sorularda hangi yerel kaynakların çıktığını kendi testinle bul.
 
 **Odaklan:**
-- Kazanılmış bağlantı ve otoriteye yatırım yap (`pazarlama:baglanti-kazanma`, henüz yayımlanmadıysa orijinal paketteki `link-building`)
+- Kazanılmış bağlantı ve otoriteye yatırım yap (`pazarlama:baglanti-kazanma`)
 - Rekabetçi içeriği en az ayda bir güncelle
 - İçeriğini ChatGPT'nin cevaplarını kurduğu gibi kur: sohbet diliyle, doğrudan, düzenli
 - Kaynağı belli, doğrulanabilir istatistikler ekle

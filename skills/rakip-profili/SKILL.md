@@ -359,7 +359,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 | Yorumları ve topluluk sesini derinlemesine kazmak | `pazarlama:musteri-arastirmasi` |
 | Rakiplerin içerik boşluklarından kendi içerik planını yapmak | `pazarlama:icerik-stratejisi` |
 | Kendi siteni rakiplere göre denetlemek | `pazarlama:seo-denetimi` |
-| Rakiplerin yönlendiren alan adlarından bağlantı fırsatı listesi çıkarmak | `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`) |
+| Rakiplerin yönlendiren alan adlarından bağlantı fırsatı listesi çıkarmak | `pazarlama:baglanti-kazanma` |
 | Profilleri satış ekibi için rakip kartlarına (battle card) çevirmek | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Rakiplerin reklam stratejisini incelemek | `pazarlama:reklam-yonetimi` |
 | Rakip fiyatlarından beslenen fiyatlandırma kararı | `pazarlama:fiyatlandirma` |

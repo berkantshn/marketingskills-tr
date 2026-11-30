@@ -84,7 +84,7 @@ Teşhisi ayrıntılı sınıflarla yap; yöneticilere üç üst grupla raporla. 
 **Sonra karışımı izle:**
 
 - **Motorlar şirket sitelerini zaten gösteriyor ama seninkinde bilgi eksik:** Önce sahip olunan içeriği güçlendir. Belirli, güncel bilgiyi o bilginin sahibi olması gereken sayfada yaz.
-- **Editoryal veya kurumsal kaynaklar baskın:** Kazanılmış haber ve analist raporlarına girmeyi hedefle. `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`) kaynak gösterilen sayfaları bir hedef listesine çevirir.
+- **Editoryal veya kurumsal kaynaklar baskın:** Kazanılmış haber ve analist raporlarına girmeyi hedefle. `pazarlama:baglanti-kazanma` kaynak gösterilen sayfaları bir hedef listesine çevirir.
 - **Topluluklar belirgin katkı veriyor:** Dürüstçe ve kendi adınla katılabileceğin yerlerde katıl. Motorların göstermediği toplulukları atla.
 - **Rakip sayfaları kaynak gösteriliyor:** Eksik olan bilgi ve çerçeve için oku; kopyalama.
 - **Motorlar ayrışıyor:** Motor başına plan yap. Karışık bir ortalama zıt davranışları gizleyebilir.

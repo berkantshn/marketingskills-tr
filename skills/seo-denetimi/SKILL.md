@@ -425,7 +425,7 @@ Türk e-ticaret altyapıları ve analitik servisleri için `tools/TURKIYE.md` ("
 ## İlgili skill'ler
 
 - **`pazarlama:yapay-zeka-seo`**: Yapay zekâ aramalarında görünürlük (AI Overviews, ChatGPT, Perplexity)
-- **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Otorite açığını bağlantı ve anılmalarla kapatmak
+- **`pazarlama:baglanti-kazanma`**: Otorite açığını bağlantı ve anılmalarla kapatmak
 - **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfasını şablonla üretmek
 - **`pazarlama:site-mimarisi`**: Sayfa hiyerarşisi, menü ve URL yapısı
 - **`pazarlama:icerik-stratejisi`**: Hangi içeriğin yazılacağı ve konu kümeleri

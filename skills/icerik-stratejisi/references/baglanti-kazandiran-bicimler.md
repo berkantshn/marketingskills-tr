@@ -1,6 +1,6 @@
 # Bağlantı Kazandıran İçerik Biçimleri
 
-SKILL.md'deki "Bağlantı kazandıran biçimler" bölümünün ayrıntısı. Bağlantıları kazanma süreci (erişim, ilişki, Türk medyası) için `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`).
+SKILL.md'deki "Bağlantı kazandıran biçimler" bölümünün ayrıntısı. Bağlantıları kazanma süreci (erişim, ilişki, Türk medyası) için `pazarlama:baglanti-kazanma`.
 
 Bir içeriğin asıl hedefi geri bağlantı (backlink) ise biçim seçimi, üretim emeğinden daha önemlidir. Orijinal paketin aktardığına göre Foundation Inc.'in B2B Backlink Intelligence Report çalışması (Mart 2026; B2B SaaS sitelerini inceleyen tek bir şirket araştırması, yön gösterici oku) her biçimin aldığı bağlantı payını sayfa payına oranlamış:
 

@@ -278,7 +278,7 @@ Yapay zekâ hem senin sitenden hem de senden söz eden yerlerden kaynak gösteri
 - Kategorindeki podcast'lere konuk ol (`pazarlama:halkla-iliskiler`, henüz yayımlanmadıysa orijinal paketteki `public-relations`)
 - Sahte veya bedeli gizlenmiş yorum, forum yazısı ve tanıtım kullanma; örtülü reklam ve tüketici yorumu kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
 
-Bağlantı ve anılma kazanmak için `pazarlama:baglanti-kazanma` (henüz yayımlanmadıysa orijinal paketteki `link-building`).
+Bağlantı ve anılma kazanmak için `pazarlama:baglanti-kazanma`.
 
 ---
 
@@ -430,7 +430,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:yapisal-veri`**: Yapay zekânın içeriği anlamasına yardım eden yapısal veri
 - **`pazarlama:analitik`**: Yapay zekâ asistanlarından gelen trafiği GA4'te ayırmak
 - **`pazarlama:metin-yazarligi`**: Hem okunur hem alıntılanabilir sayfa metni
-- **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
+- **`pazarlama:baglanti-kazanma`**: Yapay zekânın kaynak gösterdiği üçüncü taraf sayfalarda bağlantı ve anılma kazanmak
 - **`pazarlama:icerik-stratejisi`**: Hangi içeriğin üretileceği
 - **`pazarlama:karsilastirma-sayfalari`**: Kaynak gösterilen karşılaştırma sayfaları
 - **`pazarlama:programatik-seo`**: Çok sayıda SEO sayfası
