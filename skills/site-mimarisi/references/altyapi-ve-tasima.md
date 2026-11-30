@@ -121,7 +121,7 @@ Altyapı taşıma bir SEO olayıdır. Taşıma sonrası trafik kayıplarının �
 - Yönlendirmeleri geçişle aynı anda devreye al (ikas belgesi, yönlendirmelerin alan adı bağlanmadan önce kurulmasını öneriyor).
 - Yeni site haritasını gönder; eski site haritasını bir süre erişilebilir tut ki arama motorları yönlendirmeleri görsün.
 - En önemli sayfaları tek tek kontrol et: içerik, title, meta, canonical, yapısal veri ve 200 durum kodu.
-- Analitiğin, dönüşüm takibinin, formların, sepetin ve ödemenin çalıştığını doğrula (`pazarlama:lansman`, henüz yayımlanmadıysa orijinal paketteki `launch`; ölçüm için `pazarlama:analitik`, henüz yayımlanmadıysa orijinal paketteki `analytics`).
+- Analitiğin, dönüşüm takibinin, formların, sepetin ve ödemenin çalıştığını doğrula (`pazarlama:lansman`, henüz yayımlanmadıysa orijinal paketteki `launch`; ölçüm için `pazarlama:analitik`).
 
 **Sonra:**
 - İki hafta boyunca her gün, sonra haftalık olarak Search Console'da 404'leri ve kapsam düşüşlerini izle. Eksik yönlendirmeleri çıktıkça düzelt. Altyapı kendi 404 raporunu sunuyorsa (örn. Ticimax'in SEO sayfasında anılan 404 bağlantı listesi) onu da izle.

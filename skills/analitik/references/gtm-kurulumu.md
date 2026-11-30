@@ -246,7 +246,7 @@ dataLayer.push({
 
 `ecommerce: null` kalıbı Google'ın Tag Manager e-ticaret örneklerinden gelir ([e-ticaret ölçümü, Tag Manager](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce?client_type=gtm)). `payment_type`, Google'ın `add_payment_info` için önerdiği parametredir; `installment_count` ve `installment_total` özel parametredir ve GA4'te özel boyut/metrik olarak tanımlanmalıdır ([ga4-kurulumu.md](ga4-kurulumu.md)).
 
-Satın alma olayını "teşekkürler" sayfasında değil, ödeme altyapısının başarılı ödeme bildirimine göre üret (sayfayı sunucu bu bildirime göre çizsin ya da olay sunucudan gitsin). Ayrıntı: `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`).
+Satın alma olayını "teşekkürler" sayfasında değil, ödeme altyapısının başarılı ödeme bildirimine göre üret (sayfayı sunucu bu bildirime göre çizsin ya da olay sunucudan gitsin). Ayrıntı: `pazarlama:donusum-takibi`.
 
 ---
 
@@ -309,7 +309,7 @@ GTM'de GA4'ün temel kurulumu Google etiketiyle (Google tag) yapılır ([GTM'de 
 
 **Tetikleyici:** Özel olay - form_submitted. **Ek onay kontrolü:** `ad_storage`.
 
-Meta tarafındaki kurulum, Conversions API ve çift sayımın önlenmesi için `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`).
+Meta tarafındaki kurulum, Conversions API ve çift sayımın önlenmesi için `pazarlama:donusum-takibi`.
 
 ---
 

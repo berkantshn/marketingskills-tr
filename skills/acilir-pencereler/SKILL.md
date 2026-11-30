@@ -320,7 +320,7 @@ Google Search Central'ın "Interstitials and dialogs" sayfası (İngilizce, http
 - Uygulama yükleme için tarayıcının desteklediği bandı veya uygulama mağazasına giden küçük bir HTML bandı kullan.
 - Bülten kaydı gibi diğer bildirimler için de küçük kapsayıcılar kullan.
 
-Bu sayfa (2026-11-30'da okunan hâliyle) mobili ayrıca anmıyor, bir sıralama sinyali adı vermiyor ve çerez bandından söz etmiyor. Bu yüzden "Google mobilde pop-up'a ceza veriyor" veya "çerez bandı SEO'dan muaf" gibi kesin cümleler kurma. Pratik sonuç yine aynı: mobilde orta boy bir pencere bile içeriğin tamamını kapatabilir; mobilde bandı ve alttan kayan küçük paneli tercih et. Yönerge değişebilir, karar vermeden önce güncel sayfayı kontrol et. Teknik SEO denetimi için `pazarlama:seo-denetimi` (henüz yayımlanmadıysa orijinal paketteki `seo-audit`).
+Bu sayfa (2026-11-30'da okunan hâliyle) mobili ayrıca anmıyor, bir sıralama sinyali adı vermiyor ve çerez bandından söz etmiyor. Bu yüzden "Google mobilde pop-up'a ceza veriyor" veya "çerez bandı SEO'dan muaf" gibi kesin cümleler kurma. Pratik sonuç yine aynı: mobilde orta boy bir pencere bile içeriğin tamamını kapatabilir; mobilde bandı ve alttan kayan küçük paneli tercih et. Yönerge değişebilir, karar vermeden önce güncel sayfayı kontrol et. Teknik SEO denetimi için `pazarlama:seo-denetimi`.
 
 ---
 
@@ -369,7 +369,7 @@ Pencerede en sık takılınan noktalar aşağıda. Her biri yalnız kısa bir ö
 - Kapatma düğmesi, dışına tıklama, Esc tuşu
 - Pencereden gelen kodun siparişte kullanılması (kod veya kaynak etiketiyle)
 
-Olay kurulumu ve çerez onayıyla ölçüm için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`).
+Olay kurulumu ve çerez onayıyla ölçüm için `pazarlama:analitik`.
 
 ### Kıyas değerleri
 Orijinal paketin aktardığı, kaynağı belirtilmemiş kaba aralıklar: e-posta penceresinde %2-5, çıkış niyeti penceresinde %3-10 dönüşüm; tıklamayla açılan pencerelerde ziyaretçi kendini seçtiği için daha yüksek (%10 ve üzeri). Türkiye verisi değildir; hedef koyarken kendi geçmiş verine ve aracının panelindeki verilere dayan.
@@ -437,7 +437,7 @@ Yerleşim, tetikleyici, mesaj, kişiselleştirme ve sıklık deneylerinin tam li
 - **`pazarlama:kayit-akisi`**: Kayıt formu ve onay kutuları
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Pencerede tanıtılacak lead magnet'i planlamak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Pencere varyantlarını test etmek
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Pencere olaylarını ölçmek
+- **`pazarlama:analitik`**: Pencere olaylarını ölçmek
 
 ## Uyarlama notları
 

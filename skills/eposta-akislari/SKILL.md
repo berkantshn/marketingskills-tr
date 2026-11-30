@@ -356,7 +356,7 @@ E-postaya özgü kokular:
 - **Dolgu kapanışlar**: "Herhangi bir sorunuz olursa bizimle iletişime geçmekten çekinmeyin." Tek ve somut bir eylem iste ya da bitir.
 - **Hitap karışıklığı**: Aynı e-postada "Hesabını aç" ve "Şifrenizi girin".
 
-Tam kara liste için `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`) skill'inin yapay zekâ kokusu referansına bak; hazır bir taslağın düzeltilmesi için `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`).
+Tam kara liste için `pazarlama:metin-yazarligi` skill'inin yapay zekâ kokusu referansına bak; hazır bir taslağın düzeltilmesi için `pazarlama:metin-duzeltme`.
 
 ### Uzunluk
 - Bilgilendirme e-postası: 50-125 kelime
@@ -473,13 +473,13 @@ Türkiye'de yaygın e-posta ve pazarlama otomasyonu servisleri (Related Digital,
 - **`pazarlama:odeme-duvari`**: Deneme bitişi ve uygulama içi yükseltme anları
 - **`pazarlama:fiyatlandirma`**: Kampanya fiyatı, yıllık plan, zam duyurusu
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı, hitap ve marka sesi
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): E-postaların bağlandığı açılış sayfaları ve tam yapay zekâ kokusu listesi
-- **`pazarlama:metin-duzeltme`** (henüz yayımlanmadıysa orijinal paketteki `copy-editing`): Hazır taslağı düzeltmek
+- **`pazarlama:metin-yazarligi`**: E-postaların bağlandığı açılış sayfaları ve tam yapay zekâ kokusu listesi
+- **`pazarlama:metin-duzeltme`**: Hazır taslağı düzeltmek
 - **`pazarlama:soguk-eposta`** (henüz yayımlanmadıysa orijinal paketteki `cold-email`): Tanımadığın kişilere ilk e-posta
 - **`pazarlama:sms-ve-whatsapp`**: Aynı akışın SMS ve WhatsApp ayağı
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Besleme dizisini besleyen ücretsiz içerik
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): E-posta öğelerini test etmek
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): E-posta toplayan açılır pencereler
+- **`pazarlama:acilir-pencereler`**: E-posta toplayan açılır pencereler
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Dizileri tetikleyen yaşam döngüsü aşamaları
 
 ## Uyarlama notları

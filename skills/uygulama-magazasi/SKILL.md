@@ -318,9 +318,9 @@ _(Kademeye bağlı)_ işaretli maddeleri uygulamanın marka kademesine göre de�
 - **`pazarlama:odeme-duvari`**: Uygulama içindeki abonelik ve yükseltme ekranları, mağazanın o ekranda istediği bilgiler
 - **`pazarlama:fiyatlandirma`**: Türkiye mağaza fiyatı, uygulama içi satın alma paketleri, mağaza komisyonu sonrası net gelir
 - **`pazarlama:pazarlama-mevzuati`**: Karşılaştırmalı reklam, tüketici yorumları, indirim gösterimi, KVKK ve gizlilik
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Uygulama indirmeye yönlendiren web açılış sayfaları
-- **`pazarlama:reklam-kreatifi`** (henüz yayımlanmadıysa orijinal paketteki `ad-creative`): App Store ve Google Play reklam görselleri
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Yükleme kaynağı (attribution) ve uygulama içi olay takibi
+- **`pazarlama:donusum-optimizasyonu`**: Uygulama indirmeye yönlendiren web açılış sayfaları
+- **`pazarlama:reklam-kreatifi`**: App Store ve Google Play reklam görselleri
+- **`pazarlama:analitik`**: Yükleme kaynağı (attribution) ve uygulama içi olay takibi
 - **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): Mağaza metnine girecek kullanıcı dili ve ihtiyaçları
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Mağaza sayfası testlerinin tasarımı ve yorumlanması
 

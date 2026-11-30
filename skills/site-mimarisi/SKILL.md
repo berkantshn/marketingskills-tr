@@ -204,7 +204,7 @@ Referans dosyalarının tamamı `pazarlama:pazarlama-mevzuati` skill'indedir (ö
 - Yasal sayfaların URL'leri kısa ve kalıcı olsun: `/kvkk-aydinlatma-metni`, `/cerez-politikasi`, `/mesafeli-satis-sozlesmesi`, `/on-bilgilendirme-formu`, `/iade-ve-degisim`, `/iletisim`. Metin güncellendiğinde URL değişmesin; e-postalar, uygulama mağazası kaydı ve sipariş belgeleri bu adreslere bağlanır.
 - Kullandığın altyapı bu sayfalar için hazır şablon veya sözleşme alanı sunuyorsa şablonun işletmeye göre doldurulduğunu ve ödeme adımında doğru gösterildiğini kontrol et. Şablon metni olduğu gibi yayımlamak yeterli değildir. Altyapının ne sunduğunu güncel yardım belgesinden veya destek ekibinden öğren.
 - Ödeme sayfasındaki onay adımları dönüşüm için kaldırılmaz, yalnız sadeleştirilir: `pazarlama:donusum-optimizasyonu`.
-- Pazaryerinde satış yapıyorsan pazaryerindeki mağaza sayfasının kuralları ayrıdır: `pazarlama:pazaryeri-listeleme` (yakında).
+- Pazaryerinde satış yapıyorsan pazaryerindeki mağaza sayfasının kuralları ayrıdır: `pazarlama:pazaryeri-listeleme`.
 
 ---
 
@@ -435,10 +435,10 @@ Sayfa ilişkilerini ve menü bölgelerini gösteren diyagram. Gerektiğinde men�
 - **`pazarlama:metin-yazarligi`**: Menü, sayfa ve düğme metinleri
 - **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Karşılaştırma ve alternatif sayfaları, URL kalıpları
 - **`pazarlama:lansman`** (henüz yayımlanmadıysa orijinal paketteki `launch`): Yapım veya taşıma sonrası yayına alma kontrolü
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Yeni yapıda ölçüm ve çerez onayı
+- **`pazarlama:analitik`**: Yeni yapıda ölçüm ve çerez onayı
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, çerez, mesafeli satış, iade ve satıcı bilgileri
 - **`pazarlama:uygulama-magazasi`**: Uygulama tanıtım sitesi ile mağaza sayfasının uyumu
-- **`pazarlama:pazaryeri-listeleme`** (yakında): Pazaryerindeki mağaza ve ürün sayfaları
+- **`pazarlama:pazaryeri-listeleme`**: Pazaryerindeki mağaza ve ürün sayfaları
 
 ## Uyarlama notları
 

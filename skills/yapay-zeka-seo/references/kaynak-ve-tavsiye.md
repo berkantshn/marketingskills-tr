@@ -88,7 +88,7 @@ Teşhisi ayrıntılı sınıflarla yap; yöneticilere üç üst grupla raporla. 
 - **Topluluklar belirgin katkı veriyor:** Dürüstçe ve kendi adınla katılabileceğin yerlerde katıl. Motorların göstermediği toplulukları atla.
 - **Rakip sayfaları kaynak gösteriliyor:** Eksik olan bilgi ve çerçeve için oku; kopyalama.
 - **Motorlar ayrışıyor:** Motor başına plan yap. Karışık bir ortalama zıt davranışları gizleyebilir.
-- **Pazaryerleri baskın (e-ticaret):** Pazaryeri ürün kartlarının ve mağaza sayfalarının doğru, eksiksiz ve kendi sitenle tutarlı olmasını sağla; `pazarlama:pazaryeri-listeleme` (yakında).
+- **Pazaryerleri baskın (e-ticaret):** Pazaryeri ürün kartlarının ve mağaza sayfalarının doğru, eksiksiz ve kendi sitenle tutarlı olmasını sağla; `pazarlama:pazaryeri-listeleme`.
 
 Aynı istem grubunda zaman içinde yeniden ölç; karışımlar getirme güncellemeleriyle kayar (kaynak oynaklığı [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında; biçim oynaklığı [bicim-oynakligi.md](bicim-oynakligi.md)).
 

@@ -107,7 +107,7 @@ Yazılımların çoğu dil ayarı verilmezse İngilizce kuralı uygular. Sonuçl
 
 - **Sıralamayı Türkiye'den kontrol et.** Sonuçlar konuma göre değişir. Sıralama takip aracında konum Türkiye (yerel işletmede il veya ilçe), dil Türkçe seçilmeli. Ofisten yapılan tek bir arama kanıt değildir.
 - **Search Console'da ülke filtresi:** Performans raporunda ülke = Türkiye filtresiyle Türkiye trafiğini ayır; yurt dışına satış yapan sitelerde diğer ülkeleri ayrıca incele.
-- **Google'ın dışındaki yüzeyler:** Görsel arama, Google Alışveriş, Haritalar ve yapay zekâ özellikleri ayrı yüzeylerdir. Alışveriş için ürün verisi ve Merchant Center (`pazarlama:yapisal-veri`), yapay zekâ özellikleri için `pazarlama:yapay-zeka-seo` (henüz yayımlanmadıysa orijinal paketteki `ai-seo`).
+- **Google'ın dışındaki yüzeyler:** Görsel arama, Google Alışveriş, Haritalar ve yapay zekâ özellikleri ayrı yüzeylerdir. Alışveriş için ürün verisi ve Merchant Center (`pazarlama:yapisal-veri`), yapay zekâ özellikleri için `pazarlama:yapay-zeka-seo`.
 - **Yandex:** Türkiye'deki payı küçüktür ama bölgeye ve kitleye göre değişebilir; kendi Search Console ve analitik verine bak. Analitikte Yandex'ten anlamlı trafik geliyorsa:
   - Siteyi Yandex Webmaster'a ekle, site haritasını gönder.
   - Çok dilli sitede Yandex hreflang'i HTML'de okur; kendi belgesine göre dil sürümleri için site haritası yöntemini artık kullanmıyor ([Yandex: yerel sayfalar](https://yandex.com/support/webmaster/yandex-indexing/locale-pages.html), İngilizce). Hreflang yalnız site haritasındaysa Yandex için HTML'e de ekle.

@@ -64,10 +64,10 @@ Her gerçek konuma yararlı bir varış sayfası ver. Hizmet bölgesi sayfası d
 Uygulama ayrıntılarını ilgili skill'e yönlendir:
 
 - **Bu skill'in geri kalanı (`pazarlama:seo-denetimi`):** tarama, dizine ekleme, yönlendirme, hız ve teknik teşhis.
-- **`pazarlama:site-mimarisi`** (henüz yayımlanmadıysa orijinal paketteki `site-architecture`): konum hiyerarşisi (il → ilçe), menü ve iç bağlantılar.
+- **`pazarlama:site-mimarisi`**: konum hiyerarşisi (il → ilçe), menü ve iç bağlantılar.
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): gerçek veriyle desteklenen, gerekçeli bir sayfa kalıbını ölçeklemek.
 - **`pazarlama:yapisal-veri`:** doğru ve herkese açık işletme bilgileri seçildikten sonra işaretleme (Türkiye adres biçimi: il, ilçe, posta kodu).
-- **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): isteğin parçasıysa yapay zekâ cevaplarında görünürlük.
+- **`pazarlama:yapay-zeka-seo`**: isteğin parçasıysa yapay zekâ cevaplarında görünürlük.
 
 ## Bir karar ve uygulanabilir bir çıktı ver
 

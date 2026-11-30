@@ -53,7 +53,7 @@ Sonra temsilî istemlerle tekrar tekrar test et. Kartlar ve teklifler çalışt�
 
 Satın alan ajanlar ticaret kataloglarından da doğrudan beslenebilir. Orijinal pakete göre Muse, Shopify ürün kataloğunda arama yapıyor; Shopify kullanan bir satıcının katalog verisi denetimin parçasıdır. Türkiye'deki altyapılarda (ikas, Ticimax, IdeaSoft, T-Soft) ürün verisinin hangi feed'lerle dışarı aktarıldığını altyapının güncel belgesinden kontrol et.
 
-**Kaynaklar arasında çelişki ara:** ürün feed'i (Merchant Center), ürün sayfası, yapısal veri (`pazarlama:yapisal-veri`), pazaryeri ürün kartları (Trendyol, Hepsiburada, n11, Amazon.com.tr) ve fiyat karşılaştırma sitelerindeki listeleme. Aynı ürünün bir yerde farklı fiyat, farklı kargo süresi veya farklı adla görünmesi modelin yanlış bilgi aktarmasına yol açar. Editoryal işten önce yanlış veriyi düzelt. Pazaryeri kartları için `pazarlama:pazaryeri-listeleme` (yakında).
+**Kaynaklar arasında çelişki ara:** ürün feed'i (Merchant Center), ürün sayfası, yapısal veri (`pazarlama:yapisal-veri`), pazaryeri ürün kartları (Trendyol, Hepsiburada, n11, Amazon.com.tr) ve fiyat karşılaştırma sitelerindeki listeleme. Aynı ürünün bir yerde farklı fiyat, farklı kargo süresi veya farklı adla görünmesi modelin yanlış bilgi aktarmasına yol açar. Editoryal işten önce yanlış veriyi düzelt. Pazaryeri kartları için `pazarlama:pazaryeri-listeleme`.
 
 Üç sonucu ayrı izle: ürün dâhil edildi mi, öne çıkan satıcı veya teklif sen misin, tüm teklifler arasında görünüyor musun?
 

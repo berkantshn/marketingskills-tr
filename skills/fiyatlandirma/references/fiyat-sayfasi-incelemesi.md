@@ -8,7 +8,7 @@ Yayındaki bir fiyat sayfasını puanlamanın ve öncelikli düzeltmeler çıkar
 
 ## İkinci eksen neden şimdi önemli
 
-Alıcılar sitene gelmeden önce ChatGPT, Perplexity ve Claude'a giderek daha sık *"en iyi [kategori] aracı hangisi, ne kadar tutuyor?"* diye soruyor. Fiyatın bir görselin içinde kalmışsa, yalnız JavaScript ile oluşuyorsa veya sayfanın metninde yoksa, metin çeken bir ajan onu çoğu zaman okuyamaz. Bazı ajanlar JavaScript'i çalıştırır veya görüntüden okumaya (OCR) başvurur, ama çoğu bunu yapmaz; buna güvenme. Her paketi "Bize ulaşın" olan bir sayfa da ajana aktarabileceği hiçbir herkese açık rakam bırakmaz. Ajan fiyatını okuyamazsa, fiyatını *okuyabildiği* rakibi önerir ve onun fiyatını aktarır. Bu eksen, fiyat sayfası açısından `pazarlama:yapay-zeka-seo` ve `pazarlama:yapisal-veri` skill'lerinin tamamlayıcısıdır (henüz yayımlanmadılarsa orijinal paketteki `ai-seo` ve `schema`). Hiçbiri alıntılanmayı *garanti etmez*, ama bir çekicinin ayrıştıramadığı sayfanın alıntılanma ihtimali çok düşer.
+Alıcılar sitene gelmeden önce ChatGPT, Perplexity ve Claude'a giderek daha sık *"en iyi [kategori] aracı hangisi, ne kadar tutuyor?"* diye soruyor. Fiyatın bir görselin içinde kalmışsa, yalnız JavaScript ile oluşuyorsa veya sayfanın metninde yoksa, metin çeken bir ajan onu çoğu zaman okuyamaz. Bazı ajanlar JavaScript'i çalıştırır veya görüntüden okumaya (OCR) başvurur, ama çoğu bunu yapmaz; buna güvenme. Her paketi "Bize ulaşın" olan bir sayfa da ajana aktarabileceği hiçbir herkese açık rakam bırakmaz. Ajan fiyatını okuyamazsa, fiyatını *okuyabildiği* rakibi önerir ve onun fiyatını aktarır. Bu eksen, fiyat sayfası açısından `pazarlama:yapay-zeka-seo` ve `pazarlama:yapisal-veri` skill'lerinin tamamlayıcısıdır. Hiçbiri alıntılanmayı *garanti etmez*, ama bir çekicinin ayrıştıramadığı sayfanın alıntılanma ihtimali çok düşer.
 
 **30 saniyelik test, "yapıştırma testi":** Fiyat sayfasının adresini **web'de gezinebilen** bir yapay zekâya (Perplexity, aramalı ChatGPT veya web erişimli Claude) ver ya da sayfanın *görünen* metnini yapıştır ve *"Paketler ve fiyatlar neler?"* diye sor. Doğru ve eksiksiz cevaplayamıyorsa, sayfanı aynı yolla çeken ajanlar da zorlanır. Bu bir sezgisel testtir, her ajanın başarısız olacağının kanıtı değildir (bazıları JavaScript çalıştırır veya görüntüden okur); ama açık bir ıskalama düzeltmeye değer gerçek bir bulgudur. Türkiye'de ayrıca şuna bak: Ajan fiyatı KDV dahil mi hariç mi aktardı, taksitli tutarı toplam fiyat sandı mı?
 
@@ -84,7 +84,7 @@ Fiyat gösteriminde mevzuat açısından dikkat edilecek noktalar (KDV dahil fiy
 - **Belirsiz KDV**: Fiyatın yanında KDV dahil mi hariç mi yazmıyor ya da "+KDV" notu yalnız dipnotta. Hem müşteri hem ajan yanlış rakamı aktarır.
 
 ## İlgili
-- `pazarlama:yapisal-veri` (henüz yayımlanmadıysa orijinal paketteki `schema`): Paketlerinin ve fiyatlarının makinece okunması için Product/Offer JSON-LD.
-- `pazarlama:yapay-zeka-seo` (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`, yapay zekâ cevaplarında alıntılanma.
-- `pazarlama:donusum-optimizasyonu` (henüz yayımlanmadıysa orijinal paketteki `cro`): Sayfa netleştikten sonra insanı dönüştürmek.
-- `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`): İncelemenin işaretlediği değer önerisi ve paket metinleri.
+- `pazarlama:yapisal-veri`: Paketlerinin ve fiyatlarının makinece okunması için Product/Offer JSON-LD.
+- `pazarlama:yapay-zeka-seo`: Çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`, yapay zekâ cevaplarında alıntılanma.
+- `pazarlama:donusum-optimizasyonu`: Sayfa netleştikten sonra insanı dönüştürmek.
+- `pazarlama:metin-yazarligi`: İncelemenin işaretlediği değer önerisi ve paket metinleri.

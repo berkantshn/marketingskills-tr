@@ -128,7 +128,7 @@ Google'ın yapay zekâ özelliklerine göre Merchant Center (feed'leri dâhil) v
 - **Google İşletme Profili:** Çalışma saatleri, hizmetler, fotoğraflar, gönderiler eksiksiz; sorular cevaplanmış (`pazarlama:seo-denetimi` → `references/yerel-seo.md`)
 - **Yorumlar:** Yakın tarihli ve yeterli sayıda; yorumlara cevap vermek işletmenin etkin yönetildiğini gösterir. Yorum isteme ve yorum karşılığı teşvik kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
 - **Şikayetvar:** Markanın sayfasını sahiplen, şikâyetleri çözüp herkese açık cevapla; Türkçe "[marka] güvenilir mi" sorularında bu sayfaların çıkıp çıkmadığını kendi testinde kontrol et
-- **Pazaryerleri:** Trendyol, Hepsiburada, n11 ve Amazon.com.tr'deki ürün kartları ve mağaza sayfaları da yapay zekâ cevaplarında kaynak olabilir; ürün adı, özellikler, fiyat ve kargo bilgisi kendi sitenle tutarlı olsun (`pazarlama:pazaryeri-listeleme`, yakında)
+- **Pazaryerleri:** Trendyol, Hepsiburada, n11 ve Amazon.com.tr'deki ürün kartları ve mağaza sayfaları da yapay zekâ cevaplarında kaynak olabilir; ürün adı, özellikler, fiyat ve kargo bilgisi kendi sitenle tutarlı olsun (`pazarlama:pazaryeri-listeleme`)
 - **Hizmet bölgesi işaretlemesi:** Yerel hizmetlerde hizmet verilen il ve ilçeler
 - **Business Agent:** Google'ın rehberine göre işletme türüne göre düşünülebilecek, müşteriyle sohbet eden bir deneyim; Türkiye'de kullanılabilirliği değişebilir, resmî sayfayı kontrol et
 

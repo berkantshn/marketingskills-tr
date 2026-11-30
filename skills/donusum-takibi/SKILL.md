@@ -147,7 +147,7 @@ Bu bölüm yalnız kısa bir özettir; kaynak ve ayrıntı `pazarlama:pazarlama-
 
 ## Denetim akışı
 
-Belirtiye, kullanıcının kendi sözleriyle, aşağıdaki tabloyu kullanarak yönlen. Sonra kanıtı bu sırayla topla: önce sayfanın ve yayımlanmış kapsayıcının statik keşfi, sonra dönüşüm anının nasıl tetiklendiğini sınıflandır, sonra tıklama kimliği zincirini yürü, sonra yönlendirmeli hesap kontrolleri. Tam kanıt prosedürü, puanlama ve rapor şablonu [denetim-rehberi.md](references/denetim-rehberi.md) içinde; `pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`) skill'inin denetim korkuluklarıyla aynı puanlama kurallarını kullanır. Bu kuralların kısası: her kontrol geçti, kaldı, bilinmiyor veya uygulanamaz sonucuna bağlanır; bilinmeyen kanıt kapsamını düşürür ama hesabın sağlığını asla düşürmez, çünkü "pikselini kontrol edemedim" ile "pikselin bozuk" farklı bulgulardır.
+Belirtiye, kullanıcının kendi sözleriyle, aşağıdaki tabloyu kullanarak yönlen. Sonra kanıtı bu sırayla topla: önce sayfanın ve yayımlanmış kapsayıcının statik keşfi, sonra dönüşüm anının nasıl tetiklendiğini sınıflandır, sonra tıklama kimliği zincirini yürü, sonra yönlendirmeli hesap kontrolleri. Tam kanıt prosedürü, puanlama ve rapor şablonu [denetim-rehberi.md](references/denetim-rehberi.md) içinde; `pazarlama:reklam-yonetimi` skill'inin denetim korkuluklarıyla aynı puanlama kurallarını kullanır. Bu kuralların kısası: her kontrol geçti, kaldı, bilinmiyor veya uygulanamaz sonucuna bağlanır; bilinmeyen kanıt kapsamını düşürür ama hesabın sağlığını asla düşürmez, çünkü "pikselini kontrol edemedim" ile "pikselin bozuk" farklı bulgulardır.
 
 | Belirti | İlk şüphelenilecek |
 |---|---|
@@ -203,7 +203,7 @@ Türkiye'de kullanılan ödeme, e-ticaret ve analitik servislerinin listesi: `to
 
 - **`pazarlama:analitik`** ölçüm planlarının, olay adlandırmanın, UTM'lerin, GA4 mülk kurulumunun, Consent Mode kurulumunun ve genel GTM ustalığının sahibidir. Bu skill dönüşümü bir hedefe ulaştırmanın ve ulaştığını kanıtlamanın sahibidir.
 - **`pazarlama:atif-modeli`** (henüz yayımlanmadıysa orijinal paketteki `attribution`) modellerin, ölçüm yaklaşımlarının ve kanallar arası kredinin uzlaştırılmasının sahibidir. Bu skill, atfın sonra yorumladığı doğru platform bazlı rakamları üretir.
-- **`pazarlama:reklam-yonetimi`** (henüz yayımlanmadıysa orijinal paketteki `ads`) kampanya yapısının, teklifin, kreatifin ve takibin ötesindeki hesap denetimlerinin sahibidir. Bir takip denetimi takibi sağlıklı bulursa sorun genellikle onlarındır.
+- **`pazarlama:reklam-yonetimi`** kampanya yapısının, teklifin, kreatifin ve takibin ötesindeki hesap denetimlerinin sahibidir. Bir takip denetimi takibi sağlıklı bulursa sorun genellikle onlarındır.
 - **`pazarlama:donusum-optimizasyonu`** dönüşüm oranını iyileştirmenin sahibidir. Bu skill yalnız onu ölçer.
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`) CRM'deki lead aşamalarının, puanlamanın ve yönlendirmenin sahibidir. Bu skill o CRM sonuçlarını reklam platformlarına geri göndermenin mekaniğinin (çevrimdışı aktarımlar ve CRM dönüşüm API'leri) sahibidir.
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, çerez onayı ve yurt dışı aktarım (`references/kvkk.md`, `references/teyit-gerekenler.md`).

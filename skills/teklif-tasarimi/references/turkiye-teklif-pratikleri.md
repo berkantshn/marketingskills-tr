@@ -132,7 +132,7 @@ Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti, Pazarama gibi pazaryer
 
 - Bu kurallar her pazaryerinin satıcı panelinde yayımlanır ve sık değişir. Oran, eşik veya katılım şartı tahmin etme; satıcı panelinden teyit et.
 - Pazaryeri kampanyasına katılmadan önce kampanya fiyatından komisyon, kargo, hizmet bedeli, vergi kesintisi ve iade payı düşüldüğünde ne kaldığını hesapla (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`; `pazarlama:fiyatlandirma`).
-- Pazaryerinde teklifin senin kontrolündeki kısmı ürün kartıdır: set kurgusu, hediye, görseller, açıklama. Ayrıntı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel, henüz yayımlanmadı).
+- Pazaryerinde teklifin senin kontrolündeki kısmı ürün kartıdır: set kurgusu, hediye, görseller, açıklama. Ayrıntı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel).
 
 ## Kampanyadan önce kontrol listesi
 

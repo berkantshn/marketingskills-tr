@@ -178,7 +178,7 @@ Bu bölüm hukuki değerlendirme değil, **durum kaydıdır**: "var / yok / bili
 "Yok" veya "bilinmiyor" olan maddelerde kural ve ayrıntılar için `pazarlama:pazarlama-mevzuati` (İYS: `references/iys-ticari-ileti.md`, KVKK ve çerez: `references/kvkk.md`, mesafeli satış ve abonelik: `references/tuketici-ve-abonelik.md`). Bir metnin var olması içeriğinin uygun olduğunu göstermez; uygunluk değerlendirmesi bu skill'in işi değildir.
 
 ### 16. Ücretli reklam (isteğe bağlı, yalnız reklam veriliyorsa)
-`pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`) bu bölümü okur, böylece kullanıcı reklam hesabını her oturumda baştan anlatmaz.
+`pazarlama:reklam-yonetimi` bu bölümü okur, böylece kullanıcı reklam hesabını her oturumda baştan anlatmaz.
 - **Marj gerçeği**: İşi kârlı tutan hedef CPA (dönüşüm başına maliyet) veya ROAS (reklam harcamasının getirisi) ve kesin alt sınır (ROAS'ın altına düştüğü ya da CPA'nın üstüne çıktığı an hemen uyarılacak değer). E-ticarette marjı kargo, pazaryeri komisyonu, taksit komisyonu ve iade düşüldükten sonra hesapla.
 - **Bütçe ve harcama hızı**: Aylık bütçe, kabul edilebilir günlük sapma ve bütçenin KDV dahil mi hariç mi konuşulduğu
 - **Dönüşümün gerçeği**: Hangi dönüşüm eylemleri sayılıyor ve her birinin değeri ne; bilinen ölçüm zayıflıkları (gecikme, çift sayım, WhatsApp veya telefonla gelen siparişlerin ölçülememesi gibi çevrim dışı boşluklar); iyi bir müşteri adayını (lead) yalnızca form dolduran birinden ne ayırıyor

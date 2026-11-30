@@ -84,7 +84,7 @@ Sayfayı aşağıdaki boyutlarda, etki sırasıyla incele.
 - Somutluk: sayı, süre veya somut ayrıntı ("Saat 14.00'e kadar verilen siparişler aynı gün kargoda")
 - Sosyal kanıt: "4.000'den fazla işletme ön muhasebesini burada yapıyor"
 
-Sayı ve süre içeren her başlık gerçek ve kanıtlanabilir olmalı; reklamdaki iddiaların ispatı reklam verene düşer. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir. Başlık ve metin yazımının tamamı için `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`).
+Sayı ve süre içeren her başlık gerçek ve kanıtlanabilir olmalı; reklamdaki iddiaların ispatı reklam verene düşer. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir. Başlık ve metin yazımının tamamı için `pazarlama:metin-yazarligi`.
 
 ### 3. Eylem çağrısı (CTA): yeri, metni ve hiyerarşisi
 
@@ -233,7 +233,7 @@ Türkiye'de ödeme sayfası, kart formundan fazlasıdır: alışveriş yapan ki�
 
 Taksit tablosu, havale/EFT, kapıda ödeme, ücretsiz kargo eşiği, adres ve fatura formu, güven işaretleri, onay kutularının düzeni, mobil ödeme ve ödeme sayfası ölçümü: [references/odeme-sayfasi.md](references/odeme-sayfasi.md).
 
-Pazaryerinde (Trendyol, Hepsiburada, n11, Amazon.com.tr gibi) ödeme sayfası pazaryerine aittir; orada dönüşüm ürün kartında kazanılır: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` ile yetin).
+Pazaryerinde (Trendyol, Hepsiburada, n11, Amazon.com.tr gibi) ödeme sayfası pazaryerine aittir; orada dönüşüm ürün kartında kazanılır: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill).
 
 ---
 
@@ -295,7 +295,7 @@ Deney önerirken şu alanlarda test düşün:
 6. E-ticaretse: hangi ödeme yöntemlerini sunuyorsun, hangi altyapıyla? Ücretsiz kargo eşiğin ve iade koşulların ne?
 7. Marka sesi sen mi, siz mi?
 
-Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu yurt dışında çalışır: çerez onayı ve yurt dışı aktarım açısından `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`) dosyasına bak, form alanlarındaki girdileri kayıtta maskele. Hukuki tavsiye değildir. Ölçüm kurulumu için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`).
+Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu yurt dışında çalışır: çerez onayı ve yurt dışı aktarım açısından `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`) dosyasına bak, form alanlarındaki girdileri kayıtta maskele. Hukuki tavsiye değildir. Ölçüm kurulumu için `pazarlama:analitik`.
 
 ---
 
@@ -303,15 +303,15 @@ Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu 
 
 - **`pazarlama:kayit-akisi`**: Sorun kayıt sürecinin kendisindeyse
 - **`pazarlama:ilk-kullanim`**: Kayıttan sonra aktivasyon
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): Açılır pencereleri stratejinin parçası olarak düşünüyorsan
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Sayfanın metni baştan yazılacaksa
+- **`pazarlama:acilir-pencereler`**: Açılır pencereleri stratejinin parçası olarak düşünüyorsan
+- **`pazarlama:metin-yazarligi`**: Sayfanın metni baştan yazılacaksa
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Önerilen değişiklikleri doğru test etmek
 - **`pazarlama:odeme-duvari`**: Uygulama içi ödeme ve yükseltme ekranları
 - **`pazarlama:fiyatlandirma`**: Fiyat, paket, taksit ve havale indiriminin net gelire etkisi
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Ücretsiz kargo, indirim ve kampanya kurgusu
-- **`pazarlama:donusum-takibi`** (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`): Satın alma ve form dönüşümünün reklam ve analitik araçlarına doğru aktarılması
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Huni ve olay ölçümü
-- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`): Pazaryeri ürün kartında dönüşüm
+- **`pazarlama:teklif-tasarimi`**: Ücretsiz kargo, indirim ve kampanya kurgusu
+- **`pazarlama:donusum-takibi`**: Satın alma ve form dönüşümünün reklam ve analitik araçlarına doğru aktarılması
+- **`pazarlama:analitik`**: Huni ve olay ölçümü
+- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill): Pazaryeri ürün kartında dönüşüm
 - **`pazarlama:uygulama-magazasi`**: Mağaza sayfasında indirme dönüşümü
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'tan satış ve sepet hatırlatma akışları
 - **`pazarlama:eposta-akislari`**: Terk edilen sepet ve form sonrası e-postalar

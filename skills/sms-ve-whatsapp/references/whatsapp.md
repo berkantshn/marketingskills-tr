@@ -171,7 +171,7 @@ Nasıl kullanılır:
 4. **Pencere açıkken satışı tamamla veya temsilciye aktar:** ödeme bağlantısı, randevu bağlantısı veya canlı temsilci.
 5. **Sohbet içinde ayrıca pazarlama izni iste**, sonraki kampanyaları şablonla gönderebilmek için. Reklamdan yazmış olmak kampanya izni anlamına gelmez.
 
-Reklam kurgusu için `pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`).
+Reklam kurgusu için `pazarlama:reklam-yonetimi`.
 
 ---
 

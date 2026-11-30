@@ -130,7 +130,7 @@ Dinamik anahtar kelime ekleme (`{KeyWord:...}`) kullanırsan Türkçe eklere dik
 | Sayı kancası | "Mağaza puanını yükselten 7 küçük değişiklik" |
 | Hikâye kancası | "İkinci yılda kapatmak üzereydik. Sonra..." |
 
-Kancaların açılan vaadi reklamın veya sayfanın içinde gerçekten karşılanmalı; karşılanmayan merak kancası yanıltıcı sayılabilir ve yorumlara da yansır. Kanca sistemi ve ölçekte üretim: `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+Kancaların açılan vaadi reklamın veya sayfanın içinde gerçekten karşılanmalı; karşılanmayan merak kancası yanıltıcı sayılabilir ve yorumlara da yansır. Kanca sistemi ve ölçekte üretim: `pazarlama:reklam-kreatifi`.
 
 ---
 

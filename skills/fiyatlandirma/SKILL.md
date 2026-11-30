@@ -235,7 +235,7 @@ Fiyat kararını liste fiyatına göre değil, **cebine giren net tutara** göre
 - **Pazaryeri**: KDV düşülmüş tutar − kategori komisyonu − kargo − pazaryeri hizmet bedelleri − iade. Pazaryeri ödemelerinden yapılan vergi kesintisi nakit akışını da etkiler (`references/pazaryeri-ve-vergi.md`).
 - **App Store / Google Play**: Mağazanın sana ödediği tutar, vergi ve mağaza komisyonu düşüldükten sonra kalandır. Komisyon oranı programa ve aboneliğin süresine göre değişir; güncel oranı geliştirici panelinden teyit et.
 
-Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel; henüz yayımlanmadıysa bu skill'deki net gelir şablonunu kullan). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`.
+Komisyon ve hizmet bedeli oranlarını tahmin etme; satıcı veya geliştirici panelinden kullanıcıya teyit ettir. Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`.
 
 ### Yıllık plan indirimi
 
@@ -327,14 +327,14 @@ Fiyat psikolojisinin genel ilkeleri için `pazarlama:pazarlama-psikolojisi` (hen
 
 ## Fiyat sayfası incelemesi
 
-Biri mevcut bir fiyat *sayfasını* **netlik, şeffaflık ve yapay zekâ tarafından okunabilirlik** açısından denetlemek istediğinde (fiyat stratejisinin kendisi veya dönüşüm optimizasyonu değil; o iş `pazarlama:donusum-optimizasyonu`, henüz yayımlanmadıysa orijinal paketteki `cro`), sayfayı iki eksende puanlayan ve öncelikli düzeltmeler çıkaran bir **inceleme** yap:
+Biri mevcut bir fiyat *sayfasını* **netlik, şeffaflık ve yapay zekâ tarafından okunabilirlik** açısından denetlemek istediğinde (fiyat stratejisinin kendisi veya dönüşüm optimizasyonu değil; o iş `pazarlama:donusum-optimizasyonu`), sayfayı iki eksende puanlayan ve öncelikli düzeltmeler çıkaran bir **inceleme** yap:
 
 - **İnsan alıcı deneyimi**: değer önerisinin netliği, paketlerin ayrışması, bilişsel yük, güven sinyalleri, fiyat psikolojisi ve fiyat şeffaflığı.
 - **Yapay zekâ ajanlarına hazırlık**: Araçları giderek daha çok kısa listeye alan ve karşılaştıran büyük dil modelleri (LLM) ve ajanlar fiyatını okuyup aktarabiliyor mu? Fiyatlar metin olarak mı (görselde veya "Bize ulaşın" arkasında değil), SSS ve itiraz cevapları çıkarılabilir mi, her paketin içeriği yazıyla anlatılmış mı, yapısal veri var mı? Alıcılar siteye gelmeden önce ChatGPT, Perplexity veya Claude'a "en iyi X hangisi, ne kadar?" diye soruyor; bir ajanın okuyamadığı fiyat sayfası, hiç görmediğin satışları kaybettirir.
 
 **Hızlı kontrol, "yapıştırma testi":** Fiyat sayfasının adresini web'de gezinebilen bir yapay zekâya (Perplexity, aramalı ChatGPT, web erişimli Claude) ver ya da sayfanın görünen metnini yapıştır ve "Paketler ve fiyatlar neler?" diye sor. Açıkça ıskalıyorsa sayfanı okuyan ajanlar da zorlanır (bu bir sezgisel test, her ajanın başarısız olacağının kanıtı değil). Türkiye'de ayrıca fiyatın KDV dahil mi hariç mi aktarıldığına bak; ajan "+KDV" notunu kaçırırsa fiyatın yanlış aktarılır.
 
-Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşük işlerdir (fiyatı metne koy, `Offer` şeması ekle, para birimini `TRY` olarak belirt). Uygulamayı `pazarlama:yapisal-veri` (henüz yayımlanmadıysa orijinal paketteki `schema`; Product/Offer JSON-LD) ve `pazarlama:yapay-zeka-seo` (henüz yayımlanmadıysa orijinal paketteki `ai-seo`; çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`) skill'lerine devret.
+Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşük işlerdir (fiyatı metne koy, `Offer` şeması ekle, para birimini `TRY` olarak belirt). Uygulamayı `pazarlama:yapisal-veri` (Product/Offer JSON-LD) ve `pazarlama:yapay-zeka-seo` (çıkarılabilirlik, yapay zekâ botlarının erişimi, `llms.txt`) skill'lerine devret.
 
 **10 boyutlu puan cetveli, puanlama ve rapor şablonu için:** bkz. [references/fiyat-sayfasi-incelemesi.md](references/fiyat-sayfasi-incelemesi.md). *(Yapay zekâ ajanlarına hazırlık bakışı Kyle Poyar / Growth Unhinged'dan uyarlanmıştır.)*
 
@@ -380,17 +380,17 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - **`pazarlama:urun-pazarlama`**: Fiyat kararının dayandığı işletme bağlamı
 - **`pazarlama:pazarlama-mevzuati`**: KDV dahil gösterim, indirim ve üstü çizili fiyat, abonelik yenileme ve iptal, taksitli fiyat reklamı
 - **`pazarlama:odeme-duvari`**: Uygulama içi yükseltme ekranları
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Hizmet, kurs ve yüksek tutarlı B2B teklifleri
+- **`pazarlama:teklif-tasarimi`**: Hizmet, kurs ve yüksek tutarlı B2B teklifleri
 - **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, gelir kaybını azaltma
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Fiyat sayfası dönüşümünü iyileştirme
-- **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
-- **`pazarlama:yapisal-veri`** (henüz yayımlanmadıysa orijinal paketteki `schema`): Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Fiyat sayfası ve zam duyurusu metni
+- **`pazarlama:donusum-optimizasyonu`**: Fiyat sayfası dönüşümünü iyileştirme
+- **`pazarlama:yapay-zeka-seo`**: Fiyat sayfasını yapay zekâ için çıkarılabilir ve alıntılanabilir yapma
+- **`pazarlama:yapisal-veri`**: Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
+- **`pazarlama:metin-yazarligi`**: Fiyat sayfası ve zam duyurusu metni
 - **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): Fiyat psikolojisi ilkeleri
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Fiyat değişikliklerini test etme
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları
-- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel, henüz yayımlanmadı): Pazaryeri ürün kartı, komisyon ve kargo dahil marj
+- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri ürün kartı, komisyon ve kargo dahil marj
 - **`pazarlama:uygulama-magazasi`**: Uygulama mağazası sayfası ve mağaza tarafı
 
 ## Uyarlama notları

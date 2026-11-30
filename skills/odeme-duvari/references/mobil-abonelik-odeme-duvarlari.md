@@ -62,7 +62,7 @@ Pratikte:
 
 Kullanıcı deneme başlatmadan ödeme duvarını kapattığında, tek seferlik indirimli bir yıllık teklif yaygın bir hamledir. Bunu her kapatışta değil **bir kez** göster ve ana skilldeki kurallarla tutarlı tut ("hayır"a saygı, sahte geri sayım yok). Teklifte "eski fiyat" veya indirim oranı gösteriyorsan indirimli satış kurallarına uy: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Hukuki tavsiye değildir.
 
-Apple; teklif kodları (offer codes), uygulama içi promosyon teklifleri ve eski aboneleri geri kazanma (win-back) teklifleri sunuyor (kaynak: https://developer.apple.com/app-store/subscriptions/, İngilizce). Teklif kurgusu için `pazarlama:teklif-tasarimi` (henüz yayımlanmadıysa orijinal paketteki `offers`).
+Apple; teklif kodları (offer codes), uygulama içi promosyon teklifleri ve eski aboneleri geri kazanma (win-back) teklifleri sunuyor (kaynak: https://developer.apple.com/app-store/subscriptions/, İngilizce). Teklif kurgusu için `pazarlama:teklif-tasarimi`.
 
 ## Mağaza komisyonu
 

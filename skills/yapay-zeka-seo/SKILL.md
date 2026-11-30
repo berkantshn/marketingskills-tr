@@ -434,7 +434,7 @@ Uygulama için orijinal paketin [araç kaydı](https://github.com/coreyhaines31/
 - **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin üretileceği
 - **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Kaynak gösterilen karşılaştırma sayfaları
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfası
-- **`pazarlama:pazaryeri-listeleme`** (yakında): Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
+- **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları; yapay zekâ alışveriş yüzeylerinde ürün verisinin tutarlılığı
 - **`pazarlama:lead-miknatisi`** (henüz yayımlanmadıysa orijinal paketteki `lead-magnets`): Kendi kursunu veya içerik kütüphaneni kurulabilir bir ajan skill'i olarak paketlemek (herkese açık site görünürlüğünden farklı)
 - **`pazarlama:pazarlama-mevzuati`**: Yorum, örtülü reklam, fiyat gösterimi ve KVKK kuralları (hukuki tavsiye değildir)
 

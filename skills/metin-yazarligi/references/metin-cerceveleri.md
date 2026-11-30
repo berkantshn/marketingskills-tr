@@ -323,7 +323,7 @@ Product Hunt lansmanları, teknoloji basınına (Webrazzi, Egirisim gibi) duyuru
 6. Son CTA
 ```
 
-Efsane Cuma, 11.11, bayram ve yılbaşı kampanyaları için. İndirim ilanında önceki fiyat ve başlangıç-bitiş tarihi kuralları: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir). Kampanyanın kurgusu için `pazarlama:teklif-tasarimi` (henüz yayımlanmadıysa orijinal paketteki `offers`).
+Efsane Cuma, 11.11, bayram ve yılbaşı kampanyaları için. İndirim ilanında önceki fiyat ve başlangıç-bitiş tarihi kuralları: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir). Kampanyanın kurgusu için `pazarlama:teklif-tasarimi`.
 
 ---
 

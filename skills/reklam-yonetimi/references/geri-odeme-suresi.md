@@ -70,7 +70,7 @@ Bu, [b2b-ucretli-reklam-rehberi.md](b2b-ucretli-reklam-rehberi.md) içindeki ba�
 
 **Sosyal medyada büyütülmeyen açık hava reklamı paranın israfıdır** (orijinal paketin görüşü). Açık hava (billboard, raket, toplu taşıma, durak giydirme, basılı) kendi başına tıklama, piksel veya belirlenebilir bir döngü içermez. Ancak fotoğraflanmak, paylaşılmak ve sosyal medyada büyütülmek üzere tasarlanırsa geri döner: açık hava anı satın alır, sosyal medya erişimi. Sosyal planı olmadan açık hava, ölçemeyeceğin ve büyütemeyeceğin bir bilinirlik satın almaktır.
 
-**Anlatı ivmesi** (reklam metni): en iyi performans gösteren reklamlar bir satış konuşmasını tekrarlamak yerine bir hikâyeyi ileri taşır; her satır bir sonrakini hak eder, özellikleri başa yığmak yerine çağrıya doğru gerilim kurar. Bunu **her seferinde tek bir değişken test etme** disipliniyle eşleştir (önce metin, sonra kreatif, sonra kitle) ki geri ödemeyi neyin değiştirdiğini bilesin. İkisinin derinliği `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`) skill'indedir; bu dosya onları yalnız CAC'ni değiştiren kaldıraçlar olarak işaretler.
+**Anlatı ivmesi** (reklam metni): en iyi performans gösteren reklamlar bir satış konuşmasını tekrarlamak yerine bir hikâyeyi ileri taşır; her satır bir sonrakini hak eder, özellikleri başa yığmak yerine çağrıya doğru gerilim kurar. Bunu **her seferinde tek bir değişken test etme** disipliniyle eşleştir (önce metin, sonra kreatif, sonra kitle) ki geri ödemeyi neyin değiştirdiğini bilesin. İkisinin derinliği `pazarlama:reklam-kreatifi` skill'indedir; bu dosya onları yalnız CAC'ni değiştiren kaldıraçlar olarak işaretler.
 
 ---
 

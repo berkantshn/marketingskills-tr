@@ -33,7 +33,7 @@ Mevzuatla ilgili her nokta kısa bir özettir; kaynak ve ayrıntı `pazarlama:pa
 ### Ücretsiz kargo eşiği
 "Belirli tutarın üzerinde kargo bedava" Türk e-ticaretinde yaygın bir beklentidir ve sepet tutarını yükseltmek için güçlü bir araçtır.
 
-- **Eşiği nasıl seçersin:** Sık kullanılan yaklaşım, eşiği ortalama sepet tutarının biraz üstüne koymaktır; böylece birçok müşteri bir ürün daha eklemeye değer bulur. Eşiği kargo maliyetin ve ürün marjınla birlikte hesapla, sonra test et. Marj ve fiyat kararı için `pazarlama:fiyatlandirma`, kampanya kurgusu için `pazarlama:teklif-tasarimi` (henüz yayımlanmadıysa orijinal paketteki `offers`).
+- **Eşiği nasıl seçersin:** Sık kullanılan yaklaşım, eşiği ortalama sepet tutarının biraz üstüne koymaktır; böylece birçok müşteri bir ürün daha eklemeye değer bulur. Eşiği kargo maliyetin ve ürün marjınla birlikte hesapla, sonra test et. Marj ve fiyat kararı için `pazarlama:fiyatlandirma`, kampanya kurgusu için `pazarlama:teklif-tasarimi`.
 - **İlerleme çubuğu:** Sepette ve mini sepette kalan tutarı göster. Değişkene ek getirmeyen bir cümle kur:
   - İyi: "Ücretsiz kargoya kalan tutar: 85,00 TL"
   - Kaçın: "{tutar}'lik daha ürün ekle" (tutara göre ek değişir, "85 TL'lik" ile "100 TL'lik" farklı okunur)
@@ -208,4 +208,4 @@ Bu adımlar deney konusu değildir: onay kutusunu kaldırmak, önceden işaretle
 - Tarayıcı tarafı ve sunucu tarafı ölçüm birlikte kullanılıyorsa aynı siparişin iki kez sayılmasını önle.
 - Çerez onayı vermeyen ziyaretçiler tarayıcı tarafı ölçümde görünmeyebilir; adımlar arası oranlar bu yüzden kayabilir. Onay ve ölçüm ilişkisi: `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`). Hukuki tavsiye değildir.
 
-Kurulum ayrıntısı için `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`) ve `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`). Terk edilen sepet hatırlatmaları için `pazarlama:eposta-akislari` ve `pazarlama:sms-ve-whatsapp`; sepet hatırlatmasının bilgilendirme mi ticari ileti mi sayılacağı teyit bekliyor (`references/teyit-gerekenler.md`), doğrulanana kadar yalnız onayı olan alıcıya gönder.
+Kurulum ayrıntısı için `pazarlama:donusum-takibi` ve `pazarlama:analitik`. Terk edilen sepet hatırlatmaları için `pazarlama:eposta-akislari` ve `pazarlama:sms-ve-whatsapp`; sepet hatırlatmasının bilgilendirme mi ticari ileti mi sayılacağı teyit bekliyor (`references/teyit-gerekenler.md`), doğrulanana kadar yalnız onayı olan alıcıya gönder.

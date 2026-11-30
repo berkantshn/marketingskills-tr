@@ -373,7 +373,7 @@ Param ve diğer sanal POS'larda yeniden deneme ve kart güncelleme özelliklerin
 - Destek iletişim bilgisini ekle
 - Sade metin e-posta, tasarımlı e-postadan genellikle iyi çalışır
 - Bu iletiler bilgilendirme iletisidir; içine indirim kodu veya kampanya koyma, koyarsan ticari iletiye dönüşür (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir)
-- Türkiye'de ödeme hatırlatmasında SMS de yaygındır; kısa, bağlantılı ve gönderenin kimliği açık olsun (`pazarlama:sms-ve-whatsapp`, henüz yayımlanmadıysa orijinal paketteki `sms`)
+- Türkiye'de ödeme hatırlatmasında SMS de yaygındır; kısa, bağlantılı ve gönderenin kimliği açık olsun (`pazarlama:sms-ve-whatsapp`)
 
 Altyapıya göre kurulum, kurtarma kıyasları, Türkçe hatırlatma şablonları, ek süre yönetimi ve uygulama içi uyarılar için bkz. [references/basarisiz-odeme-kurtarma.md](references/basarisiz-odeme-kurtarma.md).
 
@@ -419,7 +419,7 @@ Bir seferde tek değişken test et:
 
 Hiçbir varyant "İptale devam et"i gizlemeyi veya adım eklemeyi test etmez; bu bir test değil, kural ihlalidir.
 
-**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`). PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`).
+**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`). PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik`.
 
 ---
 
@@ -480,7 +480,7 @@ Bu platformlar ağırlıkla uluslararası faturalama altyapılarıyla (Stripe, C
 - **`pazarlama:eposta-akislari`**: İptal sonrası geri kazanım ve ödeme hatırlatma e-postaları
 - **`pazarlama:sms-ve-whatsapp`**: SMS ile ödeme hatırlatma
 - **`pazarlama:musteri-arastirmasi`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`): İptal nedenlerini görüşmelerle derinleştirmek
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): Churn sinyali olaylarını kurmak
+- **`pazarlama:analitik`**: Churn sinyali olaylarını kurmak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İptal akışı varyasyonlarını test etmek
 
 ## Uyarlama notları

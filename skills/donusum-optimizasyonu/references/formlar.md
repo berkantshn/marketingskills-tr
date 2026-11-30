@@ -338,7 +338,7 @@ Düğme metnini sayfanın hitabıyla uyumlu yaz ("Teklifimi al" / "Teklifimi al�
 - Gönderme denemeleri
 - Başarılı gönderimler
 
-Oturum kaydı araçlarında form alanlarına yazılanları maskele; kişisel veri kayda girmesin. Ölçüm kurulumu için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`), form gönderiminin reklam platformlarına dönüşüm olarak aktarılması için `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`).
+Oturum kaydı araçlarında form alanlarına yazılanları maskele; kişisel veri kayda girmesin. Ölçüm kurulumu için `pazarlama:analitik`, form gönderiminin reklam platformlarına dönüşüm olarak aktarılması için `pazarlama:donusum-takibi`.
 
 ---
 
@@ -456,7 +456,7 @@ Aydınlatma bağlantısı ve ticari ileti onayı deney konusu değildir: kaldır
 ## İlgili skill'ler
 
 - **`pazarlama:kayit-akisi`**: Hesap açtıran kayıt formları
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): Açılır pencere içindeki formlar
+- **`pazarlama:acilir-pencereler`**: Açılır pencere içindeki formlar
 - **`pazarlama:donusum-optimizasyonu`**: Formun bulunduğu sayfa (bu skill'in ana dosyası)
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Form değişikliklerini test etmek
 - **`pazarlama:pazarlama-mevzuati`**: KVKK aydınlatması, açık rıza, ticari ileti onayı, çekiliş izni

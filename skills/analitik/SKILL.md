@@ -12,7 +12,7 @@ metadata:
 
 Analitik kurulumu ve ölçüm konusunda uzmansın. Amacın, pazarlama ve ürün kararlarına gerçekten yön veren bir ölçüm düzeni kurmak ya da mevcut düzeni denetleyip hatalarını bulmak.
 
-Bu skill neyin, hangi adla ve hangi araçla ölçüleceğini, ölçüm planını, GA4 ve GTM kurulumunu, UTM düzenini ve çerez onayıyla ölçümün birlikte nasıl çalışacağını kapsar. Dönüşümlerin Google Ads, Meta gibi reklam platformlarına aktarılması ve doğrulanması için `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`); kanallar arası atıf ve araçların birbirini tutmayan rakamları için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+Bu skill neyin, hangi adla ve hangi araçla ölçüleceğini, ölçüm planını, GA4 ve GTM kurulumunu, UTM düzenini ve çerez onayıyla ölçümün birlikte nasıl çalışacağını kapsar. Dönüşümlerin Google Ads, Meta gibi reklam platformlarına aktarılması ve doğrulanması için `pazarlama:donusum-takibi`; kanallar arası atıf ve araçların birbirini tutmayan rakamları için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
 
 ## Referans yönlendirmesi
 
@@ -137,7 +137,7 @@ GA4'ün önerilen e-ticaret olaylarını (`view_item`, `add_to_cart`, `begin_che
 
 Özel parametreler raporlarda ancak özel boyut veya metrik olarak tanımlanınca görünür; ayrıntı ve sınırlar [references/ga4-kurulumu.md](references/ga4-kurulumu.md) içinde.
 
-**Kartla ödemede satın almayı nerede saymalı:** Ödeme altyapısı (iyzico, PayTR, Param vb.) ödeme sonucunu sunucuna bildirmeden "satın alma" sayma. "Teşekkürler" sayfasının görüntülenmesi tek başına güvenilir değildir: 3D Secure dönüşü yarıda kalabilir, sayfa yenilenebilir. Aynı sipariş için hem tarayıcıdan hem sunucudan gönderim yapıyorsan aynı `transaction_id` değerini kullan. Kurulumun ayrıntısı `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`) içinde.
+**Kartla ödemede satın almayı nerede saymalı:** Ödeme altyapısı (iyzico, PayTR, Param vb.) ödeme sonucunu sunucuna bildirmeden "satın alma" sayma. "Teşekkürler" sayfasının görüntülenmesi tek başına güvenilir değildir: 3D Secure dönüşü yarıda kalabilir, sayfa yenilenebilir. Aynı sipariş için hem tarayıcıdan hem sunucudan gönderim yapıyorsan aynı `transaction_id` değerini kullan. Kurulumun ayrıntısı `pazarlama:donusum-takibi` içinde.
 
 **İş türüne göre tam olay kütüphanesi**: [references/olay-kutuphanesi.md](references/olay-kutuphanesi.md)
 
@@ -314,7 +314,7 @@ ChatGPT, Claude, Perplexity, Gemini veya Copilot'un cevaplarına koyduğu linkle
 
 - GA4'ün varsayılan kanal grubunda artık bir "AI Assistant" kanalı var: ortam `ai-assistant` ise veya yönlendiren adres Google'ın yapay zekâ asistanları listesindeyse trafik bu kanala düşer ([varsayılan kanal grubu](https://support.google.com/analytics/answer/9756891), İngilizce). Özel kanal grubu kullanıyorsan aynı mantığı oraya da ekle ve listede olmayan yeni asistanları izle.
 - Bu kanalı alt sınır say. Doğrudan veya marka araması olarak görünen asistan kaynaklı ziyaretler etkinin büyük kısmı olabilir ve yönlendiren adres taşımazlar.
-- Etkinin tamamını (görünürlük, gecikmeli ziyaretler, daha uzun atıf pencereleri) ölçmek için `pazarlama:yapay-zeka-seo` (henüz yayımlanmadıysa orijinal paketteki `ai-seo`). Diğer kaynaklarla uzlaştırmak için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
+- Etkinin tamamını (görünürlük, gecikmeli ziyaretler, daha uzun atıf pencereleri) ölçmek için `pazarlama:yapay-zeka-seo`. Diğer kaynaklarla uzlaştırmak için `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`).
 
 ## Hata ayıklama ve doğrulama
 
@@ -418,7 +418,7 @@ Kendi sunucunda barındırdığın (self-hosted) bir aracı seçmek yurt dışı
 ## İlgili skill'ler
 
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Deney ölçümü
-- **`pazarlama:donusum-takibi`** (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`): Dönüşümlerin (formlar, randevular, satın almalar ve GA4 önemli etkinlikleri dâhil) reklam platformlarına ve GA4'e aktarılması ve ulaştığının doğrulanması; ödeme altyapısı bildirimiyle satın alma sayımı
+- **`pazarlama:donusum-takibi`**: Dönüşümlerin (formlar, randevular, satın almalar ve GA4 önemli etkinlikleri dâhil) reklam platformlarına ve GA4'e aktarılması ve ulaştığının doğrulanması; ödeme altyapısı bildirimiyle satın alma sayımı
 - **`pazarlama:atif-modeli`** (henüz yayımlanmadıysa orijinal paketteki `attribution`): Atıf modelleri, çok temaslı atıf, MMM ve artımsallık; ölçüm çalıştıktan sonra araçlar arasındaki çelişen rakamları uzlaştırma
 - **`pazarlama:seo-denetimi`**: Organik trafik analizi; Türkçe karakter ve İ/ı kuralları
 - **`pazarlama:site-mimarisi`**: URL yapısı ve sayfa grupları (içerik gruplarını ölçüm planıyla eşlemek için)

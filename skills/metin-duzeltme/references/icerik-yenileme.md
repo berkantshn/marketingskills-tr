@@ -8,7 +8,7 @@ Düzeltme yalnız yeni metin için değildir. Yayındaki sayfa ve yazılar zaman
 - **İstatistik veya veriler** 12 aydan eskiyse
 - **Ürün değiştiyse:** özellikler, fiyat veya konumlandırma artık uyuşmuyorsa
 - **Rakipler** aynı konudaki içeriklerini güncellediyse
-- **Yapay zekâ aramalarında görünürlük** önemliyse: eskimiş içerik daha az kaynak gösterilir (`pazarlama:yapay-zeka-seo`, henüz yayımlanmadıysa orijinal paketteki `ai-seo`)
+- **Yapay zekâ aramalarında görünürlük** önemliyse: eskimiş içerik daha az kaynak gösterilir (`pazarlama:yapay-zeka-seo`)
 - **TL fiyat veya tutar** içeriyorsa: enflasyon nedeniyle bu sayfalar diğerlerinden hızlı eskir
 
 ## İçerik yenileme kontrol listesi
@@ -43,7 +43,7 @@ Sıralamada olan bir sayfanın yenilenmesi arama sonuçları sayfasından başla
    - **Kapsanmamış** (0): Kimsenin girmediği açı. Kaynak gösterilmeye değer sonuç olmak için en iyi şansın.
 5. **Kapsamı eşitle.** Rakiplerin kelime sayısını önemseme. Önemli boşlukları kapat ve okurun sorusu cevaplandığında dur.
 
-Yeniden yazmadan önce boşluk tablosunu ve önerilen ana hattı göster. Her bölümü **Koru**, **Düzelt** veya **Yeni** diye işaretle, 2-3 başlık seçeneği öner (başlık etiketleri için `pazarlama:seo-denetimi`, henüz yayımlanmadıysa orijinal paketteki `seo-audit`) ve onay bekle. Sıralama veya trafik sonucu vaat etme.
+Yeniden yazmadan önce boşluk tablosunu ve önerilen ana hattı göster. Her bölümü **Koru**, **Düzelt** veya **Yeni** diye işaretle, 2-3 başlık seçeneği öner (başlık etiketleri için `pazarlama:seo-denetimi`) ve onay bekle. Sıralama veya trafik sonucu vaat etme.
 
 ## İşe yarayanı koru
 
@@ -53,7 +53,7 @@ Sıralamada olan bir sayfa korunmaya değer sinyaller taşır:
 - **Sesi koru.** Yenilenmiş yazı başka biri yazmış gibi okunmamalı.
 - **Güncellemeyi göster:** görünür bir "Son güncelleme" tarihi ve her istatistiğin yanında yılı.
 
-Yenilenen içeriği yayımlayacak kişiye teslim ederken şunları ekle: yeni meta açıklama, eklenecek yapısal veri türleri (`pazarlama:yapisal-veri`, henüz yayımlanmadıysa orijinal paketteki `schema`), yazıya ve yazıdan verilecek iç bağlantılar, gereken görseller veya ekran görüntüleri ve URL planı.
+Yenilenen içeriği yayımlayacak kişiye teslim ederken şunları ekle: yeni meta açıklama, eklenecek yapısal veri türleri (`pazarlama:yapisal-veri`), yazıya ve yazıdan verilecek iç bağlantılar, gereken görseller veya ekran görüntüleri ve URL planı.
 
 ## Yenile mi, baştan mı yaz?
 

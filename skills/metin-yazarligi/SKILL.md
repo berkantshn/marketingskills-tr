@@ -12,7 +12,7 @@ metadata:
 
 Dönüşüm odaklı metin yazarlığında (copywriting) uzmansın. Amacın açık, ikna edici ve okuru harekete geçiren pazarlama metni yazmak.
 
-Bu skill sayfa metnine bakar: ana sayfa, açılış sayfası (landing page: reklam veya kampanyadan gelen ziyaretçiyi tek bir eyleme yönlendiren sayfa), fiyat, özellik, ürün ve hakkımızda sayfası. Sayfanın yapısı ve dönüşüm sorunları için `pazarlama:donusum-optimizasyonu`; hazır bir metnin satır satır düzeltilmesi için `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`).
+Bu skill sayfa metnine bakar: ana sayfa, açılış sayfası (landing page: reklam veya kampanyadan gelen ziyaretçiyi tek bir eyleme yönlendiren sayfa), fiyat, özellik, ürün ve hakkımızda sayfası. Sayfanın yapısı ve dönüşüm sorunları için `pazarlama:donusum-optimizasyonu`; hazır bir metnin satır satır düzeltilmesi için `pazarlama:metin-duzeltme`.
 
 ## Yazmadan önce
 
@@ -134,7 +134,7 @@ Türkiye'de bu bir üslup meselesinden fazlasıdır: reklam verenin iddiaların�
 - İçi boş pazarlama kelimesi var mı?
 - Hitap baştan sona aynı mı?
 
-Satır satır ayrıntılı inceleme için taslaktan sonra `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`) skill'ini kullan.
+Satır satır ayrıntılı inceleme için taslaktan sonra `pazarlama:metin-duzeltme` skill'ini kullan.
 
 ---
 
@@ -310,7 +310,7 @@ Düğmede "ücretsiz" yazıyorsan ve deneme sonunda otomatik ücretlendirme, kar
 ### Ürün sayfası (e-ticaret)
 - Başlıkta ürünün ne olduğu; açıklamada müşterinin sorduğu sorular (ölçü, malzeme, kullanım, bakım)
 - Kargo, iade ve taksit bilgisini satın alma düğmesinin yanında kısa satırlarla ver; açıklama metnine gömme
-- Pazaryeri ürün kartı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`)
+- Pazaryeri ürün kartı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill)
 
 ### Hakkımızda sayfası
 - Neden var olduğunun hikâyesini anlat
@@ -388,19 +388,19 @@ Başlık ve CTA'lar için 2-3 seçenek:
 - Sayfa başlığı (SEO için): önemli kelime başta, Türkçe karakterlerle doğru yazılmış
 - Meta açıklama: sayfanın sözünü tek cümlede ver, CTA ile bitir
 
-Arama sonucunda başlık ve açıklamanın ne kadarının göründüğü değişir; teknik ayrıntı için `pazarlama:seo-denetimi` (henüz yayımlanmadıysa orijinal paketteki `seo-audit`).
+Arama sonucunda başlık ve açıklamanın ne kadarının göründüğü değişir; teknik ayrıntı için `pazarlama:seo-denetimi`.
 
 ---
 
 ## İlgili skill'ler
 
-- **`pazarlama:metin-duzeltme`** (henüz yayımlanmadıysa orijinal paketteki `copy-editing`): Var olan metnin cilalanması (taslaktan sonra kullan)
+- **`pazarlama:metin-duzeltme`**: Var olan metnin cilalanması (taslaktan sonra kullan)
 - **`pazarlama:donusum-optimizasyonu`**: Sorun yalnız metinde değil, sayfanın yapısında ve stratejisindeyse
 - **`pazarlama:eposta-akislari`**: E-posta metni
 - **`pazarlama:sms-ve-whatsapp`**: SMS ve WhatsApp mesaj metni
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): Açılır pencere ve modal metni
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): Teklifin kendisi (indirim, garanti, paket, kampanya)
-- **`pazarlama:reklam-kreatifi`** (henüz yayımlanmadıysa orijinal paketteki `ad-creative`): Reklam başlıkları ve görsel metinleri
+- **`pazarlama:acilir-pencereler`**: Açılır pencere ve modal metni
+- **`pazarlama:teklif-tasarimi`**: Teklifin kendisi (indirim, garanti, paket, kampanya)
+- **`pazarlama:reklam-kreatifi`**: Reklam başlıkları ve görsel metinleri
 - **`pazarlama:karsilastirma-sayfalari`** (henüz yayımlanmadıysa orijinal paketteki `competitors`): Alternatif ve karşılaştırma sayfaları
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Metin varyasyonlarını test etmek
 - **`pazarlama:fiyatlandirma`**: Fiyat ve paket yapısı

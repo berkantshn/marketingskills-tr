@@ -248,7 +248,7 @@ Fiziksel ürün satıyorsun; kendi sitende, pazaryerinde veya ikisinde.
 
 - **İndirimden önce değer**: kampanyayı yalnız "%X indirim" üzerine kurma; set, hediye ve kargo eşiği fiyatı düşürmeden değeri artırır
 - **Önceki fiyat ve tarih kuralları**: üstü çizili fiyat, kampanya tarihleri ve "…'e varan" ifadeleri mevzuata tabidir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir)
-- **Her kanalın kendi kuralı var**: pazaryeri kampanyalarına katılım, kampanya fiyatı ve komisyon koşulları satıcı panelinde yayımlanır ve sık değişir; tahmin etme, panelden teyit et (`pazarlama:pazaryeri-listeleme`, Türkiye'ye özel, henüz yayımlanmadı)
+- **Her kanalın kendi kuralı var**: pazaryeri kampanyalarına katılım, kampanya fiyatı ve komisyon koşulları satıcı panelinde yayımlanır ve sık değişir; tahmin etme, panelden teyit et (`pazarlama:pazaryeri-listeleme`, Türkiye'ye özel)
 - **Kampanya marjı**: indirim, kargo, komisyon ve iade payı birlikte hesaplanmadan kampanya kurma; net gelir hesabı için `pazarlama:fiyatlandirma`
 
 Taksit, kargo eşiği, havale/EFT, kapıda ödeme, paket, hediye ve kampanya takviminin ayrıntısı için [turkiye-teklif-pratikleri.md](turkiye-teklif-pratikleri.md).
@@ -276,7 +276,7 @@ Soğuk trafiğe (çoğu zaman Instagram ve Meta reklamları, YouTube, TikTok) bi
 - **İade oranı yüksek olabilir**: bunu hesaba kat. Marjın yüksek bir iade oranını kaldıramıyorsa teklifi yeniden kur.
 - **İlk 7 saniye gerisini belirler**: önce kanca, sonra teklif
 
-Bu biçim yüksek beceri ister. Doğrudan tepki geçmişin yoksa bu alanda deneyimli biriyle çalış veya ortaklık kur. Reklam tarafı için `pazarlama:reklam-yonetimi` (henüz yayımlanmadıysa orijinal paketteki `ads`) ve `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+Bu biçim yüksek beceri ister. Doğrudan tepki geçmişin yoksa bu alanda deneyimli biriyle çalış veya ortaklık kur. Reklam tarafı için `pazarlama:reklam-yonetimi` ve `pazarlama:reklam-kreatifi`.
 
 ---
 

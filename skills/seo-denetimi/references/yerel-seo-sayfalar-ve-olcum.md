@@ -10,7 +10,7 @@ Ofis olmadan hizmet kapsamı için: gerçek uygunluğu, kısıtları, yol veya s
 
 Örnek karar: Bir klima servisinin tek bir merkezi var ve komşu iki ilçeye de hizmet veriyor. Tek bir dürüst kapsam sayfası yetebilir. Ayrı ilçe sayfaları yalnız ek yararlı bilgi veya kanıtla (o ilçede yapılmış işler, ilçeye özgü servis süresi) gerekçelenir; iki ilçe de kendiliğinden ayrı bir İşletme Profili hak etmez.
 
-İl/ilçe sayfalarını ölçeklemeden önce kararlı bir veri kaynağını ve sayfalar arasında anlamlı farkları doğrula. Güncel [kapı sayfası kötüye kullanımı politikasını](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse) (İngilizce) kontrol et: Google, belirli il ve ilçeleri hedefleyip kullanıcıyı tek sayfaya yönlendiren sayfaları kapı sayfası örneği sayıyor. Gerekçeli şablonları `pazarlama:programatik-seo`'ya (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`), hiyerarşiyi `pazarlama:site-mimarisi`'ne (henüz yayımlanmadıysa orijinal paketteki `site-architecture`) yönlendir; önerilen varyantlar değer katmıyorsa sayfaları birleştir.
+İl/ilçe sayfalarını ölçeklemeden önce kararlı bir veri kaynağını ve sayfalar arasında anlamlı farkları doğrula. Güncel [kapı sayfası kötüye kullanımı politikasını](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse) (İngilizce) kontrol et: Google, belirli il ve ilçeleri hedefleyip kullanıcıyı tek sayfaya yönlendiren sayfaları kapı sayfası örneği sayıyor. Gerekçeli şablonları `pazarlama:programatik-seo`'ya (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`), hiyerarşiyi `pazarlama:site-mimarisi`'ne yönlendir; önerilen varyantlar değer katmıyorsa sayfaları birleştir.
 
 ## Yerel yapısal veri
 
@@ -35,6 +35,6 @@ Konum ve dönem bazında bir başlangıç değeri tut:
 | WhatsApp ve telefon tıklamaları | Analitik olayları, WhatsApp Business istatistikleri | Tıklama, konuşmanın veya satışın gerçekleştiği anlamına gelmez |
 | Yerel görünürlük | Karşılaştırılabilir sorgu/konum gözlemleri | Uzaklık, kişiselleştirme ve oynaklık önemlidir |
 
-Profil site bağlantıları için tutarlı bir etiketleme düzeni (UTM) kullan, ama canonical konum adresini sabit tut. Yönlendirmelerin ve randevu akışlarının gereken atıf bilgisini koruduğunu test et. Ölçüm kurulumu için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`). Çağrı takibi için gerçek ve ulaşılabilir bir işletme numarasını koru ve platformun güncel telefon kurallarını doğrula; kayıtlardaki asıl numaraları körü körüne değiştirme.
+Profil site bağlantıları için tutarlı bir etiketleme düzeni (UTM) kullan, ama canonical konum adresini sabit tut. Yönlendirmelerin ve randevu akışlarının gereken atıf bilgisini koruduğunu test et. Ölçüm kurulumu için `pazarlama:analitik`. Çağrı takibi için gerçek ve ulaşılabilir bir işletme numarasını koru ve platformun güncel telefon kurallarını doğrula; kayıtlardaki asıl numaraları körü körüne değiştirme.
 
 Değişiklikleri karşılaştırılabilir bir dönemle, mevsimsellikle (bayramlar, yaz sezonu, okul dönemi), çalışma saati değişiklikleriyle ve hizmet kapasitesiyle birlikte değerlendir. Neyin ne zaman değiştiğini kaydet. Görünürlük artışını nedensellik veya ek gelir kanıtı değil, gözlem olarak ele al. Takip zamanlamasını kullanıcıyla belirle; evrensel bir toparlanma süresi vaat etme.

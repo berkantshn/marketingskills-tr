@@ -188,7 +188,7 @@ GA4'te iş için özellikle önemli bir eylemi ölçen olaya önemli etkinlik (k
    - **Her olayda bir kez** (Once per event, Google'ın önerdiği): her tetiklenme sayılır. Satın almalar için.
    - **Oturum başına bir kez** (Once per session, eski yöntem): bir oturumda kaç kez tetiklenirse tetiklensin bir sayılır. Potansiyel müşteri formu ve kayıt gibi eylemlerde tercih edilebilir.
    - Sayım yöntemini değiştirmek yalnız ileriye dönük etkiler, geçmiş veriyi değiştirmez.
-4. **Google Ads'e aktar:** Dönüşüm odaklı teklif için. Ayrıntı: `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`).
+4. **Google Ads'e aktar:** Dönüşüm odaklı teklif için. Ayrıntı: `pazarlama:donusum-takibi`.
 
 ### Değer
 
@@ -390,4 +390,4 @@ Google'ın politikaları, kişiyi tanımlayabilecek verinin Analytics'e gönderi
 
 GA4'te oluşturulan kitleler Google Ads'te yeniden pazarlama ve hariç tutma için kullanılabilir. Bu kitleler reklam kişiselleştirme (`ad_personalization`) onayına bağlıdır; onay vermeyen ziyaretçiler kitleye katkı vermez. Onay kurulumu: [gtm-kurulumu.md](gtm-kurulumu.md) → "Onay yönetimi".
 
-Dönüşümlerin Google Ads'e doğru aktarılması, gelişmiş dönüşümler ve sunucu tarafı ölçüm için `pazarlama:donusum-takibi` (henüz yayımlanmadıysa orijinal paketteki `conversion-tracking`).
+Dönüşümlerin Google Ads'e doğru aktarılması, gelişmiş dönüşümler ve sunucu tarafı ölçüm için `pazarlama:donusum-takibi`.

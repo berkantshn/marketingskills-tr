@@ -287,7 +287,7 @@ Bir sayfada birden çok tür `@graph` ile birleştirilir; `@id` ile türler birb
 ### Hazır altyapılar ve WordPress
 - ikas, Ticimax, IdeaSoft, T-Soft, Shopify gibi altyapılar ve temalar ürün sayfasına kendi işaretlemesini ekleyebilir. Yeni işaretleme eklemeden önce sayfanın mevcut çıktısını zengin sonuç testinde incele; eksik alanları altyapının ayarlarından veya tema dosyasından tamamla, ikinci bir `Product` bloğu ekleme. Ayrıntılar altyapıya ve sürüme göre değişir; altyapının güncel yardım belgesine bak.
 - WordPress/WooCommerce'te Yoast, Rank Math veya Schema Pro gibi eklentiler; tema düzenlemeleri; özel alanlardan yapısal veri üretimi.
-- Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfasının işaretlemesini pazaryeri kurar; senin denetimin ürün kartındaki bilgilerin doğruluğuyla sınırlıdır. Pazaryeri ürün kartı için `pazarlama:pazaryeri-listeleme` (yakında).
+- Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfasının işaretlemesini pazaryeri kurar; senin denetimin ürün kartındaki bilgilerin doğruluğuyla sınırlıdır. Pazaryeri ürün kartı için `pazarlama:pazaryeri-listeleme`.
 
 ---
 
@@ -336,15 +336,15 @@ Her öneride tam, kopyalanıp yapıştırılabilir ve geçerli bir JSON-LD bloğ
 
 ## İlgili skill'ler
 
-- **`pazarlama:seo-denetimi`** (henüz yayımlanmadıysa orijinal paketteki `seo-audit`): Yapısal veri incelemesi dâhil genel SEO denetimi
-- **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Yapay zekâ aramalarında görünürlük; yapısal veri içeriğin makinece anlaşılmasına yardım eder
+- **`pazarlama:seo-denetimi`**: Yapısal veri incelemesi dâhil genel SEO denetimi
+- **`pazarlama:yapay-zeka-seo`**: Yapay zekâ aramalarında görünürlük; yapısal veri içeriğin makinece anlaşılmasına yardım eder
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Şablonla çok sayıda sayfaya işaretleme üretmek
-- **`pazarlama:site-mimarisi`** (henüz yayımlanmadıysa orijinal paketteki `site-architecture`): İçerik haritası ve gezinme yapısını planlamak
+- **`pazarlama:site-mimarisi`**: İçerik haritası ve gezinme yapısını planlamak
 - **`pazarlama:fiyatlandirma`**: Fiyat sayfası ve paketler; işaretlenecek fiyatların kendisi
 - **`pazarlama:uygulama-magazasi`**: App Store ve Google Play mağaza sayfası
 - **`pazarlama:donusum-optimizasyonu`**: Ürün ve ödeme sayfasının dönüşümü
 - **`pazarlama:pazarlama-mevzuati`**: KDV dâhil fiyat, indirim öncesi fiyat, cayma hakkı ve tüketici yorumu kuralları
-- **`pazarlama:pazaryeri-listeleme`** (yakında): Pazaryeri ürün kartları
+- **`pazarlama:pazaryeri-listeleme`**: Pazaryeri ürün kartları
 
 ## Uyarlama notları
 

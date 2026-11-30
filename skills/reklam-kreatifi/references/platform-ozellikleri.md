@@ -164,7 +164,7 @@ Spark Ads'te altyazı, hesap adı ve içerik organik paylaşımdan gelir; reklam
 
 ## Pazaryeri içi reklamlar
 
-Trendyol, Hepsiburada, n11, Amazon.com.tr gibi pazaryerlerinin kendi reklam ürünleri (ürün ve mağaza reklamları) vardır; görsel ve metin kuralları satıcı panelindeki güncel yardım sayfasından alınır, burada sabit yazılmaz. Ürün kartı ve marj tarafı: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`).
+Trendyol, Hepsiburada, n11, Amazon.com.tr gibi pazaryerlerinin kendi reklam ürünleri (ürün ve mağaza reklamları) vardır; görsel ve metin kuralları satıcı panelindeki güncel yardım sayfasından alınır, burada sabit yazılmaz. Ürün kartı ve marj tarafı: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill).
 
 ---
 

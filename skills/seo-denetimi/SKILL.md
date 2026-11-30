@@ -82,7 +82,7 @@ Temel sağlam olduğunda en hızlı kazanç genellikle zaten 8-20. sırada olan 
 
 "Trafik düştü" denince sayfaya dokunmadan önce düşüşün nedenini ayır:
 
-1. **Gerçek mi, ölçüm mü?** Analitikte düşüş var ama Search Console'da tıklamalar aynıysa sorun büyük olasılıkla ölçümdedir (etiket, çerez onayı, Consent Mode ayarı). Analitik için `pazarlama:analitik` (henüz yayımlanmadıysa orijinal paketteki `analytics`).
+1. **Gerçek mi, ölçüm mü?** Analitikte düşüş var ama Search Console'da tıklamalar aynıysa sorun büyük olasılıkla ölçümdedir (etiket, çerez onayı, Consent Mode ayarı). Analitik için `pazarlama:analitik`.
 2. **Search Console veri sorunu mu?** Google, raporlardaki kayıt hatalarını [veri anormallikleri sayfasında](https://support.google.com/webmasters/answer/6211453?hl=tr) duyurur. Örneğin bu sayfaya göre 13 Mayıs 2025 ile 27 Nisan 2026 arasında gösterimler hatalı kaydedildi; gösterim, tıklama oranı ve ortalama konum etkilendi, tıklamalar etkilenmedi. Bu tarihi aşan karşılaştırmalarda gösterim, oran ve konum yerine tıklamaları karşılaştır.
 3. **Google güncellemesi mi?** Düşüşün başladığı günü [Google Arama Durum Paneli](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)'ndeki güncelleme tarihleriyle (çekirdek güncelleme, spam güncellemesi) karşılaştır (İngilizce). Tarih çakışması kanıt değil, ipucudur. Google, çekirdek güncellemeden etkilenen sitelere hızlı düzeltme yerine siteyi bütün olarak, insan için yararlı ve güvenilir içerik açısından değerlendirmeyi öneriyor; iyileşmenin aylar sürebileceğini, bazen bir sonraki çekirdek güncellemeyi beklemek gerekebileceğini söylüyor ([çekirdek güncellemeler](https://developers.google.com/search/docs/appearance/core-updates), İngilizce). Hızlı "toparlanma" vaat etme.
 4. **Site değişikliği mi?** Taşıma, tema değişikliği, URL yapısı değişikliği, yanlışlıkla eklenen `noindex`, robots.txt değişikliği, kaldırılan iç bağlantılar. Değişiklik tarihleriyle düşüş tarihini eşleştir.
@@ -424,16 +424,16 @@ Türk e-ticaret altyapıları ve analitik servisleri için `tools/TURKIYE.md` ("
 
 ## İlgili skill'ler
 
-- **`pazarlama:yapay-zeka-seo`** (henüz yayımlanmadıysa orijinal paketteki `ai-seo`): Yapay zekâ aramalarında görünürlük (AI Overviews, ChatGPT, Perplexity)
+- **`pazarlama:yapay-zeka-seo`**: Yapay zekâ aramalarında görünürlük (AI Overviews, ChatGPT, Perplexity)
 - **`pazarlama:baglanti-kazanma`** (henüz yayımlanmadıysa orijinal paketteki `link-building`): Otorite açığını bağlantı ve anılmalarla kapatmak
 - **`pazarlama:programatik-seo`** (henüz yayımlanmadıysa orijinal paketteki `programmatic-seo`): Çok sayıda SEO sayfasını şablonla üretmek
-- **`pazarlama:site-mimarisi`** (henüz yayımlanmadıysa orijinal paketteki `site-architecture`): Sayfa hiyerarşisi, menü ve URL yapısı
+- **`pazarlama:site-mimarisi`**: Sayfa hiyerarşisi, menü ve URL yapısı
 - **`pazarlama:icerik-stratejisi`** (henüz yayımlanmadıysa orijinal paketteki `content-strategy`): Hangi içeriğin yazılacağı ve konu kümeleri
 - **`pazarlama:yapisal-veri`**: Yapısal veri (schema) eklemek ve düzeltmek
 - **`pazarlama:donusum-optimizasyonu`**: Sayfanın sıralama almasından sonra dönüşüm getirmesi
 - **`pazarlama:acilir-pencereler`**: Pop-up ve çerez bandının sayfa deneyimine etkisi
 - **`pazarlama:metin-yazarligi`**: Sayfa metnini yeniden yazmak
-- **`pazarlama:analitik`** (henüz yayımlanmadıysa orijinal paketteki `analytics`): SEO performansını ölçmek
+- **`pazarlama:analitik`**: SEO performansını ölçmek
 - **`pazarlama:pazarlama-mevzuati`**: KVKK çerez kuralları, tüketici yorumları ve yasal sayfalar
 
 ## Uyarlama notları

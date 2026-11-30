@@ -13,7 +13,7 @@ Bağlam dosyası (`.agents/urun-pazarlama.md`), her skill'in okuduğu kısa bir 
 - **İngilizce terimler.** Kitlen "checkout" mu diyor, "ödeme adımı" mı? "Story" mi, "hikâye" mi? Müşterinin kendi kullandığı kelimeyi seç ve her yerde aynı biçimde kullan.
 - **Ünlem ve emoji.** Türkçe pazarlama metninde art arda ünlem ve emoji, sesi ucuzlatmanın en hızlı yoludur. Hangi kanalda ne kadar kullanılacağını yaz.
 
-Genel yapay zekâ kokan kalıplar ("sadece X değil, aynı zamanda Y", "X'in gücünü keşfedin", "hayatınızı kolaylaştıracak") ve sade karşılıkları `pazarlama:metin-yazarligi` (henüz yayımlanmadıysa orijinal paketteki `copywriting`) ve `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`) skill'lerinde ele alınır.
+Genel yapay zekâ kokan kalıplar ("sadece X değil, aynı zamanda Y", "X'in gücünü keşfedin", "hayatınızı kolaylaştıracak") ve sade karşılıkları `pazarlama:metin-yazarligi` ve `pazarlama:metin-duzeltme` skill'lerinde ele alınır.
 
 ## Profili kanıttan çıkar
 

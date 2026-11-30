@@ -64,7 +64,7 @@ Rakibi adıyla anan karşılaştırmalar koşullara bağlıdır: `pazarlama:paza
 | Menüde CTA düğmesi | Belirgin bir düğme eklemek |
 | Destek aracı | Canlı destek mi, yapay zekâ sohbet robotu mu, WhatsApp düğmesi mi |
 | Alt bilgi | İkincil dönüşümleri netleştirmek |
-| Çıkış niyeti penceresi | Ayrılmak üzere olan ziyaretçiyi yakalamak (`pazarlama:acilir-pencereler`, henüz yayımlanmadıysa orijinal paketteki `popups`) |
+| Çıkış niyeti penceresi | Ayrılmak üzere olan ziyaretçiyi yakalamak (`pazarlama:acilir-pencereler`) |
 
 ---
 
@@ -305,4 +305,4 @@ Aciliyet ve kıtlık mesajları gerçek bir bitiş tarihine veya gerçek stoka d
 | Menüde CTA | Hep görünür dönüşüm yolu |
 | İçerik haritası (breadcrumb) | Gezinme açıklığı |
 
-Menü ve kategori yapısının kendisi için `pazarlama:site-mimarisi` (henüz yayımlanmadıysa orijinal paketteki `site-architecture`).
+Menü ve kategori yapısının kendisi için `pazarlama:site-mimarisi`.

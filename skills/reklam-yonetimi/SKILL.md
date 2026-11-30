@@ -71,7 +71,7 @@ Küçük bütçenin asıl sorunu tutar değil, **algoritmaya yetecek veriyi üre
 - **Coğrafyayı ve saati daralt, kitleyi değil.** Yerel işletmede hizmet verdiğin il/ilçe ve Google'da "Varlık" konum seçeneği; ekibin WhatsApp'a veya telefona cevap verebildiği saatler.
 - **Test payını küçük tut:** kanıtlanmış kampanyaya bütçenin %70-80'i, teste %20-30.
 - **TL hedefleri her ay gözden geçir.** Enflasyon TBM'yi, BGBM'yi ve EBM'yi kendiliğinden yukarı iter; geçen yılın TL EBM'siyle karşılaştırma, dönüşüm oranına, ROAS'a ve marja göre EBM tavanına bak. Mutlak TL tutar verirsen tarihini yaz ("Kasım 2026 itibarıyla").
-- **Pazaryerinde satıyorsan** pazaryerinin kendi reklam ürünlerini (mağaza içi ürün reklamları) Google/Meta ile aynı kâr hesabına koy; marj hesabı ve listeleme: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`).
+- **Pazaryerinde satıyorsan** pazaryerinin kendi reklam ürünlerini (mağaza içi ürün reklamları) Google/Meta ile aynı kâr hesabına koy; marj hesabı ve listeleme: `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel skill).
 
 ## Platform seçimi
 
@@ -163,7 +163,7 @@ Meta'ya göre bu reklamlar tıklayanı doğrudan işletmeyle WhatsApp sohbetine 
 **Sosyal kanıtla açılış:**
 > [Etkileyici bir sayı veya müşteri yorumu] → [Ne yaptığın] → [Çağrı]
 
-Ayrıntılı şablonlar ve başlık formülleri: [reklam-metni-sablonlari.md](references/reklam-metni-sablonlari.md); metni üretmek ve ölçekte yinelemek için `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`). Türkçe metni yayımlamadan önce `pazarlama:metin-duzeltme`. "En ucuz", "Türkiye'nin 1 numarası" gibi iddialar ve rakiple karşılaştırma için aşağıdaki "Reklam mevzuatı" bölümü.
+Ayrıntılı şablonlar ve başlık formülleri: [reklam-metni-sablonlari.md](references/reklam-metni-sablonlari.md); metni üretmek ve ölçekte yinelemek için `pazarlama:reklam-kreatifi`. Türkçe metni yayımlamadan önce `pazarlama:metin-duzeltme`. "En ucuz", "Türkiye'nin 1 numarası" gibi iddialar ve rakiple karşılaştırma için aşağıdaki "Reklam mevzuatı" bölümü.
 
 ---
 
@@ -222,7 +222,7 @@ Meta, Aralık 2024'te Andromeda'yı reklam getirme sistemi olarak tanıttı ([Me
 - **Video (15-30 sn):** kanca (0-3 sn: akış kesici, soru veya iddialı cümle) → problem (3-8 sn) → çözüm (8-20 sn) → çağrı (20-30 sn). Her zaman altyazı (akış videoları genellikle sessiz başlar); Hikâyeler ve Reels için dikey, akış için kare; doğal his cilayı yener; izlenip izlenmeyeceğine ilk 3 saniye karar verir.
 - **Test sırası (etkiye göre):** konsept/açı → kanca/başlık → görsel üslup → metin → çağrı.
 
-Kreatif üretimi ve biçimler: `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+Kreatif üretimi ve biçimler: `pazarlama:reklam-kreatifi`.
 
 ---
 
@@ -418,7 +418,7 @@ Her platform için ayrı API yerine birkaç reklam hesabını tek bağlantıdan 
 
 ## İlgili skill'ler
 
-- **`pazarlama:reklam-kreatifi`** (henüz yayımlanmadıysa orijinal paketteki `ad-creative`): reklam başlıklarını, açıklamalarını ve kreatifi ölçekte üretmek ve yinelemek
+- **`pazarlama:reklam-kreatifi`**: reklam başlıklarını, açıklamalarını ve kreatifi ölçekte üretmek ve yinelemek
 - **`pazarlama:donusum-takibi`**: piksel ve dönüşüm etiketi kurulumu, Conversions API ve sunucu tarafı gönderim, Gelişmiş Dönüşümler, çevrimdışı dönüşümler, takip denetimi. Takipsiz yayın, yukarıdaki ilk strateji hatası
 - **`pazarlama:analitik`**: ölçüm planı, GA4, UTM'ler, onay modu
 - **`pazarlama:donusum-optimizasyonu`**: reklam trafiğini dönüştüren açılış sayfaları ve tıklama sonrası dönüşüm oranı
@@ -429,7 +429,7 @@ Her platform için ayrı API yerine birkaç reklam hesabını tek bağlantıdan 
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): açılış sayfası testleri ve durdurma kuralları
 - **`pazarlama:yapisal-veri`**: ürün yapısal verisi ve Merchant Center feed alanları
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamlardan sonraki mesajlaşma kuralları
-- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill; henüz yayımlanmadıysa `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`): pazaryeri ürün kartı ve marj hesabı
+- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill): pazaryeri ürün kartı ve marj hesabı
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): hesap bazlı pazarlamanın CRM tarafı; lead puanlama, yönlendirme, çevrimdışı dönüşüm döngüsü
 - **`pazarlama:musteri-arastirmasi`**, **`pazarlama:rakip-profili`** (henüz yayımlanmadıysa orijinal paketteki `customer-research`, `competitor-profiling`): reklam metnini ve açıları besleyen müşteri sesi ve rakip dosyaları
 - **`pazarlama:etkileyici-pazarlama`** (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`): ortaklık reklamları için üretici programı

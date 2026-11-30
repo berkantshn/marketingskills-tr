@@ -164,7 +164,7 @@ Aynı şeyi tekrar etmemek için bir sayfada panel, arayüz, portal ve merkez di
 | **Hitap karışıklığı** (Yasak) | "Hesabını oluştur" başlığının altında "Şifrenizi girin". | Bağlam dosyasındaki hitapla baştan sona aynı. Düğme, form etiketi, hata metni ve çerez bandı dahil |
 | **Değişkene ve marka adına ek** (Sınırlı) | "{ad}'ın siparişi", "{ürün}'ü indir". | Cümleyi değişken eksiz kalacak biçimde kur: "Siparişin hazır, {ad}" |
 
-Yazım ve noktalama (de/da, ki, -mi, kesme işareti, büyük harf, sayı ve tarih yazımı) için `pazarlama:metin-duzeltme` (henüz yayımlanmadıysa orijinal paketteki `copy-editing`).
+Yazım ve noktalama (de/da, ki, -mi, kesme işareti, büyük harf, sayı ve tarih yazımı) için `pazarlama:metin-duzeltme`.
 
 ---
 

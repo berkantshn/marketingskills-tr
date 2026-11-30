@@ -17,7 +17,7 @@ Temel bakış: ajandan stratejistin *yerine geçmesini* isteme. **Araştırmayı
 
 ## Ne zaman kullanılır
 
-- Yeni reklam brifinginden önce bir rakibin ücretli kreatif karışımını (biçimler, ortaklık payı, mesajlar) görmen gerekiyor; bu, `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`) skill'indeki konsept listesini besler.
+- Yeni reklam brifinginden önce bir rakibin ücretli kreatif karışımını (biçimler, ortaklık payı, mesajlar) görmen gerekiyor; bu, `pazarlama:reklam-kreatifi` skill'indeki konsept listesini besler.
 - Varsayımlara değil gerçek yorumlara dayanan personalar istiyorsun; ayrıca "reklamlarımızın hedeflediği *görünen* kişi ile gerçekte satın alan kişi" arasındaki açığı.
 - Kendi kendine çalışıp Slack'e (veya ekibin kullandığı kanala) düşen düzenli bir rakip/kreatif raporu kuruyorsun.
 

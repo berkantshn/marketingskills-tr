@@ -276,13 +276,13 @@ Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve 
 - **`pazarlama:pazarlama-mevzuati`**: Abonelik yenileme ve iptal, cayma hakkı, fiyat ve indirim gösterimi, bilgilendirme ve ticari ileti farkı
 - **`pazarlama:urun-pazarlama`**: Ödeme duvarının dayandığı işletme bağlamı ve hitap kararı
 - **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, yükseltme sonrası churn
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Herkese açık fiyat sayfası
+- **`pazarlama:donusum-optimizasyonu`**: Herkese açık fiyat sayfası
 - **`pazarlama:ilk-kullanim`**: Kullanıcıyı ödeme isteğinden önce aha anına taşımak
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Ödeme ekranı varyasyonlarını test etmek
-- **`pazarlama:teklif-tasarimi`** (henüz yayımlanmadıysa orijinal paketteki `offers`): İndirim ve teklif kurgusu
+- **`pazarlama:teklif-tasarimi`**: İndirim ve teklif kurgusu
 - **`pazarlama:uygulama-magazasi`**: Mağaza sayfası ve uygulama içi satın alımların mağazada görünümü
 - **`pazarlama:eposta-akislari`**: Deneme bitişi ve yükseltme e-postaları
-- **`pazarlama:metin-yazarligi`** (henüz yayımlanmadıysa orijinal paketteki `copywriting`): Ödeme ekranı metni
+- **`pazarlama:metin-yazarligi`**: Ödeme ekranı metni
 
 ## Uyarlama notları
 

@@ -1,6 +1,6 @@
 # Platform Kurulum Listeleri
 
-Başlıca reklam platformları için kurulum kontrol listeleri. Etiket, piksel, Conversions API ve Gelişmiş Dönüşümlerin teknik kurulumu `pazarlama:donusum-takibi`'nde; ölçüm planı, GA4 ve UTM kuralları `pazarlama:analitik`'te. Platform arayüzleri ve sınırlar sık değişir; bir maddenin karşılığını bulamazsan platformun güncel yardım sayfasına bak. Görsel ve video ölçüleri için ayrıntılı tablo: `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+Başlıca reklam platformları için kurulum kontrol listeleri. Etiket, piksel, Conversions API ve Gelişmiş Dönüşümlerin teknik kurulumu `pazarlama:donusum-takibi`'nde; ölçüm planı, GA4 ve UTM kuralları `pazarlama:analitik`'te. Platform arayüzleri ve sınırlar sık değişir; bir maddenin karşılığını bulamazsan platformun güncel yardım sayfasına bak. Görsel ve video ölçüleri için ayrıntılı tablo: `pazarlama:reklam-kreatifi`.
 
 ## İçindekiler
 - Türkiye'de her platformda ortak hazırlık

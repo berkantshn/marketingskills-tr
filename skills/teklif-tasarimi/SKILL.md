@@ -205,8 +205,8 @@ Somut rakam, izinle adı verilebilen müşteri, somut sonuç ve gerçek takvim k
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklifi satış görüşmesine taşıyan sunum ve tek sayfalık doküman
 - **`pazarlama:pazarlama-psikolojisi`** (henüz yayımlanmadıysa orijinal paketteki `marketing-psychology`): Teklifin tutmasını veya geri tepmesini sağlayan bilişsel eğilimler
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Teklif değişikliklerini test etme
-- **`pazarlama:acilir-pencereler`** (henüz yayımlanmadıysa orijinal paketteki `popups`): Kampanya ve kargo eşiği pencereleri
-- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel, henüz yayımlanmadı): Pazaryeri kampanyalarına katılım ve kampanya fiyatında marj
+- **`pazarlama:acilir-pencereler`**: Kampanya ve kargo eşiği pencereleri
+- **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri kampanyalarına katılım ve kampanya fiyatında marj
 
 ## Uyarlama notları
 

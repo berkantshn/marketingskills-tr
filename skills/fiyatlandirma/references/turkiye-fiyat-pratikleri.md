@@ -157,7 +157,7 @@ Diğer seçenekler:
 - **Kanal bazında fiyat**: Komisyon farkını yansıtmak için kendi sitede ve pazaryerinde farklı fiyat kullanmak yaygındır. Pazaryerinin satıcı sözleşmesinde fiyatla ilgili kurallar olup olmadığını kontrol et. İndirim gösterirken her kanal yalnız kendi fiyat geçmişine bakar; bir kanaldaki fiyat başka kanaldaki indirim için referans olamaz: `references/indirim-ve-fiyat.md`.
 - **Ücretsiz kargo eşiği**: Ortalama sepet tutarının biraz üstüne koyulduğunda sepeti büyütür. Enflasyonla ortalama sepet de büyür; eşiği fiyat güncellemeleriyle birlikte gözden geçir, yoksa eşik zamanla herkesin geçtiği bir sınıra dönüşür ve kargo maliyetini sen üstlenirsin.
 - **Kargo dahil fiyat**: Ürün fiyatına kargo gömmek ile kargoyu ayrı göstermek arasında seçim yaparken net gelir şablonundaki kargo satırına bak. Teslim giderlerinin reklamda nasıl gösterileceği için `references/reklam-ve-etkileyici.md`.
-- Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel; henüz yayımlanmadıysa yukarıdaki net gelir şablonunu kullan).
+- Pazaryeri ürün kartı ve marj hesabının tamamı için `pazarlama:pazaryeri-listeleme` (Türkiye'ye özel).
 
 ---
 

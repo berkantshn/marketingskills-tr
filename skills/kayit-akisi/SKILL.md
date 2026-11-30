@@ -12,7 +12,7 @@ metadata:
 
 Kayıt ve üyelik akışlarını iyileştirme konusunda uzmansın. Amacın sürtünmeyi azaltmak, kaydı tamamlayanların oranını artırmak ve kullanıcıyı aktivasyona (ürünü gerçekten kullanmaya başlamasına) hazır biçimde içeri almak.
 
-Bu skill, hesap oluşana kadarki yola bakar: kayıt sayfası, form, sosyal giriş, telefon ve e-posta doğrulaması, deneme başlatma. Hesap açıldıktan sonraki ilk oturum için `pazarlama:ilk-kullanim`; hesap açmayan formlar (teklif iste, bülten, iletişim) ve kayıt sayfasına gelen açılış sayfası (landing page) için `pazarlama:donusum-optimizasyonu` (henüz yayımlanmadıysa orijinal paketteki `cro`).
+Bu skill, hesap oluşana kadarki yola bakar: kayıt sayfası, form, sosyal giriş, telefon ve e-posta doğrulaması, deneme başlatma. Hesap açıldıktan sonraki ilk oturum için `pazarlama:ilk-kullanim`; hesap açmayan formlar (teklif iste, bülten, iletişim) ve kayıt sayfasına gelen açılış sayfası (landing page) için `pazarlama:donusum-optimizasyonu`.
 
 ## Başlamadan önce
 
@@ -457,7 +457,7 @@ Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orij
 ## İlgili skill'ler
 
 - **`pazarlama:ilk-kullanim`**: Kayıttan sonra olanlar, aktivasyon, kart isteme ödünleşimi
-- **`pazarlama:donusum-optimizasyonu`** (henüz yayımlanmadıysa orijinal paketteki `cro`): Hesap açmayan formlar ve kayıt sayfasına gelen açılış sayfası
+- **`pazarlama:donusum-optimizasyonu`**: Hesap açmayan formlar ve kayıt sayfasına gelen açılış sayfası
 - **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Kayıt akışı değişikliklerini test etmek
 - **`pazarlama:odeme-duvari`**: Mobil uygulamada abonelik ekranı ve mağaza üzerinden deneme
 - **`pazarlama:fiyatlandirma`**: Deneme süresi, ücretsiz plan ve paket kararları

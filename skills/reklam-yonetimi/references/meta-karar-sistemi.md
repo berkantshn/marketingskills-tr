@@ -114,7 +114,7 @@ Diğer sinyaller, aciliyet sırasıyla: 7 günde tıklama oranında tabana göre
 - **Test kapasitesi** ≈ (aylık bütçe × 0,20) ÷ (3 × TCPL), ayda. Teslim ölümleri bütçeyi erken boşaltır; gerçek kapasite temel oranın ~1,5-2 katıdır.
 - **Kazanma oranları (orijinal pakete göre):** kazananların tekrarları ~%25; yepyeni konseptler ~%10; karma ~6'da 1. N kazanan için ~6 × N test planla.
 - **Asgari kanıtlanmış reklam stoku** ≈ aylık bütçe ÷ bir reklamın yorulmadan taşıyabildiği aylık harcama. Orijinal paket ABD B2B hesaplarında bunu reklam başına ayda ~5.000 ABD doları olarak veriyor; Türkiye'de bu değeri kendi hesabından ölç (yorgunluk bandına girmeden önce bir reklamın bir ayda ne kadar harcadığına bak). **Bütçeyi kreatif arzının önünde ölçekleyemezsin**; kanıtlanmış reklam sayısı asgarinin altındaysa bütçeyi artırmadan önce kreatif açığını kapat.
-- **Bir kazananı yenilerken öncelik** (etkiye göre): 1. kanca (kimin durduğunu değiştirir) → 2. görsel işleyiş → 3. biçim → 4. metin/çağrı. Üretim: `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+- **Bir kazananı yenilerken öncelik** (etkiye göre): 1. kanca (kimin durduğunu değiştirir) → 2. görsel işleyiş → 3. biçim → 4. metin/çağrı. Üretim: `pazarlama:reklam-kreatifi`.
 
 ## Ölçekleme protokolü
 
@@ -171,7 +171,7 @@ Yukarıdakilerin hepsi, Meta'nın zaten ulaştığı bir kitle *içinde* dönü�
 3. **Anlaşmanın temelleri:** üreticinin hesabından reklam çalıştırma izni (markalı içerik ortağı erişimi; kaynak kitleyi açan budur, yeniden paylaşım değil), tanımlı bir süre için kullanım hakkı (orijinal pakete göre genellikle 3-6 ay, yenilenebilir) ve ücretli tanıtım hakkı. Sabit bir içerik ücreti öde; ek kesimler için teslimat başına fiyat ekle. Yeni üreticilerde salt gelir paylaşımından kaçın; henüz temiz atıf yapamazsın.
 4. **Tamamlayıcı taktik: her üreticiden düşük prodüksiyonlu statikler iste.** Ortaklık videosu için anlaşırken birkaç hızlı, ekran görüntüsü tarzında ("kendi hikâyesinde nasıl paylaşırdı") statik de iste. Böylece her üretici bir **mini huni** olur: video soğuk yeni erişimi deler, statikler aynı güvenilir yüzle orta hunide dönüşümü destekler.
 
-**Türkiye:** üreticiyle yapılan her ücretli veya karşılıklı iş birliğinde paylaşımın reklam olduğu açıkça anlaşılmalı; Reklam Kurulu'nun etkileyici kuralları ve "Reklam" / "Tanıtım" ibaresi için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir. Üreticileri bulma, ödeme ve brif: `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`). Hangi üretici biçimlerinin çalıştırılacağı (kurucu içeriği, anlatıcı, uzman, amatör inceleme, düşük prodüksiyonlu statikler): `pazarlama:reklam-kreatifi` (henüz yayımlanmadıysa orijinal paketteki `ad-creative`).
+**Türkiye:** üreticiyle yapılan her ücretli veya karşılıklı iş birliğinde paylaşımın reklam olduğu açıkça anlaşılmalı; Reklam Kurulu'nun etkileyici kuralları ve "Reklam" / "Tanıtım" ibaresi için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir. Üreticileri bulma, ödeme ve brif: `pazarlama:etkileyici-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `influencer-marketing`). Hangi üretici biçimlerinin çalıştırılacağı (kurucu içeriği, anlatıcı, uzman, amatör inceleme, düşük prodüksiyonlu statikler): `pazarlama:reklam-kreatifi`.
 
 ## Kayan erişim, bir sağlık sinyali
 
