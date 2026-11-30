@@ -4,7 +4,7 @@ Bu rehberi hedef bir spor salonu, butik stüdyo (pilates, yoga, boks gibi), fran
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-Sağlık, kilo verme ve beslenme iddiaları ile takviye ürünleri düzenlenmiş alana girer: o noktada [saglik.md](saglik.md) rehberindeki uyarılar da geçerlidir.
+Sağlık, kilo verme ve beslenme iddiaları ile takviye ürünleri düzenlenmiş alana girer: o noktada [saglik.md](saglik.md) rehberindeki uyarılar da geçerlidir. Takviye edici gıdada sağlık beyanı ve kilo kaybı iddiaları: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 7.
 
 ## İçindekiler
 - Nasıl tanınır

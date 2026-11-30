@@ -63,7 +63,7 @@ Netleştirilecekler:
 
 Üretici hesabından reklam yayınlamanın teknik kurulumu: `pazarlama:reklam-yonetimi` (Meta ortaklık reklamları: `references/meta-karar-sistemi.md`) ve `pazarlama:reklam-kreatifi` (`references/platform-ozellikleri.md`, `references/kreatif-inceleme-sayfasi.md`). Reklamda kullanılan üretici içeriği de reklamdır ve etiket kuralı geçerlidir.
 
-**Telif ve fikrî haklar:** Bu konu `pazarlama-mevzuati` skill'inde yalnız teyit listesinde yer alıyor (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"). Kullanım hakkının nasıl devredileceği veya lisanslanacağı, kapsamının nasıl yazılacağı ve yazılı biçim şartları için hukukçuya danış.
+**Telif ve fikrî haklar:** Üreticinin içeriğini reklamda veya kendi hesaplarında kullanmak için mali hakların devri veya lisansı yazılı olmalı ve devredilen haklar tek tek gösterilmeli: `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` (kullanım izni bölümü). Sözleşmede kapsamın, sürenin ve mecraların nasıl yazılacağı ve kişilik hakları boyutu teyit bekliyor (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); hukukçuya danış.
 
 ## Münhasırlık
 

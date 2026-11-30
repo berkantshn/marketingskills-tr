@@ -2,7 +2,7 @@
 name: etkileyici-pazarlama
 description: "Etkileyici (influencer), içerik üreticisi ve marka elçisi iş birlikleri: hangi üretici uygun, ne kadar ödenmeli, hangi kullanım hakkı alınmalı, sponsorluk işe yaradı mı. Üretici bulma ve denetleme (sahte takipçi dâhil), ulaşma mesajı, sözleşme maddeleri, brif, UGC üretici programı, reklam için üretici programı, bülten, podcast ve Telegram kanalı sponsorluğu, marka elçisi programı, ölçüm. Türkiye'ye göre: Reklam Kurulu'nun etkileyici kuralları ('Reklam' veya 'Tanıtım' ibaresi), doğrudan veya ajansla çalışma, kişilere ödemede belge ve vergi (mali müşavir), kullanım hakkı ve münhasırlık (hukukçu), TL ücreti uydurmadan tahmin yöntemi. 'Influencer bul', 'fenomenle çalışmak istiyorum', 'YouTuber'a ne kadar ödemeliyim', 'Instagram iş birliği', 'TikTok üreticisi', 'sahte takipçi var mı', 'marka elçisi programı', 'UGC içerik', 'bülten sponsorluğu' gibi isteklerde tetiklenir. Komisyon ve kod altyapısı için pazarlama:tavsiye-programi, üretici içeriğini reklamda kullanmak için pazarlama:reklam-yonetimi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: influencer-marketing
   upstream_version: 1.4.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

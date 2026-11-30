@@ -2,7 +2,7 @@
 name: gorsel
 description: "Pazarlama görseli üretmek, düzenlemek ve web için optimize etmek; hangi yolun seçileceği (yapay zekâ ile üretim, tasarım aracı, gerçek çekim, ekran görüntüsü, stok fotoğraf): blog kapak görseli, sosyal medya grafiği, ürün maketi, profil bannerı, OG (paylaşım önizleme) görseli, marka varlıkları. Gemini/Nano Banana, Flux, Ideogram, GPT Image, Midjourney, Canva ve Figma seçimi, istem yazımı. Türkiye'ye göre: görsel içinde Türkçe yazı (ğ, ş, ı, İ bozulması; yazıyı tasarım aracında katman olarak ekleme), araçların Türkçe desteği yalnız resmî belgeyle, Türkçe alt metin, stok fotoğraf lisansı, gerçek kişi, telif ve marka için temkinli notlar. 'blog için kapak görseli', 'yapay zekâ ile görsel üret', 'Instagram görseli hazırla', 'OG image', 'ürün mockup', 'LinkedIn kapak fotoğrafı', 'görsele Türkçe yazı', 'görselleri sıkıştır', 'Nano Banana' gibi isteklerde tetiklenir. Reklam görseli için pazarlama:reklam-kreatifi, video için pazarlama:video, pazaryeri ürün görseli kuralları için pazarlama:pazaryeri-listeleme."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: image
   upstream_version: 2.0.8
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -376,7 +376,7 @@ Görselde hukuki risk çoğunlukla burada doğar. Kısa özet (hukuki tavsiye de
 - **Gerçek kişiyi taklit etme.** Ünlü veya tanınan birine benzeyen yapay zekâ görselini reklamda kullanma; kişinin adını istemde kullanma. Reklamın kişilik haklarına uygun olması gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
 - **Gerçek dışı görseli gerçek gibi sunma.** Yapay zekâ ile üretilmiş bir kullanıcıyı gerçek müşteri, üretilmiş bir "önce/sonra"yı gerçek sonuç gibi gösterme; ürünü olduğundan farklı gösterme. Reklam iddiaları ve yanıltmama: `references/reklam-ve-etkileyici.md`. Sağlık, kozmetik, gıda takviyesi, finans gibi düzenlenmiş alanlarda önce/sonra ve sonuç görselleri ayrıca kısıtlı olabilir; yayından önce mevzuat skill'ine ve bir hukukçuya danış. Platformların yapay zekâ içerik etiketleme kurallarını kendi sayfalarından kontrol et.
 - **Görseldeki fiyat ve indirim.** Görselde "%30 indirim" veya üstü çizili fiyat varsa indirimli satış kuralları görsel için de geçerlidir: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`.
-- **Telif.** Başkasının fotoğrafını, çizimini veya tasarımını izinsiz kullanma; internette bulunması serbest olduğu anlamına gelmez. Yapay zekâ ile üretilen görselin Türkiye'de telif koruması alıp almadığı ve başka bir eserin tarzını veya ayrıntısını taklit etmenin sınırı belirsizdir; bu sorular teyit listesinde (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"). Önemli bir kampanyada veya logoda bir hukukçuya danış. Araçların çıktı üzerindeki kullanım haklarını ve ticari kullanım koşullarını aracın kendi kullanım şartlarından oku.
+- **Telif.** Başkasının fotoğrafını, çizimini veya tasarımını izinsiz kullanma; internette bulunması serbest olduğu anlamına gelmez. Kullanım izni yazılı olmalı ve hangi hakların, hangi mecralarda verildiğini saymalı; tasarımcı veya ajansla çalışırken haklar sözleşmeyle devralınır: `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md`. Yapay zekâ ile üretilen görselin Türkiye'de telif koruması alıp almadığı ve başka bir eserin tarzını veya ayrıntısını taklit etmenin sınırı belirsizdir; bu sorular teyit listesinde (`references/teyit-gerekenler.md`, "Yapay zekâ çıktılarının telif durumu" ve "Telif ve marka hakları (FSEK/SMK)"). Önemli bir kampanyada veya logoda bir hukukçuya danış. Araçların çıktı üzerindeki kullanım haklarını ve ticari kullanım koşullarını aracın kendi kullanım şartlarından oku.
 - **Başkasının markası.** Görselde başka bir markanın logosu, ambalajı veya ürünü öne çıkıyorsa (ör. yapay zekânın sahneye kendiliğinden koyduğu tanınmış bir logo) kullanmadan önce temizle. Rakip markayı anan karşılaştırmalı görseller için `references/reklam-ve-etkileyici.md` ("Karşılaştırmalı reklam") ve `pazarlama:karsilastirma-sayfalari`.
 
 ---
@@ -423,7 +423,7 @@ Görselde hukuki risk çoğunlukla burada doğar. Kısa özet (hukuki tavsiye de
 | `pazarlama:yapisal-veri` | Ürün ve makale yapısal verisindeki görseller |
 | `pazarlama:uygulama-magazasi` | App Store ve Google Play ekran görüntüsü kuralları |
 | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) | Product Hunt galerisi ve rehber listesi görselleri |
-| `pazarlama:pazarlama-mevzuati` | Kişisel veri, reklam, indirim görseli ve teyit bekleyen telif soruları |
+| `pazarlama:pazarlama-mevzuati` | Kişisel veri, reklam, indirim görseli, telif ve marka (`references/telif-ve-marka.md`) |
 
 **[designskills](https://github.com/zstvns/design-skills) kütüphanesi kuruluysa** (İngilizce, ayrı bir paket) görsel işi oraya devret:
 

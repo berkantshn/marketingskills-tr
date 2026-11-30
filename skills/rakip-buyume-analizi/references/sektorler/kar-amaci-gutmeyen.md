@@ -4,7 +4,7 @@ Bu rehberi dernekler, vakıflar, savunuculuk grupları ve üyelikle çalışan k
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de izne bağlı alan (yardım toplama).** Yardım Toplama Kanunu'na göre kişiler ve kuruluşlar yetkili makamdan (vali veya kaymakam) izin almadan yardım toplayamaz; kamu yararına çalışan dernek, kurum ve vakıflardan hangilerinin izin almadan yardım toplayabileceği Cumhurbaşkanınca belirlenir. İzinsiz yardım toplamanın internet üzerinden yapıldığı tespit edilirse içeriğin çıkarılması ve erişimin engellenmesi yolu da öngörülmüştür ([mevzuat.gov.tr](https://www.mevzuat.gov.tr), Yardım Toplama Kanunu). Bir rakibin bağış kampanyasını, kitle fonlamasını veya bağış karşılığı ödül kurgusunu kopyalamadan önce kuruluşun izin durumunu kontrol et; `pazarlama:pazarlama-mevzuati` skill'inde bu konu ayrıca işlenmediği için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
+> **Türkiye'de izne bağlı alan (yardım toplama).** Türkiye'de kişiler ve kuruluşlar kural olarak yetkili makamdan izin almadan yardım toplayamaz; izinsiz yardım toplamanın internette yapılması hâlinde içeriğin kaldırılması ve erişimin engellenmesi yolu da vardır. Kaynaklı ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 14. Bir rakibin bağış kampanyasını, kitle fonlamasını veya bağış karşılığı ödül kurgusunu kopyalamadan önce kuruluşun izin durumunu kontrol et ve bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
 
 ## İçindekiler
 - Nasıl tanınır

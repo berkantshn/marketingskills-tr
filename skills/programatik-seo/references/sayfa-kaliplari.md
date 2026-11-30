@@ -131,7 +131,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Kategori ve filtre
 - Neden işe yaradıklarının analizi
 
-**Türkiye notu:** Başkalarının sitelerinden ve kampanyalarından alınan ekran görüntülerinin kullanım sınırı (telif ve marka hakları) bu pakette doğrulanmış değil (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
+**Türkiye notu:** Telif ve marka hakkının genel kuralları `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` dosyasında; başkalarının sitelerinden ve kampanyalarından alınan ekran görüntülerinin kullanım sınırı ise doğrulanmış değil (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
 
 **URL yapısı:** `/ornekler/[tur]/` veya `/[tur]-ornekleri/`
 
