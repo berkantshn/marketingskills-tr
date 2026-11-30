@@ -71,16 +71,18 @@ Bu bölüm Claude içindir. Kullanıcı kurulumu istediğinde şunları sırayla
 ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚═════╝
 ```
 
-4. Kurulum sırasında otomatik güncelleme sorulursa kullanıcıya sor, cevabına göre `--guncelleme evet` veya `--guncelleme hayir` ile çalıştır.
+4. Kurulumdan önce kullanıcıya, bu katalog için otomatik güncellemeyi kendi Claude Code ayarlarında açmak isteyip istemediğini sor (komut etkileşimsiz çalıştığı için betik kendisi soramaz); cevaba göre komuta `--guncelleme evet` veya `--guncelleme hayir` ekle.
 5. Hata çıkarsa hatayı sade Türkçeyle anlat; sessizce geçme.
 6. Bitince kullanıcıdan Claude Code'u yeniden başlatmasını (ya da `/reload-plugins` yazmasını) iste ve bir sonraki bölümdeki ilk işi öner.
 
-### Otomatik güncelleme hakkında dürüst not
+### Güncelleme ve otomatik güncelleme hakkında dürüst not
 
-Claude Code, üçüncü taraf kataloglarda otomatik güncellemeyi varsayılan olarak kapalı tutar. Kurulum betiği projenin `.claude/settings.json` dosyasına `autoUpdate: true` yazar, ancak bunun gerçekten işlediğini doğrulayamadık. Bu yüzden betik ayrıca, kendi Claude Code ayarlarınızda açmak isteyip istemediğinizi sorar. Hiçbirini kullanmazsanız güncellemek için iki yol var:
+Claude Code, üçüncü taraf kataloglarda otomatik güncellemeyi varsayılan olarak kapalı tutar. Kurulum betiği projenin `.claude/settings.json` dosyasına `autoUpdate: true` yazar ve isterseniz aynısını kendi kullanıcı ayarınıza da ekler; ancak bu iki ayarın gerçekten işlediğini doğrulayamadık. Bu yüzden güvenilir yol elle güncellemedir:
 
-- `python install.py` komutunu tekrar çalıştırın, ya da
-- Claude Code'da `/plugin` yazın, **Marketplaces** bölümünden bu katalogda otomatik güncellemeyi açın.
+- `python install.py --proje "<yol>"` komutunu aynı proje yoluyla tekrar çalıştırın. Plugin zaten kuruluysa betik kataloğu yeniler ve plugin'i günceller (`claude plugin marketplace update` ve `claude plugin update` komutlarını sizin yerinize çalıştırır); sonunda "güncellendi" ya da "zaten güncel" yazar. Ardından Claude Code'u yeniden başlatın.
+- Ya da Claude Code'da `/plugin` yazın, **Marketplaces** bölümüne bakın ve oradaki otomatik güncelleme anahtarının durumunu kontrol edip gerekirse açın.
+
+Plugin'in sürümü commit numarasından (SHA) türetilir; yani ana dalda yapılan her yayın, güncelleme komutuyla size ulaşır.
 
 ## İlk iş: işletme bilgisi
 
@@ -175,7 +177,8 @@ Orijinal paket sık güncelleniyor. Takip için:
    - Orijinali geçici bir klasöre klonlayın: `git clone https://github.com/coreyhaines31/marketingskills.git`
    - İki commit arasındaki farkı görün: `git diff <eski-commit>..<yeni-commit> -- skills/<orijinal-ad>` (eski commit `esleme.json` içinde yazılıdır)
    - Değişiklikleri Türkçe skill'e Türkiye'ye uyarlayarak işleyin, skill'in `version` değerini artırın, `metadata.upstream_*` alanlarını ve `esleme.json` kaydını güncelleyin.
-3. **Doğrulama:** `python scripts/dogrula.py` skill biçimini, yönlendirmeleri, `esleme.json` tutarlılığını, ABD kalıntılarını ve kişisel bilgi sızıntısını denetler. Testler için: `python -m unittest discover -s tests`.
+3. **Yayın:** Plugin'in `plugin.json` dosyasında bilerek `version` alanı yoktur; böylece sürüm commit numarasından türetilir ve her değişiklik kullanıcılara güncelleme olarak ulaşır (sabit bir `version` yazılırsa kullanıcılar o sürümde kalır ve içerik düzeltmeleri onlara gitmez). `version` alanını eklemeyin. Anlamlı sürüm numarası yalnızca git etiketinde (`v0.1.0` gibi), `CHANGELOG.md` içinde ve `marketplace.json` içindeki `metadata.version` alanında tutulur; yayında bunları birlikte güncelleyin ve `claude plugin validate .` çalıştırın (sürüm alanı yok uyarısı beklenen bir uyarıdır).
+4. **Doğrulama:** `python scripts/dogrula.py` skill biçimini, yönlendirmeleri, `esleme.json` tutarlılığını, ABD kalıntılarını ve kişisel bilgi sızıntısını denetler. Testler için: `python -m unittest discover -s tests`.
 
 ## Lisans ve teşekkür
 
@@ -189,4 +192,4 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phase 0 is ready (`urun-pazarlama`, `pazarlama-mevzuati`); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
 
-Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs; re-run the installer or enable it under `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.
+Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.

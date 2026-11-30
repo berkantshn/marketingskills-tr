@@ -83,6 +83,48 @@ class ProjeSecTesti(unittest.TestCase):
             self.assertIsNone(install._proje_sec(None))
 
 
+class GuncellemeTesti(unittest.TestCase):
+    def test_ozet_ayni_surum(self):
+        self.assertIn("Zaten güncel", install.guncelleme_ozeti("abc123", "abc123"))
+
+    def test_ozet_yeni_surum(self):
+        ozet = install.guncelleme_ozeti("abc123", "def456")
+        self.assertIn("Güncellendi", ozet)
+        self.assertIn("abc123 -> def456", ozet)
+
+    def test_ozet_surum_okunamadi(self):
+        self.assertIn("okunamadı", install.guncelleme_ozeti("abc123", None))
+
+    def test_guncelle_iki_komutu_sirayla_calistirir(self):
+        cagrilar = []
+
+        def sahte_run(cmd, timeout=300, cwd=None):
+            cagrilar.append(cmd)
+            return True, ""
+
+        yeni = {"id": install.PLUGIN_ID, "version": "def456"}
+        with mock.patch.object(install, "run", sahte_run),                 mock.patch.object(install, "_kurulu_mu", return_value=yeni):
+            ok, ozet = install.guncelle("claude", Path("p"), {"version": "abc123"})
+        self.assertTrue(ok)
+        self.assertEqual(cagrilar[0][1:], ["plugin", "marketplace", "update", "marketingskills-tr"])
+        self.assertEqual(cagrilar[1][1:], ["plugin", "update", "pazarlama@marketingskills-tr",
+                                           "--scope", "project", "-y"])
+        self.assertIn("abc123 -> def456", ozet)
+
+    def test_katalog_yenilenemezse_durur(self):
+        cagrilar = []
+
+        def sahte_run(cmd, timeout=300, cwd=None):
+            cagrilar.append(cmd)
+            return False, "ağ yok"
+
+        with mock.patch.object(install, "run", sahte_run):
+            ok, ozet = install.guncelle("claude", Path("p"), {"version": "abc123"})
+        self.assertFalse(ok)
+        self.assertEqual(len(cagrilar), 1)
+        self.assertIn("HATA", ozet)
+
+
 class AyarlaraGuncellemeYazTesti(unittest.TestCase):
     def setUp(self):
         self._gecici = tempfile.TemporaryDirectory()

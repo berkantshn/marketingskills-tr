@@ -210,6 +210,28 @@ def _katalog_ekli_mi(claude: str) -> bool:
     return any(k.get("name") == KATALOG_AD for k in liste)
 
 
+def guncelleme_ozeti(eski, yeni) -> str:
+    """Güncelleme öncesi ve sonrası sürüm bilgisinden kullanıcıya gösterilecek cümle."""
+    if not yeni:
+        return "Güncelleme tamamlandı; yeni sürüm bilgisi okunamadı."
+    if eski == yeni:
+        return f"Zaten güncel (sürüm {yeni})."
+    return f"Güncellendi: {eski or '?'} -> {yeni}."
+
+
+def guncelle(claude: str, proje: Path, kayit: dict) -> tuple[bool, str]:
+    """Katalogu yeniler, sonra plugin'i bu proje için günceller. (başarılı mı, özet)."""
+    ok, cikti = run([claude, "plugin", "marketplace", "update", KATALOG_AD])
+    if not ok:
+        return False, f"HATA: katalog yenilenemedi: {cikti}"
+    ok, cikti = run([claude, "plugin", "update", PLUGIN_ID, "--scope", "project", "-y"], cwd=proje)
+    if not ok:
+        return False, f"HATA: plugin güncellenemedi: {cikti}"
+    yeni = _kurulu_mu(claude, proje)
+    ozet = guncelleme_ozeti(kayit.get("version"), yeni.get("version") if yeni else None)
+    return True, ozet
+
+
 def _proje_sec(arg: str | None) -> Path | None:
     if arg:
         return Path(arg).expanduser()
@@ -300,7 +322,11 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Katalog eklendi: {KATALOG_AD}")
 
     if kayit:
-        print(f"Plugin bu projede zaten kurulu: {PLUGIN_ID}")
+        print(f"Plugin bu projede zaten kurulu: {PLUGIN_ID}; güncelleme denetleniyor...")
+        ok, ozet = guncelle(claude, proje, kayit)
+        print(ozet)
+        if not ok:
+            return 1
     else:
         ok, cikti = run([claude, "plugin", "install", PLUGIN_ID, "--scope", "project", "-y"], cwd=proje)
         if not ok:
@@ -336,8 +362,9 @@ def main(argv: list[str] | None = None) -> int:
         except ValueError as hata:
             print(f"UYARI: kullanıcı ayarı yazılamadı, dosyaya dokunulmadı: {hata}")
     else:
-        print("Otomatik güncelleme kapalı. Güncellemek için bu betiği tekrar çalıştır "
-              "veya Claude Code'da /plugin > Marketplaces bölümünden aç.")
+        print("Otomatik güncelleme kapalı. Güncellemek için bu betiği aynı proje yoluyla tekrar "
+              "çalıştır (güncellemeyi o yapar) veya Claude Code'da /plugin > Marketplaces "
+              "bölümünden otomatik güncellemeyi aç.")
 
     if not any((proje / d).exists() for d in ISLETME_DOSYALARI):
         print("\nİlk iş: Claude'a 'işletme bilgilerimi hazırla' de; urun-pazarlama skill'i "
