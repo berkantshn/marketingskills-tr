@@ -121,7 +121,7 @@ Amaç: Uygulamaya yardım etmek, satın almanın önündeki sürtünmeyi kaldır
 | Şablon | "Hazır kullanılacak teklif e-postası şablonları" |
 | Ücretsiz deneme | "14 günlük ücretsiz deneme" |
 | Uygulama rehberi | "Geçiş kontrol listesi: Eski programdan 30 dakikada taşın" |
-| Tasarruf hesaplayıcı | "Ne kadar tasarruf edersin, hesapla" (bkz. `pazarlama:ucretsiz-araclar`; henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
+| Tasarruf hesaplayıcı | "Ne kadar tasarruf edersin, hesapla" (bkz. `pazarlama:ucretsiz-araclar`) |
 
 ---
 
@@ -371,7 +371,7 @@ Lead magnet stratejisi hazırlarken şunları ver:
 
 | Ne zaman devredilir | Skill |
 |---------------------|-------|
-| Lead magnet olarak etkileşimli araçlar (hesaplayıcı, puanlayıcı, test) | `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
+| Lead magnet olarak etkileşimli araçlar (hesaplayıcı, puanlayıcı, test) | `pazarlama:ucretsiz-araclar` |
 | Lead magnet içeriğini ve açılış sayfası metnini yazmak | `pazarlama:metin-yazarligi` |
 | Teslim e-postası, çift onay ve besleme dizisi | `pazarlama:eposta-akislari` |
 | SMS veya WhatsApp ile teslim ve sonrası | `pazarlama:sms-ve-whatsapp` |

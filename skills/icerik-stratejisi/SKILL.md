@@ -160,7 +160,7 @@ Yapı: Problem → Çözüm → Sonuç → Çıkarılan dersler. Müşteri adı,
 
 Asıl hedef geri bağlantı (backlink) ise biçim seçimi üretim emeğinden daha önemlidir. Orijinal paketin aktardığı tek bir şirket araştırmasına göre (Foundation Inc., Mart 2026, B2B SaaS siteleri; yön gösterici oku) istatistik ve veri derlemeleri, sayfa paylarına göre en çok bağlantı alan biçimdir; sözlük sayfaları, hesaplayıcılar ve nasıl yapılır içerikleri onu izler, özgün araştırma ve kapsamlı rehberler ise geride kalır. Kategorin için kaynaklı ve tarihli bir Türkçe istatistik sayfası yayımla ve güncel tut; birçok kategoride böyle bir sayfa henüz yoktur. Tablo ve sonuçları: [baglanti-kazandiran-bicimler.md](references/baglanti-kazandiran-bicimler.md).
 
-Hesaplayıcı fikirleri (KDV, taksit, kargo, maaş gibi) için `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`). Bu içerikleri bağlantı verecek kişilerin önüne çıkarmak için `pazarlama:baglanti-kazanma`. Ölçekli sayfa üretimi (il/ilçe, entegrasyon, "X için Y" sayfaları) için `pazarlama:programatik-seo`.
+Hesaplayıcı fikirleri (KDV, taksit, kargo, maaş gibi) için `pazarlama:ucretsiz-araclar`. Bu içerikleri bağlantı verecek kişilerin önüne çıkarmak için `pazarlama:baglanti-kazanma`. Ölçekli sayfa üretimi (il/ilçe, entegrasyon, "X için Y" sayfaları) için `pazarlama:programatik-seo`.
 
 ---
 
@@ -416,7 +416,7 @@ Bir içerik stratejisi hazırlarken şunları ver:
 | Ölçekli sayfa üretimi | `pazarlama:programatik-seo` |
 | İçeriğe ve desteklediği sayfalara bağlantı kazanmak | `pazarlama:baglanti-kazanma` |
 | Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` |
-| Hesaplayıcı ve ücretsiz araçlar | `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
+| Hesaplayıcı ve ücretsiz araçlar | `pazarlama:ucretsiz-araclar` |
 | ORB kanal oyun planı ve lansman günü dağıtımı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
 | İçeriğin satışa katkısını görmek | `pazarlama:atif-modeli` (henüz yayımlanmadıysa orijinal paketteki `attribution`) |
 | İçerikte veri, iddia, sponsorluk ve kampanya kuralları | `pazarlama:pazarlama-mevzuati` |

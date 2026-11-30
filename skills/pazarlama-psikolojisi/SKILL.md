@@ -241,7 +241,7 @@ Bu modeller müşterinin kararını dürüst yollarla etkilemeye yardım eder.
 ### Karşılıklılık ilkesi (Reciprocity)
 İnsanlar iyiliğe karşılık vermek zorunda hisseder. Önce sen ver, insanlar karşılık vermek ister.
 
-**Pazarlamada:** Ücretsiz içerik, ücretsiz araçlar ve cömert ücretsiz paketler karşılık verme isteği yaratır. Bir şey istemeden önce değer ver. Araç fikirleri için `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`).
+**Pazarlamada:** Ücretsiz içerik, ücretsiz araçlar ve cömert ücretsiz paketler karşılık verme isteği yaratır. Bir şey istemeden önce değer ver. Araç fikirleri için `pazarlama:ucretsiz-araclar`.
 
 ### Bağlılık ve tutarlılık (Commitment & Consistency)
 İnsanlar bir şeye bağlandıktan sonra o bağlılıkla tutarlı kalmak ister.

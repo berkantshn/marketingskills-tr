@@ -294,7 +294,7 @@ Sütunlar, örnek satırlar, Türkçe ek sütunları ve `yayin_durumu` (dizine a
 | Karşılaştırma ve alternatif sayfası çerçeveleri, rakip adı kuralları | `pazarlama:karsilastirma-sayfalari` |
 | Hangi konuların önce üretileceği, konu kümeleri | `pazarlama:icerik-stratejisi` |
 | Sayfaların yapay zekâ cevaplarında kaynak gösterilmesi | `pazarlama:yapay-zeka-seo` |
-| Dönüştürücü ve hesaplayıcı sayfaların aracını kurmak | `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
+| Dönüştürücü ve hesaplayıcı sayfaların aracını kurmak | `pazarlama:ucretsiz-araclar` |
 | Şablon metnini güçlendirmek | `pazarlama:metin-yazarligi` |
 | Karşılaştırmalı reklam, örtülü reklam, yorum ve kişisel veri kuralları | `pazarlama:pazarlama-mevzuati` |
 

@@ -83,7 +83,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - İlgili dönüştürmelere bağlantı
 - Mobilde rahat kullanım
 
-**Türkiye notu:** Vergi, maaş, kıdem tazminatı, taksit gibi hesaplarda oranlar ve parametreler sık değişir. Hesabın hangi tarihteki parametrelere göre yapıldığını yaz, sonucun bilgi amaçlı olduğunu belirt, parametreleri tek bir veri kaynağında tut ki her sayfa aynı anda güncellensin. Aracın kendisini kurmak için `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`).
+**Türkiye notu:** Vergi, maaş, kıdem tazminatı, taksit gibi hesaplarda oranlar ve parametreler sık değişir. Hesabın hangi tarihteki parametrelere göre yapıldığını yaz, sonucun bilgi amaçlı olduğunu belirt, parametreleri tek bir veri kaynağında tut ki her sayfa aynı anda güncellensin. Aracın kendisini kurmak için `pazarlama:ucretsiz-araclar`.
 
 **URL yapısı:** `/cevir/[kaynak]-[hedef]/` veya `/[kaynak]-[hedef]-cevirici/`, hesaplayıcıda `/hesaplama/[konu]/`
 

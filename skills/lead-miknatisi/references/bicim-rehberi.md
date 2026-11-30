@@ -179,7 +179,7 @@ Biçimlerin Türkiye'den örnekleri için [turkiye-ornekleri.md](turkiye-ornekle
 
 **Türkiye notu:** Test cevapları kişiyle eşleştirildiğinde kişisel veridir; aydınlatma metni testin cevaplarını da kapsamalı. Sağlık, din veya inanç gibi konularda soru soran testlerde veri özel nitelikli kişisel veri olabilir; bu durumda testi planlamadan önce bir hukukçuya danış (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, hukuki tavsiye değildir).
 
-**Etkileşimli test kurmak için:** `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`).
+**Etkileşimli test kurmak için:** `pazarlama:ucretsiz-araclar`.
 
 ---
 

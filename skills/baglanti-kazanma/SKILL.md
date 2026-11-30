@@ -68,7 +68,7 @@ Dış bağlantı peşine düşmeden önce en güçlü sayfalarından hedef sayfa
 Alıntılanacak hiçbir şeyi olmayan bir sayfa için yapılan erişim zayıf döner ve ücretli bağlantı tekliflerini davet eder. Kendi başına bağlantı kazanma sıklığına göre bağlantı çeken varlıklar:
 
 - **İstatistik ve veri derlemeleri**, özgün veri ve kıyaslamalar. Türkiye'de birçok kategoride güncel bir Türkçe istatistik derlemesi yoktur; ilk yapan sen ol. Biçimler ve oranlar için `pazarlama:icerik-stratejisi` (bkz. `references/baglanti-kazandiran-bicimler.md`).
-- **Ücretsiz araçlar ve hesaplayıcılar:** KDV, taksit, kargo, maaş, kira hesaplayıcıları gibi. Bkz. `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`).
+- **Ücretsiz araçlar ve hesaplayıcılar:** KDV, taksit, kargo, maaş, kira hesaplayıcıları gibi. Bkz. `pazarlama:ucretsiz-araclar`.
 - Kategorinin terimleri için **sözlük ve tanım sayfaları**
 - İnsanların kendi rehberlerinde gösterdiği **şablonlar, kontrol listeleri ve örnekler**
 - İş ortaklarının geri bağlantı vermek için nedeni olan **entegrasyon ve iş ortağı sayfaları** (pazaryeri, kargo, ödeme, e-Fatura entegrasyonları)
@@ -227,7 +227,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 |---|---|
 | Sayfanın sorununun otorite mi yoksa sayfanın kendisi mi olduğunu teşhis etmek | `pazarlama:seo-denetimi` |
 | Bağlantı kazandıran içerik biçimleri ve varlıklar | `pazarlama:icerik-stratejisi` |
-| Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` (henüz yayımlanmadıysa orijinal paketteki `free-tools`) |
+| Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` |
 | Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
 | Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
 | Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` (henüz yayımlanmadıysa orijinal paketteki `referrals`) |
