@@ -27,7 +27,7 @@ Zihinsel modeller, karar vermeyi ve müşteri davranışını anlamayı kolayla�
 2. Modelin arkasındaki psikolojiyi kısaca açıkla
 3. Somut pazarlama uygulamaları öner (ürüne ve satış kanalına göre)
 4. Her öneriyi **dürüstlük testinden** geçir; testi geçemeyen taktiği önerme, dürüst karşılığını öner
-5. Mümkünse nasıl test edileceğini söyle (`pazarlama:ab-testi`, henüz yayımlanmadıysa orijinal paketteki `ab-testing`)
+5. Mümkünse nasıl test edileceğini söyle (`pazarlama:ab-testi`)
 
 **Cevap biçimi:** model adı (Türkçe ve yerleşik İngilizce adıyla) → neden işe yarar (bir iki cümle) → bu ürün için uygulama örneği → dürüstlük notu ve gerekiyorsa mevzuat bağlantısı → nasıl ölçülür. Araştırma bulgusu aktarırken kaynağını adıyla ver; kaynağını gösteremediğin istatistiği uydurma veya kesin sonuç gibi sunma.
 
@@ -360,7 +360,7 @@ Aynı fiyatı farklı çerçevelemek algıyı değiştirir.
 | İlk kullanımda hedef eğimi ve küçük bağlılıklar | `pazarlama:ilk-kullanim` |
 | İptal akışı ve elde tutma | `pazarlama:abone-kaybi` |
 | Müşterinin inançlarını ve dilini öğrenmek | `pazarlama:musteri-arastirmasi` |
-| Psikolojik hipotezleri test etmek | `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`) |
+| Psikolojik hipotezleri test etmek | `pazarlama:ab-testi` |
 | Sahte aciliyet, önceki fiyat, yorumlar, abonelik, onay kutuları | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

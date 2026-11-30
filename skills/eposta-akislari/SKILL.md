@@ -478,7 +478,7 @@ Türkiye'de yaygın e-posta ve pazarlama otomasyonu servisleri (Related Digital,
 - **`pazarlama:soguk-eposta`** (henüz yayımlanmadıysa orijinal paketteki `cold-email`): Tanımadığın kişilere ilk e-posta
 - **`pazarlama:sms-ve-whatsapp`**: Aynı akışın SMS ve WhatsApp ayağı
 - **`pazarlama:lead-miknatisi`**: Besleme dizisini besleyen ücretsiz içerik
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): E-posta öğelerini test etmek
+- **`pazarlama:ab-testi`**: E-posta öğelerini test etmek
 - **`pazarlama:acilir-pencereler`**: E-posta toplayan açılır pencereler
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Dizileri tetikleyen yaşam döngüsü aşamaları
 

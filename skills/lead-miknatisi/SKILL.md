@@ -296,7 +296,7 @@ Form gönderimini analiz aracında bir olay olarak işaretlemek ve kaynağa gör
 - **Düğme metni:** "Ücretsiz rehberi indir" mi, "Rehberi e-postama gönder" mi
 - **Teslim:** Anında indirme mi, e-postayla teslim mi
 
-Aydınlatma bağlantısı ve onay kutusu test konusu değildir: kaldırılmaz, önceden işaretlenmez, gizlenmez. Yalnız yerleşimi ve okunurluğu sadeleştirilir. Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Aydınlatma bağlantısı ve onay kutusu test konusu değildir: kaldırılmaz, önceden işaretlenmez, gizlenmez. Yalnız yerleşimi ve okunurluğu sadeleştirilir. Test tasarımı için `pazarlama:ab-testi`.
 
 ### Aday kalitesi sinyalleri
 

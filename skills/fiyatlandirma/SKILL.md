@@ -387,7 +387,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - **`pazarlama:yapisal-veri`**: Paketlerin ve fiyatların makinece okunması için Product/Offer yapısal verisi
 - **`pazarlama:metin-yazarligi`**: Fiyat sayfası ve zam duyurusu metni
 - **`pazarlama:pazarlama-psikolojisi`**: Fiyat psikolojisi ilkeleri
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Fiyat değişikliklerini test etme
+- **`pazarlama:ab-testi`**: Fiyat değişikliklerini test etme
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri ürün kartı, komisyon ve kargo dâhil marj

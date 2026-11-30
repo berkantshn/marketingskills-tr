@@ -157,7 +157,7 @@ Kullanıcı "teklifim satmıyor" veya "teklifimi iyileştirmek istiyorum" dediğ
 5. **Bu tur için tek bir kaldıraç seç**: her şeyi baştan kurma. En büyük kaldıraç genellikle şu an en düşük puanı alandır.
 6. **Değişen parçanın taslağını yaz**: yeni bonus, yeni garanti, yeni kıtlık, yeni ad, yeni ödeme planı.
 7. **Mevzuat kontrolünü yap**: değişen parça indirim, garanti, çekiliş, aciliyet veya "ücretsiz" iddiası içeriyorsa yukarıdaki bölümden ilgili referansı aç.
-8. **Artışı dürüstçe tahmin et**: Orijinal paketin kaba kuralı, tek parça değişikliğinden göreli olarak %10-40 artış beklemektir. Artışlar toplanmaz, çarpılır: önce +%20, sonra +%30 = `1,20 × 1,30 = 1,56` (%2'lik dönüşüm %3,12 olur, 1,12 puan artış). İki tur nadiren 2-3 kata ulaşır; 5 kat vaat eden bir şey satıyordur. Birleşik teklifi bir testle doğrula (`pazarlama:ab-testi`, henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+8. **Artışı dürüstçe tahmin et**: Orijinal paketin kaba kuralı, tek parça değişikliğinden göreli olarak %10-40 artış beklemektir. Artışlar toplanmaz, çarpılır: önce +%20, sonra +%30 = `1,20 × 1,30 = 1,56` (%2'lik dönüşüm %3,12 olur, 1,12 puan artış). İki tur nadiren 2-3 kata ulaşır; 5 kat vaat eden bir şey satıyordur. Birleşik teklifi bir testle doğrula (`pazarlama:ab-testi`).
 
 ---
 
@@ -204,7 +204,7 @@ Somut rakam, izinle adı verilebilen müşteri, somut sonuç ve gerçek takvim k
 - **`pazarlama:lansman`** (henüz yayımlanmadıysa orijinal paketteki `launch`): Teklifin çıkış anı
 - **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklifi satış görüşmesine taşıyan sunum ve tek sayfalık doküman
 - **`pazarlama:pazarlama-psikolojisi`**: Teklifin tutmasını veya geri tepmesini sağlayan bilişsel eğilimler
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Teklif değişikliklerini test etme
+- **`pazarlama:ab-testi`**: Teklif değişikliklerini test etme
 - **`pazarlama:acilir-pencereler`**: Kampanya ve kargo eşiği pencereleri
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri kampanyalarına katılım ve kampanya fiyatında marj
 

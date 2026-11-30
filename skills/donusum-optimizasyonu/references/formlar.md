@@ -458,5 +458,5 @@ Aydınlatma bağlantısı ve ticari ileti onayı deney konusu değildir: kaldır
 - **`pazarlama:kayit-akisi`**: Hesap açtıran kayıt formları
 - **`pazarlama:acilir-pencereler`**: Açılır pencere içindeki formlar
 - **`pazarlama:donusum-optimizasyonu`**: Formun bulunduğu sayfa (bu skill'in ana dosyası)
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Form değişikliklerini test etmek
+- **`pazarlama:ab-testi`**: Form değişikliklerini test etmek
 - **`pazarlama:pazarlama-mevzuati`**: KVKK aydınlatması, açık rıza, ticari ileti onayı, çekiliş izni

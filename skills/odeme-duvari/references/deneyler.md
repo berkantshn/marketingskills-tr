@@ -1,6 +1,6 @@
 # Ödeme Duvarı Deney Fikirleri
 
-Ödeme duvarını iyileştirmek için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız dönüşüme göre seçme; ziyaretçi başına gelire, iadeye ve yükseltme sonrası churn'e de bak. Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Ödeme duvarını iyileştirmek için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız dönüşüme göre seçme; ziyaretçi başına gelire, iadeye ve yükseltme sonrası churn'e de bak. Test tasarımı için `pazarlama:ab-testi`.
 
 ## İçindekiler
 - Tetikleme ve zamanlama deneyleri (ne zaman gösterilir, tetikleme türü)

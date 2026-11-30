@@ -1,6 +1,6 @@
 # Örnek Senaryolar: Öncesi ve Sonrası
 
-Her örnek zayıf hâli, teşhisi ve güçlü hâli gösterir. Örnekler adsız senaryolardır; orijinal paketteki örneklerin yapısı korunmuş, iş türleri ve ayrıntılar Türkiye'ye uyarlanmıştır. Sonuç rakamı verilmez: değişikliğin etkisini kendi testinle ölç (`pazarlama:ab-testi`, henüz yayımlanmadıysa orijinal paketteki `ab-testing`). Fiyatlar, enflasyonla eskimemesi için çoğunlukla göreli verilmiştir.
+Her örnek zayıf hâli, teşhisi ve güçlü hâli gösterir. Örnekler adsız senaryolardır; orijinal paketteki örneklerin yapısı korunmuş, iş türleri ve ayrıntılar Türkiye'ye uyarlanmıştır. Sonuç rakamı verilmez: değişikliğin etkisini kendi testinle ölç (`pazarlama:ab-testi`). Fiyatlar, enflasyonla eskimemesi için çoğunlukla göreli verilmiştir.
 
 ---
 

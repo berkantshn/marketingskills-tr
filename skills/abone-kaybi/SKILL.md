@@ -419,7 +419,7 @@ Bir seferde tek değişken test et:
 
 Hiçbir varyant "İptale devam et"i gizlemeyi veya adım eklemeyi test etmez; bu bir test değil, kural ihlalidir.
 
-**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`). PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik`.
+**Testi nasıl kurarsın:** İstatistiksel tasarım için `pazarlama:ab-testi`. PostHog iptal akışı deneylerine uygundur: özellik bayraklarıyla kullanıcıları sunucu tarafında farklı akışlara ayırır, huni analiziyle akışın her adımını (anket → teklif → kabul/ret → onay) izler. Kurulum: [PostHog entegrasyon rehberi](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) (İngilizce). Olay kurgusu için `pazarlama:analitik`.
 
 ---
 
@@ -481,7 +481,7 @@ Bu platformlar ağırlıkla uluslararası faturalama altyapılarıyla (Stripe, C
 - **`pazarlama:sms-ve-whatsapp`**: SMS ile ödeme hatırlatma
 - **`pazarlama:musteri-arastirmasi`**: İptal nedenlerini görüşmelerle derinleştirmek
 - **`pazarlama:analitik`**: Churn sinyali olaylarını kurmak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): İptal akışı varyasyonlarını test etmek
+- **`pazarlama:ab-testi`**: İptal akışı varyasyonlarını test etmek
 
 ## Uyarlama notları
 

@@ -144,7 +144,7 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. 
 - İstatistiksel anlamlılık
 - Öğrenilenleri bağlam dosyasının **Öğrenilenler** bölümüne yaz
 
-Test tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Test tasarımı için `pazarlama:ab-testi`.
 
 ### Ölçülecekler
 - Açılma oranı: Apple Mail Gizlilik Koruması (2021'den beri) açılmaları şişirir; bunu başka listelerle kıyaslama, kendi listende eğilim olarak izle

@@ -417,7 +417,7 @@ Kendi sunucunda barındırdığın (self-hosted) bir aracı seçmek yurt dışı
 
 ## İlgili skill'ler
 
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Deney ölçümü
+- **`pazarlama:ab-testi`**: Deney ölçümü
 - **`pazarlama:donusum-takibi`**: Dönüşümlerin (formlar, randevular, satın almalar ve GA4 önemli etkinlikleri dâhil) reklam platformlarına ve GA4'e aktarılması ve ulaştığının doğrulanması; ödeme altyapısı bildirimiyle satın alma sayımı
 - **`pazarlama:atif-modeli`** (henüz yayımlanmadıysa orijinal paketteki `attribution`): Atıf modelleri, çok temaslı atıf, MMM ve artımsallık; ölçüm çalıştıktan sonra araçlar arasındaki çelişen rakamları uzlaştırma
 - **`pazarlama:seo-denetimi`**: Organik trafik analizi; Türkçe karakter ve İ/ı kuralları

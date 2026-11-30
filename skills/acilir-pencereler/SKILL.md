@@ -396,7 +396,7 @@ Birden fazla pencere öneriyorsan:
 - Çakışma kuralları: birbirleriyle ve çerez bandıyla nasıl çakışmayacakları
 
 ### Test hipotezleri
-Beklenen sonuçlarıyla A/B testi fikirleri. Testin tasarımı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Beklenen sonuçlarıyla A/B testi fikirleri. Testin tasarımı için `pazarlama:ab-testi`.
 
 ---
 
@@ -436,7 +436,7 @@ Yerleşim, tetikleyici, mesaj, kişiselleştirme ve sıklık deneylerinin tam li
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, İYS, indirim, reklam ve çekiliş kuralları
 - **`pazarlama:kayit-akisi`**: Kayıt formu ve onay kutuları
 - **`pazarlama:lead-miknatisi`**: Pencerede tanıtılacak lead magnet'i planlamak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Pencere varyantlarını test etmek
+- **`pazarlama:ab-testi`**: Pencere varyantlarını test etmek
 - **`pazarlama:analitik`**: Pencere olaylarını ölçmek
 
 ## Uyarlama notları

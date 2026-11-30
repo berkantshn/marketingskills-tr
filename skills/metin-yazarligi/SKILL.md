@@ -402,7 +402,7 @@ Arama sonucunda başlık ve açıklamanın ne kadarının göründüğü değiş
 - **`pazarlama:teklif-tasarimi`**: Teklifin kendisi (indirim, garanti, paket, kampanya)
 - **`pazarlama:reklam-kreatifi`**: Reklam başlıkları ve görsel metinleri
 - **`pazarlama:karsilastirma-sayfalari`**: Alternatif ve karşılaştırma sayfaları
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Metin varyasyonlarını test etmek
+- **`pazarlama:ab-testi`**: Metin varyasyonlarını test etmek
 - **`pazarlama:fiyatlandirma`**: Fiyat ve paket yapısı
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası, müşteri dili ve sen/siz kararı
 - **`pazarlama:pazarlama-mevzuati`**: Reklam iddiaları, indirim, fiyat gösterimi, yorumlar

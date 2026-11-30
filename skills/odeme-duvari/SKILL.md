@@ -233,7 +233,7 @@ Bu sürede yaptıkların:
 - Yükseltme sonrası churn (abone kaybı) oranı
 - İade ve ters ibraz (chargeback) oranı; dönüşümü artırıp iadeyi de artıran varyant kazanmış sayılmaz
 
-Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve churn ile birlikte seç. Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve churn ile birlikte seç. Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 **Kapsamlı deney fikirleri için:** bkz. [references/deneyler.md](references/deneyler.md)
 
@@ -278,7 +278,7 @@ Kazananı yalnız dönüşüme göre değil, ziyaretçi başına gelir, iade ve 
 - **`pazarlama:abone-kaybi`**: İptal akışları, elde tutma teklifleri, yükseltme sonrası churn
 - **`pazarlama:donusum-optimizasyonu`**: Herkese açık fiyat sayfası
 - **`pazarlama:ilk-kullanim`**: Kullanıcıyı ödeme isteğinden önce aha anına taşımak
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Ödeme ekranı varyasyonlarını test etmek
+- **`pazarlama:ab-testi`**: Ödeme ekranı varyasyonlarını test etmek
 - **`pazarlama:teklif-tasarimi`**: İndirim ve teklif kurgusu
 - **`pazarlama:uygulama-magazasi`**: Mağaza sayfası ve uygulama içi satın alımların mağazada görünümü
 - **`pazarlama:eposta-akislari`**: Deneme bitişi ve yükseltme e-postaları

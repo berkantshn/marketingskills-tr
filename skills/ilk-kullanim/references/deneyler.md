@@ -1,6 +1,6 @@
 # İlk Kullanım Deney Fikirleri
 
-İlk kullanım ve aktivasyon için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız kurulumu tamamlama oranına göre seçme; sonraki elde tutmaya ve müşteriye dönüşüme de bak. Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+İlk kullanım ve aktivasyon için A/B testi ve deney fikirlerinin kapsamlı listesi. Kazananı yalnız kurulumu tamamlama oranına göre seçme; sonraki elde tutmaya ve müşteriye dönüşüme de bak. Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 ## İçindekiler
 - Akışı sadeleştirme deneyleri (sürtünmeyi azaltma, adım sırası, ilerleme ve motivasyon)

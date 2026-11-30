@@ -322,7 +322,7 @@ _(Kademeye bağlı)_ işaretli maddeleri uygulamanın marka kademesine göre de�
 - **`pazarlama:reklam-kreatifi`**: App Store ve Google Play reklam görselleri
 - **`pazarlama:analitik`**: Yükleme kaynağı (attribution) ve uygulama içi olay takibi
 - **`pazarlama:musteri-arastirmasi`**: Mağaza metnine girecek kullanıcı dili ve ihtiyaçları
-- **`pazarlama:ab-testi`** (henüz yayımlanmadıysa orijinal paketteki `ab-testing`): Mağaza sayfası testlerinin tasarımı ve yorumlanması
+- **`pazarlama:ab-testi`**: Mağaza sayfası testlerinin tasarımı ve yorumlanması
 
 ## Uyarlama notları
 

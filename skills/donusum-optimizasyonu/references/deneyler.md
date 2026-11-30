@@ -1,6 +1,6 @@
 # Sayfa Bazında Dönüşüm Deneyi Fikirleri
 
-Sayfa türüne göre düzenlenmiş A/B testi ve deney fikirleri. Her fikir bir hipotezdir; test tasarımı, örneklem büyüklüğü ve sonucun okunması için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`).
+Sayfa türüne göre düzenlenmiş A/B testi ve deney fikirleri. Her fikir bir hipotezdir; test tasarımı, örneklem büyüklüğü ve sonucun okunması için `pazarlama:ab-testi`.
 
 Yasal adımlar deney konusu değildir: ön bilgilendirme ve teyit, KVKK aydınlatması, açık rıza ve ticari ileti onay kutuları, çerez bandındaki "Reddet" seçeneği kaldırılmaz, önceden işaretlenmez veya gizlenmez. Bunlarda yalnız sunuluş biçimi (yer, okunurluk, açılma şekli) test edilir. Ayrıntı: `pazarlama:pazarlama-mevzuati`. Hukuki tavsiye değildir.
 

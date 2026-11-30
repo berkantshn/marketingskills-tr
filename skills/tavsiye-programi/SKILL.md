@@ -227,7 +227,7 @@ Bireysel bir kişiye ödenen komisyon, nakit ödül veya hediyenin gelir vergisi
 
 **Yerleşim:** davet isteminin nerede ve ne zaman göründüğü
 
-Test tasarımı ve örneklem hesabı için `pazarlama:ab-testi` (henüz yayımlanmadıysa orijinal paketteki `ab-testing`). Düşük trafikte teşvik testleri uzun sürer; önce büyük farkları dene.
+Test tasarımı ve örneklem hesabı için `pazarlama:ab-testi`. Düşük trafikte teşvik testleri uzun sürer; önce büyük farkları dene.
 
 ### Sık sorunlar ve çözümleri
 
