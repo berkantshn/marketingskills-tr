@@ -2,7 +2,7 @@
 
 Canlı bir Google Ads + Merchant Center hesabının e-ticaret odaklı, madde madde denetimi: 11 kategoride 32 kontrol. Amaç boşa giden harcamayı bulmak, yeni müşteri fırsatlarını ortaya çıkarmak ve ölçeklemeden önce ek geliri görünür kılmak.
 
-**Önce denetim korkuluklarını yükle (ilgili referans dosyası); her maddenin nasıl puanlanacağını o belirler.** Kısası: her kontrol tam olarak şu dört sonuçtan birine bağlanır: **geçti / kaldı / bilinmiyor / uygulanamaz.** *Bilinmiyor* (kanıt yok) kapsamı düşürür, sağlığı asla düşürmez. *Uygulanamaz* (örneğin lead toplayan bir hesapta Alışveriş kontrolleri) ikisini de etkilemez. Göremediğin şeyi puanlama, negatif anahtar kelime uydurma ve canlı hesaba dokunmadan önce her değişikliği taslak olarak hazırla.
+**Önce [denetim-korkuluklari.md](denetim-korkuluklari.md) dosyasını yükle; her maddenin nasıl puanlanacağını o belirler.** Kısası: her kontrol tam olarak şu dört sonuçtan birine bağlanır: **geçti / kaldı / bilinmiyor / uygulanamaz.** *Bilinmiyor* (kanıt yok) kapsamı düşürür, sağlığı asla düşürmez. *Uygulanamaz* (örneğin lead toplayan bir hesapta Alışveriş kontrolleri) ikisini de etkilemez. Göremediğin şeyi puanlama, negatif anahtar kelime uydurma ve canlı hesaba dokunmadan önce her değişikliği taslak olarak hazırla.
 
 Yukarıdan aşağı çalış. Her madde için sonucu, gördüğün kanıtı (veya eksik kaynağı) ve kaldıysa uygulanmış değil, **taslak** bir düzeltmeyi kaydet.
 
@@ -15,7 +15,7 @@ Yukarıdan aşağı çalış. Her madde için sonucu, gördüğün kanıtı (vey
 ## Hedefleme
 
 2. **Kitle hedeflemesi için müşteri listesi:** Müşteri listesinin (Customer Match) yüklendiğini ve *gerçekten kullanıldığını* kontrol et: yeni müşteri kampanyalarında sinyal kaynağı olarak, gereken yerde (ek satış amacı olmayan kampanyalarda mevcut alıcılar) hariç tutma olarak. Yüklenmiş ama kullanılmıyorsa kaldı. Listeyi yüklemenin KVKK boyutu (aydınlatma, açık rıza, yurt dışı aktarım) için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir. Derinlemesine: [kitle-hedefleme.md](kitle-hedefleme.md).
-3. **Negatif anahtar kelime listeleri** *(Arama, Alışveriş)*: Paylaşılan ve kampanya düzeyindeki negatifleri alakasız, pazar dışı veya kârsız sorgular açısından incele. **Arama terimleri raporu yoksa bilinmiyor, kaldı değil.** Hayal gücünden negatif aday sayma; raporu iste ve aşırı engelleme incelemesini yap (denetim korkulukları, ilgili referans dosyası). Türkçe ekler ve karaktersiz yazım için [google-arama-rehberi.md](google-arama-rehberi.md).
+3. **Negatif anahtar kelime listeleri** *(Arama, Alışveriş)*: Paylaşılan ve kampanya düzeyindeki negatifleri alakasız, pazar dışı veya kârsız sorgular açısından incele. **Arama terimleri raporu yoksa bilinmiyor, kaldı değil.** Hayal gücünden negatif aday sayma; raporu iste ve aşırı engelleme incelemesini yap ([denetim-korkuluklari.md](denetim-korkuluklari.md)). Türkçe ekler ve karaktersiz yazım için [google-arama-rehberi.md](google-arama-rehberi.md).
 
 ## Kampanya yapısı
 
@@ -103,14 +103,14 @@ Son 30-60 günün arama terimleri raporuyla (Görüntülü, PMax veya Demand Gen
    - **Hariç tutmadan önce kontrol et:** markaya yakın terimler, huni üstü araştırma sorguları ve sonraki bir dönüşüme yardım edebilecek her şey. Bunlar insan kararı ister.
 4. **Her listenin geçen dönem ne kadar tasarruf ettireceğini topla.** Listenin incelenmesini sağlayan sayı budur.
 
-Negatifler onaya taslak olarak kalır. Her adaya aşırı engelleme incelemesini uygula (denetim korkulukları, ilgili referans dosyası) ve eşleme mekaniğini (negatif geniş eşleme bütün kelimeleri ister, yakın varyasyonları ve Türkçe ekli halleri kapsamaz) [google-arama-rehberi.md](google-arama-rehberi.md)'den kontrol et.
+Negatifler onaya taslak olarak kalır. Her adaya aşırı engelleme incelemesini uygula ([denetim-korkuluklari.md](denetim-korkuluklari.md)) ve eşleme mekaniğini (negatif geniş eşleme bütün kelimeleri ister, yakın varyasyonları ve Türkçe ekli halleri kapsamaz) [google-arama-rehberi.md](google-arama-rehberi.md)'den kontrol et.
 
 ---
 
 ## Toparlama
 
 - Yalnız doğrulanmış maddeleri puanla. **Sağlığı** (doğrulanmış kontrollerde geçti/kaldı oranı) ve **kanıt kapsamını** (doğrulayabildiğin uygulanabilir kontrollerin payı) iki ayrı sayı olarak sun; asla birleştirme.
-- Kapsam %60'ın altındaysa tek bir sağlık puanı yerine bulguları ve bilinmeyenleri raporla (kapsam bantları denetim korkuluklarında).
+- Kapsam %60'ın altındaysa tek bir sağlık puanı yerine bulguları ve bilinmeyenleri raporla (kapsam bantları: [denetim-korkuluklari.md](denetim-korkuluklari.md)).
 - Her bilinmeyeni, çözmek için gereken kanıtla birlikte listele (genellikle: arama terimleri raporu, Merchant Center erişimi, dönüşüm eylemi ayarları veya hesap düzeyinde PMax/Demand Gen raporları).
 - Kalanları taslak düzeltme olarak sun (mevcut durum → önerilen değişiklik → beklenen etki → geri alma) ve yalnız açık onayla uygula.
 

@@ -142,7 +142,7 @@ Meta'ya göre benzer kitle için kaynakta en az 100 kişi gerekir, 1.000-5.000 k
 
 ## LinkedIn kitleleri
 
-LinkedIn B2B'de Türkiye'de de kullanılıyor, ama kitleler ABD'ye göre küçüktür; aşağıdaki kombinasyonları uygulamadan önce Kampanya Yöneticisi'ndeki tahmini kitle büyüklüğüne bak. Türkiye'de B2B karar vericilerin bir kısmına Instagram ve WhatsApp üzerinden de ulaşılır. LinkedIn işletme ayrıntıları: ilgili referans dosyası (LinkedIn B2B rehberi).
+LinkedIn B2B'de Türkiye'de de kullanılıyor, ama kitleler ABD'ye göre küçüktür; aşağıdaki kombinasyonları uygulamadan önce Kampanya Yöneticisi'ndeki tahmini kitle büyüklüğüne bak. Türkiye'de B2B karar vericilerin bir kısmına Instagram ve WhatsApp üzerinden de ulaşılır. LinkedIn işletme ayrıntıları: [linkedin-b2b-rehberi.md](linkedin-b2b-rehberi.md).
 
 ### Göreve dayalı hedefleme
 

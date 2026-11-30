@@ -1,6 +1,6 @@
 # Google Ads Verisini Yanlış Sonuca Varmadan Okumak
 
-Bir Google Ads hesabını analiz etmeden, denetlemeden veya raporlamadan önce, ya da içinde bir şeyi durdurma, koruma veya ölçekleme kararından önce bunu yükle. Bulduğunu nasıl *puanlayacağın* denetim korkuluklarındadır (ilgili referans dosyası). Bu dosya, oraya varmadan önce verinin seni nasıl *yanılttığını* anlatır.
+Bir Google Ads hesabını analiz etmeden, denetlemeden veya raporlamadan önce, ya da içinde bir şeyi durdurma, koruma veya ölçekleme kararından önce bunu yükle. Bulduğunu nasıl *puanlayacağın* [denetim-korkuluklari.md](denetim-korkuluklari.md) dosyasındadır. Bu dosya, oraya varmadan önce verinin seni nasıl *yanılttığını* anlatır.
 
 Google Ads raporları tasarım gereği kısmidir ve tesadüfen inandırıcıdır. Varsayılan görünümler veriyi söylemeden dışarıda bırakır, kaynak adları içinde olmayan şeyleri ima eder ve küçük hesaplar bulguya benzeyen sayılar üretir. Yanlış sonuçların çoğu kötü akıl yürütmeden değil, bunu bilmemekten gelir.
 

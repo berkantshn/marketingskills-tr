@@ -1,6 +1,6 @@
 # Google Arama Rehberi
 
-Google Ads arama kampanyaları için niyet öncelikli çalışma kuralları: ilk paranın nereye gideceği, hesabın nasıl kurulacağı, eşleme türlerinin ne zaman gevşetileceği ve akıllı teklifin (Smart Bidding) değersiz form doldurmalara değil gelire nasıl yöneltileceği. Orijinal B2B hesapları için yazılmıştır; e-ticaret ve yerel hizmet için farklılaşan yerler ayrıca not edildi. RSA (duyarlı arama reklamı) üretimi için ilgili referans dosyası (RSA çıktı kuralları).
+Google Ads arama kampanyaları için niyet öncelikli çalışma kuralları: ilk paranın nereye gideceği, hesabın nasıl kurulacağı, eşleme türlerinin ne zaman gevşetileceği ve akıllı teklifin (Smart Bidding) değersiz form doldurmalara değil gelire nasıl yöneltileceği. Orijinal B2B hesapları için yazılmıştır; e-ticaret ve yerel hizmet için farklılaşan yerler ayrıca not edildi. RSA (duyarlı arama reklamı) üretimi için [rsa-cikti-kurallari.md](rsa-cikti-kurallari.md).
 
 ## İçindekiler
 
@@ -103,7 +103,7 @@ Bütçe mekaniği: Google'a göre bir kampanya trafik dalgalanmalarından yararl
 
 ## Çevrimdışı dönüşümler
 
-B2B ve yüksek tutarlı hizmetlerde (kurulum, eğitim, emlak, otomotiv) tek en etkili hamle: **CRM sonuçlarını** (nitelikli lead, teklif, kazanılan satış) gerçek değerleriyle Google'a geri göndermek; GCLID ile çevrimdışı dönüşüm içe aktarımı veya yerel bir CRM entegrasyonuyla. O zamana kadar akıllı teklif form doldurmalara göre optimize eder ve sana çöp lead alır (lead kalitesi tuzağı için ilgili referans dosyası, B2B ücretli reklam rehberi). B2B tıklamaları aylar içinde satışa döner; platformdaki dönüşüm sayıları tek başına gerçeği söylemez. Her ay CRM ile uzlaştır; CRM kazanır. Kurulum mekaniği: `pazarlama:donusum-takibi` → `references/google-ads.md`.
+B2B ve yüksek tutarlı hizmetlerde (kurulum, eğitim, emlak, otomotiv) tek en etkili hamle: **CRM sonuçlarını** (nitelikli lead, teklif, kazanılan satış) gerçek değerleriyle Google'a geri göndermek; GCLID ile çevrimdışı dönüşüm içe aktarımı veya yerel bir CRM entegrasyonuyla. O zamana kadar akıllı teklif form doldurmalara göre optimize eder ve sana çöp lead alır (lead kalitesi tuzağı için [b2b-ucretli-reklam-rehberi.md](b2b-ucretli-reklam-rehberi.md)). B2B tıklamaları aylar içinde satışa döner; platformdaki dönüşüm sayıları tek başına gerçeği söylemez. Her ay CRM ile uzlaştır; CRM kazanır. Kurulum mekaniği: `pazarlama:donusum-takibi` → `references/google-ads.md`.
 
 Türkiye'de pek çok satış WhatsApp veya telefonla kapanır; o kanaldan gelen satışları da (sipariş numarası ve GCLID eşleştirilerek) aynı yoldan geri gönder, yoksa Google en iyi kampanyanı göremez.
 

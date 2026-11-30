@@ -64,7 +64,7 @@ Eski tek elde tutmalı oran ikisine de aynı 4,3 ayı verir ve brüt marjı yok 
 3. Geri kazanımı pistle ve seçtiğin hedefle karşılaştır (3-12 aylık bant bir planlama referansıdır). Yalnız gelire dayalı orana veya yıllık elde tutma çarpanına göre ölçekleme.
 4. Her ay yeniden çalıştır; ölçekledikçe CAC yukarı kayar, kapı da onunla kayar. Türkiye'de TL fiyat güncellemeleri ARPU'yu, enflasyon da CAC'yi değiştirdiği için aylık tekrar şarttır.
 
-Bu, B2B ücretli reklam rehberindeki başa baş lead/tıklama maliyeti hesabıyla birleşir (ilgili referans dosyası): başa baş sana bir lead için ödeyebileceğin *en fazlayı* söyler; geri ödeme *nakdinin ne kadar süre bağlı kaldığını* söyler. Nakdin bitmeden ölçeklemek için ikisine de ihtiyacın var.
+Bu, [b2b-ucretli-reklam-rehberi.md](b2b-ucretli-reklam-rehberi.md) içindeki başa baş lead/tıklama maliyeti hesabıyla birleşir: başa baş sana bir lead için ödeyebileceğin *en fazlayı* söyler; geri ödeme *nakdinin ne kadar süre bağlı kaldığını* söyler. Nakdin bitmeden ölçeklemek için ikisine de ihtiyacın var.
 
 ## Komşu iki kural
 

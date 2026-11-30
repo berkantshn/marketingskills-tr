@@ -2,7 +2,7 @@
 
 Tekrarlanan bir hesap kontrolü ancak birinin uygulayabileceği bir kararla biterse işe yarar. Kararsız bir metrik listesi rapor tiyatrosudur: herkes okur, hiçbir şey değişmez, işaret ettiği sorun para yakmaya devam eder.
 
-Bu kontrolü her hesapta haftalık, etkin testi, yeni yayını veya yüksek günlük harcaması olan hesaplarda günlük çalıştır. Girdiler çekildikten sonra yaklaşık 15 dakika sürer. Neyin kanıt sayılacağını belirleyen denetim korkuluklarıyla (ilgili referans dosyası) birlikte kullan.
+Bu kontrolü her hesapta haftalık, etkin testi, yeni yayını veya yüksek günlük harcaması olan hesaplarda günlük çalıştır. Girdiler çekildikten sonra yaklaşık 15 dakika sürer. Neyin kanıt sayılacağını belirleyen [denetim-korkuluklari.md](denetim-korkuluklari.md) ile birlikte kullan.
 
 ## Girdiler
 
