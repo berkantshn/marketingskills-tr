@@ -238,7 +238,7 @@ Google'ın [onay modu belgesine](https://developers.google.com/tag-platform/secu
 
 **Kurulumda dikkat** (kurulum belgesine göre):
 - Varsayılan onay durumu (`gtag('consent', 'default', ...)`), her sayfada ölçüm verisi gönderen tüm komutlardan **önce** çalışmalı; sıra bozulursa varsayılanlar işlemez.
-- Onay modu ziyaretçinin seçimini saklamaz; bu iş onay yönetim platformunundur (CMP). Ziyaretçi seçim yaptığı anda `update` komutuyla durumu güncelle.
+- Onay modu ziyaretçinin seçimini saklamaz; seçimi sitenin kendisi ya da kullandığı onay yönetim platformu (CMP) saklamalıdır. Ziyaretçi seçim yaptığı anda `update` komutuyla durumu güncelle.
 - Bant geç yükleniyorsa `wait_for_update` ile etiketlerin kısa bir süre beklemesini sağla.
 - GTM'de onay bandının etiketi "Consent Initialization" tetikleyicisiyle çalışır; bu tetikleyici diğer tüm etiketlerden önce çalışır ([GTM onay ayarları](https://support.google.com/tagmanager/answer/10718549), İngilizce). Etiketin onay ayarlarında "yerleşik onay kontrolleri" (built-in consent checks) boşsa (Meta, TikTok, Yandex, Hotjar gibi Google dışı etiketlerde çoğu zaman böyledir) "ek onay kontrolü" ekle; yoksa etiket onaydan bağımsız çalışır.
 

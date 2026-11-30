@@ -2,7 +2,7 @@
 name: pazaryeri-listeleme
 description: "Türkiye pazaryerlerinde satış için ürün kartı ve kârlılık skill'i: Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti ve Pazarama'da ürün başlığı, kategori ve özellik alanları, barkod (GTIN/EAN), görsel kuralları; komisyon, kargo, hizmet bedeli, iade payı, kampanya indirimi ve reklam dâhil marj hesabı ve taban fiyat; Buybox (öne çıkan teklif), mağaza puanı ve iade oranı, kampanyaya katılma kararı, mevcut ürün kartı denetimi. Oran uydurmaz, satıcı panelinden aldırır. 'Trendyol'a ürün yükleyelim', 'Hepsiburada başlığı yaz', 'bu ürün pazaryerinde kâr eder mi', 'komisyon ve kargodan sonra ne kalıyor', 'Buybox'ı kaybettik', 'mağaza puanımız düştü', 'kampanyaya girmeli miyim', 'Amazon TR listing', 'marketplace listing', 'pazaryeri kartımı denetle' gibi isteklerde kullan. Ürün sayfası metni için pazarlama:metin-yazarligi, fiyat stratejisi için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -202,7 +202,7 @@ Ortak dersler:
 4. Kampanya sonrası fiyatı nereye döndüreceğini önceden planla.
 5. Yasal kontrol: indirimin yanında gösterilen "önceki fiyat", mevzuatta belirlenen dönem içinde **o pazaryerinde** uygulanan en düşük fiyata göre belirlenir; başka kanalın fiyatı referans olamaz ve kampanyanın başlangıç-bitiş tarihi belli olmalıdır. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`). Hukuki tavsiye değildir.
 
-Türkiye kampanya takvimi (Efsane Kasım / Black Friday, 11.11, yılbaşı, özel günler) ve teklif kurgusu için `pazarlama:teklif-tasarimi`.
+Türkiye kampanya takvimi (Efsane Cuma / Black Friday, 11.11, yılbaşı, özel günler) ve teklif kurgusu için `pazarlama:teklif-tasarimi`.
 
 ## Adım 7: Kendi site ile pazaryeri arasında fiyat
 

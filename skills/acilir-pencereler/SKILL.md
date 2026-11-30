@@ -248,9 +248,9 @@ Pencere metnini **Hitap**'a göre baştan sona sen ya da siz yaz. Örneklerin ta
 ### Başlık
 - Yarar: "[Sonuç], [süre] içinde"
 - Soru: "[İstenen sonuç] ister misin?"
-- Kaçırma: "[Şey]'i kaçırma"
+- Kaçırma: "Bu fırsatı kaçırma: [şey]"
 - Sosyal kanıt: "[Gerçek sayı] kişi gibi sen de..." (sayı doğru ve kanıtlanabilir olmalı)
-- Merak: "[Kitle]'nin [konu]da en sık yaptığı hata"
+- Merak: "[Konu] konusunda [kitle] arasında en sık yapılan hata"
 
 ### Alt başlık
 - Vaadi aç

@@ -205,7 +205,7 @@ Meta ve LinkedIn'de çağrı düğmesi platformun sabit listesinden seçilir; me
 
 ### LinkedIn reklamları
 
-- LinkedIn'in tek görselli reklam belgesine göre giriş metni için kesilmemek adına en fazla 150 karakter öneriliyor (sınır 3.000); başlık için 70 karakter öneriliyor (sınır 200) ([LinkedIn: tek görselli reklam özellikleri](https://www.linkedin.com/help/lms/answer/a426534), İngilizce). Orijinal paketteki "giriş metni en fazla 600" bilgisi bu belgeyle uyuşmadığı için güncellendi.
+- LinkedIn'in tek görselli reklam belgesine göre giriş metni için kesilmemek adına en fazla 150 karakter öneriliyor (sınır 3.000); başlık için 70 karakter öneriliyor (sınır 200; başlık değerleri LinkedIn sayfasında lead formlu reklam için verilir) ([LinkedIn: tek görselli reklam özellikleri](https://www.linkedin.com/help/lms/answer/a426534), İngilizce). Orijinal paketteki "giriş metni en fazla 600" bilgisi bu belgeyle uyuşmadığı için güncellendi.
 - Profesyonel ton, ama sıkıcı değil; Türkiye'de B2B alıcı da "siz" mi "sen" mi beklediğini sektörüne göre belirler, bağlam dosyasına uy.
 - Somut iş sonuçları (süre, maliyet, hata oranı) işe yarar.
 - Sayılar ve sosyal kanıt önemli; adı geçen müşteri ve logo için izin al.

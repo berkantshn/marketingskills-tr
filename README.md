@@ -6,7 +6,7 @@ Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge 
 
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Şu an Faz 0-2 hazır: 24 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO ve reklam skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); ilk sürüm `v0.1.0` ile birlikte herkese açılacak.
+> **Yapım aşamasında.** Şu an Faz 0-2 hazır: 24 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO ve reklam skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
 
 ## Kimler için
 
@@ -214,6 +214,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-2 are ready (24 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, and the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`); the remaining skills follow in phases. The repo is private for now and becomes public at v0.1.0.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-2 are ready (24 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, and the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`); the remaining skills follow in phases. The repo is private for now; the date it goes public is not set yet.
 
 Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.

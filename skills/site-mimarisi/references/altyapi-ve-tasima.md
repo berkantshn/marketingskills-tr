@@ -60,7 +60,7 @@ Aşağıdaki bilgiler yalnız altyapının kendi yardım veya ürün sayfasında
 
 **Bu tablodan çıkan pratik sonuçlar:**
 - Türkçe karakterli URL'leri olan bir siteden ikas'a geçiyorsan, bu eski adreslerin yönlendirmesini ikas panelinden kuramayabilirsin. Taşıma öncesinde trafik ve bağlantı alan Türkçe karakterli URL'leri listele ve ikas destek ekibine nasıl ele alınacağını sor. (ikas belgesi bu slug'ların SEO değeri olmadığını söylüyor; trafik ve dış bağlantı alan sayfalar için bunu kendi verinle kontrol et.)
-- Shopify'a geçişte yeni ürün ve koleksiyon adresleri sabit yolların altında oluşur. Eski sitedeki `/kategori/urun` adreslerinden yeni adreslere yönlendirme kurulabilir, ama Shopify içinde `/products/...` adresini başka bir kalıba çeviremezsin; URL planını buna göre yap.
+- Standart Shopify vitrininde ürün ve koleksiyon adresleri Shopify'ın sabit yollarının (`/products`, `/collections`) altında oluşur. Eski sitedeki `/kategori/urun` adreslerinden yeni adreslere yönlendirme kurulabilir; ama Shopify'ın yönlendirme sayfasına göre yönlendirme yalnız bozuk adreslerden kurulur ve bu sabit yolları kullanan adreslerden yönlendirme kurulamaz ([Shopify: URL yönlendirmeleri](https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect), İngilizce, 2026-11-30'da okundu). Standart vitrinde bu yolları başka bir kalıba çeviren bir ayar olduğunu varsayma; URL planını buna göre yap ve emin değilsen Shopify desteğine sor.
 - Ticimax ve T-Soft için kaynak, yardım belgesi değil ürün tanıtım sayfasıdır. Toplu yükleme dosya biçimini ve sınırlarını panel içi yardımdan veya destek ekibinden doğrula.
 
 ### Altyapıya sorulacaklar (kontrol listesi)

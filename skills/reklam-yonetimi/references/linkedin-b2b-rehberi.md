@@ -98,7 +98,7 @@ Grupları geri dönüş sırasıyla ekle, bir sonrakinden önce öncekini fonla:
 - **Sohbet reklamları:** konu 2-4 kelime; mesaj başına 3-5 kısa satır; somut sayılar belirsiz fayda iddialarını yener; "demo randevusu al" yerine yumuşak bir çağrıyla aç ("nasıl çalıştığını gör"); ana çağrıyı takvim bağlantısına değil lead formuna yönlendir. Orijinal paketteki ölçüt: %35-50+ açılma, %2-5 tıklama oranı.
 - **Bağlı TV (CTV):** orijinal pakete göre yalnız marka bilinirliği amacı ve otomatik teklifle, sınırlı ülkelerde kullanılabiliyor; tamamlanma ölçütleri anlamsızdır (zorunlu izlenme). Türkiye'nin kapsamda olup olmadığını Kampanya Yöneticisi'nde kontrol et. Orijinal paket bu biçimi yalnız toplam harcaması yüksek hesaplara öneriyor; altında ölçülebilir sinyal üreten bütçeyi yer.
 
-Metin uzunlukları: LinkedIn'in tek görselli reklam belgesine göre giriş metni için 150 karakter (sınır 3.000), başlık için 70 karakter (sınır 200) öneriliyor; görsel oranları 1,91:1, 1:1 ve önerilen dikey 4:5 ([LinkedIn: tek görselli reklam özellikleri](https://www.linkedin.com/help/lms/answer/a426534), İngilizce). Metin şablonları: [reklam-metni-sablonlari.md](reklam-metni-sablonlari.md).
+Metin uzunlukları: LinkedIn'in tek görselli reklam belgesine göre giriş metni için 150 karakter (sınır 3.000), başlık için 70 karakter (sınır 200) öneriliyor (başlık değerleri LinkedIn sayfasında lead formlu reklam için verilir; siteye yönlendiren reklamda Kampanya Yöneticisi önizlemesine bak); görsel oranları 1,91:1, 1:1 ve önerilen dikey 4:5 ([LinkedIn: tek görselli reklam özellikleri](https://www.linkedin.com/help/lms/answer/a426534), İngilizce). Metin şablonları: [reklam-metni-sablonlari.md](reklam-metni-sablonlari.md).
 
 ## Yeniden hedefleme kurulumu
 

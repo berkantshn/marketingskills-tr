@@ -122,7 +122,7 @@ Kaynak: [Google Ads: duyarlı arama ağı reklamları](https://support.google.co
 | Meta ana metin (akış) | Öneri 50-150 karakter; kancayı ilk satıra koy, uzun metin "devamını gör" ile kesilir | [Meta reklam rehberi](https://www.facebook.com/business/ads-guide/update/image/facebook-feed) |
 | Meta ana metin (Instagram Reels) | Öneri 44 karakter; asıl mesaj ekran yazısında | Meta reklam rehberi, Reels sayfası |
 | Meta başlık (akış) | Öneri 27 karakter | Meta reklam rehberi |
-| LinkedIn giriş metni / başlık | Öneri 150 / 70 karakter; üst sınır 3.000 / 200 | [LinkedIn: tek görselli reklam](https://www.linkedin.com/help/lms/answer/a426534), İngilizce |
+| LinkedIn giriş metni / başlık | Öneri 150 / 70 karakter; üst sınır 3.000 / 200 (başlık değerleri LinkedIn sayfasında lead formlu reklam için verilir) | [LinkedIn: tek görselli reklam](https://www.linkedin.com/help/lms/answer/a426534), İngilizce |
 | TikTok reklam metni / hesap adı | En fazla 4 satır görünür, 100 karakter içinde tut / tek satır, en fazla 20 karakter | [TikTok: akış içi reklam](https://ads.tiktok.com/help/article/tiktok-reservation-in-feed-ads-reach-frequency?lang=en), İngilizce |
 | X gönderi metni / kart başlığı | 280 / 70 karakter (orijinal pakete göre; resmî sayfaya erişilemedi, yayından önce doğrula) | |
 
