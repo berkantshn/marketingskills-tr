@@ -4,6 +4,13 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-30
+
+### Eklenenler
+- Faz 2: e-ticaret ve site için 14 skill: `donusum-optimizasyonu`, `metin-yazarligi`, `metin-duzeltme`, `teklif-tasarimi`, `acilir-pencereler`, `yapisal-veri`, `seo-denetimi`, `site-mimarisi`, `analitik`, `donusum-takibi`, `yapay-zeka-seo`, `reklam-yonetimi`, `reklam-kreatifi`, `pazaryeri-listeleme`.
+- Türkiye'ye özel `pazaryeri-listeleme`: Trendyol ve Hepsiburada gibi pazaryerlerinde ürün sayfası hazırlama.
+- SEO, ölçüm ve reklam skill'leri Türkiye'ye uyarlandı: yerel arama ve ödeme alışkanlıkları, KVKK ve İYS atıfları.
+
 ## [0.1.0] - 2026-11-30
 
 ### Eklenenler

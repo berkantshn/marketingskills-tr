@@ -1,6 +1,13 @@
 # PROGRESS
 
 ### [2026-11-30 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 2 (14 skill: donusum-optimizasyonu, metin-yazarligi, metin-duzeltme, teklif-tasarimi, acilir-pencereler, yapisal-veri, seo-denetimi, site-mimarisi, analitik, donusum-takibi, yapay-zeka-seo, reklam-yonetimi, reklam-kreatifi, pazaryeri-listeleme) tamamlandı. README durum tablosu (24 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.2.0] - 2026-11-30` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.2.0. Gerçek oturum denemesi (4 cümle: dönüşüm, yapısal veri, reklam, pazaryeri): dördünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (Trendyol, TL, taksit, KVKK/çerez onayı).
+- **Son Commit:** f556dd7 feat: add Turkish marketplace listing skill
+- **Aktif Branch:** feature/faz-2
+- **Sıradaki İlk İş (Next Action):** Faz 2 incelemesi ve v0.2.0 onayı, ardından Faz 3 planı.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 2 bağımsız incelemesi henüz yapılmadı (Görev 20 Adım 3). Repo private; public yapmak ve `v0.1.0`/`v0.2.0` tag'leri kullanıcı onayı ister. Public öncesi karar: bilgisayar adı ve commit yazarı adı.
+
+### [2026-11-30 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 1 (8 skill: fiyatlandirma, odeme-duvari, uygulama-magazasi, ilk-kullanim, kayit-akisi, abone-kaybi, eposta-akislari, sms-ve-whatsapp) tamamlandı. README durum tablosu (10 skill hazır), Deneme cümleleri ve CHANGELOG `[0.1.0] - 2026-11-30` hazırlandı; `plugin.json`'a bilerek sürüm eklenmedi, `marketplace.json` `metadata.version` 0.1.0. Gerçek oturum denemesi (3 cümle: abonelik paywall, SMS/WhatsApp, ASO): üçünde de doğru `pazarlama:` skill'i tetiklendi, yanıtlar Türkçe ve Türkiye'ye uygun (önce bağlam soruları soruyor).
 - **Son Commit:** fe49979 docs: record phase 1 review fixes and progress
 - **Aktif Branch:** feature/faz-1
