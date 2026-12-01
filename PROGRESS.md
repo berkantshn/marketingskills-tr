@@ -9,10 +9,7 @@
   - Kullanıcı kararı: repo şimdilik **private** kalır.
 - **Son Commit:** 1f0ba35 Merge pull request #6 from berkantshn/chore/monthly-freshness-check
 - **Aktif Branch:** main
-- **Sıradaki İlk İş (Next Action):** Kullanıcının bekleyen kararlarını al:
-  1. Genel ayar `~/.claude/settings.json` → `additionalDirectories` içindeki site projesi satırı kaldırılsın mı? (Her Claude oturumu o projeyi görüyor; deneme oturumları onu okudu.)
-  2. Repo içindeki `.superpowers/` klasörü (git'e girmeyen iş takip defterleri, ham deneme kayıtları; içinde site projesinden bilgi geçiyor) silinsin mi?
-  3. `soguk-eposta`'dan çıkarılan aldatıcı taktikler (iç yazışma kamuflajlı konu, sahte kişi adlı posta kutuları, LinkedIn tespitinden kaçma) "ABD'de yaygın, Türkiye'de neden riskli" bilgi notu olarak geri eklensin mi, yoksa şimdiki gibi mi kalsın?
+- **Sıradaki İlk İş (Next Action):** Bekleyen üç karar uygulandı (2026-12-01): (1) genel ayardaki `additionalDirectories` site projesi satırı kaldırıldı; (2) `.superpowers/` klasörü silindi; (3) `soguk-eposta`'ya "ABD'de yaygın, Türkiye'de riskli taktikler" bilgi notu eklendi (`references/abd-taktikleri-turkiye-riskleri.md`). Sıradaki iş: aylık güncellik issue'larını takip etmek; public kararı kullanıcıda.
 - **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
   - Public yapmadan önce `skills/pazarlama-mevzuati` (özellikle 80 maddelik `teyit-gerekenler.md`, stopaj, ticari ileti istisnaları, sektörel kısıtlar) bir hukukçu ve mali müşavire okutulmalı.
   - Aylık kontrol issue açarsa: README "Bakım" bölümündeki yeniden uyarlama adımları uygulanır.

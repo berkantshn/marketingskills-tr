@@ -17,7 +17,7 @@ Türkçe eklemeli olduğu için "pipeline forecast for Q2" gibi bir İngilizce k
 
 Orijinal paket, bir satıcıdan değil bir meslektaştan gelmiş gibi görünen konu satırlarının açılmayı iki katına çıkardığını aktarır (Gong); alıcı açmadan önce e-postayı kafasında sınıflandırır ve satış gibi görünen elenir.
 
-Türkiye'de bunu "şirket içi yazışma taklidi" olarak değil, **sade ve dürüst konu satırı** olarak uygula: konu satırı e-postanın gerçek konusunu söylemeli. Ticari iletinin niteliği içerikten açıkça anlaşılmıyorsa e-postada konu satırında belirtilmesi gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Konu satırı ile gövde birbirini tutuyorsa ve gövde ne sattığını açıkça söylüyorsa bu sorun olmaz. Sahte "Ynt:" / "İlt:", var olmayan bir toplantıya veya siparişe atıf, alıcının iç ekibinden geliyormuş izlenimi yasaktır.
+Türkiye'de bunu "şirket içi yazışma taklidi" olarak değil, **sade ve dürüst konu satırı** olarak uygula: konu satırı e-postanın gerçek konusunu söylemeli. Ticari iletinin niteliği içerikten açıkça anlaşılmıyorsa e-postada konu satırında belirtilmesi gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Konu satırı ile gövde birbirini tutuyorsa ve gövde ne sattığını açıkça söylüyorsa bu sorun olmaz. Sahte "Ynt:" / "İlt:", var olmayan bir toplantıya veya siparişe atıf, alıcının iç ekibinden geliyormuş izlenimi yasaktır. Orijinaldeki "iç yazışma kamuflajı" ilkesinin ne olduğu ve Türkiye'de neden riskli olduğu: [abd-taktikleri-turkiye-riskleri.md](abd-taktikleri-turkiye-riskleri.md).
 
 **İyi örnekler:**
 
