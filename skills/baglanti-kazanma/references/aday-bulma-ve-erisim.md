@@ -36,7 +36,7 @@ Her taktik için geçerli kurallar:
 - **Kolaylaştır.** Tam URL'yi ver; bir düzeltme istiyorsan sayfalarındaki tam yeri de.
 - **Gerçek bir şey öner**, elinde varsa: yazılarına bir veri, düzeltilmiş bir kırık bağlantı, bir uzman görüşü, değerlendirme için ücretsiz hesap. Soğuk bir e-postada bağlantı için para önerme. Ücretli yerleşim ayrı bir yoldur ve kendi kontrolleri vardır ([risk-ve-politika.md](risk-ve-politika.md)).
 - **Kısa tut.** Yüz kelimenin altında kal; editörler göz gezdirir.
-- **Tek hatırlatma**, yaklaşık bir hafta sonra. Sonra dur. Gönderim sınırları, teslim edilebilirlik ve ret talebi için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+- **Tek hatırlatma**, yaklaşık bir hafta sonra. Sonra dur. Gönderim sınırları, teslim edilebilirlik ve ret talebi için `pazarlama:soguk-eposta`.
 - **Kim olduğunu yaz.** Ad, şirket ve bir daha yazılmasını istemeyenin bunu tek satırla söyleyebileceğini belli eden bir kapanış.
 
 ### Hitap ve dil

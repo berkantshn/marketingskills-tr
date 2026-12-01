@@ -241,7 +241,7 @@ Ramazan, Ramazan Bayramı ve Kurban Bayramı her yıl kayar; Efsane Cuma / Black
 1. Kendi gönderilerindeki bütün yorumlara ve DM'lere cevap ver (5 dk). Türkiye'de birçok müşteri soruyu DM'den veya WhatsApp'tan sorar; cevapsız DM kaybedilmiş satıştır.
 2. Hedef hesapların 5-10 gönderisine yorum yaz (15 dk).
 3. Kendi yorumunu ekleyerek paylaş veya alıntıla (5 dk).
-4. Yeni bağlantılara 2-3 kişisel mesaj gönder (5 dk). Amaç ilişki kurmak, toplu satış mesajı göndermek yok; ticari ileti kuralları için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir). LinkedIn'i giden satış kanalı olarak kullanmak (limitler, mesaj dizileri, bağlantı ve mesaj metni) için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+4. Yeni bağlantılara 2-3 kişisel mesaj gönder (5 dk). Amaç ilişki kurmak, toplu satış mesajı göndermek yok; ticari ileti kuralları için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir). LinkedIn'i giden satış kanalı olarak kullanmak (limitler, mesaj dizileri, bağlantı ve mesaj metni) için `pazarlama:soguk-eposta`.
 
 **Hangi gönderilere yorum yazılacağını bulmak** (günlük ilk 10 listesi, marka ve rakip takibi, niyet sinyallerini ayıklama, puanlama ölçütü) için sosyal dinleme: [references/dinleme.md](references/dinleme.md) (Ekşi Sözlük, Şikayetvar, forumlar, Reddit, Google Haritalar ve mağaza yorumları dâhil; site kullanım koşullarına uyarak). Sürekli dinleme kaynaklarının listesi `.agents/dinleme-kaynaklari.md` dosyasında tutulur; yoksa [şablondan](references/dinleme-kaynaklari-sablonu.md) oluştur.
 

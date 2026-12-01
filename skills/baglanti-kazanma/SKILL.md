@@ -127,7 +127,7 @@ Adayları taktiğin arama yöntemiyle bul, sonra yazmadan önce her birini ele:
 - **Ulaşılabilir:** Sayfanın sahibi olan, adı belli bir kişi.
 - **Değer:** Bağlantı, ihtiyacı olan bir sayfaya mı gidecek, ya da anılma motorların kaynak gösterdiği bir yerde mi çıkacak?
 
-Erişim kısa, somut ve onların sayfası hakkında olur: ne fark ettin, kaynağın okurlarına neden yarar, tek bir istek. Dizi, teslim edilebilirlik ve takip sınırları için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`). Türkçe şablonlar (siz ve sen), Türkçe arama kalıpları ve takip tablosu [references/aday-bulma-ve-erisim.md](references/aday-bulma-ve-erisim.md) dosyasında.
+Erişim kısa, somut ve onların sayfası hakkında olur: ne fark ettin, kaynağın okurlarına neden yarar, tek bir istek. Dizi, teslim edilebilirlik ve takip sınırları için `pazarlama:soguk-eposta`. Türkçe şablonlar (siz ve sen), Türkçe arama kalıpları ve takip tablosu [references/aday-bulma-ve-erisim.md](references/aday-bulma-ve-erisim.md) dosyasında.
 
 Erişim metinlerini kullanıcının onaylayıp göndermesi için taslak olarak hazırla. Liste ve metin açıkça onaylanmadan kullanıcı adına erişim e-postası gönderme.
 
@@ -233,7 +233,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` |
 | Kaynak karışımı, istem takibi ve yapay zekâ cevapları için site içi çalışma | `pazarlama:yapay-zeka-seo` |
 | Rakiplerin bağlantı veren alan adları ve bağlantı kaynakları | `pazarlama:rakip-profili` |
-| Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` |
 | Geri bağlantı aday ve marka anılma döngüleri | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
 | İç bağlantı ve sayfa hiyerarşisi | `pazarlama:site-mimarisi` |
 | Örtülü reklam, etkileyici etiketi, ticari ileti ve KVKK | `pazarlama:pazarlama-mevzuati` |

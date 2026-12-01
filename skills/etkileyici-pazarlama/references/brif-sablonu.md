@@ -20,7 +20,7 @@ Kısa, kişisel ve somut olsun: hangi içeriğini gördün, neden o, ne öneriyo
 > Saygılarımla,
 > [ad soyad], [görev], [marka]
 
-Kaçın: "Harika içeriklerinizi takip ediyoruz" gibi her üreticiye gönderilebilecek övgüler, ücreti belirsiz bırakan "iş birliği yapalım mı?" soruları, ilk mesajda uzun marka tanıtımı. Ücretsiz ürün teklif ediyorsan bunu açıkça yaz ve paylaşım zorunluluğu olup olmadığını belirt. Takip mesajları ve toplu ulaşma için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Kaçın: "Harika içeriklerinizi takip ediyoruz" gibi her üreticiye gönderilebilecek övgüler, ücreti belirsiz bırakan "iş birliği yapalım mı?" soruları, ilk mesajda uzun marka tanıtımı. Ücretsiz ürün teklif ediyorsan bunu açıkça yaz ve paylaşım zorunluluğu olup olmadığını belirt. Takip mesajları ve toplu ulaşma için `pazarlama:soguk-eposta`.
 
 ## Brif şablonu
 

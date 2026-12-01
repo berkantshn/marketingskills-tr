@@ -106,7 +106,7 @@ Bunu yaklaşık her çeyrek kişinin son yazdıklarından tazele ve taslakların
 
 ## Diğer skill'ler bunu nasıl uygular
 
-- **Metin üreten skill'ler** (`pazarlama:metin-yazarligi`, `pazarlama:eposta-akislari`, `pazarlama:sosyal-medya`, `pazarlama:reklam-kreatifi`, `pazarlama:soguk-eposta`, `pazarlama:lansman`; `pazarlama:soguk-eposta` henüz yayımlanmadıysa orijinal paketteki `cold-email`): Yazmadan önce hitabı, özellikleri ve kanalın ton satırını okur. Taslağı teslim etmeden önce her özelliğin "anlamı değil" sütununa karşı kontrol eder.
+- **Metin üreten skill'ler** (`pazarlama:metin-yazarligi`, `pazarlama:eposta-akislari`, `pazarlama:sosyal-medya`, `pazarlama:reklam-kreatifi`, `pazarlama:soguk-eposta`, `pazarlama:lansman`): Yazmadan önce hitabı, özellikleri ve kanalın ton satırını okur. Taslağı teslim etmeden önce her özelliğin "anlamı değil" sütununa karşı kontrol eder.
 - **`pazarlama:metin-duzeltme`**: Ses turunda taslağı genel zevke göre değil, profile göre değerlendirir. Bir özelliği bozan satırları işaretler ve hangisini bozduğunu söyler. Hitap karışıklığı da bu turda yakalanır.
 - **Marka sesi incelemesinin çıktısı:** Önce düzeltilmiş metin, sonra her değişiklik için hangi özelliğe veya ton kuralına hizmet ettiğini söyleyen bir satır. Değişiklik sıradan bir yazım ya da bilgi düzeltmesiyse bu satırı atla.
 - **Örnekler profille çeliştiğinde:** En iyi performans gösteren metinler profili hep aynı biçimde bozuyorsa muhtemelen yanlış olan profildir. Bunu kullanıcıya söyle, bağlam dosyasındaki **Öğrenilenler** bölümüne yaz ve kullanıcı kabul ederse profili güncelle.

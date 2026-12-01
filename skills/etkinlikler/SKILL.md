@@ -67,7 +67,7 @@ Etkinliğin kendisi etkinlik pazarlamasının en küçük parçasıdır. Her bi�
 **Öncesi (satış hattı asıl burada kurulur)**
 
 - Hedef listeni kur: katılanlardan kim ideal müşteri profiline uyuyor? (Konuşmacı listeleri, "fuara geliyorum" paylaşımları, geçmiş yılların katılımcı firma listeleri, organizatörün yayımladığı katılımcı firma kataloğu.)
-- **Gitmeden görüşme ayarla.** İki hafta önceden ayarlanmış bir görüşme, koridorda umutla beklenen on karşılaşmaya bedeldir. Yaklaşım somut, kolay ve süreli olsun: "Salı 10:30'da B salonundaki kafede 15 dakika?" Tanımadığın kişiye yazarken ticari ileti kurallarına dikkat: `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) ve `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir).
+- **Gitmeden görüşme ayarla.** İki hafta önceden ayarlanmış bir görüşme, koridorda umutla beklenen on karşılaşmaya bedeldir. Yaklaşım somut, kolay ve süreli olsun: "Salı 10:30'da B salonundaki kafede 15 dakika?" Tanımadığın kişiye yazarken ticari ileti kurallarına dikkat: `pazarlama:soguk-eposta` ve `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir).
 - Kitlenin zaten bulunduğu yerde (e-posta listesi, sosyal medya, topluluklar) orada olduğunu bir sebeple duyur: "Salon 5, stant 402'deyiz" değil, gelince ne kazanacakları.
 
 **Etkinlik sırasında**
@@ -181,7 +181,7 @@ Hepsinin ayrıntısı ve kaynağı `pazarlama:pazarlama-mevzuati` skill'indedir;
 | Podcast konukluğu, etkinlikte basın | `pazarlama:halkla-iliskiler` |
 | Kayıt gerektiren tekrar yayın ve etkinlik içeriğinin lead mıknatısına dönüşmesi | `pazarlama:lead-miknatisi` |
 | Hatırlatma ve takip e-postaları, SMS hatırlatmaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
-| Etkinlik öncesi görüşme ayarlamak için soğuk erişim | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Etkinlik öncesi görüşme ayarlamak için soğuk erişim | `pazarlama:soguk-eposta` |
 | Etkinlik lead'lerinin yönlendirilmesi, puanlanması, kaynak etiketi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
 | Etkinlik sonrası satış takibi ve materyalleri | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Çok temaslı etkinlik etkisini dürüst ölçmek | `pazarlama:atif-modeli` |

@@ -92,7 +92,7 @@ Etkiyi güven ve uygunluk belirler; takipçi sayısı tek başına çok az şey 
 
 ## 2. Ulaşma
 
-Üreticiye **bire bir ve kişisel** ulaş: belirli bir içeriğine değin, neden *onu* seçtiğini ve kitlesine ne kazandıracağını söyle. 200 üreticiye gönderilen kalıp mesaj, 20 özenli nottan daha az döner. Teklifi ve uyumu başa koy; isteği gömme. Türkçe ilk mesaj örneği (sen/siz seçimiyle): [references/brif-sablonu.md](references/brif-sablonu.md). Mesajın kendisi, kişiselleştirme ve takip sırası için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Üreticiye **bire bir ve kişisel** ulaş: belirli bir içeriğine değin, neden *onu* seçtiğini ve kitlesine ne kazandıracağını söyle. 200 üreticiye gönderilen kalıp mesaj, 20 özenli nottan daha az döner. Teklifi ve uyumu başa koy; isteği gömme. Türkçe ilk mesaj örneği (sen/siz seçimiyle): [references/brif-sablonu.md](references/brif-sablonu.md). Mesajın kendisi, kişiselleştirme ve takip sırası için `pazarlama:soguk-eposta`.
 
 Üreticinin iletişim bilgisini bir listeye kaydediyorsan bu kişisel veridir: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir). Toplu e-posta veya SMS ile tanıtım gönderiyorsan ticari ileti kuralları da gündeme gelebilir: `references/iys-ticari-ileti.md`.
 
@@ -246,7 +246,7 @@ Telegram kanallarını denetleme seçenekleri (manuel önizleme, yöneticinin is
 | Mevcut savunucuları bulmak, konuşma noktalarını müşteri diline dayandırmak | `pazarlama:musteri-arastirmasi` |
 | Keşif yapay zekâ aramasında olduysa | `pazarlama:yapay-zeka-seo` |
 | Bülten sponsor metni ve düzeltme | `pazarlama:metin-yazarligi`, `pazarlama:metin-duzeltme` |
-| Üreticiye ulaşma mesajı ve takip | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Üreticiye ulaşma mesajı ve takip | `pazarlama:soguk-eposta` |
 | Topluluk odaklı, ücretsiz savunucu programı | `pazarlama:topluluk-pazarlama` |
 | Reklam etiketi, örtülü reklam, yorum kuralları, KVKK, çekiliş | `pazarlama:pazarlama-mevzuati` |
 

@@ -76,7 +76,7 @@ Bu rehberi işletmelere satış yapan pazarlama, tasarım ve yazılım ajanslar�
 | İş ortağı dizinlerinde listelenme ve kademe yükseltme | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` |
 | Sektöre göre başarı hikâyesi programı | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Müşteri ve iş ortağı tavsiye programı | `pazarlama:tavsiye-programi` |
-| Tanımlı bir hesap listesine hedefli dışa dönük satış | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Tanımlı bir hesap listesine hedefli dışa dönük satış | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` |
 
 ## Sorulacak ölçütler
 

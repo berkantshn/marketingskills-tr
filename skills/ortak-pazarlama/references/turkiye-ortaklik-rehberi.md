@@ -155,7 +155,7 @@ Taslak bir içerik planını ekte paylaşıyorum; uygun değilse ya da doğru
 kişi başkasıysa haber vermeniz yeterli.
 ```
 
-Cevap gelmezse ısrar etme; birden fazla takip mesajı ilişkiyi zedeler. Soğuk erişim dizileri için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Cevap gelmezse ısrar etme; birden fazla takip mesajı ilişkiyi zedeler. Soğuk erişim dizileri için `pazarlama:soguk-eposta`.
 
 ---
 

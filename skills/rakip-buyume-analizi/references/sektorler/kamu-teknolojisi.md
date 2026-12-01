@@ -76,7 +76,7 @@ Bu rehberi bakanlıklara, kamu kurumlarına, belediyelere, okullara ve diğer ka
 | Kurum türüne, ile ve kullanım durumuna göre sayfalar | `pazarlama:programatik-seo` |
 | Yöneticiler için web seminerleri ve meslektaş panelleri | `pazarlama:etkinlikler` |
 | Alıcının ödeme yapmasına yardım eden hibe ve fon rehberleri | `pazarlama:lead-miknatisi`, `pazarlama:icerik-stratejisi` |
-| İhale sonuçlarından ve sona eren sözleşmelerden kurulan hesap listeleri | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| İhale sonuçlarından ve sona eren sözleşmelerden kurulan hesap listeleri | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` |
 | Satın alma yolu başına "Nasıl satın alınır" sayfası | `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi` |
 
 ## Sorulacak ölçütler

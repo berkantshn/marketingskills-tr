@@ -475,7 +475,7 @@ Türkiye'de yaygın e-posta ve pazarlama otomasyonu servisleri (Related Digital,
 - **`pazarlama:urun-pazarlama`**: İşletme bağlamı, hitap ve marka sesi
 - **`pazarlama:metin-yazarligi`**: E-postaların bağlandığı açılış sayfaları ve tam yapay zekâ kokusu listesi
 - **`pazarlama:metin-duzeltme`**: Hazır taslağı düzeltmek
-- **`pazarlama:soguk-eposta`** (henüz yayımlanmadıysa orijinal paketteki `cold-email`): Tanımadığın kişilere ilk e-posta
+- **`pazarlama:soguk-eposta`**: Tanımadığın kişilere ilk e-posta
 - **`pazarlama:sms-ve-whatsapp`**: Aynı akışın SMS ve WhatsApp ayağı
 - **`pazarlama:lead-miknatisi`**: Besleme dizisini besleyen ücretsiz içerik
 - **`pazarlama:ab-testi`**: E-posta öğelerini test etmek

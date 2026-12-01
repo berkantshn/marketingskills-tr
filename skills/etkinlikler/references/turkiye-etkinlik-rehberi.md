@@ -223,7 +223,7 @@ göre ayarlarım.
 [Ad Soyad], [Ünvan], [Şirket]
 ```
 
-Tanımadığın kişiye gönderilen tanıtım amaçlı e-postada ticari ileti kuralları (tacir ve esnaf istisnası, ret hakkı) için `references/iys-ticari-ileti.md`; soğuk e-posta yazımı için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Tanımadığın kişiye gönderilen tanıtım amaçlı e-postada ticari ileti kuralları (tacir ve esnaf istisnası, ret hakkı) için `references/iys-ticari-ileti.md`; soğuk e-posta yazımı için `pazarlama:soguk-eposta`.
 
 ### Fuar sonrası takip, sıcak görüşme (siz)
 

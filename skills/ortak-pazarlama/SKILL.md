@@ -271,7 +271,7 @@ Uygunsanız bunu konuşmak için 20 dakikalık bir görüşme yapabilir miyiz?
 [Adın]
 ```
 
-Tanımadığın bir kişiye gönderilen tanıtım amaçlı e-postada ticari ileti kuralları (tacir ve esnaf istisnası, ret hakkı) için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir); soğuk e-posta yazımı için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Tanımadığın bir kişiye gönderilen tanıtım amaçlı e-postada ticari ileti kuralları (tacir ve esnaf istisnası, ret hakkı) için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir); soğuk e-posta yazımı için `pazarlama:soguk-eposta`.
 
 ### Görüşmeye hazırlık
 

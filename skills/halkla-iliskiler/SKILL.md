@@ -223,7 +223,7 @@ Kısa özetler bilgi amaçlıdır, hukuki tavsiye değildir; kaynak ve ayrıntı
 | Yorumlara cevap ve itibar sınıflandırması | `pazarlama:tavsiye-programi` |
 | Bülten ve öneri metninde dil, yapay zekâ kokusu | `pazarlama:metin-yazarligi` |
 | Girişim ve yazılım dizinleri | `pazarlama:dizin-kayitlari` |
-| Müşteri adaylarına soğuk erişim | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Müşteri adaylarına soğuk erişim | `pazarlama:soguk-eposta` |
 | KVKK, ticari ileti, reklam, telif ve marka | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

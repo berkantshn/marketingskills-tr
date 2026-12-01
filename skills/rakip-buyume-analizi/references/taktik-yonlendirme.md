@@ -4,7 +4,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 
 **Döngüler hakkında:** Üçüncü sütundaki döngüler `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki döngülerdir. Türkçe adlar bu uyarlamanın çalışma adlarıdır; parantezdeki İngilizce ad orijinal paketteki karşılığıdır. Türkçe skill yayımlandığında oradaki adı esas al.
 
-**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:soguk-eposta` → `cold-email`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`.
+**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill'ler henüz yayımlanmadıysa orijinal paketteki karşılıklarını kullan: `pazarlama:musteri-adayi-bulma` → `prospecting`, `pazarlama:satis-destegi` → `sales-enablement`, `pazarlama:gelir-operasyonlari` → `revops`.
 
 ## İçindekiler
 - Yönlendirme tablosu
@@ -40,7 +40,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | İş ortağı veya entegrasyon listeleri | `pazarlama:ortak-pazarlama` | İş ortağı hattı döngüsü (partner-pipeline loop) |
 | Yaşam döngüsü e-postası veya uygulama içi dürtmeler | `pazarlama:eposta-akislari` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | Lead mıknatısı veya kilitli içerik | `pazarlama:lead-miknatisi` | Lead toplama varlığı döngüsü (lead-capture-asset loop) |
-| Tanımlı bir hesap listesine dış satış | `pazarlama:musteri-adayi-bulma`*, `pazarlama:soguk-eposta`* | Sinyal tarama döngüsü (signal-sweep loop) |
+| Tanımlı bir hesap listesine dış satış | `pazarlama:musteri-adayi-bulma`*, `pazarlama:soguk-eposta` | Sinyal tarama döngüsü (signal-sweep loop) |
 | Dönüştüren bir ilk kullanım e-posta dizisi (3. aşama) | `pazarlama:eposta-akislari` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | WhatsApp veya SMS ile takip ve kampanya iletileri (3. aşama) | `pazarlama:sms-ve-whatsapp` | Yaşam döngüsü e-postası yenileme döngüsü (lifecycle-email-refresh loop) |
 | İptal akışındaki elde tutma teklifleri (3. aşama) | `pazarlama:abone-kaybi` | Kayıp sinyali döngüsü (churn-signal loop) |
