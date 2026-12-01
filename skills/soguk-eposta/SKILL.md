@@ -160,7 +160,7 @@ Alan adı ve posta kutusu hesabı, Google, Yahoo ve Microsoft kuralları (resmî
 İşe yarayan giden erişim çoğu zaman birden fazla kanalda yürür:
 
 - **LinkedIn:** profil, sınırlar, önce etkileşim sonra bağlantı dizisi, Türkçe mesaj metinleri ve otomasyon kararı (LinkedIn Kullanıcı Sözleşmesi otomasyonu yasaklar). Bkz. [references/linkedin-erisimi.md](references/linkedin-erisimi.md).
-- **Temas planı:** e-posta, LinkedIn, telefon ve videonun katmana göre birlikte kullanımı; herhangi bir kanaldan gelen cevap bütün kanalları durdurur. Bkz. [references/cok-kanalli-temas-plani.md](references/cok-kanalli-temas-plani.md). Telefonla satış araması da ticari elektronik ileti kurallarına tabidir; arama senaryoları `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) skill'inde.
+- **Temas planı:** e-posta, LinkedIn, telefon ve videonun katmana göre birlikte kullanımı; herhangi bir kanaldan gelen cevap bütün kanalları durdurur. Bkz. [references/cok-kanalli-temas-plani.md](references/cok-kanalli-temas-plani.md). Telefonla satış araması da ticari elektronik ileti kurallarına tabidir; arama senaryoları `pazarlama:satis-destegi` skill'inde.
 - **Oyunlar:** hizmet satanlar için önce değer veren analiz, self-servis SaaS için ürün kullanımına dayalı erişim, küçük ücretsiz örnekle sorun odaklı erişim ve kurucunun kendisinin yazdığı erişim. Bkz. [references/erisim-oyunlari.md](references/erisim-oyunlari.md).
 
 SMS ve WhatsApp soğuk erişim kanalı değildir; yalnız alıcı ilgilenip izin verdikten sonra, randevu ve hatırlatma için (`pazarlama:sms-ve-whatsapp`).
@@ -256,7 +256,7 @@ Türkiye notları:
 | İş | Skill |
 |---|---|
 | Aday listesi, sinyaller, zenginleştirme, doğrulama, hesap araştırması (soğuk e-postadan önceki adım) | `pazarlama:musteri-adayi-bulma` |
-| Arama senaryoları, sesli mesaj, satış aşamasındaki itirazlar, teklif ve sunum | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Arama senaryoları, sesli mesaj, satış aşamasındaki itirazlar, teklif ve sunum | `pazarlama:satis-destegi` |
 | Lead puanlama, yönlendirme, satış hunisi, CRM ve giden satış aşama modeli | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
 | İzinli otomatik e-posta akışları (hoş geldin, besleme, geri kazanım) | `pazarlama:eposta-akislari` |
 | Açılış sayfası ve site metni, tam yapay zekâ kokusu listesi | `pazarlama:metin-yazarligi` |

@@ -78,7 +78,7 @@ Bu rehberi üreticiler, sanayiye mal ve hizmet satan B2B tedarikçiler, parça v
 | Fuar öncesi ulaşma ve fuar sonrası takiple fuar çıkışları | `pazarlama:etkinlikler`, `pazarlama:soguk-eposta` |
 | Rehber ve katalog platformu kayıtları | `pazarlama:dizin-kayitlari` |
 | Mühendislik ve satın alma ekiplerine hesap bazlı ulaşma | `pazarlama:musteri-adayi-bulma`, `pazarlama:reklam-yonetimi` |
-| Sektöre göre uygulama vaka çalışmaları | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:icerik-stratejisi` |
+| Sektöre göre uygulama vaka çalışmaları | `pazarlama:satis-destegi`, `pazarlama:icerik-stratejisi` |
 
 ## Sorulacak ölçütler
 

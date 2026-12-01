@@ -61,7 +61,7 @@ Bir temanın sayılması için birden fazla aydan en az beş düşük puanlı yo
 | Bıraktıkları arama aileleri | Arama talebi hâlâ varsa bıraktıkları sayfa ailesini kur | `pazarlama:programatik-seo`, `pazarlama:icerik-stratejisi` |
 | Çekildikleri pazarlar | O pazar veya şehir için yerelleştirilmiş sayfalar veya kampanyalar | `pazarlama:site-mimarisi`, `pazarlama:lansman` |
 | Onlar hakkında zayıf veya yanlış yapay zekâ cevapları | O sorulara kullanıcının kanıtıyla cevap veren içerik | `pazarlama:yapay-zeka-seo` |
-| Hedefin cevaplayamadığı satış itirazları | Kullanıcının satış ekibi için bir rakip kartı (battle card) | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Hedefin cevaplayamadığı satış itirazları | Kullanıcının satış ekibi için bir rakip kartı (battle card) | `pazarlama:satis-destegi` |
 | Yorumlarından müşteri sesi | Şikâyet edenlerin kendi kelimelerini kullanan görüşme ve anket soruları | `pazarlama:musteri-arastirmasi` |
 
 ## Zayıf noktaları kullanma kuralları

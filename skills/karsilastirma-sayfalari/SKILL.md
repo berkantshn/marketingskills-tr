@@ -418,7 +418,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 | Yapay zekâ cevaplarında kaynak gösterilmek | `pazarlama:yapay-zeka-seo` |
 | Hub sayfası, menü ve URL yapısı | `pazarlama:site-mimarisi` |
 | Karşılaştırma sayfalarını ölçekli üretmek | `pazarlama:programatik-seo` |
-| Satış ekibi için rakip kartları, sunumlar ve itiraz belgeleri | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Satış ekibi için rakip kartları, sunumlar ve itiraz belgeleri | `pazarlama:satis-destegi` |
 | Yorumlardan ve görüşmelerden geçiş nedenleri | `pazarlama:musteri-arastirmasi` |
 | Rakip markası ve karşılaştırma içeren reklamlar | `pazarlama:reklam-yonetimi` |
 | Karşılaştırmalı reklam, rakip markası, fiyat gösterimi, müşteri alıntısı | `pazarlama:pazarlama-mevzuati` |

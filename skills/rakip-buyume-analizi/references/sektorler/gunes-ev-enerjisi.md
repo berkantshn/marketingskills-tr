@@ -75,7 +75,7 @@ Hedef kredi veya taksit finansmanıyla satıyorsa [finans.md](finans.md), yerel 
 | Gerçek teşvik ve mevzuat ayrıntısıyla il ve dağıtım bölgesi sayfaları | `pazarlama:programatik-seo`, `pazarlama:icerik-stratejisi` |
 | Kesintilerden sonra mevcut müşterilere batarya ve yedek güç teklifi | `pazarlama:eposta-akislari`, `pazarlama:teklif-tasarimi` |
 | Kurulumu yapılmış müşteriler için tavsiye programı | `pazarlama:tavsiye-programi` |
-| Açık finansman karşılaştırmalarıyla hızlı teklif takibi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Açık finansman karşılaştırmalarıyla hızlı teklif takibi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:satis-destegi` |
 | Satış şirketleri için bayi veya iş ortağı programı | `pazarlama:ortak-pazarlama` |
 | Mevzuat değişikliği açılış sayfaları ve kampanyaları | `pazarlama:lansman`, `pazarlama:reklam-yonetimi` |
 

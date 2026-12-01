@@ -43,9 +43,9 @@ Erken itirazlar çoğunlukla reflekstir. Bir kez, kısaca cevapla ve "hayır" de
 | "Öncelik değil" | Bu çeyrek neyin öncelik olduğunu sor. Bağlantılı değilse geri çekil ve hatırlatma kur |
 | "Bilgi gönderin" | Tek bir somut şey gönder (tek sayfa veya iki dakikalık video) ve cevap vermeyi kolaylaştıran tek bir soru sor |
 | "Adresimi nereden buldunuz?" | Gerçek kaynakla dürüstçe cevap ver ve listeden çıkarmayı teklif et. Bu soru bir KVKK başvurusunun ilk adımı olabilir; kişi verisinin silinmesini veya hakkında bilgi isterse süreci başlat (`references/kvkk.md`) |
-| "Fiyatınız yüksek", "Vade ne?" | İlk cevapta pazarlığa girme; ölçeğine göre aralık ver ve görüşme teklif et. Fiyat, vade ve taksit itirazları `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) skill'inde |
+| "Fiyatınız yüksek", "Vade ne?" | İlk cevapta pazarlığa girme; ölçeğine göre aralık ver ve görüşme teklif et. Fiyat, vade ve taksit itirazları `pazarlama:satis-destegi` skill'inde |
 
-Satış aşamasındaki itirazlar (fiyat pazarlığı, güvenlik incelemesi, rakiplerle karşılaştırma) `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) skill'inin itiraz kütüphanesindedir.
+Satış aşamasındaki itirazlar (fiyat pazarlığı, güvenlik incelemesi, rakiplerle karşılaştırma) `pazarlama:satis-destegi` skill'inin itiraz kütüphanesindedir.
 
 ## Bir ajan neyi kendi başına yapabilir
 

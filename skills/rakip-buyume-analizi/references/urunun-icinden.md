@@ -96,7 +96,7 @@ Kullanıcı kendi adıyla bir demoyu onaylarsa:
 | Fiyat ve indirim | Gösterilen fiyat, dönem sonu teklifi |
 | Takip sıklığı | 1., 3. ve 7. günde e-posta ve bir LinkedIn bağlantı isteği |
 
-Görüşmeyi karşı tarafın açık izni olmadan asla kaydetme; not al. Görüşme kaydının hukuki sınırları mevzuat skill'inde ele alınmıyor; şüphede hukukçuya danış (hukuki tavsiye değildir). Bulguları kullanıcının kendi demosuna ve takibine çevirmek için `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`).
+Görüşmeyi karşı tarafın açık izni olmadan asla kaydetme; not al. Görüşme kaydının hukuki sınırları mevzuat skill'inde ele alınmıyor; şüphede hukukçuya danış (hukuki tavsiye değildir). Bulguları kullanıcının kendi demosuna ve takibine çevirmek için `pazarlama:satis-destegi`.
 
 ## Sohbet ve destek yoklaması
 

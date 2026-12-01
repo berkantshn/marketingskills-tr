@@ -78,7 +78,7 @@ Web seminerlerini veya etkinlikleri bir pazarlama kanalı olarak kullanan bir ş
 | Satış açılışından aylar önce kurulan ön satış listesi | `pazarlama:lead-miknatisi`, `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Kadro veya konuşmacılar için ortak tanıtım kitleri | `pazarlama:ortak-pazarlama`, `pazarlama:etkileyici-pazarlama` |
 | Grup ve elçi bilet kodları | `pazarlama:tavsiye-programi` |
-| Paketleri ve kitle kanıtıyla sponsor sayfası | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Paketleri ve kitle kanıtıyla sponsor sayfası | `pazarlama:satis-destegi` |
 | Eski katılımcıları ilgili tutan yıl boyu içerik | `pazarlama:icerik-stratejisi`, `pazarlama:etkinlikler` |
 
 ## Sorulacak ölçütler

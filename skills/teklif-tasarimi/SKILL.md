@@ -202,7 +202,7 @@ Somut rakam, izinle adı verilebilen müşteri, somut sonuç ve gerçek takvim k
 - **`pazarlama:eposta-akislari`**: Teklifi ısıtan ve kampanyayı duyuran e-posta dizisi
 - **`pazarlama:sms-ve-whatsapp`**: Kampanya duyurusu ve sepet hatırlatma mesajları
 - **`pazarlama:lansman`**: Teklifin çıkış anı
-- **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklifi satış görüşmesine taşıyan sunum ve tek sayfalık doküman
+- **`pazarlama:satis-destegi`**: Teklifi satış görüşmesine taşıyan sunum ve tek sayfalık doküman
 - **`pazarlama:pazarlama-psikolojisi`**: Teklifin tutmasını veya geri tepmesini sağlayan bilişsel eğilimler
 - **`pazarlama:ab-testi`**: Teklif değişikliklerini test etme
 - **`pazarlama:acilir-pencereler`**: Kampanya ve kargo eşiği pencereleri

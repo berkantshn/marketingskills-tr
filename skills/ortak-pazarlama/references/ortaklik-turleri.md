@@ -53,7 +53,7 @@ Başka şirketleri satış ekibine çevir. Ortaklar ürününü yeniden satar ve
 
 **Global örnek, HubSpot'un ajans oyun planı (Peter Caputa):** HubSpot pazarlama ajanslarını bayiye çevirirken ajansın kendi işini iyileştirdi: satacakları bir ürün, kendilerini farklılaştıracakları sertifikalar ve birlikte satış düzeni verdi. Ajanslar kalıcı ve kendini büyüten bir dağıtım kanalına dönüştü; 100 milyon ABD dolarlık ortaklık programının motoru buydu.
 
-**Asıl iş ortağı yetkinleştirmektir.** Bir bayi programının başarısı yetkinleştirmeye bağlıdır: katılım eğitimi, sertifika, satış materyali, fırsat kaydı, birlikte satış desteği ve bir ortak portalı. Ortak imzalatmak kolaydır; satış yapmalarını sağlamak için onları eğitmen ve donatman gerekir. Ortaklara yönelik satış materyali için `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`).
+**Asıl iş ortağı yetkinleştirmektir.** Bir bayi programının başarısı yetkinleştirmeye bağlıdır: katılım eğitimi, sertifika, satış materyali, fırsat kaydı, birlikte satış desteği ve bir ortak portalı. Ortak imzalatmak kolaydır; satış yapmalarını sağlamak için onları eğitmen ve donatman gerekir. Ortaklara yönelik satış materyali için `pazarlama:satis-destegi`.
 
 **Türkiye notu:** Türkiye'de bayi modeli yazılımda özellikle mali müşavirler, e-ticaret ajansları, entegratörler ve bölgesel yazılım bayileri üzerinden yaygındır. Bayi sözleşmesinde fiyat, bölge ve münhasırlık maddeleri rekabet hukukuna dokunabilir; sözleşmeyi hukukçuna kontrol ettir. Bayiye yapılan ödemelerde fatura ve vergi konusu için mali müşavirine danış.
 

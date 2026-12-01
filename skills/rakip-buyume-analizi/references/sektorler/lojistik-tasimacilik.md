@@ -75,10 +75,10 @@ Bu rehberi yük komisyoncuları ve taşıma organizatörleri, 3PL ve e-ticaret d
 | Açık ücret, hızlı başvuru ve SMS/WhatsApp takibiyle sürücü alım hunisi | `pazarlama:kayit-akisi`, `pazarlama:sms-ve-whatsapp` |
 | Göndericilerin aramaları için güzergâh ve il sayfaları ("[il] [il] nakliye") | `pazarlama:programatik-seo` |
 | Göndericiler için anında teklif araçları | `pazarlama:ucretsiz-araclar`, `pazarlama:donusum-optimizasyonu` |
-| Hedef göndericiler için ihale ve tedarikçi listesi takip listeleri | `pazarlama:musteri-adayi-bulma`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Hedef göndericiler için ihale ve tedarikçi listesi takip listeleri | `pazarlama:musteri-adayi-bulma`, `pazarlama:satis-destegi` |
 | Fulfillment için e-ticaret altyapısı entegrasyonları ve uygulama listeleri | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` |
 | Taşıyıcı tavsiye ve sadakat programları | `pazarlama:tavsiye-programi` |
-| Sektöre göre gönderici vaka çalışmaları | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Sektöre göre gönderici vaka çalışmaları | `pazarlama:satis-destegi` |
 
 ## Sorulacak ölçütler
 

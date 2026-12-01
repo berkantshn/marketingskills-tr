@@ -116,7 +116,7 @@ Etkinlikler kanıt gücü en yüksek içeriğini üretir; bilinçli topla:
 
 - **İzin verilen her şeyi kaydet.** Konuşmalar, webinarlar, paneller. Kalıcı varlık kayıttır; canlı izleyici yalnız ilk seyircisidir. Konuk konuşmacının ve katılımcıların görüntüsü ile kaydın yeniden yayımlanması izin ister (aşağıdaki hukuki ayaklar).
 - **Yazıya dökülmüş kayıtlar yapay zekâ cevaplarında birikir.** Yayımlanan kayıtlar ve özet notlar yapay zekâ asistanlarınca taranır ve kaynak gösterilir; podcast konukluğundaki mantığın aynısı (`pazarlama:halkla-iliskiler`) ve YouTube metin katmanı (`pazarlama:yapay-zeka-seo`). Alıntılanacak cümleleri temiz söyle: şirket adını kategorinin yanında an, rakamları sesli söyle. Türkçe içerik açığı burada fırsattır: Türkçe yayımlanan kayıt ve özetler az olduğu için öne çıkma şansı yüksektir.
-- Kaydı parçala: kısa videolar (`pazarlama:video`), her oturum için özet yazı (`pazarlama:icerik-stratejisi`), sosyal medya için alıntılar (`pazarlama:sosyal-medya`), satış ekibi için kanıtlar (`pazarlama:satis-destegi`, henüz yayımlanmadıysa orijinal paketteki `sales-enablement`).
+- Kaydı parçala: kısa videolar (`pazarlama:video`), her oturum için özet yazı (`pazarlama:icerik-stratejisi`), sosyal medya için alıntılar (`pazarlama:sosyal-medya`), satış ekibi için kanıtlar (`pazarlama:satis-destegi`).
 - Sosyal kanıt topla: etkinlikte alınan müşteri yorumları en doğal olanlardır. Yorumu adı veya fotoğrafıyla reklamda kullanacaksan ayrı izin gerekir (aşağıda).
 
 ## Ölçüm: alkış değil satış hattı
@@ -183,7 +183,7 @@ Hepsinin ayrıntısı ve kaynağı `pazarlama:pazarlama-mevzuati` skill'indedir;
 | Hatırlatma ve takip e-postaları, SMS hatırlatmaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Etkinlik öncesi görüşme ayarlamak için soğuk erişim | `pazarlama:soguk-eposta` |
 | Etkinlik lead'lerinin yönlendirilmesi, puanlanması, kaynak etiketi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
-| Etkinlik sonrası satış takibi ve materyalleri | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Etkinlik sonrası satış takibi ve materyalleri | `pazarlama:satis-destegi` |
 | Çok temaslı etkinlik etkisini dürüst ölçmek | `pazarlama:atif-modeli` |
 | Kayıt sayfası metni | `pazarlama:metin-yazarligi` |
 | Webinar teklifi ve meşru aciliyet | `pazarlama:teklif-tasarimi` |

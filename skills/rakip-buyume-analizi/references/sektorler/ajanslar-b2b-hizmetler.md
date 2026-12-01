@@ -74,7 +74,7 @@ Bu rehberi işletmelere satış yapan pazarlama, tasarım ve yazılım ajanslar�
 | Kapsamı belli, sabit fiyatlı ürünleştirilmiş teklifler | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | Tek kanalda kurucunun ürettiği içerik | `pazarlama:sosyal-medya`, `pazarlama:icerik-stratejisi` |
 | İş ortağı dizinlerinde listelenme ve kademe yükseltme | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` |
-| Sektöre göre başarı hikâyesi programı | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Sektöre göre başarı hikâyesi programı | `pazarlama:satis-destegi` |
 | Müşteri ve iş ortağı tavsiye programı | `pazarlama:tavsiye-programi` |
 | Tanımlı bir hesap listesine hedefli dışa dönük satış | `pazarlama:musteri-adayi-bulma`, `pazarlama:soguk-eposta` |
 

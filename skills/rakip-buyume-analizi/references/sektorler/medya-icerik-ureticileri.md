@@ -76,7 +76,7 @@ Bu rehberi yayıncılar, e-bültenler, podcast'ler, YouTube kanalları ve içeri
 | Benzer büyüklükteki üreticilerle çapraz tanıtım değişimi | `pazarlama:ortak-pazarlama` |
 | Listeyi büyüten ücretsiz içerik (lead magnet) | `pazarlama:lead-miknatisi` |
 | Kanal başına tutarlı başlık ve küçük resim formülü | `pazarlama:sosyal-medya`, `pazarlama:video` |
-| Açık fiyat listesi ve kitle profili olan sponsor sayfası | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:metin-yazarligi` |
+| Açık fiyat listesi ve kitle profili olan sponsor sayfası | `pazarlama:satis-destegi`, `pazarlama:metin-yazarligi` |
 | Hedef kitlenin dinlediği programlara konuk olmak | `pazarlama:halkla-iliskiler` |
 | Beklenti kuran ve yanıt alan karşılama dizisi | `pazarlama:eposta-akislari` |
 

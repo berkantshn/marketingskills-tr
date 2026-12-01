@@ -84,7 +84,7 @@ Herkese açık bir yorum, her pazarlama kullanımı için kendiliğinden izin de
 - Müşteri deneyiminin ve sonuç iddiasının gerçek olduğunu doğrula. Bir referans, desteklenmeyen bir ürün performansı iddiasını kanıtlamaz.
 - Seçilmiş referansları seçilmiş kanıt olarak etiketle. Seçilmiş olumlu bir kümeyi tüm yorumlar gibi sunma; puan, sayı veya platform rozeti uydurma. Türkiye'de reklamda kullanılan yorumlar satın alması doğrulanmış kişilerden olmalı ve kaynaktaki genel tabloyu yansıtmalıdır (`references/reklam-ve-etkileyici.md`).
 
-Yerleşim için izinli alıntı defterini uygun olana devret: `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi`, `pazarlama:reklam-kreatifi` veya `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`). Platform şartları gerektiriyorsa onaylı varlıkları veya pencereleri kullan; izni belgelenmiş, işletmeye ait bir alıntı alternatif olabilir. Platform logolarını veya yorum alıntılarını yeniden kullanmadan önce [platform kurallarını](yorum-platformu-kurallari.md) oku.
+Yerleşim için izinli alıntı defterini uygun olana devret: `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi`, `pazarlama:reklam-kreatifi` veya `pazarlama:satis-destegi`. Platform şartları gerektiriyorsa onaylı varlıkları veya pencereleri kullan; izni belgelenmiş, işletmeye ait bir alıntı alternatif olabilir. Platform logolarını veya yorum alıntılarını yeniden kullanmadan önce [platform kurallarını](yorum-platformu-kurallari.md) oku.
 
 ## Programı ölç
 
@@ -105,5 +105,5 @@ API erişimi yapılandırılmışsa orijinalin [Trustpilot](https://github.com/c
 
 - **`pazarlama:musteri-arastirmasi`**: mevcut yorumlardan tema ve müşteri dili çıkar; araştırma seçimini davet elemesine çevirme.
 - **`pazarlama:donusum-optimizasyonu` / `pazarlama:metin-yazarligi`**: izinli kanıtı dönüşüm sayfalarında sun.
-- **`pazarlama:reklam-kreatifi` / `pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): onaylı referansları reklama ve satış malzemesine uyarla.
+- **`pazarlama:reklam-kreatifi` / `pazarlama:satis-destegi`**: onaylı referansları reklama ve satış malzemesine uyarla.
 - **`pazarlama:halkla-iliskiler`*: itibar sorunu tek tek cevap kapsamını aştığında kriz açıklamalarını koordine et.

@@ -379,7 +379,7 @@ Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama 
 | Reklam kreatifini okumak ve üretmek | `pazarlama:reklam-kreatifi` |
 | Kendi sitenin SEO denetimi | `pazarlama:seo-denetimi` |
 | Yapay zekâ cevabı kontrollerini yürütmek ve izlemek | `pazarlama:yapay-zeka-seo` |
-| 3. aşamada ürünün içinde bulunanların kıyas noktaları | `pazarlama:ilk-kullanim`, `pazarlama:eposta-akislari`, `pazarlama:abone-kaybi`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| 3. aşamada ürünün içinde bulunanların kıyas noktaları | `pazarlama:ilk-kullanim`, `pazarlama:eposta-akislari`, `pazarlama:abone-kaybi`, `pazarlama:satis-destegi` |
 | Analizin ortaya çıkardığı sayfa ailelerini kurmak | `pazarlama:programatik-seo` |
 | Ortaklık ve tavsiye programları | `pazarlama:tavsiye-programi` |
 | Hedefe bağlantı veren sitelerden bağlantı | `pazarlama:baglanti-kazanma` |

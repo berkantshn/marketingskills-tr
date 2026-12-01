@@ -428,9 +428,9 @@
     {
       "tr": "satis-destegi",
       "upstream": "sales-enablement",
-      "upstream_version": null,
-      "upstream_commit": null,
-      "durum": "bekliyor",
+      "upstream_version": "2.4.4",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "durum": "uyarlandi",
       "faz": 4
     },
     {

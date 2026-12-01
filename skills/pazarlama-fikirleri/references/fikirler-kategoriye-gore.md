@@ -629,7 +629,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 133. **Yatırımcı pazarlaması** (Investor Marketing): Yatırımcılara pazarlama yaparak portföy şirketlerine tanıştırılmayı sağla.
      - Durum: **Türkiye'de uygulanabilir.** Girişim sermayesi fonları ve melek yatırımcı ağları portföy şirketlerine araç önerebilir; tanışma isteğini portföye somut bir faydayla götür.
-     - Skill: `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`)
+     - Skill: `pazarlama:satis-destegi`
 
 134. **Sertifika programları** (Certifications): Uzmanlığı belgeleyen sertifika programları oluştur.
      - Durum: **Türkiye'de uygulanabilir.** Belge, resmî kurum onayı veya akreditasyon izlenimi vermesin; "[Marka] sertifikası" gibi neyi belgelediği açık bir ad kullan. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (yanıltmama).

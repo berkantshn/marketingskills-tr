@@ -81,7 +81,7 @@ Bu tablo yalnız ürünün ve tanıtımın yasal olduğu pazarlar içindir; Tür
 | Taktik | Hangi skill'le |
 |---|---|
 | Katılmak için bir nedeni olan yaş doğrulamalı e-posta programı; SMS yalnız sağlayıcının izin verdiği kategorilerde (yasal pazarlarda) | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
-| Bulucu ve perakendeci desteğiyle satış noktası varlığı (B2B, tüketiciye tanıtım olmadan) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Bulucu ve perakendeci desteğiyle satış noktası varlığı (B2B, tüketiciye tanıtım olmadan) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` |
 | Üyelik kulübü veya sadakat programı (yasal pazarlarda) | `pazarlama:tavsiye-programi`, `pazarlama:teklif-tasarimi` |
 | Perakendeci ve basınla yeni pazar lansmanı (yasal pazarlarda) | `pazarlama:lansman`, `pazarlama:halkla-iliskiler` |
 | Sağlık iddiası taşımadan sıralanan eğitici içerik (ürün tanıtımı olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:seo-denetimi` |

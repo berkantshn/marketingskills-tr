@@ -55,7 +55,7 @@ Arama en yavaş kanaldır ama konuşmaya en hızlı ulaşan da odur. Orijinal pa
 - **Sesli mesaj:** 20-30 saniye, adın, tek bir somut neden ve "Size kısa bir not da gönderiyorum." Sonra gönder.
 - **Yapay zekâ sesi:** Gerçek kişi gibi konuşan yapay zekâ sesiyle arama yapma; aranan kişi kiminle konuştuğunu bilmeli.
 
-Açılış, sesli mesaj ve sık itirazlar için senaryolar `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) skill'inde.
+Açılış, sesli mesaj ve sık itirazlar için senaryolar `pazarlama:satis-destegi` skill'inde.
 
 ## Video
 

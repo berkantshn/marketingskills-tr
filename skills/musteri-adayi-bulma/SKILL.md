@@ -326,7 +326,7 @@ Türkiye notları:
 | Mevcut müşterilerin neden satın aldığını anlamak (ideal müşteri profilini besler) | `pazarlama:musteri-arastirmasi` |
 | Rakip araştırması. Satış yaptığın hesapların araştırması bu skill'de, [references/hesap-arastirmasi.md](references/hesap-arastirmasi.md) dosyasında | `pazarlama:rakip-profili` |
 | Lead yönlendirme, yaşam döngüsü, CRM'e devir | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
-| Erişimde kullanılacak rakip kartları, tek sayfalık tanıtımlar, teklif ve sunum | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Erişimde kullanılacak rakip kartları, tek sayfalık tanıtımlar, teklif ve sunum | `pazarlama:satis-destegi` |
 | Fuar ve etkinlik katılımı, fuar öncesi ve sonrası erişim | `pazarlama:etkinlikler` |
 | Gelen keşif yüzeyleri (adaylar seni bulsun) | `pazarlama:dizin-kayitlari` |
 | Her aday bulma çalışmasının dayandığı ideal müşteri profili | `pazarlama:urun-pazarlama` |

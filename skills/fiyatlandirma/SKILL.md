@@ -389,7 +389,7 @@ Yapay zekâya hazırlık düzeltmeleri genellikle etkisi yüksek, emeği düşü
 - **`pazarlama:pazarlama-psikolojisi`**: Fiyat psikolojisi ilkeleri
 - **`pazarlama:ab-testi`**: Fiyat değişikliklerini test etme
 - **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Teklif onay süreçleri ve satış hattında fiyat
-- **`pazarlama:satis-destegi`** (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`): Teklif şablonları ve fiyat sunumları
+- **`pazarlama:satis-destegi`**: Teklif şablonları ve fiyat sunumları
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel): Pazaryeri ürün kartı, komisyon ve kargo dâhil marj
 - **`pazarlama:uygulama-magazasi`**: Uygulama mağazası sayfası ve mağaza tarafı
 
