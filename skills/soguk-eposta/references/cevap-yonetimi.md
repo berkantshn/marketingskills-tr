@@ -66,4 +66,4 @@ Bir ajan kendi başına herhangi bir şey göndermeden önce taslaktaki her iddi
 
 ## Kaydet
 
-CRM'deki kişi kaydına yaz: cevap türü, tarih, cevabı getiren dizi ve adım, sinyal ve kanal, sonuç; retlerde İYS bildirim tarihi. Haftalık dizi gözden geçirmesini mümkün kılan budur (`pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki dizi değerlendirme döngüsü); `pazarlama:gelir-operasyonlari` skill'indeki giden satış aşama modeli de budur.
+CRM'deki kişi kaydına yaz: cevap türü, tarih, cevabı getiren dizi ve adım, sinyal ve kanal, sonuç; retlerde İYS bildirim tarihi. Haftalık dizi gözden geçirmesini mümkün kılan budur (`pazarlama:pazarlama-donguleri` skill'indeki dizi değerlendirme döngüsü); `pazarlama:gelir-operasyonlari` skill'indeki giden satış aşama modeli de budur.

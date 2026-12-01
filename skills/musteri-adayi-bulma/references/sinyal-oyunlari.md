@@ -128,7 +128,7 @@ En güçlü hizmet ve araç oyunları iki şeyi eşleştirir: şirketin harcadı
 4. **Eksik teklifine bağlanmalı.** Çözemeyeceğin bir sorunu bulmak araştırmadır, oyun değil.
 5. **Hüküm değil, gözlem ve soruyla aç.** "Bahar kampanyanızın Meta reklamları ana sayfaya gidiyor. Bu bilinçli bir tercih mi?" cevap alır. "Açılış sayfalarınız reklam bütçenizi boşa harcıyor" silinir. Kanıtı ve analizi ancak "evet" dediklerinde sun (`pazarlama:soguk-eposta` → `references/erisim-oyunlari.md`).
 
-Bunları elle aramak yavaştır; bu oyunların eskiden seyrek olmasının sebebi budur. Web, reklam kütüphanesi ve X araması yapabilen ajanlar listeyi kurabilir (orijinal pakete göre Grok X'te doğrudan arama yapar). Katman 1'in kanıtını ve Katman 2'den bir örneklemi yine bir insan gözden geçirir. Bir oyun cevap almaya başlayınca onu `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki sinyal tarama döngüsüyle düzenli çalıştır.
+Bunları elle aramak yavaştır; bu oyunların eskiden seyrek olmasının sebebi budur. Web, reklam kütüphanesi ve X araması yapabilen ajanlar listeyi kurabilir (orijinal pakete göre Grok X'te doğrudan arama yapar). Katman 1'in kanıtını ve Katman 2'den bir örneklemi yine bir insan gözden geçirir. Bir oyun cevap almaya başlayınca onu `pazarlama:pazarlama-donguleri` skill'indeki sinyal tarama döngüsüyle düzenli çalıştır.
 
 ## Alt işleyen listeleri ve aydınlatma metinleri: şirketin kendi yayımladığı altyapı
 
@@ -255,7 +255,7 @@ Her araç ne olduğu ve ne zaman kullanılacağıyla listelendi. Kullanıcının
 | EKAP, Ticaret Sicili Gazetesi, KAP | Resmî ihale, sicil ve halka açık şirket bildirimleri | Türkiye'de tarihli tetikleyici olaylar; [veri-kaynaklari.md](veri-kaynaklari.md) |
 | Kendi analitiğin ve faturalama olayların | Ürün kullanımı, webhook ile CRM'e gönderilir | Sinyal bir kayıt, sınıra ulaşma veya ekip davetiyse |
 
-TheirStack, Clay, RB2B ve Exa için kurulum rehberleri orijinal paketin [araç listesinde](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) (İngilizce). Diğerleri için tedarikçinin kendi belgelerini kullan ve plan kurmadan önce bir ajana ne sunduğunu kontrol et. Bu kaynakların düzenli taranması `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki sinyal tarama döngüsüdür.
+TheirStack, Clay, RB2B ve Exa için kurulum rehberleri orijinal paketin [araç listesinde](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) (İngilizce). Diğerleri için tedarikçinin kendi belgelerini kullan ve plan kurmadan önce bir ajana ne sunduğunu kontrol et. Bu kaynakların düzenli taranması `pazarlama:pazarlama-donguleri` skill'indeki sinyal tarama döngüsüdür.
 
 ## Sık yapılan hatalar
 

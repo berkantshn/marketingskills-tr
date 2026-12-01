@@ -127,7 +127,7 @@ Tek bir açılış mesajı taslağı yaz, yaklaşık 90 kelimeyi geçmesin, şu 
 3. ürünü tek cümlede anlat
 4. cevaplaması kolay tek bir soru sor
 
-Olmayan bir tanışıklık iddia etme, kişisel ayrıntı uydurma ve asla kendiliğinden gönderme: kullanıcı ayrıca izin vermedikçe mesaj, bağlantı isteği, takip, yorum, form gönderimi veya CRM kaydı yok. Bu, `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) korkuluklarındaki elle ve onaylı çalışma duruşudur.
+Olmayan bir tanışıklık iddia etme, kişisel ayrıntı uydurma ve asla kendiliğinden gönderme: kullanıcı ayrıca izin vermedikçe mesaj, bağlantı isteği, takip, yorum, form gönderimi veya CRM kaydı yok. Bu, `pazarlama:pazarlama-donguleri` korkuluklarındaki elle ve onaylı çalışma duruşudur.
 
 ## 6. adım: Kanıt raporunu teslim et
 

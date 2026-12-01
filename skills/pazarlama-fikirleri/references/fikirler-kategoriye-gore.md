@@ -450,7 +450,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 93. **Viral döngüler** (Viral Loops): Paylaşımı doğal olarak teşvik eden ürün mekanikleri.
     - Durum: **Uyarlanarak uygulanabilir.** Ekip arkadaşı veya arkadaş daveti iletilerinin ticari ileti sayılıp sayılmadığı teyit listesindedir; çok seviyeli ödül kurgusundan kaçın. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`.
-    - Skill: `pazarlama:tavsiye-programi`, `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`)
+    - Skill: `pazarlama:tavsiye-programi`, `pazarlama:pazarlama-donguleri`
 
 94. **Ayrılış akışları** (Offboarding Flows): İptal akışını elde tutmak veya ayrılma nedenini öğrenmek için düzenle.
     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de abonelikte iptal kolay olmalı; elde tutma teklifi iptali zorlaştıran bir engele dönüşmesin. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`.

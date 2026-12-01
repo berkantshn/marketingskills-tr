@@ -17,7 +17,7 @@ Bu en çok geliştirici araçları, API'ler, altyapı ve komut satırı aracı (
 3. **Her görevi en az 3 kez çalıştır.** Ajan seçimleri çalıştırmadan çalıştırmaya değişir; tek örnek gürültüdür.
 4. **Her çalıştırmada kaydet:** seçilen sağlayıcı, ajanın çalışan bir sonuca ulaşıp ulaşmadığı, nerede takıldığı (kayıt, e-posta doğrulama, ödeme, SMS doğrulama, hata veren bir CLI adımı) ve hangi dokümanları veya adresleri açtığı.
 5. **Payı yığına göre raporla.** Açık genellikle tek bir yığındadır ("Python'da kazanıyoruz, ön yüzde her şeyi kaybediyoruz"). İçerik ve araç emeği o yığına gider.
-6. **Her büyük model sürümünde yeniden çalıştır.** Model değişince varsayılanlar bir gecede kayabilir ve yeni modeller genellikle yayına alınacak daha çok kod getirir. Sürümler arasında ayda bir çalıştır; `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki ajan varsayılanı kontrol döngüsü bunu takvime bağlar.
+6. **Her büyük model sürümünde yeniden çalıştır.** Model değişince varsayılanlar bir gecede kayabilir ve yeni modeller genellikle yayına alınacak daha çok kod getirir. Sürümler arasında ayda bir çalıştır; `pazarlama:pazarlama-donguleri` içindeki ajan varsayılanı kontrol döngüsü bunu takvime bağlar.
 
 Ajanın nerede takıldığı, hangi sağlayıcıyı seçtiğinden çok şey söyler. Seni seçip sonra e-posta doğrulamasında ölen bir çalıştırma, düzeltebileceğin bir kayıptır.
 

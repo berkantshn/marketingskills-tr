@@ -138,4 +138,4 @@ Kimseye iki kez yazılmasın ve sonuçlar ölçülebilsin diye tek bir tablo tut
 
 Bu tablo editörlerin adlarını ve e-posta adreslerini tutar; yani kişisel veri işler. Yalnız erişim için gerekeni tut, tabloyu herkese açık paylaşma, işi biten satırları belirli aralıklarla temizle. Aydınlatma, hukuki sebep ve saklama için `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`); erişim e-postalarının ticari ileti sayılıp sayılmayacağı için `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir.
 
-`pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki geri bağlantı aday döngüsü bu tabloyu durum bilgisi olarak okur; böylece haftalık çalışma daha önce yazılan kişileri atlar.
+`pazarlama:pazarlama-donguleri` skill'indeki geri bağlantı adayı bulma döngüsü bu tabloyu durum bilgisi olarak okur; böylece haftalık çalışma daha önce yazılan kişileri atlar.

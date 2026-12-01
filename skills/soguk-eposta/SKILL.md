@@ -263,7 +263,7 @@ Türkiye notları:
 | LinkedIn ve sosyal medya paylaşımları | `pazarlama:sosyal-medya` |
 | Konumlandırma, kanıtlar, marka sesi ve hitap | `pazarlama:urun-pazarlama` |
 | Hedef hesaplara reklam (ABM) | `pazarlama:reklam-yonetimi` |
-| Erişimi takvime bağlamak (sinyal taraması, cevap sınıflandırma, alan adı sağlığı, dizi gözden geçirme) | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
+| Erişimi takvime bağlamak (sinyal tarama, cevap sınıflandırma, gönderim alan adı sağlığı, dizi değerlendirme döngüleri) | `pazarlama:pazarlama-donguleri` |
 | Ticari ileti, İYS, KVKK | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

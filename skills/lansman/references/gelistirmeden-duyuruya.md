@@ -41,7 +41,7 @@ Aynı temayı paylaşan birkaç orta değişiklik ("raporlamada beş iyileştirm
 
 ## Yanlış hâle gelen pazarlamayı yakala
 
-Yayına çıkan her değişiklik mevcut bir iddiayı da yanlış hâle getirebilir: yeni bir sınır, adı değişen bir plan, kaldırılan bir entegrasyon, fiyat değişikliği. Sitede, yardım belgelerinde, karşılaştırma sayfalarında, reklamlarda, uygulama mağazası ve pazaryeri listelerinde değişikliğin çeliştiği ifadeleri kontrol et. Fiyat değişikliğinde mevcut abonelere bildirim kuralları için `references/tuketici-ve-abonelik.md`. Bunu takvimli yapmak `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki iddia kayması döngüsüdür (claim-drift loop).
+Yayına çıkan her değişiklik mevcut bir iddiayı da yanlış hâle getirebilir: yeni bir sınır, adı değişen bir plan, kaldırılan bir entegrasyon, fiyat değişikliği. Sitede, yardım belgelerinde, karşılaştırma sayfalarında, reklamlarda, uygulama mağazası ve pazaryeri listelerinde değişikliğin çeliştiği ifadeleri kontrol et. Fiyat değişikliğinde mevcut abonelere bildirim kuralları için `references/tuketici-ve-abonelik.md`. Bunu takvimli yapmak `pazarlama:pazarlama-donguleri` içindeki iddia kayması döngüsüdür.
 
 Yeni yetenekler yeni arama talebi de açar. Yeni bir entegrasyon kendi sayfasını hak edebilir ("[Ürün] + [Araç] entegrasyonu", ör. bir Türk e-ticaret altyapısı veya e-fatura servisiyle entegrasyon). Yeni bir özellik, ürünün daha önce kazanamadığı sorgulara veya karşılaştırmalara cevap olabilir. Bunları içerik birikimine ekle (`pazarlama:icerik-stratejisi`, `pazarlama:karsilastirma-sayfalari`). Türkçe slug ve karaktersiz arama kuralları: `pazarlama:seo-denetimi` → `references/turkce-seo.md`.
 

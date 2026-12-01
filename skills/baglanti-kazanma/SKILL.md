@@ -183,7 +183,7 @@ Yerleşimleri hedef sayfaya göre raporla. Toplam bağlantı sayısı bağlantı
 
 ## Döngü olarak çalıştırmak
 
-Bağlantı kazanma bir kampanyadan çok haftalık bir alışkanlık olarak işler. `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki geri bağlantı aday döngüsü bu skill'i bir takvimle çalıştırır: yeni hedefleri bulur, eler, onay için erişim taslağı hazırlar ve kime yazıldığını izler. Marka anılma döngüsü de bağlantısız anılmaları geri kazanım için buraya gönderir.
+Bağlantı kazanma bir kampanyadan çok haftalık bir alışkanlık olarak işler. `pazarlama:pazarlama-donguleri` skill'indeki geri bağlantı adayı bulma döngüsü bu skill'i bir takvimle çalıştırır: yeni hedefleri bulur, eler, onay için erişim taslağı hazırlar ve kime yazıldığını izler. Marka anılma döngüsü de bağlantısız anılmaları geri kazanım için buraya gönderir.
 
 ## Araçlar
 
@@ -234,7 +234,7 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Kaynak karışımı, istem takibi ve yapay zekâ cevapları için site içi çalışma | `pazarlama:yapay-zeka-seo` |
 | Rakiplerin bağlantı veren alan adları ve bağlantı kaynakları | `pazarlama:rakip-profili` |
 | Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` |
-| Geri bağlantı aday ve marka anılma döngüleri | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
+| Geri bağlantı adayı bulma ve marka anılma döngüleri | `pazarlama:pazarlama-donguleri` |
 | İç bağlantı ve sayfa hiyerarşisi | `pazarlama:site-mimarisi` |
 | Örtülü reklam, etkileyici etiketi, ticari ileti ve KVKK | `pazarlama:pazarlama-mevzuati` |
 
