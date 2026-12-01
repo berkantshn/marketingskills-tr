@@ -4,6 +4,13 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-01
+
+### Eklenenler
+- Faz 4: satış, planlama ve topluluk için 14 skill: `pazarlama-plani`, `pazarlama-fikirleri`, `pazarlama-donguleri`, `pazarlama-kurulu`, `lansman`, `dizin-kayitlari`, `halkla-iliskiler`, `etkinlikler`, `topluluk-pazarlama`, `ortak-pazarlama`, `soguk-eposta`, `musteri-adayi-bulma`, `satis-destegi`, `gelir-operasyonlari`.
+- `pazarlama-mevzuati` skill'ine iki yeni başvuru dosyası: `telif-ve-marka.md` (FSEK ve SMK) ve `sektorel-kisitlar.md` (düzenlenmiş sektörlerin reklam kısıtları).
+- Orijinal paketin 53 skill'inin tamamı ile 2 Türkiye'ye özel skill hazır: toplam 55 skill.
+
 ## [0.3.0] - 2026-12-01
 
 ### Eklenenler

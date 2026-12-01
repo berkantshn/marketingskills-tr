@@ -6,7 +6,7 @@ Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge 
 
 Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
 
-> **Yapım aşamasında.** Şu an Faz 0-3 hazır: 41 skill ve kurulum altyapısı var (abonelik, mobil uygulama, e-ticaret, site, SEO, reklam, içerik, büyüme ve araştırma skill'leri dâhil). Diğer skill'ler fazlar hâlinde eklenecek (tabloda "⏳" ile işaretli). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
+> **Durum:** 55 skill'in tamamı hazır (53'ü orijinalden uyarlandı, 2'si Türkiye'ye özel). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
 
 ## Kimler için
 
@@ -139,18 +139,31 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 - "Ürünlerim için pazarlama görseli hazırlatmak istiyorum, nasıl tarif ederim?" (`gorsel`)
 - "Mikro influencer'larla işbirliği yapmak istiyorum, nasıl ilerlemeliyim?" (`etkileyici-pazarlama`)
 - "Rakibimin neden hızlı büyüdüğünü çözümlemek istiyorum" (`rakip-buyume-analizi`)
+- "Önümüzdeki çeyrek için küçük bir ekiple pazarlama planı hazırla" (`pazarlama-plani`)
+- "Elimde az zaman ve bütçe var, pazarlamada sırada ne denesem?" (`pazarlama-fikirleri`)
+- "Her hafta rakip fiyatlarını ve reklam sonuçlarını kendiliğinden kontrol eden bir yapay zekâ döngüsü kurmak istiyorum" (`pazarlama-donguleri`)
+- "Fiyatı artırma kararıma farklı uzman gözüyle bakar mısın, pazarlama kurulu topla" (`pazarlama-kurulu`)
+- "Mobil uygulamamı lansmana hazırlıyorum, bekleme listesinden lansman gününe nasıl ilerlemeliyim?" (`lansman`)
+- "Yazılım ürünümü hangi girişim dizinlerine ve listelere kaydetmeliyim?" (`dizin-kayitlari`)
+- "Yeni ürünüm için bir basın bülteni yazmak ve gazetecilere ulaşmak istiyorum" (`halkla-iliskiler`)
+- "Sektör fuarında stant açacağız, öncesinde ve sonrasında neler yapmalıyız?" (`etkinlikler`)
+- "Kullanıcılarım için bir Discord topluluğu kurmak istiyorum, nasıl başlarım?" (`topluluk-pazarlama`)
+- "Tamamlayıcı bir markayla ortak kampanya yapmak istiyorum, nasıl yaklaşmalıyım?" (`ortak-pazarlama`)
+- "Tanımadığım şirketlere satış e-postası yazmak istiyorum, nasıl bir yapı kurmalıyım?" (`soguk-eposta`)
+- "Ürünüme uygun potansiyel müşterileri nerede ve nasıl bulurum?" (`musteri-adayi-bulma`)
+- "Satış ekibim için ürün sunumu ve rakip karşılaştırma kartı hazırla" (`satis-destegi`)
+- "Pazarlama ve satış ekiplerinin müşteri adayı devrini nasıl düzenlerim?" (`gelir-operasyonlari`)
 
 ## Skill listesi
 
-Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketindeki karşılık adıdır. Tabloyu `esleme.json` dosyası belirler.
+"Orijinal", [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketindeki karşılık adıdır. Tabloyu `esleme.json` dosyası belirler.
 
-- ✅ Hazır: yüklenir ve çalışır.
-- ⏳ Faz N: planlandı, henüz yayımlanmadı. Plugin'de bulunmaz.
+- ✅ Hazır: yüklenir ve çalışır. Orijinalde karşılığı olmayan iki skill "Türkiye'ye özel" olarak işaretlidir.
 
 | Skill | Ne işe yarar | Orijinal | Durum |
 |---|---|---|---|
 | `urun-pazarlama` | İşletme bilgi dosyasını hazırlar: ürün, hedef müşteri, rakipler, marka sesi | `product-marketing` | ✅ Hazır |
-| `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam ve çekiliş kurallarına kaynaklı başvuru | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
+| `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam, çekiliş, telif ve marka (FSEK/SMK) ile sektörel kısıtlara kaynaklı başvuru | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
 | `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` | ✅ Hazır |
 | `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` | ✅ Hazır |
 | `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` | ✅ Hazır |
@@ -190,24 +203,24 @@ Sıra fazlara göredir. "Orijinal", [coreyhaines31/marketingskills](https://gith
 | `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` | ✅ Hazır |
 | `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` | ✅ Hazır |
 | `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` | ✅ Hazır |
-| `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` | ⏳ Faz 4 |
-| `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` | ⏳ Faz 4 |
-| `pazarlama-donguleri` | Kendini besleyen büyüme döngüleri | `marketing-loops` | ⏳ Faz 4 |
-| `pazarlama-kurulu` | Bir karar için çok açıdan değerlendirme | `marketing-council` | ⏳ Faz 4 |
-| `lansman` | Ürün ve özellik lansmanı | `launch` | ⏳ Faz 4 |
-| `dizin-kayitlari` | Ürün dizinlerine ve listelere kayıt | `directory-submissions` | ⏳ Faz 4 |
-| `halkla-iliskiler` | Basın ve medya ilişkileri | `public-relations` | ⏳ Faz 4 |
-| `etkinlikler` | Etkinlik ve fuar pazarlaması | `events` | ⏳ Faz 4 |
-| `topluluk-pazarlama` | Topluluk kurma ve yönetme | `community-marketing` | ⏳ Faz 4 |
-| `ortak-pazarlama` | Başka markalarla ortak kampanya | `co-marketing` | ⏳ Faz 4 |
-| `soguk-eposta` | Tanışmadığın kişilere satış e-postası | `cold-email` | ⏳ Faz 4 |
-| `musteri-adayi-bulma` | Potansiyel müşteri bulma | `prospecting` | ⏳ Faz 4 |
-| `satis-destegi` | Satış ekibi için sunum ve materyal | `sales-enablement` | ⏳ Faz 4 |
-| `gelir-operasyonlari` | Satış ve pazarlama süreçlerinin düzeni | `revops` | ⏳ Faz 4 |
+| `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` | ✅ Hazır |
+| `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` | ✅ Hazır |
+| `pazarlama-donguleri` | Kendini besleyen büyüme döngüleri | `marketing-loops` | ✅ Hazır |
+| `pazarlama-kurulu` | Bir karar için çok açıdan değerlendirme | `marketing-council` | ✅ Hazır |
+| `lansman` | Ürün ve özellik lansmanı | `launch` | ✅ Hazır |
+| `dizin-kayitlari` | Ürün dizinlerine ve listelere kayıt | `directory-submissions` | ✅ Hazır |
+| `halkla-iliskiler` | Basın ve medya ilişkileri | `public-relations` | ✅ Hazır |
+| `etkinlikler` | Etkinlik ve fuar pazarlaması | `events` | ✅ Hazır |
+| `topluluk-pazarlama` | Topluluk kurma ve yönetme | `community-marketing` | ✅ Hazır |
+| `ortak-pazarlama` | Başka markalarla ortak kampanya | `co-marketing` | ✅ Hazır |
+| `soguk-eposta` | Tanışmadığın kişilere satış e-postası | `cold-email` | ✅ Hazır |
+| `musteri-adayi-bulma` | Potansiyel müşteri bulma | `prospecting` | ✅ Hazır |
+| `satis-destegi` | Satış ekibi için sunum ve materyal | `sales-enablement` | ✅ Hazır |
+| `gelir-operasyonlari` | Satış ve pazarlama süreçlerinin düzeni | `revops` | ✅ Hazır |
 
 ## Mevzuat uyarısı
 
-`pazarlama-mevzuati` skill'i bilgilendirme amaçlıdır; **hukuki tavsiye değildir.** Mevzuat sık değişir. Skill'in içindeki her bilgi bir doğrulama tarihiyle verilir; karar vermeden önce resmî metinleri (Resmî Gazete, ilgili kurumun sitesi) kontrol edin. Riskli ya da büyük kararlarda bir avukata danışın.
+`pazarlama-mevzuati` skill'i bilgilendirme amaçlıdır; **hukuki tavsiye değildir.** Mevzuat sık değişir. Skill; telif ve marka (FSEK/SMK) ile düzenlenmiş sektörlerin (sağlık, finans, alkol vb.) kısıtlarını da kapsar. İçindeki her bilgi bir doğrulama tarihiyle verilir; karar vermeden önce resmî metinleri (Resmî Gazete, ilgili kurumun sitesi) kontrol edin. Riskli ya da büyük kararlarda bir avukata danışın.
 
 ## Bakım
 
@@ -231,6 +244,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). Work in progress: Phases 0-3 are ready (41 skills: `urun-pazarlama`, `pazarlama-mevzuati`, the subscription/mobile-app skills, the e-commerce, site, SEO and ads skills including the Turkey-only `pazaryeri-listeleme`, and the growth, content and research skills); the remaining skills follow in phases. The repo is private for now; the date it goes public is not set yet.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). All 55 skills are ready (53 adapted from upstream plus 2 Turkey-only: `pazarlama-mevzuati` and `pazaryeri-listeleme`), covering product marketing, subscription and mobile apps, e-commerce, SEO, ads, content, growth, research, and the sales, planning, PR and community skills added in Phase 4. The legal skill now also covers copyright and trademark (FSEK/SMK) and sector-specific restrictions. The repo is private for now; the date it goes public is not set yet.
 
 Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.
