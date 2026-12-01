@@ -56,7 +56,7 @@ Bir şey istemeden önce işin belirli bir parçasını ver. Satılan şey gör�
 - Hız burada her yerden önemli: tetikleyici değerinin çoğunu bir gün içinde kaybeder.
 - Takip asla gözetleme gibi hissettirmemeli. Yaptıkları iş hakkında konuş, kaydedilen olayları ağzına alma ("Dün 14.32'de fiyat sayfasına üç kez girdiniz" yazılmaz).
 - Önce yardım, sonra yükseltme. Orijinal pakete göre ürün kullanımıyla nitelenmiş kullanıcılar soğuk kişilerden çok daha iyi dönüşüyor (araç şirketleri kat kat fazlasını bildiriyor); sert satışa gerek yok.
-- Self-servis sınırlarını aşan hesapları bir insana yönlendir. Bkz. `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) yönlendirme kuralları.
+- Self-servis sınırlarını aşan hesapları bir insana yönlendir. Bkz. `pazarlama:gelir-operasyonlari` yönlendirme kuralları.
 
 **Ölç:** tetikleyiciden cevaba oran, 14 gün içinde tetikleyiciden yükseltmeye oran, tetiklenen hesap başına genişleme geliri.
 

@@ -398,7 +398,7 @@ Bağlam eksikse sor:
 |------|----------|--------------------|
 | **Introw** | Orijinal pakete göre iş ortağı etkileşimi takibi, fırsat kaydı, ortak eylem planları | [introw.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/introw.md) |
 
-Yurt dışında çalışan araçlara müşteri ve kişi verisi yüklemek yurt dışına aktarım sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir). Türkiye'de kullanılan CRM ve muhasebe entegrasyonları için `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`).
+Yurt dışında çalışan araçlara müşteri ve kişi verisi yüklemek yurt dışına aktarım sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir). Türkiye'de kullanılan CRM ve muhasebe entegrasyonları için `pazarlama:gelir-operasyonlari`.
 
 ---
 
@@ -413,7 +413,7 @@ Yurt dışında çalışan araçlara müşteri ve kişi verisi yüklemek yurt d�
 | Alıcı görüşmeleri, kazanma-kaybetme görüşmeleri, müşterinin sesi | `pazarlama:musteri-arastirmasi` |
 | Fiyat ve paket kararları, indirim, taksit ve net gelir | `pazarlama:fiyatlandirma` |
 | Teklifin kendisi (değer denklemi, garanti, bonus, ödeme yapısı) | `pazarlama:teklif-tasarimi` |
-| Lead yaşam döngüsü, puanlama, yönlendirme, satış hunisi ve CRM | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
+| Lead yaşam döngüsü, puanlama, yönlendirme, satış hunisi ve CRM | `pazarlama:gelir-operasyonlari` |
 | Web sitesi metni ve tam yapay zekâ kokusu listesi | `pazarlama:metin-yazarligi` |
 | Konumlandırma, mesaj, kanıtlar ve hitap | `pazarlama:urun-pazarlama` |
 | Reklam, karşılaştırma, KVKK, ticari ileti, telif ve marka | `pazarlama:pazarlama-mevzuati` |

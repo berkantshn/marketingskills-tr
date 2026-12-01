@@ -322,7 +322,7 @@ Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu 
 
 ## Form optimizasyonu
 
-Potansiyel müşteri formundan sonraki adımı şirket verisiyle zenginleştirme (enrichment) belirliyorsa orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Geçerli başvuruları koru, zenginleştirme sorgusunu bekleme süresiyle sınırla ve nitelik belirsiz kaldığında işe yarar bir yedek yol sun.
+Potansiyel müşteri formundan sonraki adımı şirket verisiyle zenginleştirme (enrichment) belirliyorsa orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari`. Geçerli başvuruları koru, zenginleştirme sorgusunu bekleme süresiyle sınırla ve nitelik belirsiz kaldığında işe yarar bir yedek yol sun.
 
 Alan kararları, çok adımlı formlar, hata yönetimi, formda KVKK ve ticari ileti onayı ve forma özel deneyler dâhil ayrıntılı form rehberi: [references/formlar.md](references/formlar.md).
 

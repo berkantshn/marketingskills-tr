@@ -480,7 +480,7 @@ Türkiye'de yaygın e-posta ve pazarlama otomasyonu servisleri (Related Digital,
 - **`pazarlama:lead-miknatisi`**: Besleme dizisini besleyen ücretsiz içerik
 - **`pazarlama:ab-testi`**: E-posta öğelerini test etmek
 - **`pazarlama:acilir-pencereler`**: E-posta toplayan açılır pencereler
-- **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Dizileri tetikleyen yaşam döngüsü aşamaları
+- **`pazarlama:gelir-operasyonlari`**: Dizileri tetikleyen yaşam döngüsü aşamaları
 
 ## Uyarlama notları
 

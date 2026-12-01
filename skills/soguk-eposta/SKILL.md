@@ -247,7 +247,7 @@ Türkiye notları:
 
 - Bu araçların çoğu yurt dışında çalışır; alıcı listesini yüklemek yurt dışına veri aktarımı sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
 - Hiçbiri İYS kaydını ve ret kontrolünü senin yerine yapmaz. Ret alan adresi araçtaki engel listesine ekle ve İYS'ye bildirme işini ayrı bir adım olarak takip et.
-- Türkiye'de kullanılan CRM ve muhasebe entegrasyonları için `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`).
+- Türkiye'de kullanılan CRM ve muhasebe entegrasyonları için `pazarlama:gelir-operasyonlari`.
 
 ---
 
@@ -257,7 +257,7 @@ Türkiye notları:
 |---|---|
 | Aday listesi, sinyaller, zenginleştirme, doğrulama, hesap araştırması (soğuk e-postadan önceki adım) | `pazarlama:musteri-adayi-bulma` |
 | Arama senaryoları, sesli mesaj, satış aşamasındaki itirazlar, teklif ve sunum | `pazarlama:satis-destegi` |
-| Lead puanlama, yönlendirme, satış hunisi, CRM ve giden satış aşama modeli | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
+| Lead puanlama, yönlendirme, satış hunisi, CRM ve giden satış aşama modeli | `pazarlama:gelir-operasyonlari` |
 | İzinli otomatik e-posta akışları (hoş geldin, besleme, geri kazanım) | `pazarlama:eposta-akislari` |
 | Açılış sayfası ve site metni, tam yapay zekâ kokusu listesi | `pazarlama:metin-yazarligi` |
 | LinkedIn ve sosyal medya paylaşımları | `pazarlama:sosyal-medya` |

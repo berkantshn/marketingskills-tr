@@ -85,7 +85,7 @@ Saha pazarlamasındaki en yüksek kaldıraçlı hamle: standı atla veya küçü
 - **24-48 saatlik hizmet süresi, kademeli:**
   - **Sıcak** (gerçek konuşma, sonraki adım kararlaştırıldı): Konuşmaya atıf yapan kişisel e-posta ve takvim bağlantısı, aynı gün veya ertesi gün. Kişinin kendi istediği görüşme için yazılan kişisel takip ile tanıtım iletisi arasındaki sınır mevzuatta tek tek sayılmıyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"); içine teklif ve kampanya koyacaksan ticari ileti onayı veya açıkça uygulanan tacir istisnası ara.
   - **Ilık** (konuşma var, taahhüt yok): Kişisel not ve söylediğine uyan tek bir ilgili içerik; tanıtım içeriyorsa yalnız ticari ileti onayı olanlara.
-  - **Yalnız tarama:** Onay varsa tek bir hafif "[etkinlik]te birlikteydik" teması, yoksa hiç. Taramaları asla satış dizisine boşaltma; alan adı itibarını ve markayı seni hatırlamayan insanlarda yakar ve ticari ileti kurallarına takılabilir (`pazarlama:gelir-operasyonlari`, henüz yayımlanmadıysa orijinal paketteki `revops`, yönlendirme ve puanlama için).
+  - **Yalnız tarama:** Onay varsa tek bir hafif "[etkinlik]te birlikteydik" teması, yoksa hiç. Taramaları asla satış dizisine boşaltma; alan adı itibarını ve markayı seni hatırlamayan insanlarda yakar ve ticari ileti kurallarına takılabilir (`pazarlama:gelir-operasyonlari`, yönlendirme ve puanlama için).
 - Standda çalışan kişi takibi yazar veya gözden geçirir; bağlam onun kafasında ve notlarındadır.
 - "Şimdi değil" diyenleri etkinlik kaynağı etiketiyle besleme akışına al (`pazarlama:eposta-akislari`), yalnız ticari ileti onayı İYS'de kayıtlı olanları.
 

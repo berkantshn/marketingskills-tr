@@ -73,7 +73,7 @@ Bu rehberi üreticiler, sanayiye mal ve hizmet satan B2B tedarikçiler, parça v
 | Taktik | Hangi skill'le |
 |---|---|
 | Teknik aramalar için ürün, malzeme ve uygulama sayfa aileleri | `pazarlama:programatik-seo` |
-| Hızlı satış takibiyle form arkasındaki CAD ve teknik föy indirmeleri | `pazarlama:lead-miknatisi`, `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
+| Hızlı satış takibiyle form arkasındaki CAD ve teknik föy indirmeleri | `pazarlama:lead-miknatisi`, `pazarlama:gelir-operasyonlari` |
 | Ortak pazarlama desteğiyle distribütör ve bayi programı | `pazarlama:ortak-pazarlama` |
 | Fuar öncesi ulaşma ve fuar sonrası takiple fuar çıkışları | `pazarlama:etkinlikler`, `pazarlama:soguk-eposta` |
 | Rehber ve katalog platformu kayıtları | `pazarlama:dizin-kayitlari` |

@@ -80,7 +80,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 |---|---|
 | Yerel veriyle mahalle ve ilçe sayfa ailesi | `pazarlama:programatik-seo`, `pazarlama:icerik-stratejisi` |
 | Aday mıknatısı olarak satıcı değerleme aracı (hesap doğruluğu ve sorumluluk notuyla) | `pazarlama:ucretsiz-araclar`, `pazarlama:lead-miknatisi` |
-| Hızlı aday yönlendirme ve takip dizileri (onaylı kanallarla) | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
+| Hızlı aday yönlendirme ve takip dizileri (onaylı kanallarla) | `pazarlama:gelir-operasyonlari`, `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Danışman işe alım sayfası ve teklifi | `pazarlama:urun-pazarlama`, `pazarlama:teklif-tasarimi` |
 | Piyasa değerlendirmesi video serisi | `pazarlama:video`, `pazarlama:sosyal-medya` |
 | Danışman başına yorum programı | `pazarlama:tavsiye-programi` |

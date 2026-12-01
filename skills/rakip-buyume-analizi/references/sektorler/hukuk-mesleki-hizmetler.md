@@ -80,7 +80,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Taktik | Hangi skill'le |
 |---|---|
 | Belirli sorunlar etrafında kurulmuş çalışma alanı sayfaları (avukatlar dışındaki meslekler için) | `pazarlama:programatik-seo`, `pazarlama:site-mimarisi` |
-| Hızlı geri arama, SMS ve randevu takibiyle düzenli başvuru yönetimi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:sms-ve-whatsapp` |
+| Hızlı geri arama, SMS ve randevu takibiyle düzenli başvuru yönetimi | `pazarlama:gelir-operasyonlari`, `pazarlama:sms-ve-whatsapp` |
 | Rehber ve sıralama başvuruları (avukatlarda baro kurallarına göre) | `pazarlama:dizin-kayitlari` |
 | Uzmanlık programı: mevzuat güncellemeleri, web seminerleri, konuşmalar | `pazarlama:icerik-stratejisi`, `pazarlama:etkinlikler`, `pazarlama:halkla-iliskiler` |
 | Diğer meslek mensuplarıyla ilişki (ödemesiz; avukatlar için aracılık yasağına dikkat) | `pazarlama:ortak-pazarlama`, `pazarlama:tavsiye-programi` |

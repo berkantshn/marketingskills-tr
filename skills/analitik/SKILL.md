@@ -427,7 +427,7 @@ Kendi sunucunda barındırdığın (self-hosted) bir aracı seçmek yurt dışı
 - **`pazarlama:uygulama-magazasi`**: Mağaza sayfası ve indirme ölçümü
 - **`pazarlama:acilir-pencereler`**: Çerez bandı ile pop-up'ın çakışması
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, çerez onayı ve yurt dışı aktarım (`references/kvkk.md`)
-- **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): Satış hattı metrikleri, CRM takibi ve gelir atfı
+- **`pazarlama:gelir-operasyonlari`**: Satış hattı metrikleri, CRM takibi ve gelir atfı
 - **`pazarlama:urun-pazarlama`**: Bağlam dosyası (satış kanalları, ödeme yöntemleri, yasal hazırlık)
 
 ## Uyarlama notları

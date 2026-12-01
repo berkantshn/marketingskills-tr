@@ -205,7 +205,7 @@ Türkiye'de kullanılan ödeme, e-ticaret ve analitik servislerinin listesi: `to
 - **`pazarlama:atif-modeli`** modellerin, ölçüm yaklaşımlarının ve kanallar arası kredinin uzlaştırılmasının sahibidir. Bu skill, atfın sonra yorumladığı doğru platform bazlı rakamları üretir.
 - **`pazarlama:reklam-yonetimi`** kampanya yapısının, teklifin, kreatifin ve takibin ötesindeki hesap denetimlerinin sahibidir. Bir takip denetimi takibi sağlıklı bulursa sorun genellikle onlarındır.
 - **`pazarlama:donusum-optimizasyonu`** dönüşüm oranını iyileştirmenin sahibidir. Bu skill yalnız onu ölçer.
-- **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`) CRM'deki lead aşamalarının, puanlamanın ve yönlendirmenin sahibidir. Bu skill o CRM sonuçlarını reklam platformlarına geri göndermenin mekaniğinin (çevrimdışı aktarımlar ve CRM dönüşüm API'leri) sahibidir.
+- **`pazarlama:gelir-operasyonlari`** CRM'deki lead aşamalarının, puanlamanın ve yönlendirmenin sahibidir. Bu skill o CRM sonuçlarını reklam platformlarına geri göndermenin mekaniğinin (çevrimdışı aktarımlar ve CRM dönüşüm API'leri) sahibidir.
 - **`pazarlama:pazarlama-mevzuati`**: KVKK, çerez onayı ve yurt dışı aktarım (`references/kvkk.md`, `references/teyit-gerekenler.md`).
 - **`pazarlama:acilir-pencereler`**: çerez bandının pop-up'larla çakışması.
 - **`pazarlama:abone-kaybi`**: abonelikte başarısız ödeme ve yenileme olayları (iyzico ve PayTR tekrarlayan ödemeleri).

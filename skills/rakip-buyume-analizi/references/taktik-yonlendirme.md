@@ -4,8 +4,6 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 
 **Döngüler hakkında:** Üçüncü sütundaki döngüler `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki döngülerdir. Türkçe adlar bu uyarlamanın çalışma adlarıdır; parantezdeki İngilizce ad orijinal paketteki karşılığıdır. Türkçe skill yayımlandığında oradaki adı esas al.
 
-**Henüz yayımlanmamış skill'ler:** Tabloda `*` ile işaretli skill henüz yayımlanmadıysa orijinal paketteki karşılığını kullan: `pazarlama:gelir-operasyonlari` → `revops`.
-
 ## İçindekiler
 - Yönlendirme tablosu
 - İstemi yazmak
@@ -47,7 +45,7 @@ Bir analizdeki her taktik, onu yürütecek skill'i ve tekrar eden işlerde onu s
 | Kullanıcının çözdüğü bir yorum şikâyeti teması | `pazarlama:karsilastirma-sayfalari` (alternatif sayfası), `pazarlama:urun-pazarlama` (konumlandırma) | Anahtar kelime açığı döngüsü (keyword-gap loop) |
 | Zamlarından sonra fiyat acısı | `pazarlama:teklif-tasarimi` (geçiş teklifi), `pazarlama:fiyatlandirma` | (yok; tek seferlik teklif) |
 | Müşterilerinin yorumlarda ve geçiş gönderilerinde dile getirdiği itirazlar | `pazarlama:satis-destegi` (rakip kartı), `pazarlama:musteri-arastirmasi` | (yok; İzleme moduyla yenile) |
-| Hızlı, iyi işleyen bir satış süreci (3. aşama) | `pazarlama:satis-destegi`, `pazarlama:gelir-operasyonlari`* | (yok; tek seferlik yapım) |
+| Hızlı, iyi işleyen bir satış süreci (3. aşama) | `pazarlama:satis-destegi`, `pazarlama:gelir-operasyonlari` | (yok; tek seferlik yapım) |
 | Büyümeden önce gelen bir konumlandırma kayması (5. aşama) | Konumlandırma için `pazarlama:urun-pazarlama`, ana sayfa için `pazarlama:metin-yazarligi` | İddia kayması döngüsü (claim-drift loop) |
 | Bülten, podcast veya YouTube sponsorlukları (5. aşama) | `pazarlama:etkileyici-pazarlama` | Üretici keşif döngüsü (creator-scouting loop) |
 | Kupon veya ömür boyu anlaşma dağıtımı (5. aşama) | `pazarlama:teklif-tasarimi` | (yok; tek seferlik test) |

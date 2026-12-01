@@ -430,7 +430,7 @@ Her platform için ayrı API yerine birkaç reklam hesabını tek bağlantıdan 
 - **`pazarlama:yapisal-veri`**: ürün yapısal verisi ve Merchant Center feed alanları
 - **`pazarlama:sms-ve-whatsapp`**: WhatsApp'a tıklatan reklamlardan sonraki mesajlaşma kuralları
 - **`pazarlama:pazaryeri-listeleme`** (Türkiye'ye özel skill): pazaryeri ürün kartı ve marj hesabı
-- **`pazarlama:gelir-operasyonlari`** (henüz yayımlanmadıysa orijinal paketteki `revops`): hesap bazlı pazarlamanın CRM tarafı; lead puanlama, yönlendirme, çevrimdışı dönüşüm döngüsü
+- **`pazarlama:gelir-operasyonlari`**: hesap bazlı pazarlamanın CRM tarafı; lead puanlama, yönlendirme, çevrimdışı dönüşüm döngüsü
 - **`pazarlama:musteri-arastirmasi`**, **`pazarlama:rakip-profili`**: reklam metnini ve açıları besleyen müşteri sesi ve rakip dosyaları
 - **`pazarlama:etkileyici-pazarlama`**: ortaklık reklamları için üretici programı
 - **`pazarlama:pazarlama-mevzuati`**: reklam, etkileyici, indirim, KVKK ve rakip markası kuralları

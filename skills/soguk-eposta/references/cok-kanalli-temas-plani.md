@@ -42,7 +42,7 @@ Katmanlar `pazarlama:musteri-adayi-bulma` skill'inin sinyal oyunları referansı
 5. **En fazla 4-7 e-posta ve 3 LinkedIn mesajı.** Daha fazla temas yanlış teklifi kurtarmaz.
 6. **Temasları günlere yay.** Sesli mesaj ve onu özetleyen e-posta dışında aynı gün iki kanal kullanma.
 
-Çoğu dizi aracı yalnız kendi kanallarını düzenler. E-posta, LinkedIn ve aramalar farklı araçlarda yürüyorsa onları ortak bir durum kaydıyla (CRM veya kişiye göre anahtarlanmış basit bir tablo) ve herhangi bir cevap geldiğinde bütün dizileri durduran webhook'larla bağla. CRM kurulumu: `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`).
+Çoğu dizi aracı yalnız kendi kanallarını düzenler. E-posta, LinkedIn ve aramalar farklı araçlarda yürüyorsa onları ortak bir durum kaydıyla (CRM veya kişiye göre anahtarlanmış basit bir tablo) ve herhangi bir cevap geldiğinde bütün dizileri durduran webhook'larla bağla. CRM kurulumu: `pazarlama:gelir-operasyonlari`.
 
 ## Aramalar
 

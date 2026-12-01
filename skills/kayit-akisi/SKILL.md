@@ -452,7 +452,7 @@ Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 ## Zenginleştirme ve satış destekli yönlendirme
 
-Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Hesap açılışını zenginleştirme verisinin gelmesine bağlama: zaman aşımı veya belirsiz bir şirket eşleşmesi, kaydın sessizce reddedilmesine dönüşmemeli.
+Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari`. Hesap açılışını zenginleştirme verisinin gelmesine bağlama: zaman aşımı veya belirsiz bir şirket eşleşmesi, kaydın sessizce reddedilmesine dönüşmemeli.
 
 ## İlgili skill'ler
 

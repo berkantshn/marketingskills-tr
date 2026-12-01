@@ -72,7 +72,7 @@ Bu rehberi hedef franchise satarak büyüyorsa yükle: franchise şubeleri olan 
 | Yatırımcı web semineri ve tanışma günü programı | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
 | Şube ekonomisi etrafında kurulan franchise geliştirme sitesi (kanıtlı iddialarla) | `pazarlama:metin-yazarligi`, `pazarlama:donusum-optimizasyonu` |
 | Franchise alanlar için yerel pazarlama el kitabı ve şablonlar | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:reklam-kreatifi` |
-| Satış başına maliyeti izlenen aracı ve portal kanalı | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:atif-modeli` |
+| Satış başına maliyeti izlenen aracı ve portal kanalı | `pazarlama:gelir-operasyonlari`, `pazarlama:atif-modeli` |
 | Yeni yatırımcılar için franchise alan tavsiye programı | `pazarlama:tavsiye-programi` |
 | Şubeler arası yorum tutarlılığı programı | `pazarlama:tavsiye-programi`, `pazarlama:sosyal-medya` |
 

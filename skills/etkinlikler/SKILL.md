@@ -80,7 +80,7 @@ Etkinliğin kendisi etkinlik pazarlamasının en küçük parçasıdır. Her bi�
 
 - **24-48 saat penceresi.** Konuşma sıcakken, gerçekten konuşulana atıfla takip et. Her geciken gün cevap oranını belirgin biçimde düşürür (orijinal pakete göre kabaca yarıya; bu bir yasa değil yön gösteren bir gözlemdir, ama düşüş gerçek ve hızlıdır).
 - Takibi kademelendir: sıcak görüşmelere kişisel not ve somut sonraki adım; ılık olanlara söyledikleri soruna bağlı tek bir faydalı içerik; konuşma olmadan yalnız taranmış kartlara en fazla tek hafif temas, çoğu zaman hiç. Seni hatırlamayan insanlara toplu dizi göndererek alan adının itibarını yakma. Türkiye'de bu kademenin bir de hukuki ayağı var: tanıtım içeren takip iletisi için ya alıcının ticari ileti onayı ya da açıkça tacir veya esnaf istisnası gerekir; yalnız taranmış yaka kartı bunlardan birini kendiliğinden sağlamaz (aşağıdaki "Türkiye'de etkinliğin hukuki ayakları").
-- Sistemlere aktar: etkinlik kaynağıyla etiketlenmiş CRM kaydı (`pazarlama:gelir-operasyonlari`, henüz yayımlanmadıysa orijinal paketteki `revops`), "şimdi değil" diyenler için besleme akışı (`pazarlama:eposta-akislari`).
+- Sistemlere aktar: etkinlik kaynağıyla etiketlenmiş CRM kaydı (`pazarlama:gelir-operasyonlari`), "şimdi değil" diyenler için besleme akışı (`pazarlama:eposta-akislari`).
 
 ## Düzenleyen olarak: işe uygun biçimi seç
 
@@ -182,7 +182,7 @@ Hepsinin ayrıntısı ve kaynağı `pazarlama:pazarlama-mevzuati` skill'indedir;
 | Kayıt gerektiren tekrar yayın ve etkinlik içeriğinin lead mıknatısına dönüşmesi | `pazarlama:lead-miknatisi` |
 | Hatırlatma ve takip e-postaları, SMS hatırlatmaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Etkinlik öncesi görüşme ayarlamak için soğuk erişim | `pazarlama:soguk-eposta` |
-| Etkinlik lead'lerinin yönlendirilmesi, puanlanması, kaynak etiketi | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
+| Etkinlik lead'lerinin yönlendirilmesi, puanlanması, kaynak etiketi | `pazarlama:gelir-operasyonlari` |
 | Etkinlik sonrası satış takibi ve materyalleri | `pazarlama:satis-destegi` |
 | Çok temaslı etkinlik etkisini dürüst ölçmek | `pazarlama:atif-modeli` |
 | Kayıt sayfası metni | `pazarlama:metin-yazarligi` |

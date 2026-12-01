@@ -156,7 +156,7 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 - **Fatura bilgilerini iste:** müşterinin ticaret unvanı, vergi dairesi, vergi kimlik numarası (şahıs işletmesinde T.C. kimlik numarası), fatura adresi ve faturanın gönderileceği e-posta. Bunları teklifte değil onay aşamasında iste; teklif belgesinde gereksiz kişisel veri dolaşmasın.
 - **e-Fatura mı e-Arşiv mi:** Faturanın hangi türde düzenleneceğini iki tarafın e-belge durumu ve mevzuat belirler; bunu muhasebe ve mali müşavir netleştirir. Teklife yalnız "faturanız [e-Fatura / e-Arşiv] olarak düzenlenecektir" notunu yaz. Gelir İdaresi Başkanlığı'nın e-belge sitesi e-Fatura ve e-Arşiv için mevzuat, kılavuz ve kayıtlı kullanıcılar listesine bağlantı verir: https://ebelge.gib.gov.tr (2026-12-01'de bakıldı). Geçiş eşikleri ve zorunluluklar bu pakette doğrulanmadı (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "e-Fatura ve e-Arşiv zorunlulukları").
 - **Fatura ile teklif tutarlı olsun.** Kalem adları, KDV gösterimi ve tutarlar teklifle aynı kalırsa satın alma ve mali işler faturayı hızlı onaylar; uyumsuzluk ödemeyi geciktirir.
-- **Muhasebe entegrasyonu** soruluyorsa yalnız gerçekten var olan entegrasyonu yaz. Türkiye'deki CRM ve muhasebe entegrasyonları: `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`).
+- **Muhasebe entegrasyonu** soruluyorsa yalnız gerçekten var olan entegrasyonu yaz. Türkiye'deki CRM ve muhasebe entegrasyonları: `pazarlama:gelir-operasyonlari`.
 
 ---
 

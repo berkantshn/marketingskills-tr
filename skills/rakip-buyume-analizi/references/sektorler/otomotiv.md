@@ -72,7 +72,7 @@ Bu rehberi bayiler ve bayi grupları, otomobil üreticileri ve distribütörler,
 | Taktik | Hangi skill'le |
 |---|---|
 | Yerel alışveriş aramalarında sıralanan model, donanım ve şehir sayfa aileleri | `pazarlama:programatik-seo` |
-| Arama, SMS, WhatsApp ve e-postada hızlı müşteri adayı yanıt süreci | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`), `pazarlama:sms-ve-whatsapp` |
+| Arama, SMS, WhatsApp ve e-postada hızlı müşteri adayı yanıt süreci | `pazarlama:gelir-operasyonlari`, `pazarlama:sms-ve-whatsapp` |
 | Sahipleri geri getiren servis hatırlatmaları ve kampanyaları | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Satış ve servis sonrası yorum isteği | `pazarlama:tavsiye-programi` |
 | Araç sahibi tavsiye programı | `pazarlama:tavsiye-programi` |

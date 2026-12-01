@@ -58,7 +58,7 @@ Kabul edilen alanları kaynağıyla birleştir; doğrulanmış CRM verisinin üz
 
 Satır kimliği, eksik alan, sağlayıcı sırası, kabul kuralı, önbellek kararı, kaynak ve tarih, sonuç, doğrulama durumu, maliyet ve çözülmeme nedeni sütunları olan bir tablo teslim et. Kabul edilmiş alan ve doğrulanmış kişi başına maliyeti, önbellek yeniden kullanımını, eşleşme yok oranını, geçersiz eşleşme oranını ve örneklemle ölçülen doğruluğu izle. Gerçekte ölçülen tasarrufu raporla; önbellek belirli bir azalmayı garanti etmez.
 
-Geniş bir çalışmadan önce temsilci satırlarla dene: taze isabet, süresi dolmuş isabet, gerçek eşleşme yok, belirsiz şirket, sağlayıcı hatası ve yinelenen girdi. Aynı kabul kuralı ve bütçeyle tek sağlayıcılı bir kontrol grubuyla karşılaştır. Nitelendirilmiş satırları ancak iletişim doğrulamasından sonra `pazarlama:soguk-eposta` aşamasına ver; canlı form başvurularının yönlendirilmesi için `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`).
+Geniş bir çalışmadan önce temsilci satırlarla dene: taze isabet, süresi dolmuş isabet, gerçek eşleşme yok, belirsiz şirket, sağlayıcı hatası ve yinelenen girdi. Aynı kabul kuralı ve bütçeyle tek sağlayıcılı bir kontrol grubuyla karşılaştır. Nitelendirilmiş satırları ancak iletişim doğrulamasından sonra `pazarlama:soguk-eposta` aşamasına ver; canlı form başvurularının yönlendirilmesi için `pazarlama:gelir-operasyonlari`.
 
 **Türkiye notu:** Sıralı sorgudaki sağlayıcıların çoğu yurt dışında çalışır; kişileri bu araçlarla zenginleştirmek yurt dışına aktarım sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
 
