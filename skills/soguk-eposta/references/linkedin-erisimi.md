@@ -82,7 +82,7 @@ Ana skill'deki ses ve yapay zekâ kokusu kuralları burada daha da güçlü geç
 
 Orijinal pakete göre LinkedIn bireysel kullanıcıları kısıtlamaktan araç şirketlerine karşı harekete geçmeye geçti: 2025'te Apollo ve Seamless'ın, Mart 2026'da HeyReach'in şirket sayfalarını kaldırdı ve kazıma yapan şirketlere dava açtı. Bu olaylar bu çalışmada resmî kaynaktan doğrulanmadı.
 
-Kazıma ve otomasyonun KVKK boyutu (profil verisini toplamak, saklamak, yurt dışındaki araca aktarmak) ayrıca değerlendirilir; bkz. [ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md) ve `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`).
+Kazıma ve otomasyonun KVKK boyutu (profil verisini toplamak, saklamak, yurt dışındaki araca aktarmak) ayrıca değerlendirilir; bkz. [ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md) ve `pazarlama:musteri-adayi-bulma`.
 
 Kararı bilinçli ver:
 

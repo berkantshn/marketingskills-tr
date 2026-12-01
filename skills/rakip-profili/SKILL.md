@@ -355,7 +355,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 |---|---|
 | Profillerden karşılaştırma ve "X alternatifi" sayfaları yapmak | `pazarlama:karsilastirma-sayfalari` |
 | Bir rakibin nasıl büyüdüğünün tarihli incelemesi, hangi hamlelerin büyümeyle örtüştüğü, kopyalanacak oyunlar | `pazarlama:rakip-buyume-analizi` |
-| Satış için geniş hedef müşteri listesi kurmak (bu skill belirli rakipleri derin inceler; o ilk listeyi kurar) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Satış için geniş hedef müşteri listesi kurmak (bu skill belirli rakipleri derin inceler; o ilk listeyi kurar) | `pazarlama:musteri-adayi-bulma` |
 | Yorumları ve topluluk sesini derinlemesine kazmak | `pazarlama:musteri-arastirmasi` |
 | Rakiplerin içerik boşluklarından kendi içerik planını yapmak | `pazarlama:icerik-stratejisi` |
 | Kendi siteni rakiplere göre denetlemek | `pazarlama:seo-denetimi` |

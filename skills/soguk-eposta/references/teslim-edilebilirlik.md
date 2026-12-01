@@ -78,7 +78,7 @@ Isındırma ağları yeni kutulara hâlâ yardım eder, ama tek etkileşimi ıs�
 Geri dönen e-posta, bir alan adına zarar vermenin en hızlı yoludur. Orijinal pakete göre kampanya başına %2'nin altında tut; %1'in altı en iyiler arasındadır. Birkaç yüzdelik geri dönüş görülen tek bir gün Google'da incelemeyi tetikleyebilir.
 
 - Her listeyi yüklemeden önce doğrula; yaklaşık bir haftadan eski her şeyi yeniden doğrula.
-- Her adresi kabul eden (catch-all) alan adları için bir kural belirle; ayrıntı `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) skill'inin kaynak bulma ve zenginleştirme referansında.
+- Her adresi kabul eden (catch-all) alan adları için bir kural belirle; ayrıntı `pazarlama:musteri-adayi-bulma` skill'inin kaynak bulma ve zenginleştirme referansında.
 - Geri dönüş oranı %2'yi geçen kampanyayı otomatik durdur.
 - Doğrulama araçlarına liste yüklemek de kişisel veri işleme ve çoğu zaman yurt dışına aktarımdır ([ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md)).
 

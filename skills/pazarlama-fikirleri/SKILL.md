@@ -249,7 +249,7 @@ Kampanya fikirleri (77, 80, 84) Türkiye takvimine göre planlanır: Ramazan ve 
 | Basın ve halkla ilişkiler (59, 73-76) | `pazarlama:halkla-iliskiler` |
 | Dizinler ve lansman platformları (82, 128) | `pazarlama:dizin-kayitlari` |
 | Tekrarlanan büyüme döngüleri | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
-| Hedef hesap listesi ve doğrudan posta hedefleri (121) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Hedef hesap listesi ve doğrudan posta hedefleri (121) | `pazarlama:musteri-adayi-bulma` |
 | Uygulama mağazası (124) | `pazarlama:uygulama-magazasi` |
 | Pazaryeri ürün kartı ve kârlılık (125) | `pazarlama:pazaryeri-listeleme` |
 | KVKK, İYS, çekiliş izni, indirim, karşılaştırmalı reklam, etkileyici etiketi, telif ve marka, düzenlenmiş sektörler | `pazarlama:pazarlama-mevzuati` |

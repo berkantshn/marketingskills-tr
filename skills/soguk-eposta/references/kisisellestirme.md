@@ -39,7 +39,7 @@ O kişi hakkında, çözdüğün sorunla bağlantılı, somut ve güncel gözlem
 | Şirket haberleri | Google Haberler, KAP (halka açık şirketler), basın bültenleri, Ticaret Sicili Gazetesi | "Yeni fabrika yatırımınızı okudum. Ekipleri birleştirmek genelde Y sorununu doğurur" |
 | Pazaryeri mağazası | Trendyol, Hepsiburada, n11, Amazon.com.tr mağaza sayfaları | "Hepsiburada'da da mağaza açtığınızı gördüm" |
 | Fuar ve etkinlik | Fuar katılımcı listeleri, konuşmacı programları | "Fuarda standınıza uğradım" (yalnız gerçekten uğradıysan) |
-| İhale | EKAP ve kamu ihale ilanları (kamuya satanlar için) | Kamu ihalesine özgü kurallar için `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| İhale | EKAP ve kamu ihale ilanları (kamuya satanlar için) | Kamu ihalesine özgü kurallar için `pazarlama:musteri-adayi-bulma` |
 | Podcast ve konuşmalar | YouTube, podcast'ler, etkinlik videoları | "X konusundaki konuşmanızı izledim" |
 | Site değişiklikleri | Elle inceleme | "Yeni fiyat sayfanız dikkatimi çekti. Nasıl dönüştürdüğünü merak ediyorum" |
 
@@ -95,4 +95,4 @@ Ajanlar 4. düzey araştırmayı ölçekte ucuzlatır; uydurma kişiselleştirme
 - **Göndermeden önce gözden geçir:** 1. katmanın hepsini ve 2. katmandan bir örneklemi.
 - Yapay zekâ çıktısında Türkçe yapay zekâ kokularını ayıkla (`pazarlama:metin-yazarligi` → `references/yapay-zeka-kokusu.md`).
 
-Tam araştırma kuralları ve hesap özeti şablonu `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) skill'inin hesap araştırması referansında.
+Tam araştırma kuralları ve hesap özeti şablonu `pazarlama:musteri-adayi-bulma` skill'inin hesap araştırması referansında.

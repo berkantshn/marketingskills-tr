@@ -64,7 +64,7 @@ Bir şey istemeden önce işin belirli bir parçasını ver. Satılan şey gör�
 
 Ürün kullanımı olmayan hesaplar için varsayılan oyun: segmentin bilinen bir sorunuyla aç, onu anladığını kanıtla ve küçük bir şey teklif et.
 
-**Tetikleyici:** `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) skill'inin sinyal oyunları referansından bir sinyal ya da sıkı tanımlanmış bir segment.
+**Tetikleyici:** `pazarlama:musteri-adayi-bulma` skill'inin sinyal oyunları referansından bir sinyal ya da sıkı tanımlanmış bir segment.
 
 **Toplantıdan küçük bir şey teklif et:** işin bir örneği (listelerinin bir kısmını doğrulamak, tek bir sayfayı denetlemek, tek bir ölçütü kıyaslamak), ilgili bir kaynak veya muhtemelen sordukları bir soruya hızlı bir cevap.
 

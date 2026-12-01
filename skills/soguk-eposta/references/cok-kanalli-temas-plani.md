@@ -12,7 +12,7 @@ Telefon ve SMS de ticari elektronik ileti kanallarıdır; tacir/esnaf istisnası
 | 2. katman (bire az) | E-posta ve LinkedIn; en uygun hesaplarda telefon |
 | 3. katman (bire çok) | E-posta; LinkedIn yalnız otomasyon riski olmadan yapılabiliyorsa |
 
-Katmanlar `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) skill'inin sinyal oyunları referansında tanımlanır.
+Katmanlar `pazarlama:musteri-adayi-bulma` skill'inin sinyal oyunları referansında tanımlanır.
 
 ## 21 günlük 1. katman planı
 
@@ -36,7 +36,7 @@ Katmanlar `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal pak
 ## Her planı ayakta tutan kurallar
 
 1. **Herhangi bir kanaldan gelen cevap bütün kanalları durdurur.** LinkedIn'den cevap veren kişiye ertesi sabah 3. e-posta gitmemeli. Bunun için her temastan önce kontrol edilen, kimin cevap verdiğini gösteren tek bir ortak kayıt gerekir.
-2. **Bir kanaldaki ret bütün kanallarda rettir.** Engel listesini e-posta, LinkedIn adresi ve telefon birlikte anahtar olacak biçimde tut; reddi İYS'ye bildir. Ayrıntı `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) skill'inin kaynak bulma ve zenginleştirme referansında.
+2. **Bir kanaldaki ret bütün kanallarda rettir.** Engel listesini e-posta, LinkedIn adresi ve telefon birlikte anahtar olacak biçimde tut; reddi İYS'ye bildir. Ayrıntı `pazarlama:musteri-adayi-bulma` skill'inin kaynak bulma ve zenginleştirme referansında.
 3. **Bir hesapta aynı anda tek gönderen.** Aynı şirkete iki temsilcinin veya bir temsilciyle bir ajanın dizi göndermesi dağınık görünür ve rahatsızlığı ikiye katlar.
 4. **Her temas bir öncekine değinir** ("Salı günü bıraktığım sesli mesajın devamı olarak"), ama tek başına da anlaşılır.
 5. **En fazla 4-7 e-posta ve 3 LinkedIn mesajı.** Daha fazla temas yanlış teklifi kurtarmaz.

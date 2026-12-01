@@ -71,12 +71,12 @@ Bu rehberi bakanlıklara, kamu kurumlarına, belediyelere, okullara ve diğer ka
 
 | Taktik | Hangi skill'le |
 |---|---|
-| Bir katalog kaydı veya çerçeve anlaşma kazanmak, sonra o yolu uygun her alıcıya pazarlamak | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Bir katalog kaydı veya çerçeve anlaşma kazanmak, sonra o yolu uygun her alıcıya pazarlamak | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:musteri-adayi-bulma` |
 | Yetkililerin anlattığı, izinli başarı hikâyeleri | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:halkla-iliskiler` |
 | Kurum türüne, ile ve kullanım durumuna göre sayfalar | `pazarlama:programatik-seo` |
 | Yöneticiler için web seminerleri ve meslektaş panelleri | `pazarlama:etkinlikler` |
 | Alıcının ödeme yapmasına yardım eden hibe ve fon rehberleri | `pazarlama:lead-miknatisi`, `pazarlama:icerik-stratejisi` |
-| İhale sonuçlarından ve sona eren sözleşmelerden kurulan hesap listeleri | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` |
+| İhale sonuçlarından ve sona eren sözleşmelerden kurulan hesap listeleri | `pazarlama:musteri-adayi-bulma`, `pazarlama:soguk-eposta` |
 | Satın alma yolu başına "Nasıl satın alınır" sayfası | `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi` |
 
 ## Sorulacak ölçütler

@@ -1,6 +1,6 @@
 ---
 name: soguk-eposta
-description: "B2B soğuk e-posta ve giden erişim (cold outreach, outbound): tanımadığın şirketlere ilk e-posta, takip dizisi, konu satırı, LinkedIn bağlantı notu ve mesajı, çok kanallı temas planı, gelen cevapları toplantıya çevirme; açılış cümlesi veya yazma nedeni işe yarıyor mu, neden kimse cevap vermiyor. Gönderim alan adı, SPF/DKIM/DMARC, ısındırma (warm-up), Gmail/Yahoo kuralları, liste doğrulama. Türkiye için: ticari elektronik ileti, tacir/esnaf istisnası, İYS kaydı ve ret hakkı, KVKK; siz hitabıyla kısa, yapay zekâ kokmayan Türkçe şablonlar. 'Soğuk e-posta yaz', 'kimse cevap vermiyor', 'takip maili', 'LinkedIn'den nasıl yazayım', 'mailler spama düşüyor', 'cold email' gibi isteklerde tetiklenir. Liste ve araştırma için pazarlama:musteri-adayi-bulma (henüz yayımlanmadıysa orijinal paketteki `prospecting`), izinli otomatik akışlar için pazarlama:eposta-akislari."
+description: "B2B soğuk e-posta ve giden erişim (cold outreach, outbound): tanımadığın şirketlere ilk e-posta, takip dizisi, konu satırı, LinkedIn bağlantı notu ve mesajı, çok kanallı temas planı, gelen cevapları toplantıya çevirme; açılış cümlesi veya yazma nedeni işe yarıyor mu, neden kimse cevap vermiyor. Gönderim alan adı, SPF/DKIM/DMARC, ısındırma (warm-up), Gmail/Yahoo kuralları, liste doğrulama. Türkiye için: ticari elektronik ileti, tacir/esnaf istisnası, İYS kaydı ve ret hakkı, KVKK; siz hitabıyla kısa, yapay zekâ kokmayan Türkçe şablonlar. 'Soğuk e-posta yaz', 'kimse cevap vermiyor', 'takip maili', 'LinkedIn'den nasıl yazayım', 'mailler spama düşüyor', 'cold email' gibi isteklerde tetiklenir. Liste ve araştırma için pazarlama:musteri-adayi-bulma, izinli otomatik akışlar için pazarlama:eposta-akislari."
 metadata:
   version: 1.0.0
   upstream_skill: cold-email
@@ -149,7 +149,7 @@ Metin ancak gelen kutusuna ulaşırsa bir işe yarar. İlk gönderimden önce:
 - **Ayrı gönderim alan adı:** Soğuk e-postayı ana alan adından gönderme. Açıkça sana ait olduğu anlaşılan ikinci bir alan adı kullan; SPF, DKIM ve DMARC kur, posta kutularını birkaç hafta ısındır. Ayrı alan adının amacı itibarı korumaktır; kimliği gizlemek veya kuralları atlatmak için kullanılmaz.
 - **Listeyi doğrula** ve geri dönen e-posta (bounce) oranını düşük tut.
 - **Açılma ve tıklama takibini kapat.** Cevapları ölç.
-- **Yurt dışına gönderiyorsan** hedef ülkenin kuralına bak. Orijinal pakete göre Almanya ve İtalya B2B dâhil önceden rıza ister, Birleşik Krallık ise şahıs işletmelerine rızasız göndermeye izin vermez. Bu skill yabancı mevzuatı doğrulamaz; ayrıntı `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) uyum referansında ve hukukçunda.
+- **Yurt dışına gönderiyorsan** hedef ülkenin kuralına bak. Orijinal pakete göre Almanya ve İtalya B2B dâhil önceden rıza ister, Birleşik Krallık ise şahıs işletmelerine rızasız göndermeye izin vermez. Bu skill yabancı mevzuatı doğrulamaz; ayrıntı `pazarlama:musteri-adayi-bulma` uyum referansında ve hukukçunda.
 
 Alan adı ve posta kutusu hesabı, Google, Yahoo ve Microsoft kuralları (resmî belgeleriyle), izleme ve zarar durdurma eşikleri: [references/teslim-edilebilirlik.md](references/teslim-edilebilirlik.md).
 
@@ -255,7 +255,7 @@ Türkiye notları:
 
 | İş | Skill |
 |---|---|
-| Aday listesi, sinyaller, zenginleştirme, doğrulama, hesap araştırması (soğuk e-postadan önceki adım) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Aday listesi, sinyaller, zenginleştirme, doğrulama, hesap araştırması (soğuk e-postadan önceki adım) | `pazarlama:musteri-adayi-bulma` |
 | Arama senaryoları, sesli mesaj, satış aşamasındaki itirazlar, teklif ve sunum | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
 | Lead puanlama, yönlendirme, satış hunisi, CRM ve giden satış aşama modeli | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
 | İzinli otomatik e-posta akışları (hoş geldin, besleme, geri kazanım) | `pazarlama:eposta-akislari` |

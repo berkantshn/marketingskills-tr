@@ -570,7 +570,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 121. **Gerilla pazarlama** (Guerrilla Marketing): Beklenmedik yerlerde, düşük maliyetli, sıra dışı pazarlama. Ayrıntılı inceleme: doğrudan posta için üç kural (ilgi, ilişki, isabetli hedefleme), yatırım getirisi disiplini ve vaka kütüphanesi [gerilla-pazarlama.md](gerilla-pazarlama.md) dosyasında.
      - Durum: **Uyarlanarak uygulanabilir.** Kargo ve kuryeyle hediye gönderimi Türkiye'de kolaydır; alıcının adres bilgisinin kaynağı ve kamusal alan izinleri ayrıntılı dosyada.
-     - Skill: `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`)
+     - Skill: `pazarlama:musteri-adayi-bulma`
 
 122. **Mizah pazarlaması** (Humor Marketing): Öne çıkmak ve akılda kalmak için mizah kullan.
      - Durum: **Uyarlanarak uygulanabilir.** Türkçe mizah yerel göndermelerle güçlenir; dinî ve millî değerler, siyaset, afet ve anma günleri üzerinden mizah ciddi itibar riski taşır. Millî bayramlarda ve anma günlerinde ticari içerikle ilgili açık soru teyit listesindedir: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`.

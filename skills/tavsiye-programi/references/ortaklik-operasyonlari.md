@@ -1,6 +1,6 @@
 # Satış Ortaklığı Programını İşletmek
 
-Bu dosyayı, müşterinin "arkadaşını davet et" döngüsü yerine komisyonla çalışan ortakları bulmak ve yönetmek için yükle. Takip ve araç seçimi `ortaklik-programlari.md` dosyasında kalır; içerik üreticisi sponsorluğu ve kitle/içerik denetimi `pazarlama:etkileyici-pazarlama` skill'ine aittir. Uygun ortakları aday araştırmasıyla bul (`pazarlama:musteri-adayi-bulma`, henüz yayımlanmadıysa orijinal paketteki `prospecting`), sonra ekonomi, aktifleştirme, koşullar ve mutabakat için bu rehberi kullan.
+Bu dosyayı, müşterinin "arkadaşını davet et" döngüsü yerine komisyonla çalışan ortakları bulmak ve yönetmek için yükle. Takip ve araç seçimi `ortaklik-programlari.md` dosyasında kalır; içerik üreticisi sponsorluğu ve kitle/içerik denetimi `pazarlama:etkileyici-pazarlama` skill'ine aittir. Uygun ortakları aday araştırmasıyla bul (`pazarlama:musteri-adayi-bulma`), sonra ekonomi, aktifleştirme, koşullar ve mutabakat için bu rehberi kullan.
 
 ## 1. Oran teklif etmeden önce ekonomiyi kontrol et
 

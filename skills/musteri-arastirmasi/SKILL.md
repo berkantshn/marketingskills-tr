@@ -384,7 +384,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Pazaryeri ürün kartını yorum ve sorularla iyileştirmek | `pazarlama:pazaryeri-listeleme` |
 | Uygulama mağazası sayfası ve yorum yönetimi | `pazarlama:uygulama-magazasi` |
 | Acı ve tetikleyici araştırmasıyla soğuk e-posta | `pazarlama:soguk-eposta` |
-| Araştırmayı giden satış için ideal müşteri profiline çevirmek | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Araştırmayı giden satış için ideal müşteri profiline çevirmek | `pazarlama:musteri-adayi-bulma` |
 | Bulunan konulardan içerik planlamak | `pazarlama:icerik-stratejisi` |
 | Sürekli sosyal dinleme kurmak | `pazarlama:sosyal-medya` |
 | Araştırmadan çıkan bir varsayımı test etmek | `pazarlama:ab-testi` |
