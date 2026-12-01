@@ -20,7 +20,7 @@ Kurallar:
 | **Teknoloji altyapısı (SaaS dalı)** | Şirketin iş ilanları, sitesindeki entegrasyon ve alt işleyen (alt yüklenici) sayfaları | BuiltWith, Wappalyzer | |
 | **Yatırım sinyali (SaaS dalı)** | Girişim haberleri ve veri tabanları (Webrazzi, Startups.watch gibi), halka açıksa KAP | Crunchbase, Pitchbook | Türk girişimlerinde global veri tabanlarının kapsamı sınırlı olabilir |
 | **Büyük ve halka açık şirketler** | KAP | — | Finansal rapor ve özel durum açıklamaları |
-| **Kamu alımları** | EKAP ihale arama | — | Kamuya satanlar için; sinyal olarak kullanımı ilgili referans dosyasında |
+| **Kamu alımları** | EKAP ihale arama | — | Kamuya satanlar ve ihaleyi kazanan yüklenicilere satanlar için; sinyal olarak kullanımı [sinyal-oyunlari.md](sinyal-oyunlari.md) dosyasında |
 | **E-posta deseni bulma** | Şirketin sitesinde yayımlanan adresler | Hunter, Snov, Apollo | Tahmin her zaman doğrulama ile biter; KVKK temkini |
 | **E-posta doğrulama** | — | Truelist, Hunter, NeverBounce, ZeroBounce | Erişim listesine eklemeden önce her zaman |
 | **Ziyaretçi tanımlama (sıcak ilgi)** | — | RB2B, Warmly, Vector, Ploy | KVKK açısından belirsiz; [uyum-ve-kvkk.md](uyum-ve-kvkk.md) bölüm 4 |
@@ -70,11 +70,11 @@ Fuara katılım, şirketin o sektörde para ve zaman harcadığını gösterir. 
 
 Google'ın kurallarına göre İşletme Profili, müşterilerin ziyaret edebileceği fiziksel bir konumu olan veya müşterilere bulundukları yerde hizmet veren işletmeler içindir; sanal ofisler uygun değildir (https://support.google.com/business/answer/3038177?hl=tr). Bu yüzden profil, yerel işletmenin fiziksel olarak faaliyet gösterdiğine dair iyi bir işarettir; puan, yorum sayısı, çalışma saatleri ve web sitesi bağlantısı ise nitelendirmede kullanılır.
 
-Haritalar'ı elle keşif için kullan, toplu çıkarım yapma; programlı erişim için Places API koşulları ([uyum-ve-kvkk.md](uyum-ve-kvkk.md) bölüm 5). Yerel işletme dalının ayrıntıları ilgili referans dosyasındadır.
+Haritalar'ı elle keşif için kullan, toplu çıkarım yapma; programlı erişim için Places API koşulları ([uyum-ve-kvkk.md](uyum-ve-kvkk.md) bölüm 5). Yerel işletme dalının ayrıntıları [yerel-isletme-aday-bulma.md](yerel-isletme-aday-bulma.md) dosyasındadır.
 
 ### EKAP (kamu ihaleleri)
 
-Kamu İhale Kurumu'nun sitesi Elektronik Kamu Alımları Platformu için "İhale Arama" bağlantısı verir (https://www.kik.gov.tr/ → https://ekapv2.kik.gov.tr/ekap/search, 2026-12-01'de bakıldı). Kamuya satan işletmeler için hangi kurumun neyi, ne zaman aldığını gösterir. İhale ilanlarını satın alma sinyali olarak kullanmak ilgili referans dosyasında anlatılır.
+Kamu İhale Kurumu'nun sitesi Elektronik Kamu Alımları Platformu için "İhale Arama" bağlantısı verir (https://www.kik.gov.tr/ → https://ekapv2.kik.gov.tr/ekap/search, 2026-12-01'de bakıldı). Kamuya satan işletmeler için hangi kurumun neyi, ne zaman aldığını gösterir. İhale ve sonuç ilanlarını satın alma sinyali olarak kullanmak [sinyal-oyunlari.md](sinyal-oyunlari.md) dosyasında anlatılır.
 
 ### LinkedIn
 
@@ -82,7 +82,7 @@ Türkiye'de B2B karar vericilerin en çok bulunduğu yer. Elle araştırma (şir
 
 ### İş ilanları
 
-Kariyer.net gibi iş ilanı siteleri, LinkedIn iş ilanları ve şirketin kendi kariyer sayfası. İlan, şirketin bir ihtiyacı kabul etmesidir: hangi rolü aradığı, hangi araçları kullandığı, hangi şehre açıldığı. İlanı açan kişinin adını listeye alma. Sinyal olarak kullanımı ilgili referans dosyasında.
+Kariyer.net gibi iş ilanı siteleri, LinkedIn iş ilanları ve şirketin kendi kariyer sayfası. İlan, şirketin bir ihtiyacı kabul etmesidir: hangi rolü aradığı, hangi araçları kullandığı, hangi şehre açıldığı. İlanı açan kişinin adını listeye alma. Sinyal olarak kullanımı [sinyal-oyunlari.md](sinyal-oyunlari.md) dosyasında.
 
 ### Pazaryeri mağaza sayfaları
 

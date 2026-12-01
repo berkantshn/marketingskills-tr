@@ -60,9 +60,10 @@ Kullanıcı karma bir hareket tarif ederse ("aynı zamanda SaaS olan KOBİ'ler")
 Dallara özgü ayrıntılar:
 
 - **B2B** → [references/b2b-aday-bulma.md](references/b2b-aday-bulma.md)
-- **SaaS** → ilgili referans dosyası (bu dosyanın Türkçe uyarlaması hazırlanıyor; o zamana kadar orijinal paketteki `saas-prospecting.md`)
-- **Yerel işletme** → ilgili referans dosyası (o zamana kadar orijinal paketteki `local-prospecting.md`)
-- **Talep sinyali** (ilk müşterileri bulmak) → ilgili referans dosyası (o zamana kadar orijinal paketteki `demand-signals.md`)
+- **SaaS** → [references/saas-aday-bulma.md](references/saas-aday-bulma.md)
+- **Yerel işletme** → [references/yerel-isletme-aday-bulma.md](references/yerel-isletme-aday-bulma.md)
+- **Talep sinyali** (ilk müşterileri bulmak) → [references/talep-sinyalleri.md](references/talep-sinyalleri.md)
+- **Bütün dallarda sinyaller** (Türkiye'deki satın alma sinyalleri, tazelik pencereleri, açık oyunları, sıcak yollar) → [references/sinyal-oyunlari.md](references/sinyal-oyunlari.md)
 
 ---
 
@@ -75,7 +76,7 @@ Her aday bulma çalışması aynı beş aşamayı izler. Araçlar ve nitelendirm
 Varsa işletme bağlamı dosyasından al. Yoksa şunları topla:
 
 1. **Şirket uyumu:** sektör (gerekirse NACE kodu), şirket ölçeği, ciro aralığı, il ve bölge, iş modeli, şirket türü
-2. **Teknoloji uyumu** (SaaS dalı): zaten kullandıkları araçlar, eksik olanlar (site etiketleri, iş ilanları, şirketin alt işleyenler sayfası; ayrıntı ilgili referans dosyasında)
+2. **Teknoloji uyumu** (SaaS dalı): zaten kullandıkları araçlar, eksik olanlar (site etiketleri, iş ilanları, şirketin alt işleyenler sayfası; ayrıntı [references/saas-aday-bulma.md](references/saas-aday-bulma.md) ve [references/sinyal-oyunlari.md](references/sinyal-oyunlari.md))
 3. **Satın alma sinyali:** neden şimdi? (tetikleyici olay, yatırım, işe alım, yeni girişim, mevcut tedarikçiden memnuniyetsizlik, taşınma veya yeni şube, fuar katılımı, ihale)
 4. **Karar verici profili:** rol, kıdem, neyi önemsediği
 5. **Eleme ölçütleri:** bir adayı açıkça "atla" yapan şeyler
@@ -91,7 +92,7 @@ Son listede istenenin 2-3 katı aday topla; nitelendirme sert eleyecek.
 
 Kullanıcının kalite çıtası yüksekse küçük daha iyidir. Doğrulanmış 25 aday, çoğu çöp olan 250 adaydan iyidir.
 
-LinkedIn kitlelerinde filtreleri Sales Navigator'da tanımla, kişileri lisanslı bir veri tabanından al. LinkedIn dışı meşru kaynaklar, yapay zekâ liste oluşturucular, benzer şirketler ve sıralı zenginleştirme için [references/kaynak-bulma-ve-zenginlestirme.md](references/kaynak-bulma-ve-zenginlestirme.md); Türkiye'nin resmî ve kamuya açık kaynakları için [references/veri-kaynaklari.md](references/veri-kaynaklari.md). Hesapları başlarına gelen olaylara göre bulmak (işe alım, iş değişikliği, ürün kullanımı, yatırım), açık oyunları (dışarıdan doğrulanabilen bir sinyal ve bir eksik; ör. reklam yayında ama ölçüm kurulmamış) ve kendi ağın üzerinden sıcak yollar ilgili referans dosyasında anlatılır.
+LinkedIn kitlelerinde filtreleri Sales Navigator'da tanımla, kişileri lisanslı bir veri tabanından al. LinkedIn dışı meşru kaynaklar, yapay zekâ liste oluşturucular, benzer şirketler ve sıralı zenginleştirme için [references/kaynak-bulma-ve-zenginlestirme.md](references/kaynak-bulma-ve-zenginlestirme.md); Türkiye'nin resmî ve kamuya açık kaynakları için [references/veri-kaynaklari.md](references/veri-kaynaklari.md). Hesapları başlarına gelen olaylara göre bulmak (işe alım, iş değişikliği, ürün kullanımı, yatırım), açık oyunları (dışarıdan doğrulanabilen bir sinyal ve bir eksik; ör. reklam yayında ama ölçüm kurulmamış) ve kendi ağın üzerinden sıcak yollar [references/sinyal-oyunlari.md](references/sinyal-oyunlari.md) dosyasında anlatılır.
 
 ### 3. aşama: Her adayı nitelendir
 
@@ -109,7 +110,7 @@ Her hesap için tacir/esnaf dayanağını (şirket türü ve kaynağı) yaz; day
 
 ### 4. aşama: Puanla ve önceliklendir
 
-Bu ölçeği **SaaS, B2B ve Yerel işletme** dallarında uygula. **Talep sinyali** dalı farklı puanlar (Sıcak/Ilık/Soğuk değil, 0-100 talep uyumu); ayrıntı ilgili referans dosyasında.
+Bu ölçeği **SaaS, B2B ve Yerel işletme** dallarında uygula. **Talep sinyali** dalı farklı puanlar (Sıcak/Ilık/Soğuk değil, 0-100 talep uyumu); ayrıntı [references/talep-sinyalleri.md](references/talep-sinyalleri.md) dosyasında.
 
 | Puan | Tanım |
 |---|---|
@@ -126,11 +127,11 @@ Sonra her hesaba bir **katman** ver; bu, her hesabın ne kadar araştırma ve ka
 - **Katman 2** (bire birkaç): aynı sorunu paylaşan 20-200 hesaplık segmentler.
 - **Katman 3** (bire çok): geniş segmentler, hesap başına araştırma yok.
 
-Özet ve ajan araştırmasının kuralları için [references/hesap-arastirmasi.md](references/hesap-arastirmasi.md). Sinyal sıralaması, açık oyunları ve organizasyon şekli sinyalleri (ayrılan bir yönetici, eksik bir rol, iş ilanı olmadan büyüme) ilgili referans dosyasındadır.
+Özet ve ajan araştırmasının kuralları için [references/hesap-arastirmasi.md](references/hesap-arastirmasi.md). Sinyal sıralaması, açık oyunları ve organizasyon şekli sinyalleri (ayrılan bir yönetici, eksik bir rol, iş ilanı olmadan büyüme) [references/sinyal-oyunlari.md](references/sinyal-oyunlari.md) dosyasındadır.
 
 ### 5. aşama: Aday tablosunu teslim et
 
-(SaaS / B2B / Yerel işletme. **Talep sinyali** dalı bunun yerine bir kanıt raporu teslim eder; ilgili referans dosyasına bak.)
+(SaaS / B2B / Yerel işletme. **Talep sinyali** dalı bunun yerine bir kanıt raporu teslim eder; bkz. [references/talep-sinyalleri.md](references/talep-sinyalleri.md).)
 
 Varsayılan olarak sohbette markdown tablo ver. Liste 25 satırı geçerse veya kullanıcı açıkça dosya isterse CSV'ye geç.
 
@@ -333,6 +334,6 @@ Türkiye notları:
 
 ## Uyarlama notları
 
-Evrensel bölümler (dal seçimi, beş aşamalı ortak çerçeve, güven düzeyleri, puanlama ve katmanlar, uyum korkulukları, girdiler, zenginleştirme, araç seçimi, çıktı biçimleri, kalite kontrolleri, sık hatalar, sorular, araç entegrasyonları, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu ve okunacak bölümler eklendi; başa "Türkiye'de önce bilinmesi gereken" özeti eklendi; ABD, AB, Birleşik Krallık, Kanada ve Avustralya mevzuatı (ticari e-posta, veri koruma, telefon ve SMS kuralları) Türkiye'deki KVKK ilkeleri (ölçülülük, doğruluk, saklama, hukuki sebep, aydınlatma, haklar, yurt dışı aktarım) ve ticari elektronik ileti kurallarıyla (tacir/esnaf dayanağı, İYS) `pazarlama:pazarlama-mevzuati` ve `pazarlama:soguk-eposta` bağlantısıyla, rakam yazmadan değiştirildi; yabancı kurallar "Yurt dışına satış yapıyorsan" notunda "orijinal pakete göre" kısaltıldı; kazıma, e-posta tahmini, zenginleştirme, satın alınmış liste ve ziyaretçi tanımlama için temkinli "güvenli yol" tablosu eklendi; LinkedIn Kullanıcı Sözleşmesi bölüm 8.2 ve Google Maps Platform Places API politikaları resmî sayfalarından okundu, LinkedIn'in sağlayıcılara açtığı davalar ve Sales Navigator sınırları "orijinal pakete göre" işaretlendi; Türkiye veri kaynakları (Ticaret Sicili Gazetesi, KAP, TOBB ve odalar, sektör dernekleri, fuar katılımcı listeleri, Google İşletme Profili, EKAP, iş ilanları, pazaryeri mağazaları) resmî sayfalarıyla eklendi, Türk veri sağlayıcısı adı verilmedi; global araç bilgileri "orijinal pakete göre" korundu, dolar fiyatları çıkarıldı; Yelp ve ABD sicil kaynakları (SEC bildirimleri, eyalet kayıtları, NAICS) Türkiye karşılıklarıyla (KAP, Ticaret Sicili Gazetesi, NACE) değiştirildi; aday tablosuna tacir/esnaf dayanağı, ticaret unvanı, şirket türü ve toplama tarihi sütunları eklendi, CSV sütun adları Türkçeleştirildi; referanslar Türkçe adla uyarlandı (`compliance.md` → `uyum-ve-kvkk.md`, `data-sources.md` → `veri-kaynaklari.md`, `account-research.md` → `hesap-arastirmasi.md`, `b2b-prospecting.md` → `b2b-aday-bulma.md`, `enrichment-playbook.md` → `zenginlestirme-rehberi.md`, `sourcing-and-enrichment.md` → `kaynak-bulma-ve-zenginlestirme.md`); `saas-prospecting.md`, `local-prospecting.md`, `demand-signals.md` ve `signal-plays.md` sonraki adımda uyarlanacak, o zamana kadar bağlantısız anıldı; `evals/` taşınmadı.
+Evrensel bölümler (dal seçimi, beş aşamalı ortak çerçeve, güven düzeyleri, puanlama ve katmanlar, uyum korkulukları, girdiler, zenginleştirme, araç seçimi, çıktı biçimleri, kalite kontrolleri, sık hatalar, sorular, araç entegrasyonları, ilgili skill'ler) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu ve okunacak bölümler eklendi; başa "Türkiye'de önce bilinmesi gereken" özeti eklendi; ABD, AB, Birleşik Krallık, Kanada ve Avustralya mevzuatı (ticari e-posta, veri koruma, telefon ve SMS kuralları) Türkiye'deki KVKK ilkeleri (ölçülülük, doğruluk, saklama, hukuki sebep, aydınlatma, haklar, yurt dışı aktarım) ve ticari elektronik ileti kurallarıyla (tacir/esnaf dayanağı, İYS) `pazarlama:pazarlama-mevzuati` ve `pazarlama:soguk-eposta` bağlantısıyla, rakam yazmadan değiştirildi; yabancı kurallar "Yurt dışına satış yapıyorsan" notunda "orijinal pakete göre" kısaltıldı; kazıma, e-posta tahmini, zenginleştirme, satın alınmış liste ve ziyaretçi tanımlama için temkinli "güvenli yol" tablosu eklendi; LinkedIn Kullanıcı Sözleşmesi bölüm 8.2 ve Google Maps Platform Places API politikaları resmî sayfalarından okundu, LinkedIn'in sağlayıcılara açtığı davalar ve Sales Navigator sınırları "orijinal pakete göre" işaretlendi; Türkiye veri kaynakları (Ticaret Sicili Gazetesi, KAP, TOBB ve odalar, sektör dernekleri, fuar katılımcı listeleri, Google İşletme Profili, EKAP, iş ilanları, pazaryeri mağazaları) resmî sayfalarıyla eklendi, Türk veri sağlayıcısı adı verilmedi; global araç bilgileri "orijinal pakete göre" korundu, dolar fiyatları çıkarıldı; Yelp ve ABD sicil kaynakları (SEC bildirimleri, eyalet kayıtları, NAICS) Türkiye karşılıklarıyla (KAP, Ticaret Sicili Gazetesi, NACE) değiştirildi; aday tablosuna tacir/esnaf dayanağı, ticaret unvanı, şirket türü ve toplama tarihi sütunları eklendi, CSV sütun adları Türkçeleştirildi; referanslar Türkçe adla uyarlandı (`compliance.md` → `uyum-ve-kvkk.md`, `data-sources.md` → `veri-kaynaklari.md`, `account-research.md` → `hesap-arastirmasi.md`, `b2b-prospecting.md` → `b2b-aday-bulma.md`, `enrichment-playbook.md` → `zenginlestirme-rehberi.md`, `sourcing-and-enrichment.md` → `kaynak-bulma-ve-zenginlestirme.md`); ikinci adımda kalan dört referans uyarlandı (`demand-signals.md` → `talep-sinyalleri.md`, `signal-plays.md` → `sinyal-oyunlari.md`, `local-prospecting.md` → `yerel-isletme-aday-bulma.md`, `saas-prospecting.md` → `saas-aday-bulma.md`) ve bütün bağlantılar tamamlandı: sinyal oyunlarına Türkiye'de satın alma sinyalleri tablosu (EKAP ihale ve sonuç ilanları yalnız KİK ve EKAP sayfalarının gösterdiği kadarıyla, Ticaret Sicili Gazetesi kuruluş ve değişiklik ilanları, KAP özel durum açıklamaları, iş ilanları, yatırım haberleri, pazaryeri mağazaları, Google İşletme Profili) ve kamu kurumuna erişimde temkin eklendi; LinkedIn veri dışa aktarma yolu ve 20 Aralık 2026 değişikliği yardım sayfasından okundu; alt işleyen listelerine Türk şirketlerinin KVKK aydınlatma metni ve çerez politikası karşılığı, açık oyunlarına çerez onayının etiket görünürlüğüne etkisi ve pazaryeri-site oyunu eklendi; bağlayıcıya ödemede vergi ve düzenlenmiş meslek uyarısı eklendi; talep sinyali dalına Türkçe topluluklar ve arama kalıpları, Şikayetvar'da sinyalin şikâyet edilen işletmeye ait olduğu kuralı, B2C'de onaysız ileti yasağı, forumda adsız tanıtım ve WhatsApp'tan soğuk yazma temkini eklendi, orijinalin `last30days`, `social-fetch`, `deep-research` araçları "bu pakette yok" diye işaretlendi; yerel işletme dalında Yelp, ABD rehberleri ve eyalet kayıtları Türk kategorileri, il/ilçe hedeflemesi, Instagram ve sipariş/randevu platformları, oda listeleri ve Ticaret Sicili Gazetesi ile değiştirildi, düzenlenmiş meslekler (sağlık, avukatlık, emlak) uyarısı, "Kalıcı olarak kapalı" bilgisi (Google yardım sayfası) ve telefon, WhatsApp, yüz yüze erişim için `pazarlama:sms-ve-whatsapp` ve mevzuat bağlantılı temkinli yol eklendi; orijinaldeki "Place ID saklama" uyarısı Places API politikasına göre düzeltildi; SaaS dalına Türk altyapı ve ödeme sinyalleri, Türk girişim medyası, Türk SaaS alıcısı için rakamsız kontrol soruları eklendi, GitHub aracının taşınmadığı belirtildi; global araç bilgileri ve orijinaldeki oranlar (kazanma oranı, kampanya büyüklüğü, GitHub e-posta oranı, büyüme eşikleri) "orijinal pakete göre" korundu, yeni istatistik eklenmedi; `evals/` taşınmadı.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — prospecting v1.8.0 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

@@ -21,7 +21,7 @@ LinkedIn dışındaki kaynaklar:
 | Rehberler ve pazaryerleri | Niş listeler: uygulama geliştiriciler, ajans rehberleri, iş ortağı listeleri, yazılım inceleme kategorileri, pazaryeri satıcıları | Her sitenin koşullarına bak; resmî API veya dışa aktarmayı tercih et |
 | Rakiplerin müşteri sayfaları | Logolar ve müşteri hikâyeleri | Herkese açık, ama hesap olarak kullan, konuşma açılışı olarak değil ("X kullandığınızı gördüm" deme) |
 | Google Places API | Yerel işletme ve KOBİ listeleri | Programlı erişimin koşullara uygun yolu; bkz. [uyum-ve-kvkk.md](uyum-ve-kvkk.md) |
-| GitHub | Geliştirici araçları | SaaS dalının ayrıntıları ilgili referans dosyasında |
+| GitHub | Geliştirici araçları | SaaS dalının ayrıntıları [saas-aday-bulma.md](saas-aday-bulma.md) dosyasında |
 | Podcast konukları, konferans ve fuar konuşmacıları | Herkese açık konuşan yöneticiler | Hazır araştırma malzemesi de sağlar |
 | Yapay zekâ liste oluşturucular (Exa Websets, Parallel FindAll) | Düz bir tariften niş liste ("bu yıl fiyat sayfası ekleyen, yatırım almış fintek şirketleri") | Orijinal pakete göre isabetli ama eksik: 2026'daki bir değerlendirmede en iyi araç olası eşleşmelerin yaklaşık beşte birini yüksek isabetle buldu. Kapsam için değil derinlik için kullan; Türkçe kaynaklardaki başarısını kendin dene |
 | Apify aktörleri | API'si olmayan sitelerden yapılandırılmış veri | Yalnız koşulları izin veren herkese açık siteler için seç; LinkedIn ve platformlar için asla |

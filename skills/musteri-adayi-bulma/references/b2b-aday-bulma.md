@@ -24,7 +24,7 @@ Kullanıcı SaaS dışındaki B2B'ye satıyorsa: hizmet şirketleri, ajanslar, �
 - **Fuar ve etkinlik:** Bir ihtisas fuarına katılım, sektörün o dönemde nereye para harcadığını gösterir
 - **Basın:** "Bu şirket şu anda değişiyor" diyen her şey
 
-Sinyallerin sıralanması ve Türkiye'deki satın alma sinyallerinin ayrıntısı ilgili referans dosyasındadır.
+Sinyallerin sıralanması ve Türkiye'deki satın alma sinyallerinin ayrıntısı [sinyal-oyunlari.md](sinyal-oyunlari.md) dosyasındadır; erken aşamada talep kanıtıyla aday bulmak için [talep-sinyalleri.md](talep-sinyalleri.md).
 
 ### Zayıflama işaretleri
 

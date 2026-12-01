@@ -10,7 +10,7 @@ Erişimden önceki araştırmanın tek bir işi var: bu hesabın şu anda neden 
 | Katman 2 | Hesap başına 2-3 dakika, artı ortak segment araştırması | Kişi başına kaynaklı bir kanca + segment özeti |
 | Katman 3 | Hesap başına yok | Yalnız segment özeti |
 
-Katmanların tanımı `SKILL.md`'nin "Puanla ve önceliklendir" adımındadır; sinyal sıralaması ve katman ayrıntıları ilgili referans dosyasındadır.
+Katmanların tanımı `SKILL.md`'nin "Puanla ve önceliklendir" adımındadır; sinyal sıralaması ve katman ayrıntıları [sinyal-oyunlari.md](sinyal-oyunlari.md) dosyasındadır.
 
 ## İşe yarayan bilgiler nerede
 
