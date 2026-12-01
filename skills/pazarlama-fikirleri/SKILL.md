@@ -1,6 +1,6 @@
 ---
 name: pazarlama-fikirleri
-description: "Pazarlama fikri ve büyüme taktiği bulma: zaman veya bütçe azken, bilinen kanallar denendikten sonra ya da 'sırada ne denesek' sorusunda 139 fikirlik kütüphaneden duruma uyan 3-5 fikri seçer, nasıl başlanacağını anlatır. Yazılım ürünü (SaaS, abonelik, mobil uygulama) odaklıdır; e-ticaret ve yerel hizmet işletmelerine uyan fikirler de işaretlidir. Her fikrin Türkiye durumu belirtilir: uygulanabilir, uyarlanarak uygulanabilir (Türk platformları, Türkiye takvimi, yerel medya) veya uygun değil/düzenlenmiş (çekiliş izni, KVKK, karşılaştırmalı reklam). 'Pazarlama fikri lazım', 'bütçesiz nasıl müşteri bulurum', 'reklam dışında ne yapabiliriz', 'ilk 100 müşteri', 'büyüme taktikleri', 'growth hacking', 'gerilla pazarlama', 'marketing ideas' gibi isteklerde tetiklenir. Belirli bir kanal için o kanalın skill'i (pazarlama:reklam-yonetimi, pazarlama:sosyal-medya, pazarlama:eposta-akislari vb.); tam plan için pazarlama:pazarlama-plani (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`)."
+description: "Pazarlama fikri ve büyüme taktiği bulma: zaman veya bütçe azken, bilinen kanallar denendikten sonra ya da 'sırada ne denesek' sorusunda 139 fikirlik kütüphaneden duruma uyan 3-5 fikri seçer, nasıl başlanacağını anlatır. Yazılım ürünü (SaaS, abonelik, mobil uygulama) odaklıdır; e-ticaret ve yerel hizmet işletmelerine uyan fikirler de işaretlidir. Her fikrin Türkiye durumu belirtilir: uygulanabilir, uyarlanarak uygulanabilir (Türk platformları, Türkiye takvimi, yerel medya) veya uygun değil/düzenlenmiş (çekiliş izni, KVKK, karşılaştırmalı reklam). 'Pazarlama fikri lazım', 'bütçesiz nasıl müşteri bulurum', 'reklam dışında ne yapabiliriz', 'ilk 100 müşteri', 'büyüme taktikleri', 'growth hacking', 'gerilla pazarlama', 'marketing ideas' gibi isteklerde tetiklenir. Belirli bir kanal için o kanalın skill'i (pazarlama:reklam-yonetimi, pazarlama:sosyal-medya, pazarlama:eposta-akislari vb.); tam plan için pazarlama:pazarlama-plani."
 metadata:
   version: 1.0.0
   upstream_skill: marketing-ideas
@@ -229,7 +229,7 @@ Kampanya fikirleri (77, 80, 84) Türkiye takvimine göre planlanır: Ramazan ve 
 
 | Ne zaman devredilir | Skill |
 |---|---|
-| Tek tek fikirler yerine kapsamlı bir plan isteniyorsa; planın fikir çapraz tablosu 139 fikri müşteri edinmeden gelire uzanan huni aşamalarına (AARRR) ve müşterinin durumuna göre eşler | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Tek tek fikirler yerine kapsamlı bir plan isteniyorsa; planın fikir çapraz tablosu 139 fikri müşteri edinmeden gelire uzanan huni aşamalarına (AARRR) ve müşterinin durumuna göre eşler | `pazarlama:pazarlama-plani` |
 | Ölçekli SEO içeriği (4) | `pazarlama:programatik-seo` |
 | Karşılaştırma ve alternatif sayfaları (11) | `pazarlama:karsilastirma-sayfalari` |
 | Belli bir şirketin nasıl büyüdüğünden kopyalanacak hareketler | `pazarlama:rakip-buyume-analizi` |

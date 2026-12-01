@@ -365,7 +365,7 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 | Rakip fiyatlarından beslenen fiyatlandırma kararı | `pazarlama:fiyatlandirma` |
 | Rakip mağazalarından pazaryeri ürün kartı ve mağaza dersleri | `pazarlama:pazaryeri-listeleme` |
 | Rakip uygulamaların mağaza sayfası analizi | `pazarlama:uygulama-magazasi` |
-| Rakiplerden yola çıkan pazar büyüklüğü (TAM/SAM/SOM) tahmini | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Rakiplerden yola çıkan pazar büyüklüğü (TAM/SAM/SOM) tahmini | `pazarlama:pazarlama-plani` |
 | Bulguları işletme bağlamı dosyasına yazmak | `pazarlama:urun-pazarlama` |
 | Karşılaştırmalı iddia, yorum kullanımı ve kişisel veri | `pazarlama:pazarlama-mevzuati` |
 

@@ -391,7 +391,7 @@ Duyuruyu "sen" veya "siz" ile, işletme bilgisi dosyasındaki **Hitap** kararın
 | Product Hunt ve dizin kayıtları | `pazarlama:dizin-kayitlari` |
 | Basın bülteni ve medya ilişkileri | `pazarlama:halkla-iliskiler` |
 | Lansman için satış materyali | `pazarlama:satis-destegi` |
-| Lansmanı da içeren yıllık plan | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Lansmanı da içeren yıllık plan | `pazarlama:pazarlama-plani` |
 | KVKK, İYS, indirim, çekiliş, reklam etiketi | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

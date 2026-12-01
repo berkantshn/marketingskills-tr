@@ -82,7 +82,7 @@ Onayla, kullanıcının gerçek kimliğiyle ve kullanıcının belirlediği bir 
 | Sepet terki ve satın alma sonrası akışlar | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Paketler, eşikler ve abone ol-tasarruf et | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | İçerik üreticisi ve ortaklık programı | `pazarlama:etkileyici-pazarlama`, `pazarlama:tavsiye-programi` |
-| Ürün çıkışı ve kampanya takvimi | `pazarlama:lansman`, `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Ürün çıkışı ve kampanya takvimi | `pazarlama:lansman`, `pazarlama:pazarlama-plani` |
 | Arama için koleksiyon ve kategori sayfaları | `pazarlama:programatik-seo`, `pazarlama:seo-denetimi` |
 | Ürün sayfası ve ödeme adımı dönüşümü | `pazarlama:donusum-optimizasyonu` |
 | Pazaryeri mağazası ve ürün kartı | `pazarlama:pazaryeri-listeleme` |

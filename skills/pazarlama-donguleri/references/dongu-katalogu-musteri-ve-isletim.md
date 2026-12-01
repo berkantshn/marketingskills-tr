@@ -364,7 +364,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Kontrol sıklığı**: Haftalık (pazartesi 09.00, Türkiye saati)
 - **Harekete geçme koşulu**: Her zaman çalışır; bu nabızdır. Haftanın dikkat çeken hareketlerini işaretleyerek "harekete geçer".
 - **Amaç**: Hiçbir şey fark edilmeden kaymasın diye sürekli, bütün huniyi kapsayan bir nabız.
-- **Kullanılan skill'ler**: `pazarlama:analitik`, `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:pazarlama-fikirleri`
+- **Kullanılan skill'ler**: `pazarlama:analitik`, `pazarlama:pazarlama-plani`, `pazarlama:pazarlama-fikirleri`
 - **Döngü gövdesi**:
   1. Ana AARRR ölçütlerini (edinme, aktivasyon, elde tutma, gelir, tavsiye) geçen haftaya ve plana göre çek.
   2. Aşama başına en büyük hareketi (iyi ve kötü) işaretle.
@@ -467,7 +467,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Kontrol sıklığı**: Kampanya bitince (olaya bağlı)
 - **Harekete geçme koşulu**: Bir kampanya (lansman, promosyon, mevsimsel atak) sona eriyor.
 - **Amaç**: Sonuçları, dersleri ve yeniden kullanılabilir varlıkları kaydetmek; her kampanya bir sonrakine birikim bıraksın.
-- **Kullanılan skill'ler**: `pazarlama:analitik`, `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`), `pazarlama:urun-pazarlama`
+- **Kullanılan skill'ler**: `pazarlama:analitik`, `pazarlama:pazarlama-plani`, `pazarlama:urun-pazarlama`
 - **Döngü gövdesi**:
   1. Kampanyanın nihai sonuçlarını hedeflerle karşılaştır.
   2. Neyin işe yaradığını, neyin yaramadığını ve nedenini kaydet; yeniden kullanılabilir varlıkları (metin, kreatif, iş akışı) sakla.

@@ -75,7 +75,7 @@ Onayla, kullanıcının gerçek kimliğiyle ve kullanıcının bütçesi içinde
 | Erken erişim için tavsiyeli ön lansman listesi | `pazarlama:lansman`, `pazarlama:tavsiye-programi` |
 | Kitle fonlaması kampanya sayfası ve ödül kademeleri | `pazarlama:lansman`, `pazarlama:teklif-tasarimi` |
 | İçerik üreticisine ürün gönderimi ve ambargolu inceleme programı | `pazarlama:etkileyici-pazarlama`, `pazarlama:halkla-iliskiler` |
-| Hediye rehberleri ve yıl sonu atağı | `pazarlama:halkla-iliskiler`, `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Hediye rehberleri ve yıl sonu atağı | `pazarlama:halkla-iliskiler`, `pazarlama:pazarlama-plani` |
 | Önceki modele ve rakiplere karşı karşılaştırma sayfaları | `pazarlama:karsilastirma-sayfalari` |
 | Satın alma sonrası kurulum, aksesuar ve yorum isteği akışı | `pazarlama:eposta-akislari`, `pazarlama:ilk-kullanim` |
 | Ürün tanıtım videoları | `pazarlama:video` |

@@ -191,7 +191,7 @@ Kullanıcı kurulu genişletebilir ("kendi danışmanımı ekle"). Yerleşik dan
 | Sutherland'in davranış mekaniği; Sharp'ın erişilebilirlik çalışmasının psikoloji tarafı | `pazarlama:pazarlama-psikolojisi` |
 | Sharp'ın fiziksel erişilebilirliği: pazaryerinde ve mağazada bulunmak | `pazarlama:pazaryeri-listeleme`, `pazarlama:uygulama-magazasi` |
 | Ayrışma haritası "test et" diyorsa (Hopkins'in çerçevesi de bunu ister) | `pazarlama:ab-testi` |
-| Kurulun kararını bir pazarlama planına dönüştürmek | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Kurulun kararını bir pazarlama planına dönüştürmek | `pazarlama:pazarlama-plani` |
 | Lansman kararı verildiyse | `pazarlama:lansman` |
 | WhatsApp ve SMS ile satış akışları | `pazarlama:sms-ve-whatsapp` |
 | Ticari ileti ve İYS, KVKK, reklam, indirim, abonelik, telif, sektör kısıtları | `pazarlama:pazarlama-mevzuati` |

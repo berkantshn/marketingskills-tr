@@ -388,7 +388,7 @@ Beşini birden sorma: 1 ve 2 ile başla, gerektikçe devam et.
 | Bulunan konulardan içerik planlamak | `pazarlama:icerik-stratejisi` |
 | Sürekli sosyal dinleme kurmak | `pazarlama:sosyal-medya` |
 | Araştırmadan çıkan bir varsayımı test etmek | `pazarlama:ab-testi` |
-| Araştırmayı kapsamlı bir pazarlama planına taşımak; pazar büyüklüğü (TAM/SAM/SOM) | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Araştırmayı kapsamlı bir pazarlama planına taşımak; pazar büyüklüğü (TAM/SAM/SOM) | `pazarlama:pazarlama-plani` |
 | Görüşme kaydı, anket, alıntı kullanımı, davet mesajı ve teşvikte mevzuat | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

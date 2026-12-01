@@ -617,7 +617,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 
 131. **Yurt dışına açılma** (International Expansion): Yerelleştirmeyle yeni coğrafi pazarlara gir.
      - Durum: **Uyarlanarak uygulanabilir.** Türkiye'den yurt dışına açılan bir ürün için yön tersine döner: hedef pazarın dili, ödeme altyapısı (yurt dışı satışta Stripe, Paddle gibi servisler; Türkiye'deki satışta iyzico, PayTR gibi yerel altyapılar) ve o ülkenin kuralları. Bu paketteki mevzuat notları yalnız Türkiye içindir.
-     - Skill: `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`)
+     - Skill: `pazarlama:pazarlama-plani`
 
 132. **Fiyat yerelleştirme** (Price Localization): Fiyatı yerel alım gücüne göre ayarla.
      - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de tüketiciye fiyat TL ve vergiler dâhil gösterilir; döviz cinsinden fiyatın durumu teyit listesindedir. Uygulama mağazalarında Türkiye fiyat kademeleri ayrıca ayarlanır. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/teyit-gerekenler.md`.
