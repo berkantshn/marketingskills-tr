@@ -298,7 +298,7 @@ Kurulum için orijinal paketin [araç listesi](https://github.com/coreyhaines31/
 | **FullEnrich** | Sıralı e-posta + telefon zenginleştirme | ✓ | [fullenrich.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/fullenrich.md) |
 | **LeadMagic** | E-posta, telefon ve iş değişikliği zenginleştirme | ✓ | [leadmagic.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/leadmagic.md) |
 | **TheirStack** | İş ilanlarından işe alım sinyali ve teknoloji altyapısı | ✓ | [theirstack.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/theirstack.md) |
-| **Apify** | Herkese açık rehberlerden yapılandırılmış veri (LinkedIn asla) | ✓ | [apify.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apify.md) |
+| **Apify** | Orijinal pakete göre; yalnız kullanım koşulları izin veren ve kişi verisi toplamayan siteler. Rehber siteleri ve platformlar toplu kazınmaz, LinkedIn asla (bkz. `references/uyum-ve-kvkk.md` bölüm 7) | ✓ | [apify.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/apify.md) |
 | **ZoomInfo** | Kurumsal B2B kişi + niyet | ✓ | [zoominfo.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/zoominfo.md) |
 | **Hunter** | E-posta deseni + doğrulama | ✓ | [hunter.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/hunter.md) |
 | **Snov** | E-posta bulucu + doğrulayıcı | - | [snov.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/snov.md) |

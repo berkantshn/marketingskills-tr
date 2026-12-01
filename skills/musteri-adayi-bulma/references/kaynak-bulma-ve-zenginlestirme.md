@@ -24,7 +24,7 @@ LinkedIn dışındaki kaynaklar:
 | GitHub | Geliştirici araçları | SaaS dalının ayrıntıları [saas-aday-bulma.md](saas-aday-bulma.md) dosyasında |
 | Podcast konukları, konferans ve fuar konuşmacıları | Herkese açık konuşan yöneticiler | Hazır araştırma malzemesi de sağlar |
 | Yapay zekâ liste oluşturucular (Exa Websets, Parallel FindAll) | Düz bir tariften niş liste ("bu yıl fiyat sayfası ekleyen, yatırım almış fintek şirketleri") | Orijinal pakete göre isabetli ama eksik: 2026'daki bir değerlendirmede en iyi araç olası eşleşmelerin yaklaşık beşte birini yüksek isabetle buldu. Kapsam için değil derinlik için kullan; Türkçe kaynaklardaki başarısını kendin dene |
-| Apify aktörleri | API'si olmayan sitelerden yapılandırılmış veri | Yalnız koşulları izin veren herkese açık siteler için seç; LinkedIn ve platformlar için asla |
+| Apify aktörleri | API'si olmayan sitelerden yapılandırılmış veri | Yalnız koşulları izin veren ve kişi verisi toplamayan herkese açık siteler için seç; LinkedIn, platformlar ve rehber siteleri için asla ([uyum-ve-kvkk.md](uyum-ve-kvkk.md) bölüm 7) |
 | Benzer şirketler (lookalike) | "En iyi müşterilerimize benzeyen şirketler" | Exa `find-similar`, Ocean.io veya veri tabanında örnek şirketle arama |
 
 ## Zenginleştirme: sağlayıcıları sırayla çalıştır
