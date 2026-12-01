@@ -2,7 +2,7 @@
 name: satis-destegi
 description: "Satış destek materyalleri (sales enablement): satış sunumu, tek sayfalık tanıtım (one-pager), itiraz cevapları, demo senaryosu, konuşma metni (talk track), rakip kartı (battle card), teklif (proposal), kazanma-kaybetme analizi (win-loss), oyun kitabı, ROI hesabı, soğuk arama. Şirket içi destekçiye (champion) veya temsilciye ne verilir, itiraza nasıl cevap verilir, satın almaya nasıl gerekçe kurulur. Türkiye için: KDV dâhil/hariç, geçerlilik süresi, vade, taksit ve e-Fatura notuyla teklif; fiyat, vade, taksit, 'zaten tedarikçimiz var' ve kur riski itirazları; siz hitabıyla demo ve sunum; iç rakip kartı ile müşteriye giden karşılaştırma ayrımı; referansta KVKK. 'Satış sunumu hazırla', 'teklif yaz', 'müşteri pahalı dedi', 'vade istiyorlar', 'rakip kartı', 'neden kaybediyoruz', 'battle card', 'objection handling' gibi isteklerde tetiklenir. Herkese açık karşılaştırma için pazarlama:karsilastirma-sayfalari, soğuk e-posta için pazarlama:soguk-eposta, teklifin kurgusu için pazarlama:teklif-tasarimi."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: sales-enablement
   upstream_version: 2.4.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

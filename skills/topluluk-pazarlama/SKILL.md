@@ -2,7 +2,7 @@
 name: topluluk-pazarlama
 description: "Çevrim içi topluluk kurma ve büyütme: topluluk kurmaya değer mi, nerede barındırılmalı, üyeler neden sessiz kalıyor; Discord, Slack, forum, katılım, topluluk odaklı büyüme (community-led growth), marka elçisi ve savunucu programı, topluluk sağlığı ölçümleri. Türkiye için: WhatsApp Toplulukları ve kanalları, Telegram grupları ve kanalları, Facebook grupları, Ekşi Sözlük ve forum kültürü; sen/siz hitabıyla Türkçe topluluk kuralları ve moderasyon şablonu; üye listesi, dışa aktarma ve üyelik sorularında KVKK; grup içinde kampanya duyurusunda İYS temkini. 'Topluluk kurmak istiyorum', 'Discord sunucusu açalım mı', 'WhatsApp grubu mu Telegram mı', 'grubumuz çok sessiz', 'kimse yazmıyor', 'marka elçisi programı', 'topluluk kuralları yaz', 'community', 'community-led growth' gibi isteklerde tetiklenir. Tavsiye ve ödül programı için pazarlama:tavsiye-programi, içerik üreticisi iş birliği için pazarlama:etkileyici-pazarlama, sosyal medya paylaşımı için pazarlama:sosyal-medya."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: community-marketing
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

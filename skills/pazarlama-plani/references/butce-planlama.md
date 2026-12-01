@@ -18,6 +18,8 @@ Corey Haines'in *Founding Marketing* kitabından alınıp uyarlanmıştır (orij
 
 ## 1. yöntem: Gelire dayalı (yıllık gelirin %5-40'ı)
 
+Bant orijinal pakete göredir; Türkiye için doğrulanmış bir kıyas değildir.
+
 **Yön:** bütçe → gelir hedefi.
 
 Şirketin pazarlamaya rahatça ayırabileceği tutardan başlarsın, sonra bu harcamanın makul olarak ne kadar gelir üretebileceğini tahmin edersin.

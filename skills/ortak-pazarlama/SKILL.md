@@ -2,7 +2,7 @@
 name: ortak-pazarlama
 description: "Ortak pazarlama (co-marketing) ve iş ortaklığı kampanyaları: hangi markayla ortak olunur, ortak uygun mu, büyüklük farkı sorun mu, iş ve lead (potansiyel müşteri) paylaşımı nasıl bölünür; entegrasyon ortakları, çapraz tanıtım, ortak markalı içerik, ortak webinar, bülten takası, 'birlikte daha iyi' sayfası, ortaklık türleri (entegrasyon, bayi, satış ortaklığı, uygulama mağazası). Türkiye için: ödeme altyapıları, e-ticaret altyapıları ve pazaryerleri gibi entegrasyon ekosistemleri, ortak kampanyada lead paylaşımında KVKK (aydınlatma, iki şirketin rolü) ve şirket başına ayrı İYS onayı, ortak çekilişte izin, ortak markalı reklamda sorumluluk, ortağın logosunu ve markasını kullanma. 'Hangi markayla iş birliği yapalım', 'ortak kampanya fikri', 'entegrasyon ortağımızla ne yapabiliriz', 'ortak webinar', 'partner bulmak', 'co-marketing', 'cross-promotion' gibi isteklerde tetiklenir. Tavsiye ve satış ortaklığı programı için pazarlama:tavsiye-programi, ortaklı lansman için pazarlama:lansman."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: co-marketing
   upstream_version: 2.0.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

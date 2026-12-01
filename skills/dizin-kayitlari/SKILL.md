@@ -2,7 +2,7 @@
 name: dizin-kayitlari
 description: "Bir yazılım ürününü, uygulamayı veya girişimi girişim, SaaS, yapay zekâ, MCP ve yorum dizinlerine kaydetme: hangi dizinler değer, hangi sırayla, hangi konumlandırmayla; kayıtlar işe yarıyor mu. Product Hunt, BetaList, Hacker News (Show HN), G2, Capterra, AlternativeTo, SaaSHub, yapay zekâ araç dizinleri, resmî MCP Registry, Claude eklenti dizini, awesome listeleri, liste kiti ve kayıt takip tablosu. Türkiye için: Startups.watch ve Türk girişim medyasının girişim formları, sektör derneklerinin üye listeleri, Google İşletme Profili, Yandex ve Apple harita kayıtları, ücretli 'SEO dizin' paketlerinden uzak durma, teşvikli yorumda platform kuralları ve tüketici yorumu mevzuatı. 'Ürünümü hangi dizinlere ekleyeyim', 'directory submission', 'Product Hunt'a çıkacağız, liste hazırlığı', 'G2'de yorum toplama', 'MCP sunucumu nerede listelerim', 'backlink için dizin kaydı', 'kayıtlar işe yarıyor mu' gibi isteklerde tetiklenir. Lansmanın tamamı için pazarlama:lansman, diğer bağlantı işleri için pazarlama:baglanti-kazanma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: directory-submissions
   upstream_version: 2.2.1
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -261,7 +261,7 @@ Product Hunt en yüksek getirili tek kayıttır ama en kolay heba edilenidir. La
 
 ## Yorum platformları (G2, Capterra, TrustRadius)
 
-Orijinal pakete göre G2 ve Capterra listeleri **yorumsuz değersizdir**; az sayıda gerçek yorum listeyi kategorinin görünür kısmına taşır. G2, Capterra, Software Advice ve GetApp'i Gartner'dan satın almak için anlaşma yaptığını 29 Ocak 2026'da duyurdu; duyuruda işlemin tamamlandığı yazmıyor ([G2 duyurusu](https://company.g2.com/news/g2-acquires-capterra-software-advice-getapp), İngilizce, 2026-12-01'de açıldı).
+Orijinal pakete göre G2 ve Capterra listeleri **yorumsuz değersizdir**; az sayıda gerçek yorum listeyi kategorinin görünür kısmına taşır. G2, Capterra, Software Advice ve GetApp'i Gartner'dan satın almak için anlaşma yaptığını 29 Ocak 2026'da duyurdu; duyuruda işlemin tamamlandığı yazmıyor ([G2 duyurusu](https://company.g2.com/news/g2-acquires-capterra-software-advice-getapp), İngilizce, 2026-12-01'de açıldı). Bu bilgi zamana duyarlıdır; kullanmadan önce işlemin tamamlanıp tamamlanmadığını ve listelerin birleşip birleşmediğini G2'nin güncel duyurularından kontrol et.
 
 Bu platformlar Türk alıcıdan çok yurt dışındaki B2B alıcıya hitap eder. Türkiye'deki alıcı için Google yorumları, Şikayetvar ve pazaryeri yorumları daha belirleyicidir ([references/turkiye-dizinleri.md](references/turkiye-dizinleri.md)).
 

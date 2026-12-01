@@ -2,7 +2,7 @@
 name: lansman
 description: "Ürün veya özellik lansmanı planlama: hazır mıyız kontrolü, ne zaman duyurulacağı, nasıl fark edileceği; bekleme listesi (waitlist), beta ve erken erişim, Product Hunt, lansman günü kontrol listesi, sürüm notu (release notes) ve yenilikler duyurusu, yayına çıkan geliştirmeleri pazarlamaya çevirme, yeni site yayına alma kontrolü. Türkiye için: Türk girişim medyası (Webrazzi, Egirisim, Startups.watch), bekleme listesinde KVKK aydınlatması ve ayrı İYS onayı, bayram ve uzun tatillere göre lansman zamanlaması, Türkçe duyuru ve sürüm notu şablonları. 'Ürünümüzü nasıl lanse edelim', 'lansman planı', 'yeni özelliği nasıl duyururuz', 'bekleme listesi açmak istiyorum', 'beta kullanıcı toplama', 'Product Hunt'a çıkacağız', 'launch', 'go-to-market' gibi isteklerde tetiklenir. Lansman sonrası pazarlama fikirleri için pazarlama:pazarlama-fikirleri, teklif için pazarlama:teklif-tasarimi, fiyat için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: launch
   upstream_version: 2.2.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

@@ -2,7 +2,7 @@
 name: pazarlama-plani
 description: "Bir müşteri, danışmanlık verilen şirket veya kendi ürünün için kapsamlı pazarlama ya da pazara çıkış (GTM) planı hazırlar; sabit ekip ve bütçeyle birden çok işin sırasını ve önceliğini belirler. Plan AARRR'ye (edinme, aktivasyon, elde tutma, tavsiye, gelir) göre kurulur: kanallar, bütçe, ekip, hedefler, pazar büyüklüğü (TAM/SAM/SOM), 90 günlük yol haritası, 12 aylık görünüm, ölçüm ve açık kararlar. Türkiye'ye göre: TL bütçe gelire oranla, pazaryeri, WhatsApp, Instagram, Google ve yerel kanal karışımı, bayram ve Efsane Cuma takvimi, KVKK ve İYS hazırlığı ön koşul. KOBİ, e-ticaret satıcısı, SaaS/abonelik, mobil uygulama ve ajans/danışman için. 'Pazarlama planı hazırla', 'yıllık pazarlama planı', 'büyüme planı', 'GTM planı', 'pazarlama bütçemi nasıl dağıtayım', 'önce hangi işe başlayalım', '90 günlük yol haritası', 'AARRR', 'marketing plan', 'go-to-market' gibi isteklerde tetiklenir. Önce konumlandırma gerekiyorsa pazarlama:urun-pazarlama, yalnız fikir isteniyorsa pazarlama:pazarlama-fikirleri."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: marketing-plan
   upstream_version: 1.2.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -224,7 +224,7 @@ Bunları dayanak olarak kullan ve kategoriye göre ayarla (tüketici uygulamalar
 
 Finansman kademeleri *hangi aralıkta olunduğunu* söyler. Gerçek sayıyı savunulabilir biçimde belirlemek için iki yöntemden birini kullan (ayrıntı `references/butce-planlama.md`):
 
-1. **Gelire dayalı (yıllık gelirin %5-40'ı):** rahatça harcanabilecek tutardan başla, ondan çıkacak geliri tahmin et. Geçmiş CAC verisi varsa en iyisi.
+1. **Gelire dayalı (orijinal pakete göre yıllık gelirin %5-40'ı):** rahatça harcanabilecek tutardan başla, ondan çıkacak geliri tahmin et. Geçmiş CAC verisi varsa en iyisi.
 2. **Hedefe dayalı:** bütçeyi gelir hedefinden geriye hesapla. Önce mevcut tabandan elde tutulacak geliri çıkar, kalan açığı yeni müşterinin elde tutulan yıllık gelirine böl, CAC ile çarp. Yatırım almaya hazırlanırken veya hedef sabitse en iyisi.
 
 Her zaman üstüne **%10-20 deneme bütçesi** ekle. Ana bağımlılık CAC'tır; deneme katmanı, bugünkü kanal düzleşmeden önce bir sonraki kanala yapılacak yatırımı finanse eder.

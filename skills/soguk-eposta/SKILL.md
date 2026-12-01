@@ -2,7 +2,7 @@
 name: soguk-eposta
 description: "B2B soğuk e-posta ve giden erişim (cold outreach, outbound): tanımadığın şirketlere ilk e-posta, takip dizisi, konu satırı, LinkedIn bağlantı notu ve mesajı, çok kanallı temas planı, gelen cevapları toplantıya çevirme; açılış cümlesi veya yazma nedeni işe yarıyor mu, neden kimse cevap vermiyor. Gönderim alan adı, SPF/DKIM/DMARC, ısındırma (warm-up), Gmail/Yahoo kuralları, liste doğrulama. Türkiye için: ticari elektronik ileti, tacir/esnaf istisnası, İYS kaydı ve ret hakkı, KVKK; siz hitabıyla kısa, yapay zekâ kokmayan Türkçe şablonlar. 'Soğuk e-posta yaz', 'kimse cevap vermiyor', 'takip maili', 'LinkedIn'den nasıl yazayım', 'mailler spama düşüyor', 'cold email' gibi isteklerde tetiklenir. Liste ve araştırma için pazarlama:musteri-adayi-bulma, izinli otomatik akışlar için pazarlama:eposta-akislari."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: cold-email
   upstream_version: 2.2.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

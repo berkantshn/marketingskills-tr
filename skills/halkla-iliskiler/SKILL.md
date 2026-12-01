@@ -2,7 +2,7 @@
 name: halkla-iliskiler
 description: "Halkla ilişkiler (PR) ve kazanılmış medya: basında ve haber sitelerinde yer almak, gazeteciye ne söyleneceği, bir hikâyenin haber değeri taşıyıp taşımadığı, kriz anında nasıl konuşulacağı. Gazeteciye haber önerisi (pitch), basın bülteni, medya listesi, gazeteci talepleri (HARO benzeri), görüş yazısı (op-ed), podcast konukluğu hazırlığı, gündem yakalama (newsjacking), basın odası ve basın kiti. Türkiye için: ulusal, sektörel ve yerel basın, haber ajansları, bülten dağıtım servisleri, gazeteci iletişim bilgisinde KVKK, ücretli tanıtım yazısında örtülü reklam riski, Şikayetvar ve sosyal medyada büyüyen şikâyette kriz iletişimi, Türkçe bülten ve e-posta şablonları (sen/siz). 'Basında nasıl çıkarız', 'basın bülteni yaz', 'gazeteciye ne yazayım', 'bu haber olur mu', 'Webrazzi'de çıkmak', 'kriz açıklaması', 'press release', 'PR' (pull request değil) gibi isteklerde tetiklenir. Lansman için pazarlama:lansman, haberden bağlantı için pazarlama:baglanti-kazanma."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: public-relations
   upstream_version: 1.3.1
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

@@ -2,7 +2,7 @@
 name: donusum-optimizasyonu
 description: "Sayfa ve formlardan daha fazla dönüşüm almak için CRO (dönüşüm oranı optimizasyonu): ana sayfa, açılış sayfası (landing page), fiyat sayfası, ürün ve özellik sayfası, potansiyel müşteri (lead), iletişim ve teklif formları, e-ticarette sepet ve ödeme sayfası. Türkiye'ye göre: taksit tablosu, havale/EFT ve kapıda ödeme, ücretsiz kargo eşiği, iade, iletişim ve satıcı bilgisi gibi güven işaretleri, ön bilgilendirme ve mesafeli satış sözleşmesi onayının sadeleştirilmesi, mobil ağırlıklı trafik. 'Sayfam neden satış yapmıyor', 'ziyaretçi var ama sipariş yok', 'ödeme sayfasında bırakıyorlar', 'sepette kalıyor', 'kimse form doldurmuyor', 'teklif formunu kısalt', 'şu sayfaya bak, ne değiştireyim', 'bu alanı kaldırayım mı', 'landing page', 'CRO', 'conversion rate', 'checkout', 'lead form' gibi isteklerde tetiklenir. Kayıt akışı için pazarlama:kayit-akisi, kayıt sonrası için pazarlama:ilk-kullanim, açılır pencereler için pazarlama:acilir-pencereler, testin kurulumu için pazarlama:ab-testi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: cro
   upstream_version: 2.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
