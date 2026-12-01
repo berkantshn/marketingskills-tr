@@ -1,6 +1,24 @@
 # PROGRESS
 
 ### [2026-12-01 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:**
+  - `v1.0.0` private olarak yayınlandı: 55 skill'in tamamı hazır (53 orijinal + 2 Türkiye'ye özel).
+  - Orijinal pakete `teardown.mjs` güvenlik bildirimi açıldı: [coreyhaines31/marketingskills#1094](https://github.com/coreyhaines31/marketingskills/issues/1094) (kullanıcı onayıyla).
+  - Aylık güncellik kontrolü GitHub Actions'a bağlandı (PR #6): her ayın 1'i 09:00 TR; orijinalde değişiklik varsa issue açar. Elle bir kez çalıştırıldı, başarılı.
+  - Repoya konu etiketleri (topics) eklendi.
+  - Kullanıcı kararı: repo şimdilik **private** kalır.
+- **Son Commit:** 1f0ba35 Merge pull request #6 from berkantshn/chore/monthly-freshness-check
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** Kullanıcının bekleyen kararlarını al:
+  1. Genel ayar `~/.claude/settings.json` → `additionalDirectories` içindeki site projesi satırı kaldırılsın mı? (Her Claude oturumu o projeyi görüyor; deneme oturumları onu okudu.)
+  2. Repo içindeki `.superpowers/` klasörü (git'e girmeyen iş takip defterleri, ham deneme kayıtları; içinde site projesinden bilgi geçiyor) silinsin mi?
+  3. `soguk-eposta`'dan çıkarılan aldatıcı taktikler (iç yazışma kamuflajlı konu, sahte kişi adlı posta kutuları, LinkedIn tespitinden kaçma) "ABD'de yaygın, Türkiye'de neden riskli" bilgi notu olarak geri eklensin mi, yoksa şimdiki gibi mi kalsın?
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Public yapmadan önce `skills/pazarlama-mevzuati` (özellikle 80 maddelik `teyit-gerekenler.md`, stopaj, ticari ileti istisnaları, sektörel kısıtlar) bir hukukçu ve mali müşavire okutulmalı.
+  - Aylık kontrol issue açarsa: README "Bakım" bölümündeki yeniden uyarlama adımları uygulanır.
+  - `teardown.mjs` orijinal düzeltilene kadar birebir kopya kalır; orijinal düzeltirse aylık kontrol yakalar, script güncellenir.
+
+### [2026-12-01 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 4 (14 skill: pazarlama-plani, pazarlama-fikirleri, pazarlama-donguleri, pazarlama-kurulu, lansman, dizin-kayitlari, halkla-iliskiler, etkinlikler, topluluk-pazarlama, ortak-pazarlama, soguk-eposta, musteri-adayi-bulma, satis-destegi, gelir-operasyonlari) ile `pazarlama-mevzuati` için telif-ve-marka ve sektorel-kisitlar dosyaları tamamlandı; 55 skill'in tamamı hazır. README durum tablosu (55 hazır), Deneme cümleleri ve CHANGELOG `[1.0.0] - 2026-12-01` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 1.0.0. Gerçek oturum denemesi sonuçları `.superpowers/sdd/2026-12-01-marketingskills-tr-faz4/task-20-report.md` içinde.
 - **Son Commit:** e4f4e7e chore: address minor phase 4 review findings
 - **Aktif Branch:** feature/faz-4
