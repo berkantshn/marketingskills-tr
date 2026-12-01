@@ -4,6 +4,9 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+### Eklenenler
+- Aylık güncellik kontrolü: her ayın 1'inde GitHub Actions orijinal paketi kontrol eder, değişen skill varsa issue açar.
+
 ## [1.0.0] - 2026-12-01
 
 ### Eklenenler

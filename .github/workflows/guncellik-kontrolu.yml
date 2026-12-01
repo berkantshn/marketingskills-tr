@@ -1,0 +1,59 @@
+# Made By FALCREB
+# Her ayın 1'inde orijinal paketi (coreyhaines31/marketingskills) kontrol eder.
+# Uyarlanmış bir skill'in orijinali değiştiyse, yeni skill eklendiyse veya silindiyse
+# repoda bir issue açar. Aynı ay için açık issue varsa yenisini açmaz.
+name: Aylık güncellik kontrolü
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'   # her ayın 1'i, 06:00 UTC (09:00 Türkiye)
+  workflow_dispatch:       # Actions sekmesinden elle de çalıştırılabilir
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Güncellik kontrolü
+        id: kontrol
+        run: |
+          set +e
+          python scripts/guncellik_kontrol.py > rapor.txt 2>&1
+          echo "kod=$?" >> "$GITHUB_OUTPUT"
+          cat rapor.txt
+
+      - name: Kontrol çalışamadıysa işi başarısız say
+        if: steps.kontrol.outputs.kod == '2'
+        run: |
+          echo "Güncellik kontrolü çalışamadı (orijinal okunamadı veya biçim değişti)."
+          exit 1
+
+      - name: Geride kalan varsa issue aç
+        if: steps.kontrol.outputs.kod == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          baslik="Orijinal pakette değişen skill'ler ($(date -u +%Y-%m))"
+          acik=$(gh issue list --state open --search "\"$baslik\" in:title" --json number --jq 'length')
+          if [ "$acik" = "0" ]; then
+            {
+              echo "Aylık güncellik kontrolü orijinal pakette değişiklik buldu."
+              echo
+              echo '```'
+              cat rapor.txt
+              echo '```'
+              echo
+              echo "Yapılacaklar: README'deki \"Bakım\" bölümündeki yeniden uyarlama adımları."
+            } > govde.md
+            gh issue create --title "$baslik" --body-file govde.md
+          else
+            echo "Bu ay için açık issue zaten var; yenisi açılmadı."
+          fi

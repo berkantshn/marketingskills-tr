@@ -226,7 +226,7 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 
 Orijinal paket sık güncelleniyor. Takip için:
 
-1. **Güncellik kontrolü:** `python scripts/guncellik_kontrol.py` orijinalin güncel sürüm listesini GitHub'dan okur ve bizimkiyle karşılaştırır. Orijinalde sürümü yükselen, yeni eklenen veya silinen skill'leri listeler. Hiçbir şeyi değiştirmez; geride kalan varsa çıkış kodu 1 olur.
+1. **Güncellik kontrolü:** `python scripts/guncellik_kontrol.py` orijinalin güncel sürüm listesini GitHub'dan okur ve bizimkiyle karşılaştırır. Orijinalde sürümü yükselen, yeni eklenen veya silinen skill'leri listeler. Hiçbir şeyi değiştirmez; geride kalan varsa çıkış kodu 1 olur. Bu kontrol her ayın 1'inde GitHub Actions ile kendiliğinden çalışır (`.github/workflows/guncellik-kontrolu.yml`); değişiklik bulursa repoda "Orijinal pakette değişen skill'ler (YYYY-AA)" başlıklı bir issue açar. Actions sekmesinden elle de çalıştırılabilir.
 2. **Yeniden uyarlama:** Bir skill geride kaldıysa:
    - Orijinali geçici bir klasöre klonlayın: `git clone https://github.com/coreyhaines31/marketingskills.git`
    - İki commit arasındaki farkı görün: `git diff <eski-commit>..<yeni-commit> -- skills/<orijinal-ad>` (eski commit `esleme.json` içinde yazılıdır)
