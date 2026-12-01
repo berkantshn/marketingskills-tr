@@ -52,7 +52,7 @@ Neden, kapsam veya kimin etkilendiği hakkında hiçbir şey söyleme. Bunlar do
 
 ## Veri ihlali veya güvenlik olayı bildirimi
 
-Göndermeden önce hukukçuya inceletin. Kişisel veri ihlallerinde Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü doğabilir; bildirimin süresine ve içeriğine hukukçu karar verir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir). Sorumluluk ve özür cümlelerini yalnız hukukçu onayladıktan sonra bırakın. Bu ileti bilgilendirmedir; içine tanıtım veya kampanya eklemeyin.
+Göndermeden önce hukukçuya inceletin. Kişisel veri ihlallerinde Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü vardır; Kurul'a bildirimin süresi ve formu ile kişilere giden bildirimde bulunması gereken asgari bilgiler `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (Veri ihlali bildirimi) dosyasındadır (hukuki tavsiye değildir). Aşağıdaki şablon bu asgari bilgilere (ne zaman, hangi veriler, olası sonuçlar, alınan ve önerilen tedbirler, iletişim yolu) yer açar; kişiye ulaşılamıyorsa aynı bilgiler sitende yayımlanır. Sorumluluk ve özür cümlelerini yalnız hukukçu onayladıktan sonra bırakın. Bu ileti bilgilendirmedir; içine tanıtım veya kampanya eklemeyin.
 
 ```
 Konu: [Şirket] hesabınızla ilgili önemli güvenlik bilgisi
@@ -60,12 +60,17 @@ Konu: [Şirket] hesabınızla ilgili önemli güvenlik bilgisi
 Hesabınızı [etkileyen / etkilemiş olabilecek] bir güvenlik olayı hakkında
 sizi bilgilendirmek istiyoruz.
 
-Ne oldu: [Nasıl, ne zaman ve kim tarafından fark edildi (iç ekip, dışarıdan
-bir araştırmacı, müşteri bildirimi).]
+Ne oldu: [Olay ne zaman gerçekleşti (kesin değilse tarih aralığı); nasıl,
+ne zaman ve kim tarafından fark edildi (iç ekip, dışarıdan bir araştırmacı,
+müşteri bildirimi).]
 
-Hangi bilgiler etkilendi: [Tam olun. Kapsam hâlâ doğrulanıyorsa: "[X]'in
-etkilendiğini doğruladık. [Y]'nin etkilenip etkilenmediğini hâlâ inceliyoruz;
-sonuç ne olursa olsun [tarih] itibarıyla sizi bilgilendireceğiz."]
+Hangi bilgiler etkilendi: [Tam olun; sağlık verisi gibi özel nitelikli
+kişisel veriler etkilendiyse bunu ayrıca belirtin. Kapsam hâlâ doğrulanıyorsa:
+"[X]'in etkilendiğini doğruladık. [Y]'nin etkilenip etkilenmediğini hâlâ
+inceliyoruz; sonuç ne olursa olsun [tarih] itibarıyla sizi bilgilendireceğiz."]
+
+Olası sonuçları: [Bu bilgilerle neler yapılabilir: ör. adınıza dolandırıcılık
+amaçlı arama veya sahte e-posta gelebilir. Abartmadan ve küçümsemeden.]
 
 Ne yaptık: [Kontrol adımları, ör. "Açığı kapattık, etkilenen erişim
 bilgilerini yeniledik ve düzeltmeyi denetlemesi için bağımsız bir güvenlik

@@ -35,7 +35,7 @@ Henüz doğrulanmamış bir şeyi iddia eden açıklama yazma. 24 saat sonra ger
 
 Olayda veri ihlali, fiziksel yaralanma veya güvenlik riski, dava ya da bir kamu kurumunun incelemesi varsa; hata kabul etmeden, nedeni açıklamadan veya bekleme açıklamasının ötesinde bir şey yayımlamadan önce hukukçuyu devreye al.
 
-- **Kişisel veri ihlali:** KVKK kapsamında Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü doğabilir. Bildirimin süresi, içeriği ve biçimi `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` dosyasında henüz ayrıntılı değildir; hukukçu doğrulamadan belirli bir süre veya içerik yazma. Yurt dışında müşterin varsa başka ülkelerin kuralları da gündeme gelebilir.
+- **Kişisel veri ihlali:** Kişisel veriler kanuni olmayan yollarla başkalarının eline geçtiyse Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü vardır ve Kurul'a bildirim için kısa bir süre öngörülmüştür. Sürenin ne zaman başladığı, Kurul'un bildirim formu, kişilere giden bildirimin asgari içeriği ve veri işleyende (ör. e-posta veya CRM sağlayıcısında) yaşanan ihlal: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (Veri ihlali bildirimi). Basın açıklaması bu bildirimlerin yerine geçmez; neyin ihlal sayılacağına ve metne hukukçu ile güvenlik ekibi karar verir. Yurt dışında müşterin varsa başka ülkelerin kuralları da gündeme gelebilir.
 - **Tüketici uyuşmazlığı:** Fatura hatası, cayma ve iade, abonelik iptali gibi konularda tüketici mevzuatı geçerlidir (`references/tuketici-ve-abonelik.md`).
 - **Düzenlenmiş sektörler** (sağlık, finans, ödeme, sigorta, kripto): sektör düzenleyicisine bildirim ve kamuya açıklama kuralları ayrıca olabilir (`references/sektorel-kisitlar.md`).
 - **Halka açık şirketler:** krizin yatırımcıyı etkileyebilecek boyutu KAP ve sermaye piyasası kurallarına tabidir; yatırımcı ilişkileri ve hukuk ekibiyle.
@@ -60,7 +60,7 @@ Cevabı gerçek şiddete göre ayarla. Emin değilsen bir üst kademeyi seç: 3.
 | **1. Kontrol altında** | Tek bir özellik hatası, tek bir şikâyet zinciri, küçük bir metin hatası | Destek veya topluluk ekibi doğrudan cevap verir. Kamuya açıklama yok. |
 | **2. Görünür** | Hizmette yavaşlama, büyüyen bir şikâyet (ör. Şikayetvar'da veya X'te çoğalan benzer şikâyetler), eleştirilen bir pazarlama iddiası | Durum sayfasında veya sosyal medyada kamuya açık kabul; sorumlusu destek veya pazarlama lideri |
 | **3. Ciddi** | Tam kesinti, çok müşteriyi etkileyen fatura hatası, geniş paylaşılan bir müşteri zararı hikâyesi | Yöneticinin onayladığı resmî açıklama: durum sayfası, e-posta ve sosyal medya. Sözcü belirlenir. |
-| **4. Ağır** | Veri ihlali, güvenlik olayı, yönetici suiistimali, güvenlik sorunu, kamu kurumu incelemesi | Hukukçunun gözden geçirdiği açıklama, yönetici düzeyinde sözcü, ayrı olay sayfası. Bildirim yükümlülükleri olabilir. |
+| **4. Ağır** | Veri ihlali, güvenlik olayı, yönetici suiistimali, güvenlik sorunu, kamu kurumu incelemesi | Hukukçunun gözden geçirdiği açıklama, yönetici düzeyinde sözcü, ayrı olay sayfası. Kişisel veri ihlalinde Kurul'a ve kişilere bildirim yükümlülüğü vardır (`references/kvkk.md`). |
 
 ## İlk 60 dakika
 

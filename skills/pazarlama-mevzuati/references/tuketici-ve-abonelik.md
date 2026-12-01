@@ -54,6 +54,11 @@ Yönetmeliğe 2022'de eklenen bazı bentler (tescile tabi araçlar, canlı müza
 - Doğrulama: 2026-11-30
 - SaaS deneme süreleri ve "onayla ifaya başlama" onayının nasıl alınacağı için bkz. `teyit-gerekenler.md`.
 
+**Etkinlik biletleri, ücretli webinar ve atölyeler.** Yönetmelikteki istisnanın tam metni: "Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler." Bent eğitim, seminer, kurs, konferans veya webinar saymaz; bu tür etkinliklerin "eğlence veya dinlenme" sayılıp sayılmadığı metinden çıkmaz. Ayrıca Yönetmelik yalnız tüketiciyi korur: tüketici, "ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi"dir; işi için mesleki bir etkinliğe bilet alan şirket bu tanıma girmeyebilir. Bu iki nokta için bkz. `teyit-gerekenler.md` (etkinlik biletlerinde cayma hakkı; tüketici tanımı için madde 31). Güvenli yol: cayma ve iade koşullarını bilet satışından önce açıkça yazmak.
+
+- Kaynak: Mesafeli Sözleşmeler Yönetmeliği md. 4/1-ğ ve md. 15/1-g — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5
+- Doğrulama: 2026-12-01
+
 ## B. Abonelik
 
 ### 6. Kapsam: hangi maddeler dijital aboneliğe uygulanır
@@ -99,6 +104,21 @@ Bu yüzden uygulama içinde "iptal et" ve "iade iste" yönlendirmeleri mağazan�
 - Kaynak: Apple Destek, para iadesi isteme sayfası — https://support.apple.com/tr-tr/118223 ; Google Play Console Yardım, geri ödemeler sayfası — https://support.google.com/googleplay/android-developer/answer/2741495?hl=tr
 - Doğrulama: 2026-11-30
 - Türk tüketici mevzuatının (cayma, abonelik feshi) mağaza üzerinden yapılan satışlarda geliştiriciye nasıl uygulanacağı bkz. `teyit-gerekenler.md`.
+
+## D. Uyuşmazlık: tüketici hakem heyetleri
+
+### 11. Başvuru, parasal sınır ve kararların bağlayıcılığı
+
+İade, cayma, ayıplı ürün veya abonelik iptali şikâyeti çözülemezse tüketici, değeri Kanundaki parasal sınırın altında kalan uyuşmazlıklarda **tüketici hakem heyetine başvurmak zorundadır**; sınırın üzerindeki uyuşmazlıklar heyete götürülemez, tüketici mahkemesinde görülür ve dava açmadan önce **arabulucuya başvurmak dava şartıdır** (heyetin görev alanındaki uyuşmazlıklar ve heyet kararlarına itiraz bu şartın dışındadır).
+
+- **Parasal sınır:** Kanun metnindeki tutar her takvim yılı başında yeniden değerleme oranında artırılır. Ticaret Bakanlığı'nın bilgilendirme metnine göre 2026 için sınır **186.000 TL**'dir; bu tutarın altındaki uyuşmazlıklarda il veya ilçe tüketici hakem heyetleri görevlidir.
+- **Nereye ve nasıl:** Tüketicinin yerleşim yerindeki veya işlemin yapıldığı yerdeki heyete; heyet olmayan yerlerde ilçe kaymakamlığına. Başvuru şahsen veya vekil aracılığıyla elden, posta ile ya da e-Devlet ve TÜBİS üzerinden elektronik olarak yapılır; sözlü başvuru kabul edilmez. Bakanlık metni, başvuranın tüketici olmadığı durumda vergi kimlik numarası istendiğini de yazar.
+- **Bağlayıcılık ve itiraz:** Heyet kararları tarafları bağlar ve icra yoluyla yerine getirilir. Taraflar tebliğden itibaren **iki hafta** içinde tüketici mahkemesine itiraz edebilir; itiraz kararın icrasını kendiliğinden durdurmaz. Mahkemenin itiraz üzerine verdiği karar kesindir.
+- **İşletme için anlamı:** Heyetin istediği belge ve bilgiyi taraflardan isteyebildiği göz önüne alınırsa, ön bilgilendirme ve teyit kayıtlarını, iptal ve iade taleplerinin tarihlerini ve yazışmaları saklamak, heyet önünde savunmanın temelidir. Müşteriye "hakem heyetine gidemezsiniz" gibi yanıltıcı ifadeler kullanılmaz; kriz ve şikâyet cevaplarında heyet yolu tarafsız biçimde anılabilir.
+
+- Kaynak: 6502 sayılı Kanun md. 68/1-5, md. 69, md. 70/1-3 ve 70/5, md. 73/A-1 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5 ; Ticaret Bakanlığı, Tüketici Hakem Heyetlerine İlişkin Bilgilendirme Metni (2026 sınırı, başvuru yolları) — https://ticaret.gov.tr/tuketici/tuketici-hakem-heyetleri/tuketici-hakem-heyetlerine-iliskin-bilgilendirme-metni
+- Doğrulama: 2026-12-01
+- Tutar her yıl değişir; 2027 ve sonraki yıllarda güncel sınırı Ticaret Bakanlığı sayfasından kontrol et (bkz. `teyit-gerekenler.md`).
 
 ## Pazarlama ekibi için kısa kontrol listesi
 

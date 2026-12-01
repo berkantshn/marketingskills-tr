@@ -192,7 +192,7 @@ Kısa özetler bilgi amaçlıdır, hukuki tavsiye değildir; kaynak ve ayrıntı
 - **Müşteri adı ve hikâyesi:** Öneride veya bültende müşterinin adını, şirketini ya da sonucunu kullanmadan önce izin al ve sakla (`references/kvkk.md`).
 - **Başkasının içeriği:** Haber metni, fotoğraf, ekran görüntüsü ve logo kullanımında telif ve marka hakları (`references/telif-ve-marka.md`). Haber sitelerinin logolarını "basında biz" alanında yalnız gerçek yayınlar için ve dikkatle kullan.
 - **Başkaları hakkında konuşmak:** Rakip, eski çalışan veya şikâyet eden müşteri hakkında yanlış ya da itibar zedeleyici bir beyan kişilik hakları ve haksız rekabet bakımından risk taşıyabilir. Doğru ama olumsuz ifadelerin sınırı da net değildir (`references/teyit-gerekenler.md` → karşılaştırmalı içerikte açık sorular). Bu tür beyandan önce avukata danış.
-- **Veri ihlali:** Kişisel veri ihlallerinde Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü doğabilir; süre ve içerik için hukukçuna danış ([references/kriz-iletisimi.md](references/kriz-iletisimi.md)).
+- **Veri ihlali:** Kişisel veri ihlallerinde Kişisel Verileri Koruma Kurulu'na ve etkilenen kişilere bildirim yükümlülüğü vardır; süre, form ve kişilere giden bildirimin asgari içeriği `references/kvkk.md` dosyasında (Veri ihlali bildirimi). Basın açıklaması bu bildirimin yerine geçmez; metni hukukçunla hazırla ([references/kriz-iletisimi.md](references/kriz-iletisimi.md)).
 - **Düzenlenmiş sektörler** (sağlık, finans, kripto, bahis, alkol): haber görünümlü tanıtım ve uzman yorumu bu alanlarda ayrıca kısıtlı olabilir; kesin hüküm verme, `references/sektorel-kisitlar.md`.
 
 ---

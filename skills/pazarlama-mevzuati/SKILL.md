@@ -27,9 +27,9 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 
 | Konu | Referans |
 |---|---|
-| Kişisel veri, veri işleme ilkeleri (amaçla sınırlı ve ölçülü veri), aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS | `references/kvkk.md` |
+| Kişisel veri, veri işleme ilkeleri (amaçla sınırlı ve ölçülü veri), aydınlatma metni, açık rıza, çerez banner'ı, analiz ve reklam araçlarıyla yurt dışı aktarım, VERBİS, veri ihlali bildirimi (Kurul'a ve kişilere) | `references/kvkk.md` |
 | SMS, e-posta, sesli arama ile kampanya gönderimi; İYS; onay ve ret; bilgilendirme iletisi ile ticari ileti farkı; tacir/esnaf istisnası | `references/iys-ticari-ileti.md` |
-| Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları | `references/tuketici-ve-abonelik.md` |
+| Mesafeli satış, ön bilgilendirme, 14 gün cayma hakkı ve istisnaları (dijital içerik, etkinlik biletleri), iade süresi; abonelikte otomatik yenileme ve iptal kolaylığı; uygulama içi satın almada mağaza kuralları; tüketici hakem heyetleri | `references/tuketici-ve-abonelik.md` |
 | Reklam metni, iddiaların ispatı, karşılaştırmalı reklam, örtülü reklam, influencer reklam etiketi, tüketici yorumları, sıralama, hedefli reklam | `references/reklam-ve-etkileyici.md` |
 | İndirimli satış, üstü çizili fiyat, 10 gün kuralı, kanal bazlı fiyat, KDV dâhil fiyat, kampanya tarihleri | `references/indirim-ve-fiyat.md` |
 | Çekiliş, yarışma, hediye ve promosyon kampanyaları; Milli Piyango İdaresi izni | `references/cekilis-ve-kampanya.md` |
@@ -61,6 +61,7 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 - **Influencer paylaşımına ne yazmalı?** "Reklam" veya "Tanıtım" ifadesi ve reklam verenin adı veya belirlenen açıklamalardan biri; ilk ekranda, diğer etiketlerden önce. → `references/reklam-ve-etkileyici.md`
 - **Rakiple karşılaştırma yapabilir miyim?** Koşullu olarak evet, ama rakibin adı, markası, logosu veya diğer ayırt edici unsurları kullanılmadan (kendi sitendeki sayfalar dâhil) ve iddialar bağımsız belgeyle kanıtlanarak. → `references/reklam-ve-etkileyici.md`
 - **Dijital üründe cayma hakkı var mı?** Anında ifa edilen hizmet ve anında teslim edilen gayrimaddi mallarda ve tüketicinin onayıyla ifasına başlanan hizmetlerde cayma hakkı kullanılamaz. Deneme süreleri için teyit gerekir. → `references/tuketici-ve-abonelik.md`
+- **Veri sızdı; kime, ne kadar sürede bildirim yapılır?** Kurul'a, öğrenildiği andan itibaren gecikmeksizin ve en geç 72 saat içinde Kurul'un formuyla; etkilenen kişilere de belirlendikten sonra makul en kısa sürede, asgari bilgileri içeren sade bir bildirimle. → `references/kvkk.md`
 - **Yıllık abonelik otomatik yenilenebilir mi?** Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasak; tüketicinin talebi veya onayı gerekir. İptal, kayıttan zor olamaz; 7 gün içinde işlenir. → `references/tuketici-ve-abonelik.md`
 - **Instagram çekilişi için izin gerekir mi?** Kazanan kurayla belirleniyorsa kural olarak Milli Piyango İdaresi izni gerekir; başvuru cekilisevi.gov.tr üzerinden. Sosyal medya kurguları için teyit önerilir. → `references/cekilis-ve-kampanya.md`
 - **Pazaryeri ödemelerimden neden kesinti yapılıyor?** 1/1/2025'ten beri gelir/kurumlar vergisi kesintisi uygulanıyor; oran %1, matrah satışın KDV hariç bedeli (Gelir Vergisi Genel Tebliği Seri No: 330). Muafiyet ve mahsup durumunu mali müşavirine sor. → `references/pazaryeri-ve-vergi.md`
