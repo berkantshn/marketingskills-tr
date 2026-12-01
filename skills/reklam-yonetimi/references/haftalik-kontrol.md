@@ -72,7 +72,7 @@ Kimsenin üzerinde işlem yapmayacağı metrikleri çıkar. Özette bir sayı va
 
 ## Alışkanlığa dönüştürmek
 
-Herhangi bir kısmını otomatikleştirmeden önce kontrolü iki hafta elle çalıştır. Elle yapılan turlar hangi girdilerin zor elde edildiğini ve hangi kararları tekrar tekrar verdiğini gösterir; otomasyonun ele alması gereken de budur. Zamanladığında, turlar arasında durum taşıyan tekrarlı kontroller için `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`).
+Herhangi bir kısmını otomatikleştirmeden önce kontrolü iki hafta elle çalıştır. Elle yapılan turlar hangi girdilerin zor elde edildiğini ve hangi kararları tekrar tekrar verdiğini gösterir; otomasyonun ele alması gereken de budur. Zamanladığında, turlar arasında durum taşıyan tekrarlı kontroller için `pazarlama:pazarlama-donguleri`.
 
 ---
 

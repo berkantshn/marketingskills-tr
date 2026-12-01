@@ -64,7 +64,7 @@ Orijinal pakete göre etkileşimi büyük dil modelleri doğrudan okumaz, ama Yo
 
 ## İlgili
 
-- "Modeller metin katmanını okur" mantığı podcast'ler için de geçerli: bölümler dökümlenir ve bölüm notları yayımlanır; bu yüzden podcast konukluğu yapay zekâ cevaplarında birikerek değer kazanan bir kazanılmış medyadır. Bkz. `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) içindeki podcast konukluğu hazırlığı.
+- "Modeller metin katmanını okur" mantığı podcast'ler için de geçerli: bölümler dökümlenir ve bölüm notları yayımlanır; bu yüzden podcast konukluğu yapay zekâ cevaplarında birikerek değer kazanan bir kazanılmış medyadır. Bkz. `pazarlama:halkla-iliskiler` içindeki podcast konukluğu hazırlığı.
 - Videoların kendisini üretmek için `pazarlama:video`.
 
 ---

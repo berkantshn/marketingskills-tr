@@ -78,7 +78,7 @@ Kaynak düzeltmesinin cevabı değiştireceğini asla vaat etme. Modeller kendi 
 5. Yeniden test planı ve tarihi
 6. Bilinmeyenler
 
-Bu denetim konumlandırma çalışmasıyla eşleşir: doğruluk yanlış bilgileri, konumlandırma yanlış hikâyeyi düzeltir (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md)). `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki yapay zekâ doğruluk denetimi döngüsü bunu takvime bağlayabilir.
+Bu denetim konumlandırma çalışmasıyla eşleşir: doğruluk yanlış bilgileri, konumlandırma yanlış hikâyeyi düzeltir (konumlandırma ve ortak söylem için [konumlandirma-ve-ortak-soylem.md](konumlandirma-ve-ortak-soylem.md)). `pazarlama:pazarlama-donguleri` içindeki yapay zekâ doğruluk denetimi döngüsü bunu takvime bağlayabilir.
 
 ---
 

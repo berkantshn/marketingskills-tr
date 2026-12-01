@@ -46,7 +46,7 @@ Performans verisini çek → Kazanan kalıpları bul → Yeni varyasyonlar üret
 ```
 
 ### Mod 3: Ölçekli statik gruplar (dayanaklı)
-Hacimli, düzenli statik reklam üretimi için (ör. grup başına 50 konsept) **dayanaklı girdi arşivinden** ve [statik reklam şablonları kütüphanesinden](references/statik-reklam-sablonlari.md) çalış. Her konsept gerçek kaynak malzemeye dayanmalı; aşağıda "Dayanaklı girdiler". Bunu günlük veya haftalık yürütmek için `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki günlük kreatif döngüsüne bak. Bir grubu müşteri veya paydaş onayına sunmak için [kreatif inceleme sayfası](references/kreatif-inceleme-sayfasi.md) üret.
+Hacimli, düzenli statik reklam üretimi için (ör. grup başına 50 konsept) **dayanaklı girdi arşivinden** ve [statik reklam şablonları kütüphanesinden](references/statik-reklam-sablonlari.md) çalış. Her konsept gerçek kaynak malzemeye dayanmalı; aşağıda "Dayanaklı girdiler". Bunu günlük veya haftalık yürütmek için `pazarlama:pazarlama-donguleri` içindeki günlük kreatif döngüsüne bak. Bir grubu müşteri veya paydaş onayına sunmak için [kreatif inceleme sayfası](references/kreatif-inceleme-sayfasi.md) üret.
 
 **Yazının taşıdığı statik başlıklar** için uygulamayı okurun farkındalık aşamasına göre seç ve mobilde okunur bir görsel tarif ver: [references/farkindalik-basliklari.md](references/farkindalik-basliklari.md). Statik şablonları ve kanca sistemini tamamlar; sayısal iddialar yine kendi kanıtını ister.
 
@@ -425,7 +425,7 @@ node tools/clis/google-ads.js reports get --type ad_performance --date-range las
 ## İlgili skill'ler
 
 - **`pazarlama:reklam-yonetimi`**: kampanya stratejisi, hedefleme, bütçe ve optimizasyon; RSA çıktı kuralları; Meta karar sistemi
-- **`pazarlama:pazarlama-donguleri`** (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`): statik grup üretimini düzenli bir takvimde yürütmek (günlük kreatif döngüsü)
+- **`pazarlama:pazarlama-donguleri`**: statik grup üretimini düzenli bir takvimde yürütmek (günlük kreatif döngüsü)
 - **`pazarlama:musteri-arastirmasi`**: dayanaklı girdi arşivi için yorumları ve reklam yorumlarını kazmak
 - **`pazarlama:metin-yazarligi`**: reklam trafiğinin indiği açılış sayfası metni; Türkçe yapay zekâ kokusu listesi
 - **`pazarlama:metin-duzeltme`**: reklam metnini yayından önce Türkçe yazım ve üslup yönünden cilalamak

@@ -325,7 +325,7 @@ Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarl
 - **Kiralık (rented):** Sosyal platformlar, reklam ağları, pazaryeri mağazaları. Etkileşim sağlar ama kitle de algoritma da senin değildir.
 - **Sahip olunan (owned):** E-posta listesi, blog, topluluk, uygulama. Dönüşüm ve kalıcı varlık; yukarıdaki her şey buraya akmalı.
 
-ORB'nin kanal bazında uygulaması `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), içeriği parçalara bölme ve yeniden kullanma `pazarlama:sosyal-medya` içindedir; buradaki değer, içerik stratejisinin "dağıt" yarısını tek yerde toplamaktır.
+ORB'nin kanal bazında uygulaması `pazarlama:lansman`, içeriği parçalara bölme ve yeniden kullanma `pazarlama:sosyal-medya` içindedir; buradaki değer, içerik stratejisinin "dağıt" yarısını tek yerde toplamaktır.
 
 **Kaçınılacak hatalar:**
 - **Her yere rastgele paylaşım:** Amiral gemisi ve yeniden kullanım planı olmadan her platformda paylaşmak. Emek dağılır, hiçbir şey birikmez.
@@ -417,7 +417,7 @@ Bir içerik stratejisi hazırlarken şunları ver:
 | İçeriğe ve desteklediği sayfalara bağlantı kazanmak | `pazarlama:baglanti-kazanma` |
 | Şablon, rehber veya kontrol listesini e-posta karşılığı vermek | `pazarlama:lead-miknatisi` |
 | Hesaplayıcı ve ücretsiz araçlar | `pazarlama:ucretsiz-araclar` |
-| ORB kanal oyun planı ve lansman günü dağıtımı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| ORB kanal oyun planı ve lansman günü dağıtımı | `pazarlama:lansman` |
 | İçeriğin satışa katkısını görmek | `pazarlama:atif-modeli` |
 | İçerikte veri, iddia, sponsorluk ve kampanya kuralları | `pazarlama:pazarlama-mevzuati` |
 

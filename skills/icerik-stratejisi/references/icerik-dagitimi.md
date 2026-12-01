@@ -2,7 +2,7 @@
 
 İçerik stratejisinin "dağıt" yarısı. İyi bir içerik üretmek başlangıç şartıdır; asıl kaldıraç onu görünür kılmaktır. Bu dosya SKILL.md'deki **Bir kez üret, iki kez dağıt** bölümünü genişletir.
 
-Bağlantılar: ORB'nin kanal türlerine göre oyun planı `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) içindedir; parçalama ve yeniden kullanma iş akışları (podcast → kısa kesitler, blog yazısı → X dizisi veya carousel) `pazarlama:sosyal-medya` içindedir. Bu dosya ikisini birbirine bağlayan stratejiyi toplar; ORB'yi burada baştan anlatmaz.
+Bağlantılar: ORB'nin kanal türlerine göre oyun planı `pazarlama:lansman` içindedir; parçalama ve yeniden kullanma iş akışları (podcast → kısa kesitler, blog yazısı → X dizisi veya carousel) `pazarlama:sosyal-medya` içindedir. Bu dosya ikisini birbirine bağlayan stratejiyi toplar; ORB'yi burada baştan anlatmaz.
 
 ## Bir kez üret, iki kez dağıt
 
@@ -84,7 +84,7 @@ Her büyük içerik için üret (platforma özgü uygulama için `pazarlama:sosy
 
 ## İlgili skill'ler
 
-- **`pazarlama:lansman`** (henüz yayımlanmadıysa orijinal paketteki `launch`): ORB kanal türü oyun planı ve lansman günü dağıtımı
+- **`pazarlama:lansman`**: ORB kanal türü oyun planı ve lansman günü dağıtımı
 - **`pazarlama:sosyal-medya`**: Parçalama ve yeniden kullanma iş akışları, platforma özgü uygulama
 - **`pazarlama:eposta-akislari`**: Dağıtılan dikkati dönüştüren sahip olunan kanal
 - **`pazarlama:yapay-zeka-seo`**: Sahip olunan içeriği yapay zekâ cevaplarında kaynak gösterilebilir kılmak (bir başka dağıtım yüzeyi)

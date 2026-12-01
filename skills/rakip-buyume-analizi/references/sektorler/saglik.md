@@ -4,7 +4,7 @@ Bu rehberi hedef bir klinik, muayenehane, ağız ve diş sağlığı merkezi, de
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Türkiye'de sağlık hizmetlerinin, ilaçların, tıbbi cihazların ve sağlık beyanlı ürünlerin tanıtımı ve reklamı ciddi biçimde kısıtlanmıştır; kurallar hizmetin ve ürünün türüne göre değişir ve ilgili kurumlar (ör. Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu) tarafından belirlenir. Rakibin reklamlarını, öncesi-sonrası paylaşımlarını veya içerik üreticisi iş birliklerini "biz de yapalım" diye okuma: rakip kurallara aykırı davranıyor olabilir. Her taktikten önce `pazarlama:pazarlama-mevzuati` skill'ine bak; bu ürün ve hizmet kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> **Türkiye'de düzenlenmiş alan.** Türkiye'de sağlık hizmetlerinin, ilaçların, tıbbi cihazların ve sağlık beyanlı ürünlerin tanıtımı ve reklamı ciddi biçimde kısıtlanmıştır; kurallar hizmetin ve ürünün türüne göre değişir ve ilgili kurumlar (ör. Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu) tarafından belirlenir. Rakibin reklamlarını, öncesi-sonrası paylaşımlarını veya içerik üreticisi iş birliklerini "biz de yapalım" diye okuma: rakip kurallara aykırı davranıyor olabilir. Her taktikten önce `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` kurallarına bak (sağlık hizmetleri bölüm 5, ilaç ve sağlık beyanı bölüm 6, takviye edici gıda bölüm 7); orada olmayan ürün kuralları (ör. tıbbi cihaz) için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır
@@ -66,8 +66,8 @@ Bu rehberi hedef bir klinik, muayenehane, ağız ve diş sağlığı merkezi, de
 - **Sağlık hizmeti, ilaç ve cihaz reklamı:** Yukarıdaki uyarıya bak. Hangi hizmetin veya ürünün tanıtılabileceği, kime ve hangi dille, ayrı kurallara bağlıdır; reçeteli ilaçların halka tanıtımı ve sağlık beyanları özellikle sınırlıdır.
 - **İddiaların kanıtlanması:** Sağlık iddiaları bilimsel kanıt ister; öncesi-sonrası iddiaları tipik sonuç bağlamı ister: `references/reklam-ve-etkileyici.md`.
 - **Platform politikaları:** Orijinal pakete göre Google'ın sağlık ve ilaç politikası bazı kategoriler (çevrim içi eczaneler, bağımlılık hizmetleri) için sertifika ister; Meta hedeflemeyi ve kişisel sağlık varsayımı içeren ifadeleri ("... ile mi mücadele ediyorsunuz?") kısıtlar. Güncel resmî politika sayfasını kontrol et.
-- **Yorumlar ve hasta hikâyeleri:** Hasta yorumu ve fotoğrafı ayrı izin ister; satın alma doğrulaması olmayan yorumlar reklamda kullanılamaz (`references/reklam-ve-etkileyici.md`, yorum ve puan kuralları).
-- **Yönlendirme karşılığı ödeme:** Hekim veya kurum yönlendirmesi karşılığında ödeme veya hediye ciddi hukuki risk taşır; hukukçu onayı olmadan kurma.
+- **Yorumlar ve hasta hikâyeleri:** Hasta yorumu ve fotoğrafı ayrı izin ister; sağlık hizmetlerinde teşekkür ve memnuniyet paylaşımları ile hasta görselleri ayrıca kısıtlıdır (`references/sektorel-kisitlar.md` bölüm 5); satın alma doğrulaması olmayan yorumlar reklamda kullanılamaz (`references/reklam-ve-etkileyici.md`, yorum ve puan kuralları).
+- **Yönlendirme karşılığı ödeme:** Hekim veya kurum yönlendirmesi karşılığında ödeme veya hediye ciddi hukuki risk taşır; hastayı belirli bir hekime veya kuruluşa yönlendiren tanıtım da kısıtlıdır (`references/sektorel-kisitlar.md` bölüm 5). Hukukçu onayı olmadan kurma.
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler
@@ -82,7 +82,7 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Segmentleyen ve fiyatı gösteren ön değerlendirme testi (sağlık verisi toplamadan veya hukukçu onayıyla) | `pazarlama:lead-miknatisi`, `pazarlama:donusum-optimizasyonu` |
 | İddiaları kanıtlanmış, uyumlu reklam kreatifi | `pazarlama:reklam-kreatifi`, `pazarlama:reklam-yonetimi` |
 | Sunucu tarafı, onaya duyarlı dönüşüm takibi | `pazarlama:donusum-takibi`, `pazarlama:analitik` |
-| Yönlendiren hekimlerle ilişki (yönlendirmeye bağlı ödeme veya hediye olmadan; hukukçu onayıyla) | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Yönlendiren hekimlerle ilişki (yönlendirmeye bağlı ödeme veya hediye olmadan; hukukçu onayıyla) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` |
 
 ## Sorulacak ölçütler
 

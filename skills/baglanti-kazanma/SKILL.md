@@ -2,7 +2,7 @@
 name: baglanti-kazanma
 description: "Bağlantı kazanma (link building): sıralamayı ve yapay zekâ cevaplarında kaynak gösterilmeyi artıran geri bağlantılar (backlink) ve anılmalar, bir taktiğin güvenli olup olmadığı, ücretli yerleşim satın almak. Bağlantı açığı (link gap), bağlantısız anılmaları geri kazanma, kırık bağlantılar, konuk yazı (guest post), 'en iyi X' listeleri. Ücretli bağlantıda Google'ın kuralını ve riski bir kez söyler, kararı kullanıcıya bırakır. Türkiye'ye göre: Türk haber siteleri ve sektör yayınları, oda ve dernekler, üniversite ve belediyelerle etik iş birlikleri, yerel rehberler, haber sitelerinde tanıtım yazısı ve sponsorlu içerik, Türkçe erişim e-postaları. 'Backlink nasıl alırım', 'sitemize link lazım', 'tanıtım yazısı almalı mıyım', 'haber sitesinden link satın almak', 'bu backlink paketi güvenli mi', 'rakiplere link veren siteler', 'link building' gibi isteklerde tetiklenir. Denetim için pazarlama:seo-denetimi, yapay zekâ kaynakları için pazarlama:yapay-zeka-seo, basın için pazarlama:halkla-iliskiler."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: link-building
   upstream_version: 1.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -93,11 +93,9 @@ En üstten başla. İlk dördü çoğu site için en verimli iştir ve yeni içe
 | **Oda, dernek, üniversite ve belediye ilişkileri** | Orta | İlgili ve güvenilir | Gerçek üyelik, sponsorluk ve iş birliği; ayrıntı aşağıda |
 | **Podcast konukluğu** | Orta | Orta, ayrıca dökümlerden yapay zekâ kaynakları | `pazarlama:halkla-iliskiler` |
 | **Veriye dayalı dijital PR ve gazeteci talepleri** | Yüksek | En yüksek tavan | `pazarlama:halkla-iliskiler` |
-| **Rehberler ve lansman siteleri** | Düşük | Yalnız temel | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| **Rehberler ve lansman siteleri** | Düşük | Yalnız temel | `pazarlama:dizin-kayitlari` |
 | **Yorum platformları** | Orta | Yapay zekâ kısa listeleri için yüksek | `pazarlama:tavsiye-programi` |
-| **Topluluklar, forumlar, Ekşi Sözlük, Reddit** | Sürekli | Anılma, nadiren bağlantı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`); kendi kimliğinle katıl |
-
-`pazarlama:halkla-iliskiler` henüz yayımlanmadıysa orijinal paketteki `public-relations` skill'ini kullan.
+| **Topluluklar, forumlar, Ekşi Sözlük, Reddit** | Sürekli | Anılma, nadiren bağlantı | `pazarlama:topluluk-pazarlama`; kendi kimliğinle katıl |
 
 Her taktiğin oyun planı (hedef nasıl bulunur, ne gönderilir) [references/taktikler.md](references/taktikler.md) dosyasında.
 
@@ -129,7 +127,7 @@ Adayları taktiğin arama yöntemiyle bul, sonra yazmadan önce her birini ele:
 - **Ulaşılabilir:** Sayfanın sahibi olan, adı belli bir kişi.
 - **Değer:** Bağlantı, ihtiyacı olan bir sayfaya mı gidecek, ya da anılma motorların kaynak gösterdiği bir yerde mi çıkacak?
 
-Erişim kısa, somut ve onların sayfası hakkında olur: ne fark ettin, kaynağın okurlarına neden yarar, tek bir istek. Dizi, teslim edilebilirlik ve takip sınırları için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`). Türkçe şablonlar (siz ve sen), Türkçe arama kalıpları ve takip tablosu [references/aday-bulma-ve-erisim.md](references/aday-bulma-ve-erisim.md) dosyasında.
+Erişim kısa, somut ve onların sayfası hakkında olur: ne fark ettin, kaynağın okurlarına neden yarar, tek bir istek. Dizi, teslim edilebilirlik ve takip sınırları için `pazarlama:soguk-eposta`. Türkçe şablonlar (siz ve sen), Türkçe arama kalıpları ve takip tablosu [references/aday-bulma-ve-erisim.md](references/aday-bulma-ve-erisim.md) dosyasında.
 
 Erişim metinlerini kullanıcının onaylayıp göndermesi için taslak olarak hazırla. Liste ve metin açıkça onaylanmadan kullanıcı adına erişim e-postası gönderme.
 
@@ -185,7 +183,7 @@ Yerleşimleri hedef sayfaya göre raporla. Toplam bağlantı sayısı bağlantı
 
 ## Döngü olarak çalıştırmak
 
-Bağlantı kazanma bir kampanyadan çok haftalık bir alışkanlık olarak işler. `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki geri bağlantı aday döngüsü bu skill'i bir takvimle çalıştırır: yeni hedefleri bulur, eler, onay için erişim taslağı hazırlar ve kime yazıldığını izler. Marka anılma döngüsü de bağlantısız anılmaları geri kazanım için buraya gönderir.
+Bağlantı kazanma bir kampanyadan çok haftalık bir alışkanlık olarak işler. `pazarlama:pazarlama-donguleri` skill'indeki geri bağlantı adayı bulma döngüsü bu skill'i bir takvimle çalıştırır: yeni hedefleri bulur, eler, onay için erişim taslağı hazırlar ve kime yazıldığını izler. Marka anılma döngüsü de bağlantısız anılmaları geri kazanım için buraya gönderir.
 
 ## Araçlar
 
@@ -207,7 +205,7 @@ Her aracı ne olduğu ve ne zaman kullanılacağıyla birlikte ver. Kullanıcın
 | [Serpzilla](https://serpzilla.com) | Orijinal pakete göre konuk yazı, mevcut sayfaya ekleme ve aylık kiralık bağlantı satan yayıncıların self servis pazar yeri; MCP sunucusu var | Bütçe var, zaman az ve kullanıcı her siteyi ve fiyatı kendisi seçmek istiyor |
 | [Collaborator](https://collaborator.pro), [WhitePress](https://www.whitepress.com), [Adsy](https://adsy.com) | Ücretli konuk yazı ve makale için self servis pazar yerleri | Aynı ihtiyaç; katalogları Türkçe ve sektör uyumu için karşılaştır |
 
-Yönetilen bir hizmetten, bir pazar yerinden veya haber sitelerine tanıtım yazısı satan Türk aracılardan alınan yerleşimler ücretli bağlantıdır. Bunu söyle, Adım 5'teki kuralı ve riski ver ve her sitede [references/risk-ve-politika.md](references/risk-ve-politika.md) dosyasındaki kontrolleri uygula. Türk aracıların adlarını önermiyoruz; aynı ölçütlerle değerlendir.
+Yönetilen bir hizmetten, bir pazar yerinden veya haber sitelerine tanıtım yazısı satan Türk aracılardan alınan yerleşimler ücretli bağlantıdır. Bunu söyle, Adım 5'teki kuralı ve riski ver ve her sitede [references/risk-ve-politika.md](references/risk-ve-politika.md) dosyasındaki kontrolleri uygula. Türk aracıların adlarını önermiyoruz; aynı ölçütlerle değerlendir. Bülten dağıtım servisleri bağlantı satıcısı değildir, ayrı bir hizmettir: `pazarlama:halkla-iliskiler`.
 
 ## Çıktı biçimi
 
@@ -228,15 +226,15 @@ Bir bağlantı kazanma planında şunları teslim et:
 | Sayfanın sorununun otorite mi yoksa sayfanın kendisi mi olduğunu teşhis etmek | `pazarlama:seo-denetimi` |
 | Bağlantı kazandıran içerik biçimleri ve varlıklar | `pazarlama:icerik-stratejisi` |
 | Bağlantı kazandıran araçlar ve hesaplayıcılar | `pazarlama:ucretsiz-araclar` |
-| Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
-| Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Gazeteci talepleri, veriye dayalı PR, basın bülteni, podcast | `pazarlama:halkla-iliskiler` |
+| Rehber ve lansman sitesi kayıtları | `pazarlama:dizin-kayitlari` |
 | Yorum platformları (Google Yorumları, Şikayetvar, pazaryeri yorumları, G2, Capterra) | `pazarlama:tavsiye-programi` |
-| Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
+| Ekşi Sözlük, forumlar, Reddit ve topluluklara katılım | `pazarlama:topluluk-pazarlama` |
+| Ortak içerik ve iş ortağı kampanyaları | `pazarlama:ortak-pazarlama` |
 | Kaynak karışımı, istem takibi ve yapay zekâ cevapları için site içi çalışma | `pazarlama:yapay-zeka-seo` |
 | Rakiplerin bağlantı veren alan adları ve bağlantı kaynakları | `pazarlama:rakip-profili` |
-| Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
-| Geri bağlantı aday ve marka anılma döngüleri | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
+| Erişim dizileri, teslim edilebilirlik ve gönderim sınırları | `pazarlama:soguk-eposta` |
+| Geri bağlantı adayı bulma ve marka anılma döngüleri | `pazarlama:pazarlama-donguleri` |
 | İç bağlantı ve sayfa hiyerarşisi | `pazarlama:site-mimarisi` |
 | Örtülü reklam, etkileyici etiketi, ticari ileti ve KVKK | `pazarlama:pazarlama-mevzuati` |
 

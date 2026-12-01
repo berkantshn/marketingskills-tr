@@ -6,7 +6,7 @@ Sigortayı daha geniş bir finans ürünü paketinin parçası olarak satan bank
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Sigortacılık Türkiye'de ayrı bir kanunla düzenlenir ve Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu'nun (SEDDK) denetimindedir. Sigortacılık Kanunu'na göre sigorta acenteliği yapmak isteyenlerin Türkiye Odalar ve Borsalar Birliği'nin (TOBB) tuttuğu levhaya yazılı olması gerekir; sigortalıya yapılacak bilgilendirme ayrıca yönetmelikle düzenlenir ([mevzuat.gov.tr](https://www.mevzuat.gov.tr), Sigortacılık Kanunu). Satış, teklif ve reklam dilini, hediye veya indirim karşılığı poliçe kurgularını, prim iddialarını kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; sigorta ürün kuralları orada ayrıca işlenmediği için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> **Türkiye'de düzenlenmiş alan.** Sigortacılık Türkiye'de ayrı bir kanunla düzenlenir ve Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu'nun (SEDDK) denetimindedir. Acentelik kayıt şartına bağlıdır, ilan ve reklamlar sigortalıyı yanıltamaz ve ruhsatsız sigortacılık izlenimi yaratmak suçtur. Kaynaklı ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 4. Satış, teklif ve reklam dilini, hediye veya indirim karşılığı poliçe kurgularını, prim iddialarını kopyalamadan önce oraya bak; orada olmayan ürün kuralları (hediye, prim indirimi, karşılaştırma siteleri) için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır
@@ -82,8 +82,8 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Fiyatı daha erken gösteren, daha kısa teklif akışı | `pazarlama:donusum-optimizasyonu`, `pazarlama:kayit-akisi` |
 | Gerçek fiyat ve teminat içeriğiyle branş ve il açılış sayfaları | `pazarlama:programatik-seo`, `pazarlama:seo-denetimi` |
 | Uyumlu onayla teklif terki takibi | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
-| İhtiyaç anına zaten sahip olan şirketlerle gömülü iş birlikleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
-| Karşılaştırma ve "en iyi [branş] sigortası" listelerinde yer | `pazarlama:karsilastirma-sayfalari`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| İhtiyaç anına zaten sahip olan şirketlerle gömülü iş birlikleri | `pazarlama:ortak-pazarlama` |
+| Karşılaştırma ve "en iyi [branş] sigortası" listelerinde yer | `pazarlama:karsilastirma-sayfalari`, `pazarlama:halkla-iliskiler` |
 | Teklifte ve yenilemede paket teklifi (hukukçu kontrolüyle) | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | Teminat tutarı ve maliyet hesaplayıcıları | `pazarlama:ucretsiz-araclar` |
 

@@ -1,6 +1,13 @@
 # PROGRESS
 
 ### [2026-12-01 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:** Faz 4 (14 skill: pazarlama-plani, pazarlama-fikirleri, pazarlama-donguleri, pazarlama-kurulu, lansman, dizin-kayitlari, halkla-iliskiler, etkinlikler, topluluk-pazarlama, ortak-pazarlama, soguk-eposta, musteri-adayi-bulma, satis-destegi, gelir-operasyonlari) ile `pazarlama-mevzuati` için telif-ve-marka ve sektorel-kisitlar dosyaları tamamlandı; 55 skill'in tamamı hazır. README durum tablosu (55 hazır), Deneme cümleleri ve CHANGELOG `[1.0.0] - 2026-12-01` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 1.0.0. Gerçek oturum denemesi sonuçları `.superpowers/sdd/2026-12-01-marketingskills-tr-faz4/task-20-report.md` içinde.
+- **Son Commit:** e4f4e7e chore: address minor phase 4 review findings
+- **Aktif Branch:** feature/faz-4
+- **Sıradaki İlk İş (Next Action):** `v1.0.0` (private) yayınlandıktan sonra kullanıcı kararları: repoyu public yapma, orijinal pakete `teardown.mjs` güvenlik bildirimi, düzenli (ör. aylık) `scripts/guncellik_kontrol.py` çalıştırma.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:** Faz 4 incelemesi: 40 bilgiden 38 doğru, 1 yanlış (KVKK veri ihlali bildirimi kesin zorunluluk; düzeltildi, kvkk.md §10), 1 kısmen doğrulanamadı; bulgular düzeltildi ve yeniden incelendi (temiz). Teyit listesi 80 madde (açık maddeler hukukçu/mali müşavir teyidi bekliyor). Tüketici hakem heyeti sınırı yıllık değişir (2026: 186.000 TL, resmî sayfadan doğrulandı). `kayit-akisi/SKILL.md` 473 satır (500 sınırının altında, 450 hedefinin üstünde). Deneme oturumları kullanıcının genel ayarlarındaki ek çalışma klasörü yüzünden başka bir projeyi okuyabiliyor.
+
+### [2026-12-01 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:** Faz 3 (17 skill: musteri-arastirmasi, rakip-profili, karsilastirma-sayfalari, pazarlama-psikolojisi, icerik-stratejisi, programatik-seo, baglanti-kazanma, lead-miknatisi, ucretsiz-araclar, tavsiye-programi, ab-testi, atif-modeli, sosyal-medya, video, gorsel, etkileyici-pazarlama, rakip-buyume-analizi) içerik olarak tamamlandı. README durum tablosu (41 skill hazır) ve Deneme cümleleri, CHANGELOG `[0.3.0] - 2026-12-01` hazırlandı; `plugin.json`'a sürüm eklenmedi, `marketplace.json` `metadata.version` 0.3.0. Gerçek oturum denemesi sonuçları `.superpowers/sdd/2026-11-30-marketingskills-tr-faz3/task-22-report.md` içinde.
 - **Son Commit:** 1f156f8 fix: address phase 3 review findings
 - **Aktif Branch:** feature/faz-3

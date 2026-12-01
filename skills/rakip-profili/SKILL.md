@@ -355,17 +355,17 @@ Yalnız bağlamda veya girdide cevabı yoksa sor:
 |---|---|
 | Profillerden karşılaştırma ve "X alternatifi" sayfaları yapmak | `pazarlama:karsilastirma-sayfalari` |
 | Bir rakibin nasıl büyüdüğünün tarihli incelemesi, hangi hamlelerin büyümeyle örtüştüğü, kopyalanacak oyunlar | `pazarlama:rakip-buyume-analizi` |
-| Satış için geniş hedef müşteri listesi kurmak (bu skill belirli rakipleri derin inceler; o ilk listeyi kurar) | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`) |
+| Satış için geniş hedef müşteri listesi kurmak (bu skill belirli rakipleri derin inceler; o ilk listeyi kurar) | `pazarlama:musteri-adayi-bulma` |
 | Yorumları ve topluluk sesini derinlemesine kazmak | `pazarlama:musteri-arastirmasi` |
 | Rakiplerin içerik boşluklarından kendi içerik planını yapmak | `pazarlama:icerik-stratejisi` |
 | Kendi siteni rakiplere göre denetlemek | `pazarlama:seo-denetimi` |
 | Rakiplerin yönlendiren alan adlarından bağlantı fırsatı listesi çıkarmak | `pazarlama:baglanti-kazanma` |
-| Profilleri satış ekibi için rakip kartlarına (battle card) çevirmek | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Profilleri satış ekibi için rakip kartlarına (battle card) çevirmek | `pazarlama:satis-destegi` |
 | Rakiplerin reklam stratejisini incelemek | `pazarlama:reklam-yonetimi` |
 | Rakip fiyatlarından beslenen fiyatlandırma kararı | `pazarlama:fiyatlandirma` |
 | Rakip mağazalarından pazaryeri ürün kartı ve mağaza dersleri | `pazarlama:pazaryeri-listeleme` |
 | Rakip uygulamaların mağaza sayfası analizi | `pazarlama:uygulama-magazasi` |
-| Rakiplerden yola çıkan pazar büyüklüğü (TAM/SAM/SOM) tahmini | `pazarlama:pazarlama-plani` (henüz yayımlanmadıysa orijinal paketteki `marketing-plan`) |
+| Rakiplerden yola çıkan pazar büyüklüğü (TAM/SAM/SOM) tahmini | `pazarlama:pazarlama-plani` |
 | Bulguları işletme bağlamı dosyasına yazmak | `pazarlama:urun-pazarlama` |
 | Karşılaştırmalı iddia, yorum kullanımı ve kişisel veri | `pazarlama:pazarlama-mevzuati` |
 

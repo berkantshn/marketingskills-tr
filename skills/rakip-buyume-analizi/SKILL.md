@@ -2,7 +2,7 @@
 name: rakip-buyume-analizi
 description: "Başka bir şirketin nasıl büyüdüğünü ve ondan neyin kopyalanabileceğini çıkarma; bir rakibin ne zaman ne yaptığını herkese açık veriden, arşivlerden, iş ilanlarından, yorumlardan ve hunisinden tarihli bir hamle günlüğüne döküp trafik eğrisiyle karşılaştırır, kullanıcının kendi verisiyle kıyaslar ve sonunda ilgili skill'lere yönlendirilmiş taktikler verir. Rakibin zayıf noktalarını da bulur. Türkiye'ye göre: KAP, Ticaret Sicili Gazetesi, Şikayetvar, iş ilanı siteleri, pazaryeri mağaza sayfaları, Wayback Machine. 'Bu rakip nasıl büyüdü', 'rakibin büyüme stratejisini çöz', 'rakip ne zaman ne yaptı', 'neyi kopyalayalım', 'rakibin hunisini çıkar', 'kategorimde herkes ne yapıyor', 'rakibi her ay izle', 'rakibin zayıf noktası ne', 'growth teardown', 'reverse engineer marketing', 'funnel hack' gibi isteklerde tetiklenir. Anlık rakip profili için pazarlama:rakip-profili, karşılaştırma sayfaları için pazarlama:karsilastirma-sayfalari."
 metadata:
-  version: 1.0.1
+  version: 1.0.3
   upstream_skill: reverse-engineer-marketing
   upstream_version: 1.2.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -309,7 +309,7 @@ Bir analiz varsa onu her ay yeniden çalıştır ve yalnız yeniyi raporla.
    **Lansman radarı:** bunlardan ikisi veya fazlası birkaç hafta içinde gelirse (yeni alt alan adı, marka tescil başvurusu, tek alanda yeni iş ünvanları, site haritasında sıçrama, yeni bir alan adı doğrulaması) olası bir lansmanı işaretle ve neye işaret ettiğini söyle. Yeni hamle yoksa "yeni hamle yok" yaz; genellikle sonuç budur.
 4. Her yeni hamle için bir taktiği değiştirip değiştirmediğini ve hangi skill'e devredileceğini söyle.
 
-Zamanlamak için bunu `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki büyüme hamlesi izleme döngüsü olarak çalıştır; tarihli hamle günlükleri döngünün durum kaydıdır.
+Zamanlamak için bunu `pazarlama:pazarlama-donguleri` içindeki büyüme hamlesi izleme döngüsü olarak çalıştır; tarihli hamle günlükleri döngünün durum kaydıdır.
 
 ## Mevzuat dokunan noktalar
 
@@ -373,19 +373,19 @@ Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama 
 | Öğrenilenlerden ve zayıf noktalardan karşılaştırma ve alternatif sayfaları | `pazarlama:karsilastirma-sayfalari` |
 | Rakiplerin zayıf olduğu yere kurulan konumlandırma | `pazarlama:urun-pazarlama` |
 | Rakip yorumlarından müşteri sesi | `pazarlama:musteri-arastirmasi` |
-| Büyüme hamlesi izleme döngüsü ve her taktiğin döngüsü | `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) |
+| Büyüme hamlesi izleme döngüsü ve her taktiğin döngüsü | `pazarlama:pazarlama-donguleri` |
 | Bir gönderinin neden yayıldığı ve taktiklerin istediği gönderiler | `pazarlama:sosyal-medya` |
 | Reklam stratejisi ve reklam kütüphanesi incelemesi | `pazarlama:reklam-yonetimi` |
 | Reklam kreatifini okumak ve üretmek | `pazarlama:reklam-kreatifi` |
 | Kendi sitenin SEO denetimi | `pazarlama:seo-denetimi` |
 | Yapay zekâ cevabı kontrollerini yürütmek ve izlemek | `pazarlama:yapay-zeka-seo` |
-| 3. aşamada ürünün içinde bulunanların kıyas noktaları | `pazarlama:ilk-kullanim`, `pazarlama:eposta-akislari`, `pazarlama:abone-kaybi`, `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| 3. aşamada ürünün içinde bulunanların kıyas noktaları | `pazarlama:ilk-kullanim`, `pazarlama:eposta-akislari`, `pazarlama:abone-kaybi`, `pazarlama:satis-destegi` |
 | Analizin ortaya çıkardığı sayfa ailelerini kurmak | `pazarlama:programatik-seo` |
 | Ortaklık ve tavsiye programları | `pazarlama:tavsiye-programi` |
 | Hedefe bağlantı veren sitelerden bağlantı | `pazarlama:baglanti-kazanma` |
 | Pazaryeri mağazası ve ürün kartı dersleri | `pazarlama:pazaryeri-listeleme` |
 | Her taktiğin izlediği ölçütü kurmak | `pazarlama:analitik` |
-| İncelenecek belli bir şirket yokken fikir | `pazarlama:pazarlama-fikirleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-ideas`) |
+| İncelenecek belli bir şirket yokken fikir | `pazarlama:pazarlama-fikirleri` |
 | Karşılaştırmalı iddia, kişisel veri, kampanya kuralları | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

@@ -8,7 +8,7 @@ Aşağıdaki kurum ve yayın türleri örnektir. Bir sitenin üye rehberi, spons
 
 | Tür | Örnek | Nasıl yaklaşılır |
 |---|---|---|
-| Ulusal haber siteleri ve gazeteler | Genel gündem, ekonomi ve teknoloji bölümleri | Haber değeri olan veri, araştırma veya hikâye; `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Ulusal haber siteleri ve gazeteler | Genel gündem, ekonomi ve teknoloji bölümleri | Haber değeri olan veri, araştırma veya hikâye; `pazarlama:halkla-iliskiler` |
 | Yerel gazeteler ve haber siteleri | İl ve ilçe haberleri | Yerel işletmeler için güçlü: yerel istihdam, yerel etkinlik, yerel veri ("İzmir'de kira artışı" gibi kendi verin) |
 | Girişim ve teknoloji medyası | Webrazzi, Egirisim, ShiftDelete.Net; adresler `tools/TURKIYE.md` "Girişim medyası ve dizinleri" bölümünde | Lansman, yatırım, büyük müşteri, veri raporu; ürün incelemesi için test hesabı |
 | Sektör dergileri ve portalları | Lojistik, e-ticaret, inşaat, turizm, gıda, sağlık, muhasebe gibi alanlarda yayın yapan siteler | Uzman yazısı, vaka çalışması, sektör verisi; sektör alıcılarına doğrudan ulaşır |
@@ -88,12 +88,12 @@ Belediyeler (`.bel.tr`), kalkınma ajansları, destek kuruluşları ve diğer ka
 
 - **Google İşletme Profili:** Yerel aramada ve haritada görünürlük; web sitesi alanını doldur. Yerel SEO için `pazarlama:seo-denetimi` (bkz. `references/yerel-seo.md`).
 - **Diğer haritalar:** Yandex Haritalar ve Apple Haritalar gibi servislerdeki işletme kayıtları tutarlı ad, adres ve telefon için önemlidir.
-- **Sektör rehberleri:** Konusu dar, düzenlenen ve gerçekten ziyaret edilen rehberler (ör. bir meslek odasının üye rehberi, bir sektör portalının firma listesi) temel bağlantılar sağlar. Herkesi kabul eden, içeriği olmayan "firma rehberi" sitelerine toplu kayıt yapma; Google düşük kaliteli rehberlere bağlantı eklemeyi bağlantı spam'i örnekleri arasında sayar. Rehber seçimi ve kayıt süreci için `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`).
+- **Sektör rehberleri:** Konusu dar, düzenlenen ve gerçekten ziyaret edilen rehberler (ör. bir meslek odasının üye rehberi, bir sektör portalının firma listesi) temel bağlantılar sağlar. Herkesi kabul eden, içeriği olmayan "firma rehberi" sitelerine toplu kayıt yapma; Google düşük kaliteli rehberlere bağlantı eklemeyi bağlantı spam'i örnekleri arasında sayar. Rehber seçimi ve kayıt süreci için `pazarlama:dizin-kayitlari`.
 - **Pazaryeri mağaza sayfaları:** Trendyol, Hepsiburada, n11 gibi pazaryerlerinin mağaza sayfalarında dış siteye bağlantı verilip verilemeyeceği her pazaryerinin satıcı kurallarına bağlıdır; bağlantı aramadan önce kontrol et. Asıl değerleri, marka adıyla aramada ve yapay zekâ cevaplarında anılmadır. Mağaza düzeni için `pazarlama:pazaryeri-listeleme`.
 
 ## Topluluklar ve Türkçe Vikipedi
 
-- **Ekşi Sözlük, forumlar, Reddit, Discord, Telegram grupları:** Bağlantıdan çok anılma getirir. Kendi kimliğinle katıl ve şirketle bağını açıkla; sahte hesaplarla yazılan övgüler hem platform kurallarını hem tüketici yorumlarına ilişkin kuralları bozabilir. Ayrıntı: `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`).
+- **Ekşi Sözlük, forumlar, Reddit, Discord, Telegram grupları:** Bağlantıdan çok anılma getirir. Kendi kimliğinle katıl ve şirketle bağını açıkla; sahte hesaplarla yazılan övgüler hem platform kurallarını hem tüketici yorumlarına ilişkin kuralları bozabilir. Ayrıntı: `pazarlama:topluluk-pazarlama`.
 - **Türkçe Vikipedi:** Kendi şirketin hakkında madde yazmak veya maddelere kendi siteni eklemek Vikipedi'nin çıkar çatışması kurallarıyla çelişir ve çoğu zaman geri alınır. Vikipedi'de görünmenin yolu, bağımsız kaynaklarda (haber, akademik yayın) yer almaktır.
 
 ## Türkiye kontrol listesi

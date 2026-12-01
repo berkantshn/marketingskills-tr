@@ -62,4 +62,4 @@ Yayına girdikten sonra Search Console'da dizine eklemeyi bir kez iste. Tekrar i
 
 ## Düzenli çalıştır
 
-Bu iş akışı haftalık tekrarlanırsa daha çok kazandırır: aynı sayfaya bekleme süresi dolmadan dokunmama, kayıt tutma ve iki turdan sonra durma kuralıyla. Durumlu, haftalık bir döngü olarak kurmak için `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`; oradaki vuruş mesafesi döngüsü ve SEO tarifi).
+Bu iş akışı haftalık tekrarlanırsa daha çok kazandırır: aynı sayfaya bekleme süresi dolmadan dokunmama, kayıt tutma ve iki turdan sonra durma kuralıyla. Durumlu, haftalık bir döngü olarak kurmak için `pazarlama:pazarlama-donguleri` (oradaki ilk sayfaya taşıma döngüsü ve SEO operatörü).

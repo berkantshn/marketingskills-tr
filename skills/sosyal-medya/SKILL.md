@@ -241,7 +241,7 @@ Ramazan, Ramazan Bayramı ve Kurban Bayramı her yıl kayar; Efsane Cuma / Black
 1. Kendi gönderilerindeki bütün yorumlara ve DM'lere cevap ver (5 dk). Türkiye'de birçok müşteri soruyu DM'den veya WhatsApp'tan sorar; cevapsız DM kaybedilmiş satıştır.
 2. Hedef hesapların 5-10 gönderisine yorum yaz (15 dk).
 3. Kendi yorumunu ekleyerek paylaş veya alıntıla (5 dk).
-4. Yeni bağlantılara 2-3 kişisel mesaj gönder (5 dk). Amaç ilişki kurmak, toplu satış mesajı göndermek yok; ticari ileti kuralları için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir). LinkedIn'i giden satış kanalı olarak kullanmak (limitler, mesaj dizileri, bağlantı ve mesaj metni) için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+4. Yeni bağlantılara 2-3 kişisel mesaj gönder (5 dk). Amaç ilişki kurmak, toplu satış mesajı göndermek yok; ticari ileti kuralları için `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir). LinkedIn'i giden satış kanalı olarak kullanmak (limitler, mesaj dizileri, bağlantı ve mesaj metni) için `pazarlama:soguk-eposta`.
 
 **Hangi gönderilere yorum yazılacağını bulmak** (günlük ilk 10 listesi, marka ve rakip takibi, niyet sinyallerini ayıklama, puanlama ölçütü) için sosyal dinleme: [references/dinleme.md](references/dinleme.md) (Ekşi Sözlük, Şikayetvar, forumlar, Reddit, Google Haritalar ve mağaza yorumları dâhil; site kullanım koşullarına uyarak). Sürekli dinleme kaynaklarının listesi `.agents/dinleme-kaynaklari.md` dosyasında tutulur; yoksa [şablondan](references/dinleme-kaynaklari-sablonu.md) oluştur.
 
@@ -259,7 +259,7 @@ Ramazan, Ramazan Bayramı ve Kurban Bayramı her yıl kayar; Efsane Cuma / Black
 - Paylaşımlarını kaynak göstererek paylaş.
 - Zamanla birlikte iş yap (podcast, ortak canlı yayın, ortak içerik).
 
-Topluluk kurma (grup, Discord, Telegram, forum) `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) işidir.
+Topluluk kurma (grup, Discord, Telegram, forum) `pazarlama:topluluk-pazarlama` işidir.
 
 ---
 
@@ -421,10 +421,10 @@ Kısa özet; ayrıntı ve kaynaklar `pazarlama:pazarlama-mevzuati` içindedir. H
 | Video üretimi | `pazarlama:video` |
 | Görsel ve carousel tasarımı | `pazarlama:gorsel` |
 | Etkileyici iş birlikleri | `pazarlama:etkileyici-pazarlama` |
-| Topluluk kurma | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| Lansman gününde sosyal medya | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Topluluk kurma | `pazarlama:topluluk-pazarlama` |
+| Lansman gününde sosyal medya | `pazarlama:lansman` |
 | Bir şirketin içerik kalıplarını okumak | `pazarlama:rakip-buyume-analizi` |
-| Basın ve medya | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Basın ve medya | `pazarlama:halkla-iliskiler` |
 | Sosyal medyadan gelen kitleyi e-postayla beslemek | `pazarlama:eposta-akislari` |
 | WhatsApp'tan mesaj ve satış | `pazarlama:sms-ve-whatsapp` |
 | Etkileşimi neyin tetiklediği | `pazarlama:pazarlama-psikolojisi` |

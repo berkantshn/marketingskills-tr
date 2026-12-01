@@ -275,7 +275,7 @@ Yapay zekâ hem senin sitenden hem de senden söz eden yerlerden kaynak gösteri
 - Sektör derlemelerinde ve karşılaştırma yazılarında yer al
 - Her üçüncü taraf profilin (Google İşletme Profili, pazaryeri mağaza sayfası, uygulama mağazası, LinkedIn, Crunchbase, G2) seni Hakkımızda sayfanla aynı segment ve konumlandırmayla anlatmasını sağla; modeller ortak söylem arar (yeniden konumlandırma ve birleşmeler için [konumlandirma-ve-ortak-soylem.md](references/konumlandirma-ve-ortak-soylem.md))
 - Önemli nasıl yapılır soruları için video üret
-- Kategorindeki podcast'lere konuk ol (`pazarlama:halkla-iliskiler`, henüz yayımlanmadıysa orijinal paketteki `public-relations`)
+- Kategorindeki podcast'lere konuk ol (`pazarlama:halkla-iliskiler`)
 - Sahte veya bedeli gizlenmiş yorum, forum yazısı ve tanıtım kullanma; örtülü reklam ve tüketici yorumu kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
 
 Bağlantı ve anılma kazanmak için `pazarlama:baglanti-kazanma`.

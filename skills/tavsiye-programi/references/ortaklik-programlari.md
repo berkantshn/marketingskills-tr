@@ -65,7 +65,7 @@ Takip çerezleri kişisel veri işler; çerez onayı vermeyen ziyaretçide çere
 - Danışmanlar, ajanslar; B2B yazılımda mali müşavirler ve muhasebe büroları gibi müşteriye ürün öneren meslek grupları
 - Kupon ve karşılaştırma siteleri (müşteriyi getirmekten çok mevcut alışverişi yakalayabilir, bkz. operasyon dosyası)
 
-Etkileyicilerle sponsorluk ve içerik anlaşmaları için `pazarlama:etkileyici-pazarlama`; aday listesi çıkarmak için `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`).
+Etkileyicilerle sponsorluk ve içerik anlaşmaları için `pazarlama:etkileyici-pazarlama`; aday listesi çıkarmak için `pazarlama:musteri-adayi-bulma`.
 
 ### İlk temas şablonu
 

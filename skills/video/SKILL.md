@@ -2,7 +2,7 @@
 name: video
 description: "Yapay zekâ araçlarıyla veya kodla pazarlama videosu üretmek: hangi yolun seçileceği (ekran kaydı, yapay zekâ avatarı, yapay zekâ ile görüntü üretimi, kodla video, uzun videoyu kesitlere bölme), ürün demosu, açıklayıcı video, hesaba özel video, Veo/Runway/Kling ile görüntü üretimi, HeyGen/Synthesia avatarları, Remotion/Hyperframes ile tekrar tekrar üretilebilen videolar, Playwright ile demo kaydı, beğenilen bir kurgunun tarzını çözümleme. Türkiye'ye göre: Türkçe dış ses ve metinden sese (Türkçe desteği yalnız resmî belgesiyle doğrulanan araçlar), Türkçe altyazı (ı/İ ve ğ/ş, okuma hızı, gömülü altyazı mı SRT mi), gerçek kişinin yüzü ve sesi, ses klonlama ve müzik hakları için temkinli notlar. 'ürün tanıtım videosu yap', 'demo videosu çek', 'yapay zekâ ile video', 'avatar videosu', 'Türkçe seslendirme', 'videoya altyazı', 'Remotion', 'HeyGen', 'Veo', 'AI video', 'product demo' gibi isteklerde tetiklenir. Ne paylaşılacağı için pazarlama:sosyal-medya, video reklam için pazarlama:reklam-kreatifi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: video
   upstream_version: 2.4.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -267,7 +267,7 @@ Videoda hukuki risk çoğunlukla burada doğar. Kısa özet (hukuki tavsiye değ
 - **Ses klonlama ve dijital ikiz.** Bir kişinin sesini veya yüzünü klonlamak yalnız onun açık, yazılı ve kapsamı belirli izniyle olur: hangi videolarda, ne kadar süre, iş ilişkisi bitince ne olacağı. Ünlü veya kamuya mal olmuş birinin sesini ya da yüzünü taklit etme. Ses ve yüz klonlamanın KVKK'daki niteliği (ör. biyometrik veri sayılıp sayılmadığı) ve kişilik hakları yönünden ayrıntılar teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Yapay zekâ üretimi içerik, ses ve yüz klonlama, kişilik hakları"); kullanmadan önce bir hukukçuya danış.
 - **Yurt dışındaki araçlar.** Avatar, ses ve video araçlarının çoğu yurt dışında çalışır; bir kişinin görüntüsünü veya sesini bu araçlara yüklemek yurt dışına aktarım sorusunu doğurur: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ("Yurt dışına aktarım").
 - **Gerçek dışı sahneyi gerçek gibi sunma.** Yapay zekâyla üretilmiş bir sahneyi gerçek müşteri deneyimi veya ürün kanıtı gibi gösterme; avatarı gerçek bir müşteri gibi konuşturma. Reklamdaki iddialar ve canlandırmalar için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Platformların yapay zekâ içerik etiketleme kurallarını yayından önce kendi sayfalarından kontrol et.
-- **Müzik ve ses efektleri.** Telifli müziği izinsiz kullanma; ticari ve reklam kullanımını açıkça kapsayan bir lisans al veya platformun ticari kullanıma açık ses kitaplığından seç (`pazarlama:sosyal-medya` → `references/kisa-video.md`, "Ses stratejisi"). Yapay zekâ müzik araçlarında ticari kullanım hakkını aracın kendi koşullarından oku.
+- **Müzik ve ses efektleri.** Telifli müziği izinsiz kullanma; bir kayıtta besteci yanında icracının ve kayıt sahibinin de hakları vardır (`pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md`, fotoğraf, video ve müzik bölümü). Ticari ve reklam kullanımını açıkça kapsayan bir lisans al veya platformun ticari kullanıma açık ses kitaplığından seç (`pazarlama:sosyal-medya` → `references/kisa-video.md`, "Ses stratejisi"). Yapay zekâ müzik araçlarında ticari kullanım hakkını aracın kendi koşullarından oku.
 - **Ekran kaydında kişisel veri.** Kayıtta gerçek müşteri adı, e-posta, telefon, bildirim veya mesaj görünmesin; hayalî verilerle dolu bir demo hesabı kullan.
 
 ---

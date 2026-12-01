@@ -73,12 +73,12 @@ Bu rehberi üreticiler, sanayiye mal ve hizmet satan B2B tedarikçiler, parça v
 | Taktik | Hangi skill'le |
 |---|---|
 | Teknik aramalar için ürün, malzeme ve uygulama sayfa aileleri | `pazarlama:programatik-seo` |
-| Hızlı satış takibiyle form arkasındaki CAD ve teknik föy indirmeleri | `pazarlama:lead-miknatisi`, `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
-| Ortak pazarlama desteğiyle distribütör ve bayi programı | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
-| Fuar öncesi ulaşma ve fuar sonrası takiple fuar çıkışları | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
-| Rehber ve katalog platformu kayıtları | `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
-| Mühendislik ve satın alma ekiplerine hesap bazlı ulaşma | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:reklam-yonetimi` |
-| Sektöre göre uygulama vaka çalışmaları | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`), `pazarlama:icerik-stratejisi` |
+| Hızlı satış takibiyle form arkasındaki CAD ve teknik föy indirmeleri | `pazarlama:lead-miknatisi`, `pazarlama:gelir-operasyonlari` |
+| Ortak pazarlama desteğiyle distribütör ve bayi programı | `pazarlama:ortak-pazarlama` |
+| Fuar öncesi ulaşma ve fuar sonrası takiple fuar çıkışları | `pazarlama:etkinlikler`, `pazarlama:soguk-eposta` |
+| Rehber ve katalog platformu kayıtları | `pazarlama:dizin-kayitlari` |
+| Mühendislik ve satın alma ekiplerine hesap bazlı ulaşma | `pazarlama:musteri-adayi-bulma`, `pazarlama:reklam-yonetimi` |
+| Sektöre göre uygulama vaka çalışmaları | `pazarlama:satis-destegi`, `pazarlama:icerik-stratejisi` |
 
 ## Sorulacak ölçütler
 

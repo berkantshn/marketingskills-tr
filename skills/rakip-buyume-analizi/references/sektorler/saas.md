@@ -83,7 +83,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 | Karşılaştırma ve alternatif sayfaları | `pazarlama:karsilastirma-sayfalari` |
 | Ücretsiz plan sınırları ve yükseltme duvarı | `pazarlama:fiyatlandirma`, `pazarlama:odeme-duvari` |
 | Daha hızlı ilk sonuç ve davet çağrıları | `pazarlama:ilk-kullanim`, `pazarlama:kayit-akisi` |
-| Entegrasyon kayıtları ve ortak pazarlama | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
+| Entegrasyon kayıtları ve ortak pazarlama | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` |
 | Deneme ve yaşam döngüsü e-posta dizisi | `pazarlama:eposta-akislari` |
 | İptal akışı ve geri kazanım | `pazarlama:abone-kaybi` |
 | Yapay zekâ yanıtlarında ve kodlama asistanlarında görünmek | `pazarlama:yapay-zeka-seo` |

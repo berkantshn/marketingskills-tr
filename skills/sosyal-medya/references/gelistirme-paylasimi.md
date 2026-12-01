@@ -25,7 +25,7 @@ Tipik istekler:
 - "Açıkta geliştirme güncellemesi"
 - "CSV dışa aktarmayı yeni birleştirdik, tweet atar mısın?"
 
-Kullanıcı içerik takvimi, sıklık veya platform stratejisi istiyorsa bu skill'in geri kalanını kullan. Değişiklik büyük bir lansmansa (yeni ürün, fiyat, Product Hunt günü) `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), tek gönderi için buraya dön.
+Kullanıcı içerik takvimi, sıklık veya platform stratejisi istiyorsa bu skill'in geri kalanını kullan. Değişiklik büyük bir lansmansa (yeni ürün, fiyat, Product Hunt günü) `pazarlama:lansman`, tek gönderi için buraya dön.
 
 ---
 
@@ -83,7 +83,7 @@ Aynı değişiklik iki farklı gönderi olur. Birini ötekine yapıştırma.
 - Bağlantıyı gövdeye değil ilk yoruma koy (orijinal pakete göre erişim için daha iyi).
 - Gönderi şablonları: [gonderi-sablonlari.md](gonderi-sablonlari.md).
 
-Topluluk kuralları ve topluluk içinde var olmak için `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`).
+Topluluk kuralları ve topluluk içinde var olmak için `pazarlama:topluluk-pazarlama`.
 
 ---
 

@@ -36,7 +36,7 @@ Her taktik için geçerli kurallar:
 - **Kolaylaştır.** Tam URL'yi ver; bir düzeltme istiyorsan sayfalarındaki tam yeri de.
 - **Gerçek bir şey öner**, elinde varsa: yazılarına bir veri, düzeltilmiş bir kırık bağlantı, bir uzman görüşü, değerlendirme için ücretsiz hesap. Soğuk bir e-postada bağlantı için para önerme. Ücretli yerleşim ayrı bir yoldur ve kendi kontrolleri vardır ([risk-ve-politika.md](risk-ve-politika.md)).
 - **Kısa tut.** Yüz kelimenin altında kal; editörler göz gezdirir.
-- **Tek hatırlatma**, yaklaşık bir hafta sonra. Sonra dur. Gönderim sınırları, teslim edilebilirlik ve ret talebi için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+- **Tek hatırlatma**, yaklaşık bir hafta sonra. Sonra dur. Gönderim sınırları, teslim edilebilirlik ve ret talebi için `pazarlama:soguk-eposta`.
 - **Kim olduğunu yaz.** Ad, şirket ve bir daha yazılmasını istemeyenin bunu tek satırla söyleyebileceğini belli eden bir kapanış.
 
 ### Hitap ve dil
@@ -138,4 +138,4 @@ Kimseye iki kez yazılmasın ve sonuçlar ölçülebilsin diye tek bir tablo tut
 
 Bu tablo editörlerin adlarını ve e-posta adreslerini tutar; yani kişisel veri işler. Yalnız erişim için gerekeni tut, tabloyu herkese açık paylaşma, işi biten satırları belirli aralıklarla temizle. Aydınlatma, hukuki sebep ve saklama için `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`); erişim e-postalarının ticari ileti sayılıp sayılmayacağı için `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir.
 
-`pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) skill'indeki geri bağlantı aday döngüsü bu tabloyu durum bilgisi olarak okur; böylece haftalık çalışma daha önce yazılan kişileri atlar.
+`pazarlama:pazarlama-donguleri` skill'indeki geri bağlantı adayı bulma döngüsü bu tabloyu durum bilgisi olarak okur; böylece haftalık çalışma daha önce yazılan kişileri atlar.

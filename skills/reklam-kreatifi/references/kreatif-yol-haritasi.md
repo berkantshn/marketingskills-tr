@@ -108,7 +108,7 @@ Retro kuralları:
 - **Hüküm vermeden önce yeterli veri:** SKILL.md'deki "Sık hatalar"daki gösterim eşiğine ve `pazarlama:reklam-yonetimi` karar sistemlerine uy; iki günlük okuma yazı turadır.
 - **Her öğrenilen bir yere düşer:** buzdolabı güncellemesi, kanıt sırasının değişmesi veya eleme. Yol haritasında hiçbir şeyi değiştirmeyen bir retro retro değil, toplantıdır. Kalıcı öğrenilenleri bağlam dosyasının "Öğrenilenler" bölümüne de yaz (`pazarlama:urun-pazarlama`).
 
-Bu döngüyü bir takvime bağlamak için (ayın 1'inde retro, pazartesi haftalık tazeleme, Mod 3 ile günlük gruplar) `pazarlama:pazarlama-donguleri` (henüz yayımlanmadıysa orijinal paketteki `marketing-loops`) içindeki kreatif döngülerine bak.
+Bu döngüyü bir takvime bağlamak için (ayın 1'inde retro, pazartesi haftalık tazeleme, Mod 3 ile günlük gruplar) `pazarlama:pazarlama-donguleri` içindeki günlük kreatif ve aylık kreatif değerlendirme döngülerine bak.
 
 ---
 

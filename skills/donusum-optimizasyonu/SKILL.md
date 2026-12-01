@@ -2,7 +2,7 @@
 name: donusum-optimizasyonu
 description: "Sayfa ve formlardan daha fazla dönüşüm almak için CRO (dönüşüm oranı optimizasyonu): ana sayfa, açılış sayfası (landing page), fiyat sayfası, ürün ve özellik sayfası, potansiyel müşteri (lead), iletişim ve teklif formları, e-ticarette sepet ve ödeme sayfası. Türkiye'ye göre: taksit tablosu, havale/EFT ve kapıda ödeme, ücretsiz kargo eşiği, iade, iletişim ve satıcı bilgisi gibi güven işaretleri, ön bilgilendirme ve mesafeli satış sözleşmesi onayının sadeleştirilmesi, mobil ağırlıklı trafik. 'Sayfam neden satış yapmıyor', 'ziyaretçi var ama sipariş yok', 'ödeme sayfasında bırakıyorlar', 'sepette kalıyor', 'kimse form doldurmuyor', 'teklif formunu kısalt', 'şu sayfaya bak, ne değiştireyim', 'bu alanı kaldırayım mı', 'landing page', 'CRO', 'conversion rate', 'checkout', 'lead form' gibi isteklerde tetiklenir. Kayıt akışı için pazarlama:kayit-akisi, kayıt sonrası için pazarlama:ilk-kullanim, açılır pencereler için pazarlama:acilir-pencereler, testin kurulumu için pazarlama:ab-testi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: cro
   upstream_version: 2.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -322,12 +322,12 @@ Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu 
 
 ## Form optimizasyonu
 
-Potansiyel müşteri formundan sonraki adımı şirket verisiyle zenginleştirme (enrichment) belirliyorsa orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Geçerli başvuruları koru, zenginleştirme sorgusunu bekleme süresiyle sınırla ve nitelik belirsiz kaldığında işe yarar bir yedek yol sun.
+Potansiyel müşteri formundan sonraki adımı şirket verisiyle zenginleştirme (enrichment) belirliyorsa `pazarlama:gelir-operasyonlari` → `references/gelen-lead-yonlendirme.md` rehberini kullan (KVKK ve İYS notlarıyla Türkçe). Geçerli başvuruları koru, zenginleştirme sorgusunu bekleme süresiyle sınırla ve nitelik belirsiz kaldığında işe yarar bir yedek yol sun.
 
 Alan kararları, çok adımlı formlar, hata yönetimi, formda KVKK ve ticari ileti onayı ve forma özel deneyler dâhil ayrıntılı form rehberi: [references/formlar.md](references/formlar.md).
 
 ## Uyarlama notları
 
-Evrensel bölümler (analiz çerçevesi, çıktı biçimi, sayfa çerçeveleri, deney fikirleri, sorular, form optimizasyonu) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; başlık, CTA ve itiraz örnekleri üç kitleden Türkçe yazıldı; puan kaynaklarına Google Yorumları, pazaryeri ve mağaza puanı eklendi (G2/Capterra B2B için korundu); ürün sayfası ve mobil uygulama tanıtım sayfası çerçeveleri, Türk e-ticaretinde sepet ve ödeme sayfası bölümü, mobil ağırlıklı trafik bölümü ve "Türkiye'de yasal çerçeve" özeti eklendi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; ETBİS karekodu notu resmî ETBİS portalındaki duyuruya dayanıyor; referanslar Türkçe adlarla uyarlandı (`form.md` → `formlar.md`, `experiments.md` → `deneyler.md`), yeni `references/odeme-sayfasi.md` eklendi; revops bağlantısı "(İngilizce)" notuyla korundu; `evals/` taşınmadı; çıkarılan bölüm yok.
+Evrensel bölümler (analiz çerçevesi, çıktı biçimi, sayfa çerçeveleri, deney fikirleri, sorular, form optimizasyonu) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; başlık, CTA ve itiraz örnekleri üç kitleden Türkçe yazıldı; puan kaynaklarına Google Yorumları, pazaryeri ve mağaza puanı eklendi (G2/Capterra B2B için korundu); ürün sayfası ve mobil uygulama tanıtım sayfası çerçeveleri, Türk e-ticaretinde sepet ve ödeme sayfası bölümü, mobil ağırlıklı trafik bölümü ve "Türkiye'de yasal çerçeve" özeti eklendi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; ETBİS karekodu notu resmî ETBİS portalındaki duyuruya dayanıyor; referanslar Türkçe adlarla uyarlandı (`form.md` → `formlar.md`, `experiments.md` → `deneyler.md`), yeni `references/odeme-sayfasi.md` eklendi; orijinal paketin İngilizce gelen lead yönlendirme rehberine verilen bağlantı, Türkçe karşılığı yayımlandığı için `pazarlama:gelir-operasyonlari` → `references/gelen-lead-yonlendirme.md` bağlantısıyla değiştirildi; `evals/` taşınmadı; çıkarılan bölüm yok.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — cro v2.0.6 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

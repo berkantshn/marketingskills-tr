@@ -4,7 +4,7 @@ Bu rehberi kripto varlık alım satım platformları, cüzdanlar, merkeziyetsiz 
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Kripto varlık hizmetleri ve bunların reklamı ve tanıtımı Türkiye'de düzenlenmiştir ve kurallar sık değişir. Sermaye Piyasası Kurulu (SPK), 6362 sayılı Sermaye Piyasası Kanunu'nun geçici hükmü uyarınca faaliyette bulunacağını bildiren kripto varlık hizmet sağlayıcılarının geçici bir listesini yayımlıyor; SPK'nın kendi ifadesiyle bu listede yer almak, kuruluşun ilgili mevzuat uyarınca yetkilendirildiği anlamına gelmez ([SPK: Faaliyette Bulunanlar Listesi](https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi)). Bu rehber yalnız rakip analizi içindir: izni veya yasal dayanağı belirsiz bir platformun pazarlamasını model alma, Türkiye'deki kullanıcılara yönelik bir kripto kampanyası kurmadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak ve bir hukukçuya danış (mevzuat skill'i bu konuyu ayrıca işlemiyor). Kesin hüküm verilmez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> **Türkiye'de düzenlenmiş alan.** Kripto varlık hizmetleri ve bunların reklamı ve tanıtımı Türkiye'de düzenlenmiştir ve kurallar sık değişir: alım satım platformları izne bağlıdır, ticari iletişimleri Sermaye Piyasası Kurulu'nun (SPK) belirlediği esaslara tabidir ve yurt dışındaki bir platformun Türkiye'deki kişilere tanıtılması izinsiz faaliyet sayılabilir. SPK'nın yayımladığı listede yer almak tek başına yetkilendirme anlamına gelmez. Kaynaklı ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 2. Bu rehber yalnız rakip analizi içindir: izni veya yasal dayanağı belirsiz bir platformun pazarlamasını model alma; Türkiye'deki kullanıcılara yönelik bir kripto kampanyası kurmadan önce oraya bak ve bir hukukçuya danış. Kesin hüküm verilmez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Kripto varlık reklam esasları".
 
 ## İçindekiler
 - Nasıl tanınır
@@ -77,11 +77,11 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Taktik | Hangi skill'le |
 |---|---|
 | Zincir üstü veya hesap ödüllü tavsiye programı (izin ve mevzuat kontrolünden sonra) | `pazarlama:tavsiye-programi` |
-| Dağıtım getiren entegrasyon ve iş ortağı listelemeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
+| Dağıtım getiren entegrasyon ve iş ortağı listelemeleri | `pazarlama:ortak-pazarlama` |
 | Kurucunun X'te açık geliştirme (build in public) güncellemeleri | `pazarlama:sosyal-medya` |
 | Kategorideki "nasıl yapılır" aramalarında sıralanan belgeler ve rehberler (yatırım tavsiyesi dili olmadan) | `pazarlama:icerik-stratejisi`, `pazarlama:programatik-seo` |
-| Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| Yeni özellik, zincir veya sezon için lansman dizisi | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Rolleri ve takdiri belli bir topluluk programı | `pazarlama:topluluk-pazarlama` |
+| Yeni özellik, zincir veya sezon için lansman dizisi | `pazarlama:lansman` |
 
 ## Sorulacak ölçütler
 

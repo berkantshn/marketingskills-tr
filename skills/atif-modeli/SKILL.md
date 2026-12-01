@@ -42,7 +42,7 @@ Komşu skill'leri yeniden kurmamak için bunları baştan söyle:
 - **Reklam kararları** (teklif, bütçe, kampanya yapısı) → `pazarlama:reklam-yonetimi`.
 - **Deney tasarımı, örneklem ve anlamlılık** → `pazarlama:ab-testi`. Atıf, artımsallık testinin nasıl okunacağını anlatır.
 - **"Bizi nereden duydunuz?" anketinin tasarımı ve müşteri görüşmeleri** → `pazarlama:musteri-arastirmasi`.
-- **Satış hattı aşamaları, lead yaşam döngüsü, CRM gelir panoları** → `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Atıf satış hattı verisini besler; aşamaları tanımlamaz.
+- **Satış hattı aşamaları, lead yaşam döngüsü, CRM gelir panoları** → `pazarlama:gelir-operasyonlari`. Atıf satış hattı verisini besler; aşamaları tanımlamaz.
 - **Yapay zekâ aramasında görünmek ve ölçmek** → `pazarlama:yapay-zeka-seo`. Atıf, yapay zekâ trafiğini yalnız bir kör nokta olarak adlandırır.
 
 ---
@@ -174,7 +174,7 @@ Onay bandında "Reddet" diyen ziyaretçi için analitik ve reklam etiketleri ya 
 
 Varsayılanlar keskin biçimde değişir. Özet burada; tam planlar [references/is-turune-gore.md](references/is-turune-gore.md) dosyasında.
 
-- **B2B SaaS (uzun döngü, satış destekli):** yolculuklar haftalar ve aylar sürer, birden çok kişiyi kapsar; tek temaslı modeller çok yanıltır. **CRM'i doğru kaynak** yap, **ilk temas + pozisyona dayalı** modeli yan yana kullan, **demo ve kayıtta beyana dayalı atfa** güçlü yaslan ve asıl skor tablosu olarak **satış hattı ve gelir** atfını kullan (→ `pazarlama:gelir-operasyonlari`, henüz yayımlanmadıysa orijinal paketteki `revops`). Fuar, satış görüşmesi gibi çevrimdışı temaslar MTA'yı en zayıf, beyanı en güçlü kılar.
+- **B2B SaaS (uzun döngü, satış destekli):** yolculuklar haftalar ve aylar sürer, birden çok kişiyi kapsar; tek temaslı modeller çok yanıltır. **CRM'i doğru kaynak** yap, **ilk temas + pozisyona dayalı** modeli yan yana kullan, **demo ve kayıtta beyana dayalı atfa** güçlü yaslan ve asıl skor tablosu olarak **satış hattı ve gelir** atfını kullan (→ `pazarlama:gelir-operasyonlari`). Fuar, satış görüşmesi gibi çevrimdışı temaslar MTA'yı en zayıf, beyanı en güçlü kılar.
 - **E-ticaret (kısa döngü, self-servis):** hızlı yolculuklar, yüksek hacim, ücretli sosyal ve aramada yoğunlaşan harcama. **Platform getirisine bak ama güvenme** (iOS izleme izni ve modellenmiş dönüşümler şişirir); doğru kaynak sipariş sistemi, pazaryeri satışları ayrı satırda; harcama önemli büyüklüğe ulaşınca **MMM**, en büyük kanallarda **bölge testi ve aç-kapa testi**, pikselin kaçırdığını yakalamak için **satın alma sonrası anket**. Hızlı alınan ürünlerde son temas savunulabilir; gerçek bütçeyi MMM ve artımsallıkla dağıt.
 - **Pazaryeri ağırlıklı satıcı:** kullanıcı bazlı atıf neredeyse işe yaramaz; toplam satış görünümü, kupon ve aç-kapa testi.
 - **Mobil uygulama:** iOS'ta izleme izni olmadan kişi bazlı yolculuk büyük ölçüde kaybolur; Android'de Install Referrer, iOS'ta Apple'ın AdAttributionKit'i; toplam düzeyde düşün (resmî bağlantılar dosyada).
@@ -219,7 +219,7 @@ Gerçek mekanizma gereken tek durum, kaydı senin sunucunda başlamayan ve kontr
 
 Ama ilk temas tek başına 2. bölümdeki çok temaslı modelleri çalıştıramaz. Yalnız `$initial_*`'ı değil, **sıralı tam temas yolunu sakla**; böylece kurulum yolu yorumlama yolunu besler ve kendi yolculuklarını pozisyona dayalı, doğrusal veya zamanla azalan modelle kendin puanlayabilirsin.
 
-**Son adım: CRM'e yaz** (orijinal pakette Tessa Kriesel'in üretim iyileştirmesi). Analitik aracındaki bir kırılım bir rapordur; satış ve yaşam döngüsü ekipleri *kayda yazılmış* atıfla hareket eder. Bir **`kaynak` alanını `kaynak_guveni` ve `kaynak_dayanagi`** (yolculuk bağlantılı, kod bağlantılı, beyana dayalı, kampanya penceresi yedeği) ile birlikte eşitle, ortam bilgisinden bir **ücretli-ücretsiz ayrımı** ekle ve B2B'de **hesaba topla** (yalnız kişiye değil: bir şirket karışık iş ve kişisel e-postalı birkaç kişidir). Satış hattı ve yaşam döngüsünün bunu nasıl *kullanacağı* `pazarlama:gelir-operasyonlari`'nın (henüz yayımlanmadıysa orijinal paketteki `revops`) işidir.
+**Son adım: CRM'e yaz** (orijinal pakette Tessa Kriesel'in üretim iyileştirmesi). Analitik aracındaki bir kırılım bir rapordur; satış ve yaşam döngüsü ekipleri *kayda yazılmış* atıfla hareket eder. Bir **`kaynak` alanını `kaynak_guveni` ve `kaynak_dayanagi`** (yolculuk bağlantılı, kod bağlantılı, beyana dayalı, kampanya penceresi yedeği) ile birlikte eşitle, ortam bilgisinden bir **ücretli-ücretsiz ayrımı** ekle ve B2B'de **hesaba topla** (yalnız kişiye değil: bir şirket karışık iş ve kişisel e-postalı birkaç kişidir). Satış hattı ve yaşam döngüsünün bunu nasıl *kullanacağı* `pazarlama:gelir-operasyonlari`'nın işidir.
 
 Kalıp araçtan bağımsızdır: tanımla + birleştir PostHog, Segment, Amplitude'da ve GA4'te user-id ile vardır; üçüncü taraf birleştirmesi meta veri aktarımı + webhook sunan her araçla çalışır. Çalışılmış örnek PostHog + SavvyCal'dır (global örnek): [references/birinci-taraf-takip.md](references/birinci-taraf-takip.md).
 
@@ -284,7 +284,7 @@ Küçük işletmede bu araçların çoğuna gerek yoktur: sipariş sistemi, haft
 | Teklif, bütçe ve kampanya kararları | `pazarlama:reklam-yonetimi` |
 | Kontrollü deneyler, örneklem, anlamlılık; artımsallık düşüncesinin site içi değişikliklere uygulanması | `pazarlama:ab-testi` |
 | "Bizi nereden duydunuz?" anketi ve müşteri görüşmeleri | `pazarlama:musteri-arastirmasi` |
-| Satış hattı aşamaları, lead yaşam döngüsü, CRM gelir raporu; atıf onu besler | `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`) |
+| Satış hattı aşamaları, lead yaşam döngüsü, CRM gelir raporu; atıf onu besler | `pazarlama:gelir-operasyonlari` |
 | Yapay zekâ aramasının atıf kör noktası | `pazarlama:yapay-zeka-seo` |
 | Pazaryeri listeleme ve pazaryeri reklamı | `pazarlama:pazaryeri-listeleme` |
 | WhatsApp ve SMS kanalı, onaylar | `pazarlama:sms-ve-whatsapp` |

@@ -4,7 +4,7 @@ Bu rehberi hedef insanlara bakım hizmeti veriyorsa yükle: yaşlı bakım ve hu
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Bakım hizmetleri, özellikle sağlıkla ve çocuklarla ilgili olanlar, izin, denetim ve tanıtım kuralları bakımından düzenlenmiş olabilir. Sağlık hizmeti boyutu olan işletmelerde [saglik.md](saglik.md) rehberindeki uyarılar da geçerlidir. Bir taktiği kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; konu orada yoksa bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
+> **Türkiye'de düzenlenmiş alan.** Bakım hizmetleri, özellikle sağlıkla ve çocuklarla ilgili olanlar, izin, denetim ve tanıtım kuralları bakımından düzenlenmiş olabilir. Sağlık hizmeti boyutu olan işletmelerde [saglik.md](saglik.md) rehberindeki uyarılar da geçerlidir. Bir taktiği kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak (sağlık hizmetlerinin tanıtım kuralları: `references/sektorel-kisitlar.md` bölüm 5); konu orada yoksa bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
 
 ## İçindekiler
 - Nasıl tanınır
@@ -72,8 +72,8 @@ Bu rehberi hedef insanlara bakım hizmeti veriyorsa yükle: yaşlı bakım ve hu
 |---|---|
 | Karar veren aileler için rehberler (bakımın nasıl ödeneceği, bakım seçimi) | `pazarlama:icerik-stratejisi`, `pazarlama:lead-miknatisi` |
 | İzin bilgisi ve gerçek personelle lokasyon sayfaları | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
-| Takipli ziyaret ve açık gün programı | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:eposta-akislari` |
-| Profesyonel yönlendirme ortağı programı (ödemesiz; hukukçu onayıyla) | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| Takipli ziyaret ve açık gün programı | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
+| Profesyonel yönlendirme ortağı programı (ödemesiz; hukukçu onayıyla) | `pazarlama:ortak-pazarlama`, `pazarlama:satis-destegi` |
 | Taşınma veya kayıttan sonra ailelere yorum programı | `pazarlama:tavsiye-programi` |
 | Dolu lokasyonlar için bekleme listesi ve kapasite mesajı | `pazarlama:donusum-optimizasyonu`, `pazarlama:metin-yazarligi` |
 | Bakıcı alımını bir pazarlama kanalı olarak yürütmek | `pazarlama:reklam-yonetimi`, `pazarlama:sosyal-medya` |

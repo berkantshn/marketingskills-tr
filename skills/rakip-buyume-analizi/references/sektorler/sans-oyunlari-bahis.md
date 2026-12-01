@@ -4,9 +4,9 @@ Bu rehberi spor bahisleri, çevrim içi casino, sosyal casino ve çekiliş casin
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan: önce bunu oku.** Türkiye'de bahis ve şans oyunları ciddi biçimde düzenlenmiştir. 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun; kanunun verdiği yetkiye dayanmadan spor müsabakalarına dayalı bahis veya şans oyunu oynatmayı, yurt dışında oynatılan bu oyunların Türkiye'den oynanmasına imkân sağlamayı, bunlarla bağlantılı para nakline aracılık etmeyi ve kişileri reklamla veya başka yollarla bu oyunları oynamaya teşvik etmeyi suç olarak düzenler; bu oyunları oynayanlara da idari yaptırım öngörür. Kanun metninde yetkili kurum olarak Spor Toto Teşkilat Başkanlığı anılır ([Kanun metni, mevzuat.gov.tr](https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7258.pdf)). Diğer şans oyunları (ör. piyango) ayrı düzenlemelere tabidir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> **Türkiye'de düzenlenmiş alan: önce bunu oku.** Türkiye'de bahis ve şans oyunları ciddi biçimde düzenlenmiştir. Kanunun verdiği yetki olmadan spor bahsi oynatmak, yurt dışındaki bahis sitelerine Türkiye'den erişim sağlamak, bunlarla bağlantılı para nakline aracılık etmek ve **kişileri reklamla veya başka yollarla bu oyunları oynamaya teşvik etmek** suçtur; oynayanlara da yaptırım uygulanır. Kaynaklı ayrıntı ve yetkili kurum: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 1. Diğer şans oyunları (ör. piyango) ayrı düzenlemelere tabidir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Bahis ve şans oyunlarında yetkili kurum ve operatör reklamları".
 >
-> **Bu rehberin kapsamı:** Yalnız Türkiye'de yetkili, lisanslı operatörlerin veya bahsin yasal olduğu yabancı pazarlarda o pazarın izinli operatörlerinin rakip analizi içindir. Türkiye'de yetkisi olmayan bir bahis veya casino sitesinin pazarlamasını model alma, ona trafik, ortaklık bağlantısı, içerik veya reklam üretme; bu skill bunlara yardım etmez. Yetkili bir operatörün reklamı da ayrıca kısıtlıdır. Her adımda yasal durumu resmî kaynaktan ve bir hukukçudan teyit et; `pazarlama:pazarlama-mevzuati` skill'i bu konuyu ayrıca işlemiyor. Kesin hüküm verilmez; hukuki tavsiye değildir.
+> **Bu rehberin kapsamı:** Yalnız Türkiye'de yetkili, lisanslı operatörlerin veya bahsin yasal olduğu yabancı pazarlarda o pazarın izinli operatörlerinin rakip analizi içindir. Türkiye'de yetkisi olmayan bir bahis veya casino sitesinin pazarlamasını model alma, ona trafik, ortaklık bağlantısı, içerik veya reklam üretme; bu skill bunlara yardım etmez. Yetkili bir operatörün reklamı da ayrıca kısıtlıdır. Her adımda yasal durumu resmî kaynaktan ve bir hukukçudan teyit et; yetkili operatörlerin reklam kuralları `pazarlama:pazarlama-mevzuati` skill'inde doğrulanmış değil. Kesin hüküm verilmez; hukuki tavsiye değildir.
 
 Yasal durum ülkeye, eyalete ve ürüne göre değişir ve sık değişir. Bu rehberdeki her şeyi bir başlangıç noktası say; güncel durumu düzenleyiciden doğrula ve hiçbir taktiği hukukçuya sormadan kopyalama.
 
@@ -78,10 +78,10 @@ Yalnız yetkili bir operatör için, ürünün yasal olduğu pazarda ve her biri
 
 | Taktik | Hangi skill'le |
 |---|---|
-| Yeni her pazar için tarihli teklif ve iş ortağı planıyla açılış el kitabı | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`), `pazarlama:teklif-tasarimi` |
+| Yeni her pazar için tarihli teklif ve iş ortağı planıyla açılış el kitabı | `pazarlama:lansman`, `pazarlama:teklif-tasarimi` |
 | Şartları açık ve uyumlu bir ortaklık programı | `pazarlama:tavsiye-programi` |
 | Yerel takımlar ve etkinliklerle pazara özel açılış sayfaları | `pazarlama:programatik-seo`, `pazarlama:site-mimarisi` |
-| İzlenebilir kodlarla iş ortaklığı ve sponsorluk etkinleştirmeleri | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:atif-modeli` |
+| İzlenebilir kodlarla iş ortaklığı ve sponsorluk etkinleştirmeleri | `pazarlama:ortak-pazarlama`, `pazarlama:atif-modeli` |
 | Spor takvimine bağlı yaşam döngüsü promosyonları (onaylı alıcılara) | `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp` |
 | Karşılaştırma ve inceleme sitelerinde varlık | `pazarlama:karsilastirma-sayfalari`, `pazarlama:baglanti-kazanma` |
 
@@ -98,6 +98,6 @@ Yalnız yetkili bir operatör için, ürünün yasal olduğu pazarda ve her biri
 ## Türkiye notu
 
 - **Önce yasal durum:** Hedef Türkiye'de faaliyet gösteriyorsa, yetkili kurumun yetkilendirdiği bir kanal olup olmadığını resmî kaynaklardan (yetkili kurumun sitesi, Resmî Gazete, mevzuat.gov.tr) ve bir hukukçudan teyit et. Teyit edilemiyorsa analizi durdur; kullanıcıya bunun neden yapılamayacağını açıkla.
-- **Erişim engeli:** Kanun, bu suçlarla ilgili olarak internet yayınlarına erişimin engellenmesi hükümlerinin uygulanacağını söyler (aynı kaynak). Sık değişen alan adları ve "güncel giriş" sayfaları yetkisiz faaliyetin işaretidir; bunları model alınacak bir büyüme taktiği olarak okuma.
+- **Sık değişen alan adları:** Sık değişen alan adları ve "güncel giriş" sayfaları yetkisiz faaliyetin işaretidir; bunları model alınacak bir büyüme taktiği olarak okuma. Yaptırımlar: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 1.
 - **Tipik kanallar (yalnız yetkili operatörler için gözlem):** Spor sponsorlukları, uygulama mağazası, spor içerikleri. Telegram kanalları, içerik üreticisi kodları ve "bonus veren site" listeleri gibi kanallar Türkiye'de ciddi hukuki risk taşır; bu kanallarda reklam veya tanıtım planlanmaz.
 - **Yurt dışı pazarlar:** Bahsin yasal olduğu bir pazarda izinli bir operatörü inceliyorsan o pazarın düzenleyicisini ve oradaki bir hukukçuyu esas al; ABD ve İngiltere kuralları için [orijinal rehber](https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/references/industries/gambling-betting.md) (İngilizce).

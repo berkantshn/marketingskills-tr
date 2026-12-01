@@ -73,10 +73,10 @@ Bu rehberi işletmelere satış yapan pazarlama, tasarım ve yazılım ajanslar�
 | Tek bir sektöre veya platforma uzmanlaşmış konumlandırma | `pazarlama:urun-pazarlama`, `pazarlama:metin-yazarligi` |
 | Kapsamı belli, sabit fiyatlı ürünleştirilmiş teklifler | `pazarlama:teklif-tasarimi`, `pazarlama:fiyatlandirma` |
 | Tek kanalda kurucunun ürettiği içerik | `pazarlama:sosyal-medya`, `pazarlama:icerik-stratejisi` |
-| İş ortağı dizinlerinde listelenme ve kademe yükseltme | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`), `pazarlama:dizin-kayitlari` (henüz yayımlanmadıysa orijinal paketteki `directory-submissions`) |
-| Sektöre göre başarı hikâyesi programı | `pazarlama:satis-destegi` (henüz yayımlanmadıysa orijinal paketteki `sales-enablement`) |
+| İş ortağı dizinlerinde listelenme ve kademe yükseltme | `pazarlama:ortak-pazarlama`, `pazarlama:dizin-kayitlari` |
+| Sektöre göre başarı hikâyesi programı | `pazarlama:satis-destegi` |
 | Müşteri ve iş ortağı tavsiye programı | `pazarlama:tavsiye-programi` |
-| Tanımlı bir hesap listesine hedefli dışa dönük satış | `pazarlama:musteri-adayi-bulma` (henüz yayımlanmadıysa orijinal paketteki `prospecting`), `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
+| Tanımlı bir hesap listesine hedefli dışa dönük satış | `pazarlama:musteri-adayi-bulma`, `pazarlama:soguk-eposta` |
 
 ## Sorulacak ölçütler
 

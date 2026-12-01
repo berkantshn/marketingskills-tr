@@ -95,7 +95,7 @@ Dosyada yoksa şunları topla:
 - Komisyon ilişkisi süreklidir
 - Hacim yüksek, güven ortağa göre değişir
 
-Ortak bulma ve aktifleştirme, kohort ekonomisi, uygulanabilir koşullar, mutabakat ve artımsal büyümenin ölçümü için [references/ortaklik-operasyonlari.md](references/ortaklik-operasyonlari.md). Etkileyicilerle yapılan sponsorluk ve içerik anlaşmaları için `pazarlama:etkileyici-pazarlama`; iki markanın birlikte kampanya yapması için `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`).
+Ortak bulma ve aktifleştirme, kohort ekonomisi, uygulanabilir koşullar, mutabakat ve artımsal büyümenin ölçümü için [references/ortaklik-operasyonlari.md](references/ortaklik-operasyonlari.md). Etkileyicilerle yapılan sponsorluk ve içerik anlaşmaları için `pazarlama:etkileyici-pazarlama`; iki markanın birlikte kampanya yapması için `pazarlama:ortak-pazarlama`.
 
 ---
 
@@ -388,8 +388,8 @@ Uygulama için orijinalin [araç kaydı](https://github.com/coreyhaines31/market
 | Davet olaylarını ölçmek, UTM | `pazarlama:analitik`, `pazarlama:donusum-takibi` |
 | Atıf ve artımsallık | `pazarlama:atif-modeli` |
 | Etkileyicilerle iş birliği | `pazarlama:etkileyici-pazarlama` |
-| İki markanın ortak kampanyası | `pazarlama:ortak-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `co-marketing`) |
-| Programı lansmanla duyurmak | `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| İki markanın ortak kampanyası | `pazarlama:ortak-pazarlama` |
+| Programı lansmanla duyurmak | `pazarlama:lansman` |
 | Tavsiye edenin ayrılmasını önlemek, geri kazanım | `pazarlama:abone-kaybi` |
 | Yorum temalarını analiz etmek | `pazarlama:musteri-arastirmasi` |
 | İYS, KVKK, çekiliş, reklam etiketi, yorum kuralları | `pazarlama:pazarlama-mevzuati` |

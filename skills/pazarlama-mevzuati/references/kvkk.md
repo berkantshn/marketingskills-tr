@@ -101,6 +101,26 @@ Aydınlatma yükümlülüğünü, veri güvenliği yükümlülüklerini, Kurul k
 - Doğrulama: 2026-11-30
 - Güncel ceza tutarları için bkz. `teyit-gerekenler.md`.
 
+## 10. Veri ihlali bildirimi
+
+İşlenen kişisel veriler kanuni olmayan yollarla başkalarının eline geçerse veri sorumlusu bunu **en kısa sürede** hem ilgili kişiye hem Kurul'a bildirmek zorundadır; bu bir "olabilir" değil, Kanunun açık hükmüdür. Kurul gerekirse ihlali kendi internet sitesinde ilan edebilir. Veri güvenliği yükümlülüklerini yerine getirmemek idari para cezası sebebidir (bölüm 9).
+
+Kurul, Kanundaki "en kısa sürede" ifadesini **72 saat** olarak yorumladı:
+
+- **Kurul'a bildirim:** Veri sorumlusu ihlali öğrendiği tarihten itibaren gecikmeksizin ve **en geç 72 saat** içinde Kurul'a bildirir. Haklı bir gerekçeyle 72 saat içinde bildirilemezse, gecikmenin nedenleri de bildirimle birlikte açıklanır.
+- **Bildirim formu:** Kurul'a bildirimde Kurul'un "Kişisel Veri İhlal Bildirim Formu" kullanılır; Kurum sitesinde internet üzerinden doldurulan form (https://ihlalbildirim.kvkk.gov.tr/), formun kılavuzu ve Word sürümü yayımlanmıştır. Formdaki bilgiler aynı anda sağlanamıyorsa gecikmeden aşama aşama sağlanır. Form yalnız veri sorumlusu tarafından doldurulur; şikâyet ve ihbarlar için ayrı kanal vardır.
+- **Etkilenen kişilere bildirim:** Etkilenen kişiler belirlendikten sonra **makul olan en kısa süre** içinde yapılır. Kişinin iletişim adresine ulaşılabiliyorsa doğrudan, ulaşılamıyorsa veri sorumlusunun kendi sitesinde yayımlamak gibi uygun yöntemlerle.
+- **Kişilere yapılan bildirimin asgari içeriği:** açık ve sade bir dille; ihlalin ne zaman gerçekleştiği, kişisel veri / özel nitelikli kişisel veri ayrımı yapılarak hangi verilerin etkilendiği, ihlalin olası sonuçları, olumsuz etkileri azaltmak için alınan veya alınması önerilen tedbirler, bilgi almak için irtibat kişisi ya da sitenin tam adresi, çağrı merkezi gibi iletişim yolları.
+- **Veri işleyende ihlal:** Veriler hizmet aldığın bir veri işleyende (ör. e-posta, CRM veya analiz aracı sağlayıcısı) ele geçirilirse veri işleyen bunu gecikmeksizin veri sorumlusuna bildirir; Kurul'a ve kişilere bildirim yükümlülüğü veri sorumlusundadır. Sözleşmelerde bu bildirimin nasıl yapılacağını yazmak güvenli yoldur.
+- **Yurt dışındaki veri sorumlusu:** İhlal yurt dışında yerleşik bir veri sorumlusunda yaşanır ve sonuçları Türkiye'de yerleşik, ürün ve hizmetlerden Türkiye'de yararlanan kişileri etkilerse, o veri sorumlusu da aynı esaslarla Kurul'a bildirir.
+- **Kayıt ve müdahale planı:** İhlale ilişkin bilgiler, etkileri ve alınan önlemler kayıt altına alınır ve Kurul'un incelemesine hazır tutulur. İhlal olduğunda şirket içinde kime raporlanacağını, bildirimlerden ve olası sonuçların değerlendirilmesinden kimin sorumlu olduğunu belirleyen bir **veri ihlali müdahale planı** hazırlanır ve belirli aralıklarla gözden geçirilir.
+
+Pazarlama ve iletişim ekibi için anlamı: kriz açıklaması ve basın bülteni bu bildirimlerin yerine geçmez. Kişilere giden ihlal bildirimi bilgilendirme iletisidir; içine tanıtım konmaz (bkz. `iys-ticari-ileti.md`). Neyin "ihlal" sayılacağına, bildirimin zamanlamasına ve metnine hukukçu ve güvenlik ekibiyle birlikte karar verilir.
+
+- Kaynak: 6698 sayılı Kanun md. 12/5 ve md. 18/1-b — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5 ; Kişisel Verileri Koruma Kurulunun 24/1/2019 tarihli ve 2019/10 sayılı Kararı (Kişisel Veri İhlali Bildirim Usul ve Esasları, duyuru tarihi 15/2/2019) — https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi ; Kurul'un 18/9/2019 tarihli ve 2019/271 sayılı Kararı (ilgili kişiye yapılan bildirimin asgari unsurları) — https://www.kvkk.gov.tr/Icerik/5547/2019-271
+- Doğrulama: 2026-12-01
+- Bildirimden sonra Kurul'un ihlal kararlarını nasıl ilan ettiği ve güncel ceza tutarları bu çalışmada incelenmedi; ceza tutarları için bkz. `teyit-gerekenler.md` madde 9.
+
 ## Pazarlama ekibi için kısa kontrol listesi
 
 - Formda yalnız belirtilen amaç için gerekli alanlar mı var; her alanın amacı aydınlatma metninde yazıyor mu?
@@ -109,3 +129,4 @@ Aydınlatma yükümlülüğünü, veri güvenliği yükümlülüklerini, Kurul k
 - Reklam ve pazarlama çerezleri, kullanıcı "Kabul et" demeden çalışmıyor mu? "Reddet" düğmesi "Kabul et" kadar görünür mü?
 - Kullanılan yurt dışı araçların listesi ve aktarım dayanağı belli mi?
 - Silme ve bilgi taleplerine 30 gün içinde cevap veren bir süreç var mı?
+- Veri ihlali müdahale planı var mı; ihlal olursa Kurul'a 72 saat içinde kimin bildireceği ve etkilenen kişilere giden metni kimin onaylayacağı belli mi?

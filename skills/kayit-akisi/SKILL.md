@@ -2,7 +2,7 @@
 name: kayit-akisi
 description: "Kayıt (signup), üyelik ve deneme başlatma akışlarını iyileştirir: formda hangi alan ve adımların kalkacağı, deneme için kart istenip istenmeyeceği, Google / Apple ile giriş ve kurumsal SSO, hesap oluşmadan önceki terk. Türkiye'ye göre: telefonla kayıt ve SMS doğrulama kodu (+90 numara biçimi, Türk SMS sağlayıcıları), e-Devlet ile giriş beklentisinin olmadığı notu, T.C. kimlik numarası istememe, kayıt formunda KVKK aydınlatması ile açık rızanın ve ticari ileti onayının ayrı kutularda tutulması, sen/siz hitabıyla Türkçe form ve hata metinleri. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'üyelik sayfası', 'telefonla kayıt ekleyelim mi', 'SMS doğrulama ekranı', 'deneme için kart isteyelim mi', 'Google ile giriş', 'formda çok alan var', 'signup', 'registration', 'sign up flow', 'trial signup', 'SSO', 'social login', 'signup drop-off' gibi isteklerde tetiklenir. Kayıttan sonrası için pazarlama:ilk-kullanim, hesap açmayan potansiyel müşteri formları için pazarlama:donusum-optimizasyonu."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: signup
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -452,7 +452,7 @@ Test tasarımı ve örneklem büyüklüğü için `pazarlama:ab-testi`.
 
 ## Zenginleştirme ve satış destekli yönlendirme
 
-Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orijinal paketin [gelen potansiyel müşteri yönlendirme rehberini](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) (İngilizce) kullan; Türkçe karşılığı `pazarlama:gelir-operasyonlari` (henüz yayımlanmadıysa orijinal paketteki `revops`). Hesap açılışını zenginleştirme verisinin gelmesine bağlama: zaman aşımı veya belirsiz bir şirket eşleşmesi, kaydın sessizce reddedilmesine dönüşmemeli.
+Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse `pazarlama:gelir-operasyonlari` → `references/gelen-lead-yonlendirme.md` rehberini kullan (KVKK ve İYS notlarıyla Türkçe). Hesap açılışını zenginleştirme verisinin gelmesine bağlama: zaman aşımı veya belirsiz bir şirket eşleşmesi, kaydın sessizce reddedilmesine dönüşmemeli.
 
 ## İlgili skill'ler
 
@@ -468,6 +468,6 @@ Kayıt, satış ekibine devir için şirket verisiyle zenginleştirilecekse orij
 
 ## Uyarlama notları
 
-Evrensel bölümler (ilkeler, alan alan iyileştirme, tek/çok adım, güven ve hata yönetimi, mobil, gönderim sonrası, ölçüm, çıktı biçimi, akış kalıpları, deney fikirleri, sorular, zenginleştirme) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; telefon alanı Türkiye'ye göre genişletilip telefonla kayıt ve SMS doğrulama bölümü (+90 biçimi, otomatik doldurma için resmî Apple/Google/MDN belgeleri, Türk SMS sağlayıcıları, SMS pompalama) eklendi; sosyal girişe App Store giriş hizmetleri kuralı, gönderim sonrasına hesap silme kuralları (resmî belgelerle) eklendi; e-Devlet ile giriş ve T.C. kimlik numarası notları, kayıt formunda KVKK/İYS bölümü, kartlı deneme bölümü (iyzico/PayTR/Param, 3D Secure) ve e-ticaret üyeliğinde misafir alışveriş notu eklendi; "koşulları kabul kutusu" deneyi hukukçu notuyla değiştirildi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; yeni `references/turkce-form-metinleri.md` eklendi; `evals/` taşınmadı; çıkarılan bölüm yok.
+Evrensel bölümler (ilkeler, alan alan iyileştirme, tek/çok adım, güven ve hata yönetimi, mobil, gönderim sonrası, ölçüm, çıktı biçimi, akış kalıpları, deney fikirleri, sorular, zenginleştirme) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu; telefon alanı Türkiye'ye göre genişletilip telefonla kayıt ve SMS doğrulama bölümü (+90 biçimi, otomatik doldurma için resmî Apple/Google/MDN belgeleri, Türk SMS sağlayıcıları, SMS pompalama) eklendi; sosyal girişe App Store giriş hizmetleri kuralı, gönderim sonrasına hesap silme kuralları (resmî belgelerle) eklendi; e-Devlet ile giriş ve T.C. kimlik numarası notları, kayıt formunda KVKK/İYS bölümü, kartlı deneme bölümü (iyzico/PayTR/Param, 3D Secure) ve e-ticaret üyeliğinde misafir alışveriş notu eklendi; "koşulları kabul kutusu" deneyi hukukçu notuyla değiştirildi; mevzuat noktaları `pazarlama:pazarlama-mevzuati` skill'ine bağlandı; yeni `references/turkce-form-metinleri.md` eklendi; zenginleştirme ve satışa devir için orijinal paketin İngilizce gelen lead yönlendirme rehberi yerine Türkçe `pazarlama:gelir-operasyonlari` → `references/gelen-lead-yonlendirme.md` bağlandı; `evals/` taşınmadı; çıkarılan bölüm yok.
 
 > Uyarlandığı orijinal: coreyhaines31/marketingskills — signup v2.0.3 (MIT, Corey Haines). Türkiye uyarlaması: marketingskills-tr. Made By FALCREB

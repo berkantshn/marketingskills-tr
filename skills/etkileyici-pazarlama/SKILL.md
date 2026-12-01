@@ -2,7 +2,7 @@
 name: etkileyici-pazarlama
 description: "Etkileyici (influencer), içerik üreticisi ve marka elçisi iş birlikleri: hangi üretici uygun, ne kadar ödenmeli, hangi kullanım hakkı alınmalı, sponsorluk işe yaradı mı. Üretici bulma ve denetleme (sahte takipçi dâhil), ulaşma mesajı, sözleşme maddeleri, brif, UGC üretici programı, reklam için üretici programı, bülten, podcast ve Telegram kanalı sponsorluğu, marka elçisi programı, ölçüm. Türkiye'ye göre: Reklam Kurulu'nun etkileyici kuralları ('Reklam' veya 'Tanıtım' ibaresi), doğrudan veya ajansla çalışma, kişilere ödemede belge ve vergi (mali müşavir), kullanım hakkı ve münhasırlık (hukukçu), TL ücreti uydurmadan tahmin yöntemi. 'Influencer bul', 'fenomenle çalışmak istiyorum', 'YouTuber'a ne kadar ödemeliyim', 'Instagram iş birliği', 'TikTok üreticisi', 'sahte takipçi var mı', 'marka elçisi programı', 'UGC içerik', 'bülten sponsorluğu' gibi isteklerde tetiklenir. Komisyon ve kod altyapısı için pazarlama:tavsiye-programi, üretici içeriğini reklamda kullanmak için pazarlama:reklam-yonetimi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: influencer-marketing
   upstream_version: 1.4.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -46,8 +46,8 @@ Dosyada yoksa topla: hedef (bilinirlik, satış, içerik üretimi, güven), büt
 | **Ücretli etkileyici** | Üretici ücret karşılığı tanıtım içeriği paylaşır | Nakit (sabit veya karma) | Hızlı erişim, güven ödünç almak | Bu skill |
 | **Komisyonlu üretici** | Üretici satış başına komisyonla tanıtır | Performans (satış başı, gelir payı) | Ölçekte dönüşüm, düşük peşin risk | Bu skill + `pazarlama:tavsiye-programi` (kod, link, hakediş) |
 | **Hediye ürün gönderimi** | Paylaşım şartı olmadan ürün gönderilir | Yalnız ürün | Fiziksel ürün, nano ve mikro üretici, hacim | Bu skill |
-| **Marka elçisi programı** | Aylarca paylaşım yapan bir savunucu grubu | Karma veya ayrıcalık | Sürekli görünürlük, topluluk derinliği | Bu skill (aşağıda) + `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
-| **Kendiliğinden savunan müşteri** | Seni zaten kendiliğinden öneren müşteri | Yok | Samimiyet, en ucuz güven | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| **Marka elçisi programı** | Aylarca paylaşım yapan bir savunucu grubu | Karma veya ayrıcalık | Sürekli görünürlük, topluluk derinliği | Bu skill (aşağıda) + `pazarlama:topluluk-pazarlama` |
+| **Kendiliğinden savunan müşteri** | Seni zaten kendiliğinden öneren müşteri | Yok | Samimiyet, en ucuz güven | `pazarlama:topluluk-pazarlama` |
 
 Sağa gittikçe iş alışverişten ilişkiye döner: güven ucuzlar ve kalıcılaşır, ama ölçeklemek yavaşlar. Programların çoğu birkaçını karıştırır (erişim için birkaç ücretli büyük paylaşım, hediye ürünlü bir mikro üretici grubu, dönüşüm için komisyonlu bir katman).
 
@@ -92,7 +92,7 @@ Etkiyi güven ve uygunluk belirler; takipçi sayısı tek başına çok az şey 
 
 ## 2. Ulaşma
 
-Üreticiye **bire bir ve kişisel** ulaş: belirli bir içeriğine değin, neden *onu* seçtiğini ve kitlesine ne kazandıracağını söyle. 200 üreticiye gönderilen kalıp mesaj, 20 özenli nottan daha az döner. Teklifi ve uyumu başa koy; isteği gömme. Türkçe ilk mesaj örneği (sen/siz seçimiyle): [references/brif-sablonu.md](references/brif-sablonu.md). Mesajın kendisi, kişiselleştirme ve takip sırası için `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`).
+Üreticiye **bire bir ve kişisel** ulaş: belirli bir içeriğine değin, neden *onu* seçtiğini ve kitlesine ne kazandıracağını söyle. 200 üreticiye gönderilen kalıp mesaj, 20 özenli nottan daha az döner. Teklifi ve uyumu başa koy; isteği gömme. Türkçe ilk mesaj örneği (sen/siz seçimiyle): [references/brif-sablonu.md](references/brif-sablonu.md). Mesajın kendisi, kişiselleştirme ve takip sırası için `pazarlama:soguk-eposta`.
 
 Üreticinin iletişim bilgisini bir listeye kaydediyorsan bu kişisel veridir: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir). Toplu e-posta veya SMS ile tanıtım gönderiyorsan ticari ileti kuralları da gündeme gelebilir: `references/iys-ticari-ileti.md`.
 
@@ -179,7 +179,7 @@ Tek seferlik gönderiler yerine *sürekli* görünürlük istiyorsan bir program
 
 **Elçi programında etiket:** Ürün, indirim, komisyon veya başka bir menfaat alan elçinin paylaşımları da reklam etiketi gerektirir; kuralı programın koşullarına yaz. Elçiye verilen ödül ve komisyonun belge ve vergi tarafı için mali müşavire danış ([references/sozlesme-ve-odeme.md](references/sozlesme-ve-odeme.md)).
 
-Bu yelpazenin ücretsiz, topluluk odaklı ucu (rozetler, takdir, topluluk desteği) için `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`); komisyon altyapısı için `pazarlama:tavsiye-programi`.
+Bu yelpazenin ücretsiz, topluluk odaklı ucu (rozetler, takdir, topluluk desteği) için `pazarlama:topluluk-pazarlama`; komisyon altyapısı için `pazarlama:tavsiye-programi`.
 
 ## Sık yapılan hatalar
 
@@ -246,8 +246,8 @@ Telegram kanallarını denetleme seçenekleri (manuel önizleme, yöneticinin is
 | Mevcut savunucuları bulmak, konuşma noktalarını müşteri diline dayandırmak | `pazarlama:musteri-arastirmasi` |
 | Keşif yapay zekâ aramasında olduysa | `pazarlama:yapay-zeka-seo` |
 | Bülten sponsor metni ve düzeltme | `pazarlama:metin-yazarligi`, `pazarlama:metin-duzeltme` |
-| Üreticiye ulaşma mesajı ve takip | `pazarlama:soguk-eposta` (henüz yayımlanmadıysa orijinal paketteki `cold-email`) |
-| Topluluk odaklı, ücretsiz savunucu programı | `pazarlama:topluluk-pazarlama` (henüz yayımlanmadıysa orijinal paketteki `community-marketing`) |
+| Üreticiye ulaşma mesajı ve takip | `pazarlama:soguk-eposta` |
+| Topluluk odaklı, ücretsiz savunucu programı | `pazarlama:topluluk-pazarlama` |
 | Reklam etiketi, örtülü reklam, yorum kuralları, KVKK, çekiliş | `pazarlama:pazarlama-mevzuati` |
 
 ## Uyarlama notları

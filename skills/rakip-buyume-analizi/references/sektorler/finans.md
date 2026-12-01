@@ -6,7 +6,7 @@ Sigorta şirketleri ve acenteleri [sigorta.md](sigorta.md) rehberini de yükleme
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan.** Bankacılık, kredi, kart, ödeme hizmetleri, yatırım ve sigorta ürünlerinin sunulması ve reklamı Türkiye'de izin ve ayrı mevzuatla düzenlenmiştir; yetkili kurumlar ürüne göre değişir (ör. BDDK, SPK, TCMB). Bir faiz oranını, "ilk yıl ücretsiz" iddiasını, karşılama bonusunu veya kredi reklamı yapısını kopyalamadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak; konu orada yoksa (bu ürün kuralları mevzuat skill'inde ayrıca işlenmiyor) bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
+> **Türkiye'de düzenlenmiş alan.** Bankacılık, kredi, kart, ödeme hizmetleri, yatırım ve sigorta ürünlerinin sunulması ve reklamı Türkiye'de izin ve ayrı mevzuatla düzenlenmiştir; yetkili kurumlar ürüne göre değişir (ör. BDDK, SPK, TCMB). Bir faiz oranını, "ilk yıl ücretsiz" iddiasını, karşılama bonusunu veya kredi reklamı yapısını kopyalamadan önce `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 3'e (kredi ve faiz reklamındaki zorunlu bilgiler, izinsiz banka ve yatırım izlenimi) ve sigortada bölüm 4'e bak; orada olmayan ürün kuralları (kart, ödeme hizmetleri, bonuslar) için bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 
 ## İçindekiler
 - Nasıl tanınır
@@ -66,9 +66,9 @@ Sigorta şirketleri ve acenteleri [sigorta.md](sigorta.md) rehberini de yükleme
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Finansal ürün reklamı:** Faiz oranı, taksit tutarı veya maliyet içeren reklamlarda zorunlu bilgiler ve açıklamalar olabilir; "yüzde X'ten başlayan" dilini kopyalamak, onunla gelen açıklama yükümlülüğünü de kopyalamak demektir. Yukarıdaki uyarıya bak.
+- **Finansal ürün reklamı:** Faiz oranı, taksit tutarı veya maliyet içeren reklamlarda zorunlu bilgiler ve açıklamalar olabilir; "yüzde X'ten başlayan" dilini kopyalamak, onunla gelen açıklama yükümlülüğünü de kopyalamak demektir. Kaynaklı ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 3.
 - **Bonus ve "ücretsiz" iddiaları:** Bonus şartları ve "ücretsiz" iddiaları yanıltıcı olmamalı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md`.
-- **Yatırım tanıtımı:** Yatırım hizmetleri, getiri iddiaları ve müşteri yorumlarıyla tanıtım ayrıca düzenlenmiştir; SPK düzenlemelerini bir hukukçuyla kontrol et.
+- **Yatırım tanıtımı:** Yatırım hizmetleri, getiri iddiaları ve müşteri yorumlarıyla tanıtım ayrıca düzenlenmiştir (izin şartı: `references/sektorel-kisitlar.md` bölüm 3); SPK düzenlemelerini bir hukukçuyla kontrol et.
 - **Ticari ileti ve kişisel veri:** Tanıtım SMS ve e-postaları İYS onayı ister (`references/iys-ticari-ileti.md`); finansal veri ve kredi bilgisi hassas kişisel veridir (`references/kvkk.md`).
 - **Platform politikaları:** Orijinal pakete göre Google Ads birçok ülkede finansal hizmet doğrulaması ister ve bazı ürünleri (ör. kısa vadeli krediler) kısıtlar; Meta kredi, sigorta, bankacılık, yatırım ve ödeme reklamlarını hedeflemeyi sınırlayan özel bir reklam kategorisinde tutar. Ülkeye göre değişir; güncel resmî politika sayfasını kontrol et.
 - Düzenlenmiş bir üründe bir teklifi, iddiayı veya reklam yapısını kopyalamadan önce bir hukukçuya danış. Bunlar özettir, hukuki tavsiye değildir.
@@ -82,9 +82,9 @@ Her taktikten önce düzenleme kontrolü ilk adımdır (bkz. [../taktik-yonlendi
 | Şartları açık, iki taraflı nakit tavsiye programı | `pazarlama:tavsiye-programi` |
 | Niyetli aramalarda sıralanan faiz, taksit ve birikim hesaplayıcıları | `pazarlama:ucretsiz-araclar`, `pazarlama:programatik-seo` |
 | Tam başvurudan önce teklif gösteren ön değerlendirme adımı | `pazarlama:kayit-akisi`, `pazarlama:donusum-optimizasyonu` |
-| Karşılaştırma ve "en iyi X" listelerine girmek | `pazarlama:baglanti-kazanma`, `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`) |
+| Karşılaştırma ve "en iyi X" listelerine girmek | `pazarlama:baglanti-kazanma`, `pazarlama:halkla-iliskiler` |
 | YMYL aramaları için yetkin ve gözden geçirilmiş içerik | `pazarlama:icerik-stratejisi`, `pazarlama:seo-denetimi` |
-| Bitiş tarihi açık, süreli bonus veya faiz kampanyası | `pazarlama:teklif-tasarimi`, `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Bitiş tarihi açık, süreli bonus veya faiz kampanyası | `pazarlama:teklif-tasarimi`, `pazarlama:lansman` |
 | Yeni hesabı ilk para yatırmaya veya ilk kullanıma taşıyan yaşam döngüsü e-postaları | `pazarlama:eposta-akislari`, `pazarlama:ilk-kullanim` |
 
 ## Sorulacak ölçütler

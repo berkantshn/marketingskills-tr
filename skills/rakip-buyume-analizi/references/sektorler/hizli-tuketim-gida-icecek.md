@@ -4,7 +4,7 @@ Bu rehberi hedef esas olarak perakendeciler üzerinden satılan ambalajlı tüke
 
 ★ işaretli sinyaller bu sektörde en çok bilgi veren kanıtlardır (orijinal paketin işaretlemesi).
 
-> **Türkiye'de düzenlenmiş alan (alkol, tütün, takviye edici gıda, sağlık beyanı).** Alkollü içki, tütün ve nikotin ürünleri, takviye edici gıdalar ve sağlık beyanı taşıyan ürünlerin reklamı, tanıtımı ve satışı Türkiye'de ciddi biçimde kısıtlanmıştır. Bu ürünlerde hedefin taktiklerini "biz de yapalım" diye okuma; `pazarlama:pazarlama-mevzuati` skill'ine bak, konu orada yoksa bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
+> **Türkiye'de düzenlenmiş alan (alkol, tütün, takviye edici gıda, sağlık beyanı).** Alkollü içki, tütün ve nikotin ürünleri, takviye edici gıdalar ve sağlık beyanı taşıyan ürünlerin reklamı, tanıtımı ve satışı Türkiye'de ciddi biçimde kısıtlanmıştır. Bu ürünlerde hedefin taktiklerini "biz de yapalım" diye okuma; `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` kurallarına bak (ilaç ve sağlık beyanı bölüm 6, takviye edici gıda bölüm 7, alkol bölüm 8, tütün bölüm 9), orada olmayan konuda bir hukukçuya danış. Bu rehber kesin hüküm vermez; hukuki tavsiye değildir.
 
 ## İçindekiler
 - Nasıl tanınır
@@ -62,7 +62,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Gıda etiketleme ve beyanlar:** Türkiye'de besin değeri, içindekiler, alerjen bilgisi ve beslenme ile sağlık beyanları ayrı mevzuatla düzenlenir (gıda kodeksi ve ilgili bakanlık düzenlemeleri). Rakibin etiket veya beyan dilini, güncel kuralları kontrol etmeden kopyalama; mevzuat skill'i bu konuyu ayrıca işlemiyor, bir uzmana veya hukukçuya danış.
+- **Gıda etiketleme ve beyanlar:** Türkiye'de besin değeri, içindekiler, alerjen bilgisi ve beslenme ile sağlık beyanları ayrı mevzuatla düzenlenir (gıda kodeksi ve ilgili bakanlık düzenlemeleri). Rakibin etiket veya beyan dilini, güncel kuralları kontrol etmeden kopyalama. Sağlık beyanı kuralları: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 7; etiketleme ve beslenme beyanları mevzuat skill'inde ayrıca işlenmiyor, bir uzmana veya hukukçuya danış.
 - **Reklam iddiaları:** Lezzet, doğallık ve çevre iddiaları kanıt ister: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
 - **Alkol, tütün ve takviye edici gıda:** Yukarıdaki uyarıya bak. Platformların reklam politikaları da bu ürünleri ülkeye ve yaşa göre kısıtlar (orijinal pakete göre; güncel politika sayfasını kontrol et).
 - **Perakendeci sözleşmeleri:** Raf ve kampanya şartları özel sözleşmelerdir. Sonucu (fiyat, yerleşim) görebilirsin, şartları göremezsin.
@@ -73,8 +73,8 @@ Onayla, kullanıcının gerçek kimliğiyle:
 
 | Taktik | Hangi skill'le |
 |---|---|
-| Çekim yaratan içerik üreticisi ve numune programı | `pazarlama:etkileyici-pazarlama`, `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`) |
-| Perakendeci lansman duyuruları ve halkla ilişkiler | `pazarlama:halkla-iliskiler` (henüz yayımlanmadıysa orijinal paketteki `public-relations`), `pazarlama:lansman` (henüz yayımlanmadıysa orijinal paketteki `launch`) |
+| Çekim yaratan içerik üreticisi ve numune programı | `pazarlama:etkileyici-pazarlama`, `pazarlama:etkinlikler` |
+| Perakendeci lansman duyuruları ve halkla ilişkiler | `pazarlama:halkla-iliskiler`, `pazarlama:lansman` |
 | Arama için mağaza bulucu ve "nereden alınır" sayfaları | `pazarlama:programatik-seo`, `pazarlama:seo-denetimi` |
 | Kupon ve tariflerle e-posta toplama | `pazarlama:eposta-akislari`, `pazarlama:lead-miknatisi` |
 | Mağaza ziyaretini tetikleyen sosyal içerik biçimleri | `pazarlama:sosyal-medya`, `pazarlama:video` |

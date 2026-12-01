@@ -63,8 +63,8 @@ Bu rehberi oteller, apart ve günlük kiralık evler, restoranlar ve restoran zi
 - **Fiyat gösterimi ve ücretler:** Reklamda ve satışta verilen fiyat tüm vergiler dâhil toplam fiyat olmalıdır; zorunlu ek ücretleri sonradan ekleyen bir fiyat yapısını kopyalama: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (fiyat bilgisi içeren reklamlar), `references/indirim-ve-fiyat.md`.
 - **Fiyat eşitliği şartları:** OTA sözleşmeleri tesisin doğrudan satış fiyatını sınırlayabilir. Bu şartların Türkiye'de rekabet hukuku açısından durumu mevzuat skill'inde işlenmiyor; fiyatlama taktiğini kopyalamadan önce kullanıcının kendi OTA sözleşmelerini oku ve bir hukukçuya danış.
 - **Yorumlar:** Sahte yorum, yorum satın alma ve olumsuz yorumu gizleme yok; yorum karşılığı teşvik platform kurallarına da aykırı olabilir (orijinal pakete göre Google ve Tripadvisor yorum için her türlü teşviki yasaklar; güncel politikayı kontrol et). Teşviki değil, yorum isteme zamanlamasını kopyala: `references/reklam-ve-etkileyici.md` (tüketici yorumları).
-- **Alkollü içki:** Alkollü içkilerin reklamı ve tüketiciye yönelik tanıtımı Türkiye'de kanunla yasaktır; menü ve kampanya metninde alkollü içki promosyonu kopyalama (ayrıntı ve sınırlar: [duzenlenmis-urunler.md](duzenlenmis-urunler.md)).
-- **Günlük kiralık konutlar:** Konutların turizm amaçlı kiralanması Türkiye'de Kültür ve Turizm Bakanlığı'nın izin belgesine bağlanmıştır; izin belgesi olmayan konutların kiralanmasına aracılık edenlere ve uyarıya rağmen bu ilanları yayından kaldırmayan ilan platformlarına da yaptırım öngörülmüştür ([mevzuat.gov.tr](https://www.mevzuat.gov.tr), "Konutların Turizm Amaçlı Kiralanmasına ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun"). İzinsiz kiralama yapan bir rakibin büyümesini model alma.
+- **Alkollü içki:** Alkollü içkilerin reklamı ve tüketiciye yönelik tanıtımı Türkiye'de kanunla yasaktır; menü ve kampanya metninde alkollü içki promosyonu kopyalama (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 8; rakip analizi için [duzenlenmis-urunler.md](duzenlenmis-urunler.md)).
+- **Günlük kiralık konutlar:** Konutların turizm amaçlı kiralanması Türkiye'de izin belgesine bağlıdır; izinsiz konutların kiralanmasına aracılık edenlere ve uyarıya rağmen bu ilanları kaldırmayan platformlara da yaptırım öngörülmüştür (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 13). İzinsiz kiralama yapan bir rakibin büyümesini model alma.
 - **E-posta ve SMS:** Tanıtım iletileri önceden onay ve İYS kaydı ister: `references/iys-ticari-ileti.md`.
 - Bunlar özettir, hukuki tavsiye değildir.
 
@@ -76,7 +76,7 @@ Bu rehberi oteller, apart ve günlük kiralık evler, restoranlar ve restoran zi
 | Tekrar ziyaret üzerine kurulu sadakat programı | `pazarlama:tavsiye-programi`, `pazarlama:eposta-akislari` |
 | Yerel içerik, menü ve yapısal veri içeren lokasyon sayfaları | `pazarlama:programatik-seo`, `pazarlama:yapisal-veri` |
 | Yerel yemek veya seyahat içerik üreticileriyle program | `pazarlama:etkileyici-pazarlama` |
-| Ölü dönemleri dolduran sezon ve etkinlik kampanyaları | `pazarlama:etkinlikler` (henüz yayımlanmadıysa orijinal paketteki `events`), `pazarlama:eposta-akislari` |
+| Ölü dönemleri dolduran sezon ve etkinlik kampanyaları | `pazarlama:etkinlikler`, `pazarlama:eposta-akislari` |
 | Sitede e-posta ve SMS toplama teklifi | `pazarlama:acilir-pencereler`, `pazarlama:sms-ve-whatsapp` |
 | Her konaklamadan veya yemekten sonra yorum isteme akışı | `pazarlama:tavsiye-programi` |
 

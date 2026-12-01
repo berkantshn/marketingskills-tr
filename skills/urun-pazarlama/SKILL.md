@@ -414,7 +414,7 @@ Değişiklik günlüğü belgenin nasıl değiştiğini kaydeder. **Öğrenilenl
 
 **Bir kayıt ne zaman emekli edilir:** Sonraki bir test onunla çelişirse, ürün veya pazar altından değiştiyse (yeni fiyat, yeni hedef müşteri) ya da iki çeyrektir gündeme gelmediyse. Silmek yerine durumunu `emekli` yap ve nedenini bir satırla ekle ki kimse kapanmış bir soruyu yeniden test etmesin. Emekli satırları tablonun altına taşı; tablo yaklaşık 20 aktif satırı geçince arşivle.
 
-**Kim yazar:** Bir testi, kampanyayı veya geriye dönük değerlendirmesini (postmortem) bitiren her skill bir satır önerebilir. Önerilen satırı kullanıcıya göster, onaylarsa ekle; diğer esaslı değişiklikler gibi sürümü artır ve günlüğe bir satır yaz. Zamanlanmış döngüler bunu oturum sonu adımıyla yapar (bkz. `pazarlama:pazarlama-donguleri`, henüz yayımlanmadıysa orijinal paketteki `marketing-loops`).
+**Kim yazar:** Bir testi, kampanyayı veya geriye dönük değerlendirmesini (postmortem) bitiren her skill bir satır önerebilir. Önerilen satırı kullanıcıya göster, onaylarsa ekle; diğer esaslı değişiklikler gibi sürümü artır ve günlüğe bir satır yaz. Zamanlanmış döngüler bunu oturum sonu adımıyla yapar (bkz. `pazarlama:pazarlama-donguleri` → `references/dongu-durumu.md`, "Oturum sonu").
 
 ---
 
