@@ -1,6 +1,6 @@
 # SEO Operatörü
 
-Bir sitenin bütün SEO işini, sitenin kendi deposundan takvimle çalışan bir ajana devretmenin tarifi. Yeni bir mekanizma eklemez. Katalogdaki SEO döngülerini birleştirir, onlara tek bir ortak bellek verir ve sürekli çalışan bir ajanı meşgul değil faydalı tutan kuralları koyar.
+Bir sitenin bütün SEO işini, sitenin kendi deposundan takvimle çalışan bir ajana devretmenin tarifi. Yeni bir mekanizma eklemez. Katalogdaki SEO döngülerini ([dongu-katalogu.md](dongu-katalogu.md), "SEO ve içerik" grubu) birleştirir, onlara tek bir ortak bellek verir ve sürekli çalışan bir ajanı meşgul değil faydalı tutan kuralları koyar.
 
 Kullanıcı SEO hakkında tavsiye değil, SEO'nun kendisi için yapılmasını istiyorsa ve ajan pazarlama sitesini üreten depoda çalışabiliyorsa bunu kullan. Site depo erişimi olmayan barındırılan bir site kurucuda veya e-ticaret altyapısındaysa aynı döngüleri taslak modunda çalıştır ve değişiklikleri bir insana devret. Türk e-ticaret altyapılarında genel kontroller için `pazarlama:seo-denetimi` → `references/turkce-seo.md`. Pazaryeri mağaza sayfaları bu operatörün kapsamında değildir (`pazarlama:pazaryeri-listeleme`).
 
@@ -50,7 +50,7 @@ Sorgu haritasını iki kural çalıştırır. **Her sayfanın bir birincil sorgu
 | | Rakip izleme (site haritası karşılaştırması) | |
 | | Haftalık rapor | |
 
-Her hücre bir katalog döngüsü veya aşağıda tanımlanan bir adımdır; o döngünün öz kontrolü, durumu ve durma kurallarıyla çalıştır. Verisi bağlı olmayan döngüyü atla ve raporda bunu söyle. Bayram haftaları ve büyük kampanya dönemleri sıralama ve trafik karşılaştırmalarını bozar; öz kontrolde geçen yılın aynı dönemine bak.
+Her hücre bir katalog döngüsü ([dongu-katalogu.md](dongu-katalogu.md)) veya aşağıda tanımlanan bir adımdır; o döngünün öz kontrolü, durumu ve durma kurallarıyla çalıştır. Verisi bağlı olmayan döngüyü atla ve raporda bunu söyle. Bayram haftaları ve büyük kampanya dönemleri sıralama ve trafik karşılaştırmalarını bozar; öz kontrolde geçen yılın aynı dönemine bak.
 
 **Site sağlığı taraması.** Site haritasını çek ve her adresi iste. 200 dışı yanıtları, yönlendirme zincirlerini, yanlış canonical'ları, unutulmuş `noindex`'i, robots engellerini, kırık iç bağlantıları, yetim sayfaları, tekrar eden veya eksik title ve description'ları ve ana içeriği sunucudan gelen HTML'de olmayan sayfaları işaretle. Her kontrol `pazarlama:seo-denetimi` skill'indedir. Türkçe karakterli slug'larda kodlama ve yönlendirme tutarlılığını da kontrol et.
 

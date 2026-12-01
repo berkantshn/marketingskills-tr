@@ -1,6 +1,6 @@
 # Giden Erişim Operatörü
 
-Bir işletmenin günlük giden erişimini (outbound) bir ajana devretmenin tarifi: sinyaller geldikçe hesap bulmak, erişimi onaya sunmak, cevapları sınıflandırmak, gönderim altyapısını korumak ve neyin işe yaradığını raporlamak. SEO operatörü gibi katalogdaki döngüleri tek bir ortak bellek ve tek bir kural setiyle birleştirir.
+Bir işletmenin günlük giden erişimini (outbound) bir ajana devretmenin tarifi: sinyaller geldikçe hesap bulmak, erişimi onaya sunmak, cevapları sınıflandırmak, gönderim altyapısını korumak ve neyin işe yaradığını raporlamak. SEO operatörü gibi katalogdaki döngüleri ([dongu-katalogu.md](dongu-katalogu.md), "Giden erişim" grubu) tek bir ortak bellek ve tek bir kural setiyle birleştirir.
 
 Hacim işini ajan yapar. Ajanın vermemesi gereken kararları insanlar verir: 1. katman mesajlar, ajan kendini kanıtlayana kadar olumlu cevaplar, teklifleri, fiyatları veya kimle temas kurulacağını değiştiren her şey ve **Türkiye'de ticari ileti kurallarının netleşmediği her gönderim**.
 

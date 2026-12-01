@@ -102,7 +102,7 @@ Bir döngü onayı, izni veya kullanım koşullarına uygunluğu doğrulayamıyo
 Bunlar izin ne olursa olsun hiçbir zaman tamamen kendi başına çalışmaz:
 
 - Olumsuz veya kriz niteliğinde marka anılmaları; şikâyetlere (Şikayetvar, pazaryeri yorumları, sosyal medya) ve hukuki, tıbbi veya finansal hassasiyetteki konulara verilecek cevaplar.
-- Gündem yakalama açıları (döngü kataloğundaki eleme listesine göre); her öneri veya gönderi insan onayından geçer.
+- Gündem yakalama açıları ([dongu-katalogu.md](dongu-katalogu.md) → "Gündem yakalama döngüsü" içindeki eleme listesine göre); her öneri veya gönderi insan onayından geçer.
 - Yüksek değerli veya stratejik hesaplar (kurumsal müşteriler, kaybedilme riskindeki önemli markalar).
 - **Gelirde** veya **reklam harcamasında** anormallik: hemen bildir, kendi kendine düzeltme.
 - Veri silecek veya büyük bir kitleye tek seferde ulaşacak her şey.
