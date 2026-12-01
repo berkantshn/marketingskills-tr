@@ -7,6 +7,7 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 ### Eklenenler
 - Aylık güncellik kontrolü: her ayın 1'inde GitHub Actions orijinal paketi kontrol eder, değişen skill varsa issue açar.
 - `rakip-buyume-analizi`'ndeki `teardown.mjs` güvenlik riskleri orijinal pakete bildirildi.
+- `soguk-eposta`'ya bilgi notu: orijinal pakette önerilen ama bu uyarlamada önerilmeyen üç taktiğin ne olduğu ve Türkiye'de neden riskli olduğu.
 
 ## [1.0.0] - 2026-12-01
 

@@ -97,7 +97,7 @@ Kullanıcı otomasyonu seçerse:
 - Yalnız temsil ettiği kişiye ait gerçek profilleri kullan. Hesap kiralama veya satın alma; başkası adına profil açma.
 - Yukarıdaki sınırların çok altında, rastgele zamanlamayla kal.
 - Verini düzenli dışa aktar; aracı bir gecede kaybetmeye hazır ol.
-- Riskin kullanıcıda olduğunu açıkça söyle; otomasyonu gizlemek için yöntem önerme.
+- Riskin kullanıcıda olduğunu açıkça söyle; otomasyonu gizlemek için yöntem önerme. Orijinal paketin önerdiği "ev bağlantısı IP'siyle tespitten kaçma" yönteminin ne olduğu ve neden önerilmediği: [abd-taktikleri-turkiye-riskleri.md](abd-taktikleri-turkiye-riskleri.md).
 
 Ajanlar için: Orijinal pakete göre HeyReach ve Unipile API sunuyor (HeyReach ayrıca MCP), bu da onları en kolay betiklenen seçenekler yapıyor. Kullanım koşulları riski diğer otomasyonlarla aynıdır.
 
