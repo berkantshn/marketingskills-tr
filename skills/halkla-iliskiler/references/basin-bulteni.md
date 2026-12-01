@@ -24,7 +24,7 @@ Basın bülteni nasıl yazılır ve nereye gönderilir. Bülten, bir şeyin oldu
 Şu durumlarda atla:
 - Haber küçük bir özellik veya blog yazısı büyüklüğünde bir güncellemeyse. Sürüm notlarına (changelog) yaz.
 - Plan "bülteni dağıtıma verip büyük bir yayının aramasını beklemek" ise. Ücretli dağıtım çoğunlukla haber sitelerinde bültenin aynen yayımlanmış kopyalarını üretir; büyük yayınların muhabirleri girişim haberlerini nadiren dağıtım servislerinden alır.
-- Halka açık bir şirketin yatırımcıyı etkileyebilecek bir gelişmesiyse. Borsa İstanbul'da işlem gören şirketlerde bu tür gelişmelerin kamuya açıklanması Kamuyu Aydınlatma Platformu (KAP) ve sermaye piyasası kurallarına tabidir; bülten yatırımcı ilişkileri ve hukuk ekibiyle hazırlanır. Bu rehber bunu kapsamaz.
+- Halka açık bir şirketin yatırımcıyı etkileyebilecek bir gelişmesiyse. Borsa İstanbul'da işlem gören şirketlerde bu tür gelişmelerin kamuya açıklanması Kamuyu Aydınlatma Platformu (KAP) ve sermaye piyasası kurallarına tabidir; bülten yatırımcı ilişkileri ve hukuk ekibiyle hazırlanır. Bu rehber bunu kapsamaz (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "Halka açık şirketlerde basın açıklaması ve özel durum açıklaması").
 
 ---
 

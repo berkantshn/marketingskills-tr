@@ -52,7 +52,7 @@ Her kuralı yönettiği döngülerle eşleştir. Kısa özettir; kaynak ve ayrı
 **Hangi döngüler:** sinyal tarama, cevap sınıflandırma, gönderim alan adı sağlığı, dizi değerlendirme, cevaplardan genişleme ve geri bağlantı adayı bulma döngüsündeki erişim e-postaları. Kurallar `pazarlama:soguk-eposta` → `references/ticari-ileti-ve-kvkk.md`'de.
 
 - Soğuk erişim yalnız tacir veya esnafa yapılır; tacir/esnaf istisnası, adreslerin gönderimden önce İYS'ye kaydedilmesine ve alıcının ret durumunun kontrol edilmesine bağlıdır. Tüketiciye onaysız tanıtım e-postası gönderilmez.
-- **Ajan bu kontroller yapılmadan hiçbir gönderimi kendiliğinden başlatmaz.** Her alıcı için tacir/esnaf dayanağı, kaynak, İYS kayıt ve kontrol tarihi kayıtlı değilse ileti onay kuyruğunda kalır.
+- **Ajan bu kontroller yapılmadan hiçbir gönderimi kendiliğinden başlatmaz.** Her alıcı için tacir/esnaf dayanağı, kaynak, İYS kayıt ve kontrol tarihi kayıtlı değilse ileti onay kuyruğunda kalır. Bu kaydın ispat için yeterliliği teyit listesindedir (`references/teyit-gerekenler.md` → "Otomatik (ajan) gönderim sistemlerinde kayıt ve ispat").
 - Şahıs işletmesi sahibinin kişisel adresi, adı belli bir çalışanın iş adresi, tahmin edilen adresler ve LinkedIn mesajları gibi net olmayan durumlarda güvenli yol `pazarlama:soguk-eposta`'daki tablodadır; döngü bu durumları insana sunar.
 - Bir kişiden gelen ret bütün kanallarda (e-posta, LinkedIn, telefon) geçerli sayılır.
 

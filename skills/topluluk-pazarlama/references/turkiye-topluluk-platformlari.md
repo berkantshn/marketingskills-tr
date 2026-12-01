@@ -89,7 +89,7 @@ Yöneticiler, gruba katılmak veya katılım isteyen kişilere en çok 3 soru so
 
 **Dikkat:**
 
-- Üyelik sorularına verilen cevaplar kişisel veridir. Yalnız topluluğun amacı için gerekeni sor; T.C. kimlik numarası, açık adres veya sağlık bilgisi isteme. Cevapları dışa aktarıp e-posta listesine eklemek yeni bir amaçtır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir).
+- Üyelik sorularına verilen cevaplar kişisel veridir. Yalnız topluluğun amacı için gerekeni sor; T.C. kimlik numarası, açık adres veya sağlık bilgisi isteme. Cevapları dışa aktarıp e-posta listesine eklemek yeni bir amaçtır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; üye listesi ve arşivin dışa aktarılması ile platform ve işletmenin rolleri açık soru (`references/teyit-gerekenler.md` → "Veri paylaşımı ve veri sorumlusu rolleri (ortak kampanya, topluluk platformları)") (hukuki tavsiye değildir).
 - Organik erişim algoritmaya bağlıdır; grubun büyümesi tek başına üyelere ulaşıldığı anlamına gelmez.
 
 ---

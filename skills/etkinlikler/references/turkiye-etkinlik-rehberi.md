@@ -262,11 +262,11 @@ Ramazan'da bu davet iftar yemeği olarak düzenlenebilir; saati iftar vaktine g�
 
 Aşağıdaki noktalar `pazarlama:pazarlama-mevzuati` skill'inde ya açık soru olarak duruyor ya da ayrıca ele alınmamış. Bu konularda kesin hüküm verme, güvenli yolu öner ve kullanıcıyı hukukçuya yönlendir:
 
-- **Etkinlik kayıt onayı, hatırlatma ve kayıt iletilerinin türü** (bilgilendirme mi, ticari ileti mi): benzer durumlar `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları". Güvenli yol: hatırlatmalarda tanıtım yapmamak.
-- **Kartvizit ve yaka kartıyla alınan iletişim bilgisine gönderim:** tacir ve esnaf istisnasının sınırları `references/teyit-gerekenler.md`, "Tacir/esnaf istisnasının sınırları". Güvenli yol: onay almak.
-- **Organizatörün sponsorlara katılımcı verisi aktarması:** hukuki sebep ve aydınlatma organizatöre bağlı; `references/kvkk.md` genel ilkeleri anlatıyor, etkinlik özelinde bir hüküm ayrıca doğrulanmadı.
+- **Etkinlik kayıt onayı, hatırlatma ve kayıt iletilerinin türü** (bilgilendirme mi, ticari ileti mi): `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları" (etkinlik kaydı ve hatırlatmalar alt maddesi). Güvenli yol: hatırlatmalarda tanıtım yapmamak.
+- **Kartvizit ve yaka kartıyla alınan iletişim bilgisine gönderim:** tacir ve esnaf istisnasının sınırları `references/teyit-gerekenler.md`, "Tacir/esnaf istisnasının sınırları"; verinin kendisi "Etkinlik ve fuarda katılımcı verisi". Güvenli yol: onay almak.
+- **Organizatörün sponsorlara katılımcı verisi aktarması:** hukuki sebep ve aydınlatma organizatöre bağlı; `references/kvkk.md` genel ilkeleri anlatıyor; etkinlik özelindeki soru `references/teyit-gerekenler.md`, "Etkinlik ve fuarda katılımcı verisi".
 - **Webinar kaydını ve konuk konuşmacının içeriğini yeniden yaymak:** `references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)" ve "Görüşme ve çağrı kayıtları".
-- **Etkinlik fotoğraflarında katılımcıların görüntüsü ve müşteri yorumunun reklamda kullanılması:** `references/teyit-gerekenler.md`, "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep".
+- **Etkinlik fotoğraflarında katılımcıların görüntüsü ve müşteri yorumunun reklamda kullanılması:** `references/teyit-gerekenler.md`, "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep" ve "Telif ve marka hakları (FSEK/SMK)" (etkinlik fotoğraf ve videoları alt maddesi).
 - **Çocukların katıldığı etkinlikler:** `references/teyit-gerekenler.md`, "Pazarlamada özel nitelikli kişisel veri ve çocuklar".
-- **Etkinlik biletleri:** yeniden satış ve bilet botları `references/teyit-gerekenler.md`, "Diğer sektör soruları"; internetten satılan etkinlik biletinde cayma hakkı ve istisnaları mevzuat skill'inde ayrıca ele alınmadı.
+- **Etkinlik biletleri:** yeniden satış ve bilet botları `references/teyit-gerekenler.md`, "Diğer sektör soruları"; internetten satılan etkinlik biletinde cayma hakkı istisnası `references/tuketici-ve-abonelik.md` (cayma hakkının istisnaları); ücretli webinar, atölye ve mesleki etkinliklere uygulanıp uygulanmadığı `references/teyit-gerekenler.md`, "Etkinlik biletlerinde, ücretli webinar ve atölyede cayma hakkı".
 - **Kamu görevlilerini etkinliğe davet, ağırlama ve hediye:** `references/teyit-gerekenler.md`, "Diğer sektör soruları".

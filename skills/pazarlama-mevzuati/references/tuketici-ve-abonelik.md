@@ -54,7 +54,7 @@ Yönetmeliğe 2022'de eklenen bazı bentler (tescile tabi araçlar, canlı müza
 - Doğrulama: 2026-11-30
 - SaaS deneme süreleri ve "onayla ifaya başlama" onayının nasıl alınacağı için bkz. `teyit-gerekenler.md`.
 
-**Etkinlik biletleri, ücretli webinar ve atölyeler.** Yönetmelikteki istisnanın tam metni: "Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler." Bent eğitim, seminer, kurs, konferans veya webinar saymaz; bu tür etkinliklerin "eğlence veya dinlenme" sayılıp sayılmadığı metinden çıkmaz. Ayrıca Yönetmelik yalnız tüketiciyi korur: tüketici, "ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi"dir; işi için mesleki bir etkinliğe bilet alan şirket bu tanıma girmeyebilir. Bu iki nokta için bkz. `teyit-gerekenler.md` (etkinlik biletlerinde cayma hakkı; tüketici tanımı için madde 31). Güvenli yol: cayma ve iade koşullarını bilet satışından önce açıkça yazmak.
+**Etkinlik biletleri, ücretli webinar ve atölyeler.** Yönetmelikteki istisnanın tam metni: "Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler." Bent eğitim, seminer, kurs, konferans veya webinar saymaz; bu tür etkinliklerin "eğlence veya dinlenme" sayılıp sayılmadığı metinden çıkmaz. Ayrıca Yönetmelik yalnız tüketiciyi korur: tüketici, "ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi"dir; işi için mesleki bir etkinliğe bilet alan şirket bu tanıma girmeyebilir. Bu iki nokta için bkz. `teyit-gerekenler.md` madde 69 ve 31. Güvenli yol: cayma ve iade koşullarını bilet satışından önce açıkça yazmak.
 
 - Kaynak: Mesafeli Sözleşmeler Yönetmeliği md. 4/1-ğ ve md. 15/1-g — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5
 - Doğrulama: 2026-12-01
@@ -118,7 +118,7 @@ Bu yüzden uygulama içinde "iptal et" ve "iade iste" yönlendirmeleri mağazan�
 
 - Kaynak: 6502 sayılı Kanun md. 68/1-5, md. 69, md. 70/1-3 ve 70/5, md. 73/A-1 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5 ; Ticaret Bakanlığı, Tüketici Hakem Heyetlerine İlişkin Bilgilendirme Metni (2026 sınırı, başvuru yolları) — https://ticaret.gov.tr/tuketici/tuketici-hakem-heyetleri/tuketici-hakem-heyetlerine-iliskin-bilgilendirme-metni
 - Doğrulama: 2026-12-01
-- Tutar her yıl değişir; 2027 ve sonraki yıllarda güncel sınırı Ticaret Bakanlığı sayfasından kontrol et (bkz. `teyit-gerekenler.md`).
+- Tutar her yıl değişir; 2027 ve sonraki yıllarda güncel sınırı Ticaret Bakanlığı sayfasından kontrol et (bkz. `teyit-gerekenler.md` madde 67).
 
 ## Pazarlama ekibi için kısa kontrol listesi
 

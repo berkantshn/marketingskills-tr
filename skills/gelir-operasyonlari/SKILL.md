@@ -141,7 +141,7 @@ Türkiye'de demo veya teklif formu bırakanların önemli bir kısmı telefonla 
 - Kişisel e-postayı (Gmail, Hotmail vb.) sert cezalandırmak: Türkiye'de pek çok esnaf ve küçük işletme sahibi işini kişisel adresle yürütür; KOBİ'ye satıyorsan bu cezayı küçült veya kaldır
 - Puana gerekmeyen kişisel veri katmak: sağlık, din, siyasi görüş gibi özel nitelikli veriler veya bunları tahmin eden sinyaller puanlamaya girmez
 
-**KVKK notu:** Puanlama kişiler hakkında otomatik analizdir. Kişinin, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz hakkı vardır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, ilgili kişinin hakları; hukuki tavsiye değildir). İyi uygulama: puanı kişiyi kalıcı olarak dışlamak için değil, sırayı ve önceliği belirlemek için kullan; reddi bir insan versin ve ret kodunu kaydetsin; puanın hangi alanlardan oluştuğunu açıklayabilecek durumda ol.
+**KVKK notu:** Puanlama kişiler hakkında otomatik analizdir. Kişinin, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz hakkı vardır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, ilgili kişinin hakları; B2B puanlamaya uygulanışı açık soru: `references/teyit-gerekenler.md` → "Otomatik lead puanlama ve profilleme"; hukuki tavsiye değildir). İyi uygulama: puanı kişiyi kalıcı olarak dışlamak için değil, sırayı ve önceliği belirlemek için kullan; reddi bir insan versin ve ret kodunu kaydetsin; puanın hangi alanlardan oluştuğunu açıklayabilecek durumda ol.
 
 **Ayrıntılı puan şablonları, örnek modeller ve eşik ayarı:** [references/puanlama-modelleri.md](references/puanlama-modelleri.md)
 

@@ -189,7 +189,7 @@ Küçük ölçekli testten kontrollü büyümeye geç.
 Kapıları aç.
 
 - Herkesin kendi kendine kaydolmasını aç
-- Ücret almaya başla (henüz başlamadıysan). Ücretsiz betadan ücretli plana geçişte kullanıcıya önceden ve açıkça haber ver; otomatik yenileme ve iptal kuralları için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` (hukuki tavsiye değildir). Fiyat kurgusu: `pazarlama:fiyatlandirma`
+- Ücret almaya başla (henüz başlamadıysan). Ücretsiz betadan ücretli plana geçişte kullanıcıya önceden ve açıkça haber ver; otomatik yenileme ve iptal kuralları için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`, ödeme bilgisi alınmış beta kullanıcısının otomatik geçişi açık soru (`references/teyit-gerekenler.md` → "Deneme süreleri ve cayma istisnası") (hukuki tavsiye değildir). Fiyat kurgusu: `pazarlama:fiyatlandirma`
 - Genel kullanıma açıldığını (general availability) bütün kanallarda duyur
 
 **Lansman temas noktaları:** müşterilere e-posta (yalnız onayı olanlara tanıtım), uygulama içi açılır pencereler ve ürün turları, lansman içeriğine giden site bandı, panel menüsünde "Yeni" etiketi, blog duyurusu, platformlarda sosyal medya paylaşımları, Türk girişim medyasına haber, Product Hunt ve diğer lansman siteleri.
@@ -270,10 +270,10 @@ Medya kapıları, duyuru zamanlaması ve basına giden metnin ayrıntısı: [ref
 
 ## Lansman teklifi: indirim, hediye, çekiliş
 
-- **Lansman indirimi:** İndirim duyurusunda indirim öncesi fiyat, başlangıç ve bitiş tarihi gibi zorunlu bilgiler vardır; hiç satılmamış bir üründe "üstü çizili eski fiyat" göstermek risklidir. "Lansman fiyatı, şu tarihe kadar" gibi açık ve gerçekten biten bir kurgu tercih et. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir).
+- **Lansman indirimi:** İndirim duyurusunda indirim öncesi fiyat, başlangıç ve bitiş tarihi gibi zorunlu bilgiler vardır; hiç satılmamış bir üründe "üstü çizili eski fiyat" göstermek risklidir. "Lansman fiyatı, şu tarihe kadar" gibi açık ve gerçekten biten bir kurgu tercih et. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hiç satılmamış üründe kuralın nasıl uygulanacağı açık soru (`references/teyit-gerekenler.md` → "Hiç satılmamış üründe lansman indirimi") (hukuki tavsiye değildir).
 - **Sahte aciliyet:** Biten kampanyayı sessizce uzatmak, sürekli sıfırlanan sayaç ve "son 10 yer" deyip yer açmak risklidir (`references/reklam-ve-etkileyici.md`).
 - **Çekiliş:** Lansmanda kurayla ödül vermek Milli Piyango İdaresi izni ister; izin almak veya şartı yerine getiren herkese hediye vermek iki güvenli yoldur (`references/cekilis-ve-kampanya.md`).
-- **Kurucu üye, ömür boyu fiyat, ilk 100 müşteriye bonus:** teklifin kurgusu `pazarlama:teklif-tasarimi`, fiyat kademeleri `pazarlama:fiyatlandirma`.
+- **Kurucu üye, ömür boyu fiyat, ilk 100 müşteriye bonus:** teklifin kurgusu `pazarlama:teklif-tasarimi`, fiyat kademeleri `pazarlama:fiyatlandirma`. "Ömür boyu" vaadinin ürün kapanırsa nasıl değerlendirileceği açık soru (`references/teyit-gerekenler.md` → ""Ömür boyu" lisans ifadesi").
 
 ---
 

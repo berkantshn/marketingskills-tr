@@ -70,7 +70,7 @@ Araçlar (orijinal pakete göre): Loom, Tella, Sendspark, Vidyard.
 
 ## Posta ile gönderi ve hediye
 
-Etkileşim kurmuş ama ilerlemeyen 1. katman hesaplarda işe yarar. Konuşmayla ilgili bir şey (sözünü ettiğin bir kitap, basılı bir analiz) sıradan bir hediyeden iyidir. Şirketlerin hediye politikalarını kontrol et; düzenlenmiş sektörlerde ve kamuda hediye çoğu zaman sınırlı veya yasaktır. Kamu görevlilerine hediye için kesin hüküm verme (`references/teyit-gerekenler.md` → "Diğer sektör soruları"). Gönderim adresi de kişisel veridir; adresi kişiye sorarak al.
+Etkileşim kurmuş ama ilerlemeyen 1. katman hesaplarda işe yarar. Konuşmayla ilgili bir şey (sözünü ettiğin bir kitap, basılı bir analiz) sıradan bir hediyeden iyidir. Şirketlerin hediye politikalarını kontrol et; düzenlenmiş sektörlerde ve kamuda hediye çoğu zaman sınırlı veya yasaktır. Kamu görevlilerine hediye için kesin hüküm verme (`references/teyit-gerekenler.md` → "Diğer sektör soruları"). Gönderim adresi de kişisel veridir; adresi kişiye sorarak al (kamuya açık iş adresine fiziksel gönderi: `references/teyit-gerekenler.md` → "İş iletişim verisini derlemenin hukuki sebebi ve aydınlatma zamanı").
 
 ## Hedef hesaplara reklam
 

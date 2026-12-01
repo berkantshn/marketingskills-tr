@@ -64,7 +64,7 @@ ilişkin aydınlatma metinleri: [bağlantı A] · [bağlantı B]
 
 ### Kurgu C: Bir şirket toplar, diğerine aktarır
 
-Formu bir şirket işletir, toplanan veriyi ortağa verir. En çok soru doğuran kurgudur: aktarımın hukuki sebebi, aydınlatmada alıcının belirtilmesi, iki şirketin rolü (her biri ayrı veri sorumlusu mu, biri diğeri adına veri işleyen mi), saklama ve silme sorumluluğu. Mevzuat skill'i ortaklar arası aktarımı ayrıca ele almıyor; bu kurguyu seçmeden önce hukukçuna danış. Ortak yurt dışındaysa yurt dışı aktarım kuralları da gündeme gelir.
+Formu bir şirket işletir, toplanan veriyi ortağa verir. En çok soru doğuran kurgudur: aktarımın hukuki sebebi, aydınlatmada alıcının belirtilmesi, iki şirketin rolü (her biri ayrı veri sorumlusu mu, biri diğeri adına veri işleyen mi), saklama ve silme sorumluluğu. Ortaklar arası aktarım mevzuat skill'inde açık soru (`references/teyit-gerekenler.md` → "Veri paylaşımı ve veri sorumlusu rolleri (ortak kampanya, topluluk platformları)"); bu kurguyu seçmeden önce hukukçuna danış. Ortak yurt dışındaysa yurt dışı aktarım kuralları da gündeme gelir.
 
 Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (aydınlatma, açık rıza, hukuki sebepler, yurt dışı aktarım) ve `references/iys-ticari-ileti.md` (onay, İYS, kanal bazında onay) (hukuki tavsiye değildir).
 

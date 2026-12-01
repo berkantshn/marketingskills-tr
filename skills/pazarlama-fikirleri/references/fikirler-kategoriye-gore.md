@@ -417,7 +417,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
     - Skill: `pazarlama:teklif-tasarimi`
 
 86. **Ömür boyu lisans** (Lifetime Deals): Tek ödemeli kampanyalar nakit ve kullanıcı getirir.
-    - Durum: **Uyarlanarak uygulanabilir.** Yüksek enflasyonda tek ödemeyle verilen sınırsız hizmetin maliyeti hızla büyür; kapsamı (hangi özellikler, hangi sürüm) yazılı ve net tut, "ömür boyu" ifadesi ürünün ömrüyle ilgili yanıltıcı bir izlenim vermesin. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (yanıltmama), `references/tuketici-ve-abonelik.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** Yüksek enflasyonda tek ödemeyle verilen sınırsız hizmetin maliyeti hızla büyür; kapsamı (hangi özellikler, hangi sürüm) yazılı ve net tut, "ömür boyu" ifadesi ürünün ömrüyle ilgili yanıltıcı bir izlenim vermesin; ürün kapanırsa bu ifadenin nasıl değerlendirileceği teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (yanıltmama), `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md` ("Ömür boyu" lisans ifadesi).
     - Skill: `pazarlama:fiyatlandirma`, `pazarlama:teklif-tasarimi`
 
 ---

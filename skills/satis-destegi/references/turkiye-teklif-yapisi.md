@@ -95,7 +95,7 @@ adresine iletmeniz yeterlidir. Onay sonrası kurulum [N] iş günü içinde
 başlar.
 
 [Adınız Soyadınız] | [Unvan] | [Telefon] | [ad@sirketiniz.example]
-[Şirketinizin ticaret unvanı] | [Adres] | [Web sitesi]
+[Şirketinizin ticaret unvanı] | [Ticaret sicili no] | [İşletme merkezi adresi] | [Web sitesi]
 ```
 
 Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postada ise mesafe yaratır). Metin boyunca "siz" hitabını koru.
@@ -130,7 +130,7 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 - Vadeyi teklifte açık yaz: "Fatura tarihinden itibaren [N] gün."
 - Vadenin sana maliyeti varsa peşin ve vadeli fiyatı ayrı göster; gizli fark koyma.
 - Uzun vadeyi yeni ve tanımadığın müşteriye vermeden önce tahsilat riskini değerlendir.
-- Ticari işlerde ödeme süreleri ve gecikme faizi için kanunda kurallar bulunabilir; mevzuat skill'i bu konuyu henüz kapsamıyor. Vade ve gecikme şartlarını yazmadan önce mali müşavirine ve hukukçuna danış.
+- Ticari işletmeler arasındaki mal ve hizmet tedarikinde sözleşmedeki ödeme süresine Türk Ticaret Kanunu'nda bir üst sınır konmuştur (bazı durumlarda açık anlaşmayla aşılabilir); ödeme gecikirse ihtar gerekmeden temerrüt ve gecikme faizi doğar, faizi tümden kaldıran şartlar geçersizdir. Vadeyi bu kurala göre belirle ve "gecikme faizi işlemez" gibi bir şart koyma. Kısa özet ve açık kalan noktalar: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "B2B teklif ve iş yazışmalarında ticari hukuk". Vade ve gecikme şartlarını yazmadan önce mali müşavirine ve hukukçuna danış.
 
 **Taksit.**
 - Kartla kaç taksit sunabileceğini ödeme altyapından (iyzico, PayTR, Param, bankanın sanal POS'u) teyit et; ürün grubuna ve kart türüne göre değişebilir.
@@ -163,7 +163,7 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 ## Onay ve sözleşme
 
 - Teklifin nasıl onaylanacağını yaz: imzalı teklif, sipariş formu, müşterinin satın alma siparişi veya ayrı bir sözleşme. Hangisinin bağlayıcı olacağını ve hangi genel şartların (sözleşme, hizmet seviyesi, gizlilik, veri işleme) uygulanacağını hukukçunla netleştir.
-- Teklifi şirketinin ticaret unvanı ve iletişim bilgileriyle ver. Teklif ve iş yazışmalarında bulunması gereken zorunlu bilgiler mevzuat skill'inde doğrulanmadı; şablonunu bir kez hukukçuna veya mali müşavirine kontrol ettir.
+- Teklifi şirketinin ticaret unvanı ve iletişim bilgileriyle ver. Tacirin ticari mektuplarında ve belgelerinde ticaret unvanı, sicil numarası, işletme merkezi ve (yükümlüyse) tescilli internet sitesi adresi gösterilir; teklif e-postasının ve PDF teklifin bu kapsama girip girmediği açık soru (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "B2B teklif ve iş yazışmalarında ticari hukuk"). Güvenli yol: bu bilgileri teklif şablonunun altına koy; şablonunu bir kez hukukçuna veya mali müşavirine kontrol ettir.
 - Müşteri kişisel veri işleyeceğin bir hizmet alıyorsa (müşteri listesi, çalışan verisi) veri işleme şartlarını ve yurt dışı aktarım durumunu sözleşme aşamasında konuş (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`).
 - Abonelik ürünlerinde iptal, yenileme ve fesih şartlarını açık yaz. Müşteri tüketici sayılıyorsa abonelik kuralları uygulanır (`references/tuketici-ve-abonelik.md`).
 

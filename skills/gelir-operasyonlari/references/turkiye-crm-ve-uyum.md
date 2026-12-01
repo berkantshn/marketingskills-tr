@@ -67,11 +67,11 @@ Kısa özet, kaynak `references/kvkk.md` (hukuki tavsiye değildir):
 
 **En aza indirme:** Puanlama ve yönlendirme için gerekmeyen alanı toplama. T.C. kimlik numarası gibi verileri satış hattının başında isteme; şahıs müşterilerde fatura için gerekiyorsa yalnız "Kazanıldı" aşamasında ve fatura amacıyla al (fatura gibi hukuki yükümlülükler, `references/kvkk.md`'de sayılan hukuki sebeplerdendir).
 
-**Saklama:** Lead, kaybedilen fırsat ve zenginleştirme verisi için bir saklama ve silme planı yaz; süreyi işine göre belirle ve hukukçuna onaylat. Fatura ve muhasebe kayıtlarının saklanması ayrı kurallara tabidir; mali müşavirine sor. Satış verisini silerken muhasebede tutulması gereken kayıtlara dokunma.
+**Saklama:** Lead, kaybedilen fırsat ve zenginleştirme verisi için bir saklama ve silme planı yaz; süreyi işine göre belirle ve hukukçuna onaylat (açık soru: `references/teyit-gerekenler.md` → "CRM verisinin saklama süresi"). Fatura ve muhasebe kayıtlarının saklanması ayrı kurallara tabidir; mali müşavirine sor. Satış verisini silerken muhasebede tutulması gereken kayıtlara dokunma.
 
 **Yurt dışı aktarım:** Yurt dışındaki sunucularda çalışan CRM, otomasyon, randevu ve zenginleştirme araçları yurt dışına aktarım sayılabilir; her araç için aktarım dayanağını belirle (`references/kvkk.md`; yönetmelik ayrıntısı `references/teyit-gerekenler.md` → "Yurt dışı aktarım yönetmeliği ve standart sözleşmeler").
 
-**Otomatik puanlama:** Kişinin, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz hakkı vardır (`references/kvkk.md`, ilgili kişinin hakları). Puan kişiyi kendiliğinden dışlamasın; reddi insan versin, puanın bileşenleri açıklanabilsin.
+**Otomatik puanlama:** Kişinin, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz hakkı vardır (`references/kvkk.md`, ilgili kişinin hakları; B2B puanlamaya uygulanışı `references/teyit-gerekenler.md` → "Otomatik lead puanlama ve profilleme"). Puan kişiyi kendiliğinden dışlamasın; reddi insan versin, puanın bileşenleri açıklanabilsin.
 
 ---
 
