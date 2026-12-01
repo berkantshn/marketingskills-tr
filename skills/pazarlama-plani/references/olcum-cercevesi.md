@@ -3,7 +3,7 @@
 Her plan, ekibe planın işe yarayıp yaramadığını nasıl anlayacağını söyleyen bir ölçüm bölümüne ihtiyaç duyar. Bu dosya 13. bölümün ölçüm alt bölümünün kaynağıdır.
 
 **İlgili dosyalar:**
-- Büyüme örüntüleri (ilgili referans dosyası): 3-3-2-2-2 girişim sermayesi büyüme yolu ve şirketin hangi büyüme aşamasında olduğu
+- [buyume-oruntuleri.md](buyume-oruntuleri.md): 3-3-2-2-2 girişim sermayesi büyüme yolu ve şirketin hangi büyüme aşamasında olduğu
 - `butce-planlama.md`: CAC hesabı (yalnız reklam değil, harmanlanmış), Türkiye'de nominal ve reel büyüme ayrımı ve tahminlerde gerçeklik payı
 
 ## Kuzey yıldızı ilkesi
@@ -155,11 +155,11 @@ TL cinsinden hedefleri (CAC, AOV, gelir) tarih notuyla yaz ve çeyreklik değerl
 - Çoğunlukla *katlanma* ölçütleri: çark dönüyor mu? "Yeni abonelerin %50'den fazlası ücretli olmayan kanallardan." "Yeni abonelerin %15-25'i elçilerden."
 - Biraz da *anlatı* ölçütleri: bir sonraki yatırım turunun hikâyesi kendini yazıyor mu? "Harmanlanmış LTV/CAC > 3."
 
-Bu sayılar orijinal paketteki örnek plandan gelir; müşterinin kendi verisine göre değiştir.
+Bu sayılar orijinal paketteki örnek plandan gelir ve Türkiye'ye uyarlanmış kurgusal örnekte ([ornek-plan.md](ornek-plan.md), 10. bölüm) aynı örüntüyle kullanılır; müşterinin kendi verisine göre değiştir.
 
 ## Girişim sermayesi büyüme yoluna göre konumlamak
 
-Yaklaşık 1 milyon dolar ARR'yi geçmiş, girişim sermayeli müşterilerde 12 aylık ve çok yıllı hedefleri **3-3-2-2-2 kuralına** göre konumla (1. ve 2. yılda 3 kat, 3. ile 7. yıl arasında 2 kat). Bunu tutturmak nadirdir; çoğu şirket tutturamaz. Kurala göre konumlamak, planı ya ona uymaya ve nasıl uyacağını göstermeye ya da daha yavaş bir yolu açıkça savunmaya zorlar. Tam tablo: `butce-planlama.md`; bağlam: büyüme örüntüleri (ilgili referans dosyası).
+Yaklaşık 1 milyon dolar ARR'yi geçmiş, girişim sermayeli müşterilerde 12 aylık ve çok yıllı hedefleri **3-3-2-2-2 kuralına** göre konumla (1. ve 2. yılda 3 kat, 3. ile 7. yıl arasında 2 kat). Bunu tutturmak nadirdir; çoğu şirket tutturamaz. Kurala göre konumlamak, planı ya ona uymaya ve nasıl uyacağını göstermeye ya da daha yavaş bir yolu açıkça savunmaya zorlar. Tam tablo: `butce-planlama.md`; bağlam: [buyume-oruntuleri.md](buyume-oruntuleri.md).
 
 Girişim sermayesi almamış şirketlerde (kendi kaynağıyla büyüyen, kurucu finansmanlı, kâr odaklı) 3-3-2-2-2 uygulanmaz. Onun yerine doğrusal hedefler ("her ay X TL MRR ekle", tarih notuyla, veya "her ay X yeni müşteri") ya da basamaklı hedefler ("kurumsal paket çıkınca Y gelir sıçraması") kullan.
 

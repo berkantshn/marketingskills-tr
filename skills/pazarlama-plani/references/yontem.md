@@ -145,11 +145,11 @@ Materyallerdeki her boşluk için kullanıcıya sor. Asgari bilgi toplama on kon
 - Pazarlamaya dokunan danışmanlar?
 - Ajanslar, serbest çalışanlar, yarı zamanlı yöneticiler?
 - Göze batan boşluklar nerede?
-- Ekibin bugünkü pazarlama sorumlusu (varsa) hangi biçimde: π-biçimli (iki derin uzmanlık), T-biçimli (bir derin, geniş genel bilgi) veya yalnız uygulayıcı? 11. bölümdeki RACI ve 9. bölümdeki ilk işe alım önerisi bu çerçeveye dayanır (ekip ve ajans modeli, ilgili referans dosyası).
+- Ekibin bugünkü pazarlama sorumlusu (varsa) hangi biçimde: π-biçimli (iki derin uzmanlık), T-biçimli (bir derin, geniş genel bilgi) veya yalnız uygulayıcı? 11. bölümdeki RACI ve 9. bölümdeki ilk işe alım önerisi bu çerçeveye dayanır ([ekip-ve-ajans-modeli.md](ekip-ve-ajans-modeli.md)).
 
 #### Konu 6: Bütçe
 - Bugünkü aylık pazarlama harcaması, kalem kalem: ücretli edinme (reklam), araçlar, ajans ve danışman ücretleri, personel? Tutarlar KDV dâhil mi hariç mi?
-- Bu harcama hangi bütçe kademesine denk geliyor (finansman aşaması kilitleri, ilgili referans dosyası)?
+- Bu harcama hangi bütçe kademesine denk geliyor ([finansman-asamalari.md](finansman-asamalari.md))?
 - Bir sonraki yatırım turu, kredi veya yoğun sezon gelirleriyle hangi bütçe açılıyor?
 - Biliniyorsa harmanlanmış müşteri edinme maliyeti (CAC): maaşlar, içerik maliyeti, araçlar, ajans ücretleri dâhil, yalnız reklam harcaması değil. Bilinmiyorsa 13. bölümde en önemli açık karar olarak işaretle; her gelir tahmini buna bağlıdır.
 - Müşteri başına ortalama aylık gelir (ARPC) ve yıllık elde tutma oranı (veya iptal oranı); böylece `butce-planlama.md`'deki hesap 8. bölüme (Gelir) ve 10. bölüme (12 aylık görünüm) uygulanabilir.
@@ -293,9 +293,9 @@ Her bölüm için `references/plan-sablonu.md`'deki şablonla taslak hazırla. S
 
 **4-8. bölümler (AARRR)** aynı iç yapıyı izler: mevcut durum, plan (numaralı hamleler), 90 günlük hamleler, 12 aylık görünüm, skill'ler ve araçlar. "Skill'ler ve araçlar" alt bölümünü atlama; planı operasyonel olarak dürüst yapan odur.
 
-**11. bölüm (Pazarlama operasyon yığını)** 4-8. bölümlerde adı geçen hamlelerden ve skill-aşama eşlemesinden (`SKILL.md` → "Plan bileşenlerinin skill eşlemesi" ve operasyon yığını eşlemesi, ilgili referans dosyası) üretilebilir.
+**11. bölüm (Pazarlama operasyon yığını)** 4-8. bölümlerde adı geçen hamlelerden ve skill-aşama eşlemesinden (`SKILL.md` → "Plan bileşenlerinin skill eşlemesi" ve operasyon yığını eşlemesi: [operasyon-yigini.md](operasyon-yigini.md)) üretilebilir.
 
-**12. bölüm (Fikir bankası)** `pazarlama:pazarlama-fikirleri`'ndeki 139 fikrin AARRR eşlemesinden (fikir çapraz tablosu, ilgili referans dosyası) ve müşteriye özgü filtrelerden üretilir: marka sesiyle çatışan fikirler elenir, finansman zamanlamasına göre durumlar kayar, fikrin Türkiye durumu ("uygun değil/düzenlenmiş") dikkate alınır.
+**12. bölüm (Fikir bankası)** `pazarlama:pazarlama-fikirleri`'ndeki 139 fikrin AARRR eşlemesinden (fikir çapraz tablosu: [fikir-capraz-tablosu.md](fikir-capraz-tablosu.md)) ve müşteriye özgü filtrelerden üretilir: marka sesiyle çatışan fikirler elenir, finansman zamanlamasına göre durumlar kayar, fikrin Türkiye durumu ("uygun değil/düzenlenmiş") dikkate alınır.
 
 **13. bölüm** en sondadır. Açık kararlar etki büyüklüğüne göre sıralanır. Ekler yalnız ekibin erişebildiği dosyalara bağlantı verir (bilgisayara özel yollar konusunda uyar).
 

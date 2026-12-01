@@ -2,7 +2,7 @@
 
 Bu skill'in ürettiği her pazarlama planının standart şablonu. Her bölümün bir amacı, bir yapısı ve neyin taslaklanacağını söyleyen notları vardır.
 
-Kurgusal örnek plan (ilgili referans dosyası) donanım ve yazılımı birlikte satan bir tüketici markası için hazırlanmış tek bir örnektir. Onun kanal karışımını, bölüm uzunluklarını veya rakamlarını kopyalama; somutluk düzeyini örnek al: sorumlusu atanmış hamleler, gerekçeli atlanan fikirler ve adı konmuş açık kararlar.
+Kurgusal örnek plan ([ornek-plan.md](ornek-plan.md)) donanım ve yazılımı birlikte satan bir tüketici markası için hazırlanmış tek bir örnektir. Onun kanal karışımını, bölüm uzunluklarını veya rakamlarını kopyalama; somutluk düzeyini örnek al: sorumlusu atanmış hamleler, gerekçeli atlanan fikirler ve adı konmuş açık kararlar.
 
 **Para ve tarih yazımı:** Tutarlar TL ile ve Türkçe sayı biçimiyle yazılır (12.500 TL; ondalıkta virgül). Enflasyon mutlak rakamları hızla eskittiği için bütçe mümkün olduğunca gelire oranla da verilir; her mutlak TL tutarının yanına tarih notu ("Aralık 2026 itibarıyla") ve KDV dâhil/hariç bilgisi eklenir. Tarihler GG.AA.AAAA biçimindedir.
 
@@ -87,7 +87,7 @@ Pazarlamaya dokunan herkesin tablosu:
 | Kişi (rol) | Rol | Pazarlama yüzeyi |
 |---|---|---|
 
-Boşluklar konusunda dürüst ol. Henüz pazarlama işe alımı yoksa ne zaman gerekeceğini ve hangi rol olacağını söyle (ekip ve ajans modeli, ilgili referans dosyası: ilk işe alım π-biçimli bir strateji uzmanı olmalı, unvanı da Pazarlama Direktörü veya CMO değil, Yönetici ya da Lider olmalı).
+Boşluklar konusunda dürüst ol. Henüz pazarlama işe alımı yoksa ne zaman gerekeceğini ve hangi rol olacağını söyle ([ekip-ve-ajans-modeli.md](ekip-ve-ajans-modeli.md): ilk işe alım π-biçimli bir strateji uzmanı olmalı, unvanı da Pazarlama Direktörü veya CMO değil, Yönetici ya da Lider olmalı).
 
 ### Pazarlama bütçesi (bugün)
 - Ücretli edinme: aylık X TL (KDV dâhil/hariç, tarih notu)
@@ -98,10 +98,10 @@ Boşluklar konusunda dürüst ol. Henüz pazarlama işe alımı yoksa ne zaman g
 - Harmanlanmış CAC: X TL (maaşlar, içerik maliyeti, araçlar ve ajans ücretleri dâhil, yalnız reklam harcaması değil; hesap için `references/butce-planlama.md`)
 - Bugünkü harcamanın yıllık gelire oranı: %X (%5-40 aralığıyla karşılaştır)
 
-Bunun hangi finansman aşaması kademesine denk geldiğini yaz (finansman aşaması kilitleri, ilgili referans dosyası). Sonuç: 90 günlük plan, gelecekteki bütçeyi gerektiren kaldıraçlara dokunmadan neyi üretmeli?
+Bunun hangi finansman aşaması kademesine denk geldiğini yaz ([finansman-asamalari.md](finansman-asamalari.md)). Sonuç: 90 günlük plan, gelecekteki bütçeyi gerektiren kaldıraçlara dokunmadan neyi üretmeli?
 
 ### Büyüme aşaması
-Bugünkü aşamayı adlandır (bkz. `SKILL.md` → "Büyüme örüntüleri"). Her aşamanın kendi bağlayıcı kısıtı ve baskın büyüme örüntüsü vardır (büyüme örüntüleri, ilgili referans dosyası). 10. bölüm bir sonraki aşamaya geçişi sıralar.
+Bugünkü aşamayı adlandır (bkz. `SKILL.md` → "Büyüme örüntüleri"). Her aşamanın kendi bağlayıcı kısıtı ve baskın büyüme örüntüsü vardır ([buyume-oruntuleri.md](buyume-oruntuleri.md)). 10. bölüm bir sonraki aşamaya geçişi sıralar.
 
 ### Yasal hazırlık (planın ön koşulu)
 `.agents/urun-pazarlama.md` → "Yasal hazırlık" bölümündeki durum kaydını aktar (`pazarlama:urun-pazarlama`):
@@ -341,7 +341,7 @@ Açıkça yaz:
 - **Kullanılan bütçe yöntemi.** 1. yöntem (gelire dayalı, yıllık gelirin %5-40'ı) veya 2. yöntem (hedefe dayalı formül). Bkz. `references/butce-planlama.md`. Hesabı göster.
 - **Yıllık toplam bütçe** + deneme payı (+%10-20). TL tutar tarih notlu ve KDV dâhil/hariç bilgili; yanında gelire oranı.
 - **Ulaşılacak yıl sonu gelir hedefi.** Garanti değil, dürüst bir tahmin; bkz. `references/olcum-cercevesi.md` → "Tahminlerde gerçeklik payı". Enflasyon ortamında hedefi nominal TL'nin yanında reel büyümeyle de ver (müşteri sayısı, sipariş adedi veya fiyat artışından arındırılmış gelir).
-- **Beklenen büyüme örüntüsü.** Doğrusal (her ay öngörülebilir bir MRR artışı), basamaklı (bilinçli sıçramalar arasında düzlük) veya üst üste S-eğrileri. Girişim sermayeli, A serisi ve sonrası şirketlerde 3-3-2-2-2 kuralına göre konumla ve planın ona uyup uymadığını ya da bilerek farklı bir yol seçtiğini göster (büyüme örüntüleri, ilgili referans dosyası).
+- **Beklenen büyüme örüntüsü.** Doğrusal (her ay öngörülebilir bir MRR artışı), basamaklı (bilinçli sıçramalar arasında düzlük) veya üst üste S-eğrileri. Girişim sermayeli, A serisi ve sonrası şirketlerde 3-3-2-2-2 kuralına göre konumla ve planın ona uyup uymadığını ya da bilerek farklı bir yol seçtiğini göster ([buyume-oruntuleri.md](buyume-oruntuleri.md)).
 
 ### Türkiye takvimi (10. bölümün başı)
 
@@ -364,7 +364,7 @@ Ayrıntılı içerik takvimi: `pazarlama:icerik-stratejisi` (Türkiye içerik ta
 
 #### Ç{N}: {X}-{Y}. aylar
 
-**Finansman durumu:** {kademe} (finansman aşaması kilitleri, ilgili referans dosyası)
+**Finansman durumu:** {kademe} ([finansman-asamalari.md](finansman-asamalari.md))
 
 **Odak:** Çeyreğin tek cümlelik odak teması.
 
@@ -375,7 +375,7 @@ Ayrıntılı içerik takvimi: `pazarlama:icerik-stratejisi` (Türkiye içerik ta
 
 **KPI hedefleri:** 3-5 somut sayısal hedef.
 
-**Kanal / Ürün / Pazar S-eğrisi konumu:** Hangi eğriler büyüyor, hangileri düzleşiyor, bu çeyrek hangi yeni eğri hazırlanıyor (büyüme örüntüleri, ilgili referans dosyası: katmanlama ilkesi).
+**Kanal / Ürün / Pazar S-eğrisi konumu:** Hangi eğriler büyüyor, hangileri düzleşiyor, bu çeyrek hangi yeni eğri hazırlanıyor ([buyume-oruntuleri.md](buyume-oruntuleri.md) → "Büyüme eğrilerini katmanlamak").
 
 ---
 
@@ -421,7 +421,7 @@ Yığının çalıştığını kanıtlayan tek bir operasyonel anı seç (ör. "
 
 ### Ekip ve ajans modeli (RACI)
 
-Ekip ve ajans modelindeki ilkeyi uygula (ilgili referans dosyası): strateji şirket içinde, uygulama çoğu zaman dışarıda.
+Ekip ve ajans modelindeki ilkeyi uygula ([ekip-ve-ajans-modeli.md](ekip-ve-ajans-modeli.md)): strateji şirket içinde, uygulama çoğu zaman dışarıda.
 
 | İşlev | Sahibi (şirket içi stratejik rol) | Uygulayan (çalışan / serbest çalışan / ajans) |
 |---|---|---|
@@ -474,7 +474,7 @@ Duruma göre (Şimdi / Ç2 / Ç3+ / Ç4+ / Atla), numarasıyla ilgili fikirlerin
 - Planın, kullanılabilir taktik yüzeyin yüzde kaçını kapsadığı
 - Bunun müşterinin aşaması hakkında ne kanıtladığı
 
-Kaynak eşleme: `pazarlama:pazarlama-fikirleri` → `references/fikirler-kategoriye-gore.md` (139 fikir, numaraları ve Türkiye durumu) ve fikir çapraz tablosu (AARRR eşlemesi, ilgili referans dosyası). Taslak sırasında müşteriye özgü filtreleri uygula (marka sesi bazılarını eler; finansman aşaması bazılarının zamanını kaydırır).
+Kaynak eşleme: `pazarlama:pazarlama-fikirleri` → `references/fikirler-kategoriye-gore.md` (139 fikir, numaraları ve Türkiye durumu) ve fikir çapraz tablosu ([fikir-capraz-tablosu.md](fikir-capraz-tablosu.md): AARRR eşlemesi). Taslak sırasında müşteriye özgü filtreleri uygula (marka sesi bazılarını eler; finansman aşaması bazılarının zamanını kaydırır).
 
 ---
 

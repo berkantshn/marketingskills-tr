@@ -113,7 +113,7 @@ Dört adım hedefi önce ayakta kalan tabanla uzlaştırır, sonra kalan ARR aç
 
 **Formül çıktısının üstüne her zaman %10-20 "deneme bütçesi" ekle.** Ana bağımlılık CAC'tır; CAC tahminden %50 yüksek gelirse zincirleme etkisi gelir hedefinin kaçmasıdır. CAC'ı yüksek tahmin etmek, düşük tahmin etmekten çok daha ucuzdur. Yukarıdaki örnekte pay eklenince edinme bütçesi yaklaşık 2.480.500 TL (%10) ile 2.706.000 TL (%20) arasına çıkar.
 
-Deneme bütçesi, bugünkü kanal düzleşmeden önce bir sonraki kanalı bulacak denemeleri de finanse eder (büyüme örüntüleri, ilgili referans dosyası: kanal S-eğrileri).
+Deneme bütçesi, bugünkü kanal düzleşmeden önce bir sonraki kanalı bulacak denemeleri de finanse eder ([buyume-oruntuleri.md](buyume-oruntuleri.md) → "Kanal S-eğrileri").
 
 ## Girişim sermayesi büyüme yolu (3-3-2-2-2 kuralı)
 
