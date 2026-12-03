@@ -145,7 +145,7 @@ Bütün araçlar aynı iskeleti paylaşır:
 - Geçici bir sınırlama bittikten veya yeni biri geldikten sonra kuralı güncellememek.
 - Sözleşmedeki farklı hükümler, uzun süreli kiralar ve mahkemece kira tespiti gibi durumlar aracın kapsamı dışındadır; bunu sayfada yaz ve "kendi durumun için bir hukukçuya danış" de.
 
-**Mevzuat notu:** Kira hukuku `pazarlama:pazarlama-mevzuati` kapsamında değildir; kural metnini bir hukukçu kontrol etmelidir. Hukuki tavsiye değildir.
+**Mevzuat notu:** Konut kira artışının güncel kuralının kısa özeti ve kaynağı `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 15'te; hesapta hangi ayın endeks değerinin kullanılacağı ise Kanunda yazmıyor ve teyit listesinde ("Hesaplayıcıların dayandığı kurallar ve sorumluluk"). Kullandığın ayı sonuçta göster; kural metnini bir hukukçu kontrol etmelidir. Hukuki tavsiye değildir.
 
 ---
 
@@ -172,7 +172,7 @@ Bütün araçlar aynı iskeleti paylaşır:
 - Piyasa kuru ile TCMB gösterge kurunu karıştırmak; banka veya ödeme kuruluşunun uyguladığı kur farklı olabilir.
 - Enflasyon beklentisi gibi tahminleri resmî veri gibi sunmak; tahmin, kullanıcının girdiği varsayım olarak işaretlenmeli.
 
-**Mevzuat notu:** Tüketiciye gösterilen fiyat TL olmalıdır; döviz cinsinden veya dövize endeksli sözleşme ayrı bir konudur ve mevzuat skill'inde teyit maddesi olarak durur. → `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/teyit-gerekenler.md`
+**Mevzuat notu:** Tüketiciye gösterilen fiyat TL olmalıdır. Döviz cinsinden veya dövize endeksli sözleşme ayrı bir konudur: Türkiye'de yerleşik kişiler arasında kural olarak yapılamaz, yurt dışında üretilen yazılım gibi sayılı istisnalar vardır; sınır durumlar teyit listesinde. → `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10, `references/teyit-gerekenler.md`
 
 ---
 
@@ -206,7 +206,7 @@ Bütün araçlar aynı iskeleti paylaşır:
 - Eşik değiştiğinde ağacı güncellememek.
 - Ciro gibi bilgileri kişisel veriyle birlikte saklamak; gerekmiyorsa saklama.
 
-**Mevzuat notu:** Vergi ve e-belge içeriği bir mali müşavir tarafından kontrol edilmeli, tarih ve "bilgilendirme amaçlıdır; hukuki, mali veya vergi tavsiyesi değildir" notu taşımalıdır. Bu skill e-belge kuralı yazmaz, yalnız aracın yapısını planlar. Lead magnet olarak PDF kontrol listesi istenirse `pazarlama:lead-miknatisi`.
+**Mevzuat notu:** Vergi ve e-belge içeriği bir mali müşavir tarafından kontrol edilmeli, tarih ve "bilgilendirme amaçlıdır; hukuki, mali veya vergi tavsiyesi değildir" notu taşımalıdır. Bu skill e-belge kuralı yazmaz, yalnız aracın yapısını planlar; güncel eşiklerin ve geçiş tarihlerinin kaynaklı özeti `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 8'dedir, parametre dosyasına oradaki resmî kaynaktan al. Lead magnet olarak PDF kontrol listesi istenirse `pazarlama:lead-miknatisi`.
 
 ---
 

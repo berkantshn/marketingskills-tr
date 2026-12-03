@@ -85,7 +85,7 @@ Ayrıntıları konuşmak ister misin?
 [Adın]
 ```
 
-Okumadığın bir içeriği okumuş gibi yazma. Bu bir ticari ileti olabilir: alıcı tacir veya esnaf değilse ve İYS'de onayı yoksa toplu e-posta gönderimi risklidir; kişinin herkese açık iş iletişim kanalından birebir ve kişiye özel yazmak daha güvenli yoldur. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` (hukuki tavsiye değildir).
+Okumadığın bir içeriği okumuş gibi yazma. Bu bir ticari ileti olabilir: alıcı tacir veya esnaf değilse ve İYS'de onayı yoksa toplu e-posta gönderimi risklidir; kişinin herkese açık iş iletişim kanalından birebir ve kişiye özel yazmak daha güvenli yoldur. Ama herkese açık adres her amaçla kullanılamaz: Kurul, internette bulunan bir iş e-postasına izinsiz tanıtım e-postası göndermeyi adresin paylaşılma amacı dışında saydı. Kişinin iş birliği teklifleri için verdiği adresi kullan, ürün tanıtımı gönderme. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md` bölüm 12 (hukuki tavsiye değildir).
 
 ---
 

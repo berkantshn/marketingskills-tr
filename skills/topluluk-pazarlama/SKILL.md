@@ -119,7 +119,7 @@ Cevaplar zayıfsa önce daha hafif bir yol öner: WhatsApp kanalı veya e-posta 
 4. **Araç ve içerik ver:** Tavsiye bağlantıları, paylaşılabilir görseller, ana mesajlar, elçilere özel bir grup veya kanal.
 5. **Ölç ve geliştir:** Elçilerin getirdiği trafiği, kayıtları ve etkileşimi izle; işe yarayanı büyüt.
 
-**Türkiye notu:** Elçiye ücret, komisyon, ürün hediyesi veya başka bir karşılık veriyorsan, markayı andığı paylaşımlarda bu iş birliğinin anlaşılır olması gerekir; örtülü reklam yasağı ve etkileyici kuralları elçi programlarına da dokunur. Sıradan müşterinin davet kodu paylaşmasının nasıl değerlendirileceği mevzuat skill'inde açık soru olarak duruyor. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları") (hukuki tavsiye değildir). Ödül, komisyon ve tavsiye altyapısı için `pazarlama:tavsiye-programi`; ücretli içerik üreticisi iş birlikleri için `pazarlama:etkileyici-pazarlama`.
+**Türkiye notu:** Elçiye ücret, komisyon, ürün hediyesi veya başka bir karşılık veriyorsan, markayı andığı sosyal medya paylaşımlarında "Reklam" veya "Tanıtım" ibaresi gerekir; "#işbirliği" gibi etiketler veya platformun "ücretli ortaklık" etiketi tek başına yetmez. Örtülü reklam yasağı ve etkileyici kuralları elçi programlarına da dokunur; etkileyici tanımında takipçi eşiği yoktur. Sıradan müşterinin davet kodu paylaşımına Kurul'un bu kuralları fiilen uygulayıp uygulamadığı hâlâ açık soru; güvenli yol hazır paylaşım metnine "Reklam" ibaresi koymak. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları") (hukuki tavsiye değildir). Ödül, komisyon ve tavsiye altyapısı için `pazarlama:tavsiye-programi`; ücretli içerik üreticisi iş birlikleri için `pazarlama:etkileyici-pazarlama`.
 
 ### Topluluğun desteği (destek yükünü azaltma ve elde tutma)
 
@@ -207,13 +207,13 @@ Bu sinyalleri her hafta izle:
 
 - Katılım formu veya üyelik sorularında yalnız topluluğun amacı için gereken bilgiyi iste; aydınlatma metnine bağlantı ver.
 - Üye listesini dışa aktarıp CRM'e, e-posta listesine veya reklam platformuna yüklemek yeni bir amaçtır; bunu üyeye önceden açıklamadan yapma.
-- Topluluk platformlarının çoğu yurt dışında barındırılıyor; bu, yurt dışına aktarım sorusunu da gündeme getirir.
+- Topluluk platformlarının ve araçların çoğu yurt dışında barındırılıyor. Üye verisini (dışa aktarılan liste, CRM, form cevapları) sunucusu yurt dışında olan bir araçta tutmak Kurum'a göre yurt dışına aktarım sayılabilir ve aktarım kurallarına uymayı gerektirir (`references/kvkk.md` bölüm 7).
 - Üyenin paylaşımını, adını veya ekran görüntüsünü topluluk dışında kullanmadan önce izin al.
-- Çocukların katılabileceği topluluklarda (oyun, eğitim) ek dikkat gerekir.
+- Çocukların katılabileceği topluluklarda (oyun, eğitim) ek dikkat gerekir: Kanunda bir yaş sınırı yok, ama Kurul küçük çocuklardan ebeveyn izni olmadan veri toplanmasını cezalandırdı. Güvenli yol veli onayı ve yaş doğrulaması.
 
-Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsiye değildir). Çocuklar için aynı skill'in `references/teyit-gerekenler.md` dosyasındaki "Pazarlamada özel nitelikli kişisel veri ve çocuklar" sorusu.
+Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (çocuklar için bölüm 11) (hukuki tavsiye değildir). Çocuğun hangi yaştan itibaren geçerli rıza verebileceği hâlâ açık: aynı skill'in `references/teyit-gerekenler.md` dosyasındaki "Pazarlamada özel nitelikli kişisel veri ve çocuklar" sorusu.
 
-**Grup içinde kampanya duyurusu (İYS temkini).** Telefon numarasına SMS, e-posta veya arama ile gönderilen tanıtım iletileri önceden onay ve İYS kaydı ister. WhatsApp kanalı, durum ve doğrudan mesajla yapılan tanıtımın nasıl değerlendirileceği mevzuat skill'inde açık soru olarak duruyor; grup ve topluluk duyuruları için de kesin bir hüküm yok. Temkinli yol:
+**Grup içinde kampanya duyurusu (İYS temkini).** Telefon numarasına SMS, e-posta veya arama ile gönderilen tanıtım iletileri önceden onay ve İYS kaydı ister. Kanun ticari iletinin gönderildiği araçları açık uçlu saydığı için telefon numarasına WhatsApp'tan doğrudan (DM) gönderilen tanıtımın onay kuralı dışında kaldığını söyleyen bir resmî metin yok; metin, kuralın uygulanacağı yönünde okunmaya elverişli. WhatsApp'ın İYS'de hangi kanala yazılacağı, kanal ve durum paylaşımlarının durumu ise hâlâ açık soru; grup ve topluluk duyuruları için de kesin bir hüküm yok (`references/iys-ticari-ileti.md` bölüm 3). Temkinli yol:
 
 - Topluluk duyurularını üyenin kendi isteğiyle katıldığı yerde yap ve katılım sırasında grupta kampanya duyurusu da yapılacağını açıkça söyle.
 - Üyelere birebir (DM) kampanya mesajı atma; birebir tanıtım için ayrı onay al ve İYS'ye kaydet.
@@ -221,7 +221,7 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (hukuki tavsi
 
 Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları") (hukuki tavsiye değildir). WhatsApp Business ve toplu mesaj için `pazarlama:sms-ve-whatsapp`.
 
-**Toplulukta çekiliş ve yarışma.** "Gruba katıl, kurayla hediye kazan" kurgusu çekiliş sayılabilir ve izin gerektirebilir; önceden ilan edilen şartı taşıyan herkese ödül vermek veya beceriye dayalı yarışma farklı değerlendirilir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` (hukuki tavsiye değildir).
+**Toplulukta çekiliş ve yarışma.** "Gruba katıl, kurayla hediye kazan" kurgusu çekilişse, katılım ücretsiz ve çevrim içi olsa bile Milli Piyango İdaresi iznine tabidir; nakit, altın veya döviz ödül verilemez. Önceden ilan edilen şartı taşıyan herkese ödül vermek farklıdır; yarışma istisnası ise yalnız bedelsiz ve satış amacı taşımayan bilgi-beceri yarışmaları içindir, "en çok paylaşan kazanır" gibi satış amaçlı kurgular izne tabi olma riski taşır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` (hukuki tavsiye değildir).
 
 **Düzenlenmiş sektörler.** Bahis, kripto varlık, sağlık, alkol ve tütün, finans ve sigorta konularında topluluk içinde yapılan tavsiye, "sinyal" veya kampanya paylaşımı ciddi kısıtlara tabidir. Bu alanlarda kesin hüküm verme; kısa uyarı yap ve `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` dosyasına yönlendir (hukuki tavsiye değildir). Yasa dışı faaliyetin (ör. lisanssız bahis) topluluğunu kurmaya veya büyütmeye yardım etme.
 

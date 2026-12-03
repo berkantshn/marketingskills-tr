@@ -174,8 +174,8 @@ Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `re
 
 - "Davet eden herkes çekilişe katılır", "her davet bir çekiliş hakkı" gibi kurgular, katılım ücretsiz olsa bile kural olarak Milli Piyango İdaresi'nden **çekiliş izni** ister; izin gelmeden duyurulmaz.
 - "Şartı sağlayan **herkese** ödül" (her başarılı davete 100 TL kredi) kurayla dağıtım değildir; bu tür kurgular izin kapsamı dışında kalabilir.
-- Kazananların kura yerine önceden ilan edilen şartlara göre seçildiği yarışmalar mevzuat dosyasında izin gerektirmeyen durumlar arasında sayılır (`references/cekilis-ve-kampanya.md`, izin gerekmeyen durumlar bölümü). "En çok davet eden ilk üç kişi kazanır" gibi bir yarışmanın satışı artırma amacı taşıdığında da bu kapsamda kalıp kalmadığı ve eşitlikte kazananın kurayla belirlenmesi teyit bekliyor (`references/teyit-gerekenler.md`, "Şarta bağlı tavsiye yarışmaları"); eşitlikte kura kullanma.
-- Nakit ödüllü kampanyaların durumu ayrıca teyit gerektirir; güvenli yol nakit dışı ödül.
+- **"En çok davet eden kazanır" yarışmaları:** Milli Piyango İdaresi, satışı artırmaya yönelik "en çok işlem yapan kazanır" kurgularını yarışma saymıyor ve kazananların izinle, çekilişle belirlenmesini istiyor; izin gerektirmeyen yarışma istisnası yalnız bedelsiz ve satış amacı taşımayan bilgi-beceri yarışmaları içindir. Bu yüzden "en çok davet eden ilk üç kişi kazanır" kurgusu izne ve çekilişe tabi olma riski taşır (`references/cekilis-ve-kampanya.md` bölüm 4). Kurasız sıralamanın ve eşitlikte kura çekmenin durumu hâlâ teyit bekliyor (`references/teyit-gerekenler.md`, "Şarta bağlı tavsiye yarışmaları"). Güvenli yol: "şartı sağlayan herkese ödül" kurgusu ya da Çekiliş Evi'nden yazılı görüş.
+- **Nakit ödül:** Para, altın veya döviz ödüllü çekilişi özel bir işletme düzenleyemez; ikramiye paraya da çevrilemez (`references/cekilis-ve-kampanya.md` bölüm 10). Hediye çeki, mağaza kredisi veya uygulama içi bakiyenin "nakit" sayılıp sayılmadığı hâlâ teyit bekliyor; güvenli yol somut bir mal veya hizmet ödülü.
 
 Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
 
@@ -185,21 +185,21 @@ Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, 
 
 ### Ortağın ve etkileyicinin paylaşımı reklam mı?
 
-- Reklam verenden para, ücretsiz veya indirimli ürün gibi bir fayda alan sosyal medya etkileyicisi, paylaşımda reklam olduğunu belirtmek zorundadır; mevzuat belirli ibareleri sayar ve etiketin ilk bakışta görünmesini ister.
+- Reklam verenden para, ücretsiz veya indirimli ürün gibi bir fayda alan sosyal medya etkileyicisi, paylaşımda reklam olduğunu belirtmek zorundadır: "Reklam" veya "Tanıtım" ibaresi zorunludur ve ilk bakışta görünmelidir; "#işbirliği" gibi etiketler veya platformun "ücretli ortaklık" etiketi tek başına yetmez (`references/reklam-ve-etkileyici.md` bölüm 7).
 - Blog, bülten, karşılaştırma ve kupon sitelerindeki komisyonlu bağlantılar da örtülü reklam yasağına takılmamalı: içeriğin reklam veya komisyonlu tavsiye olduğu açıkça anlaşılmalı.
-- Davet koduyla ödül kazanan sıradan bir müşterinin sosyal medya paylaşımının bu kapsama girip girmediği teyit gerektirir. Güvenli yol: kodu herkese açık paylaşacak müşteriye de ödül aldığını belirtmesini önermek.
+- Etkileyici tanımında takipçi eşiği yok; davet kodu karşılığı ödül alan sıradan müşteri de metnin kelimesine göre kapsama girer. Kurul'un bunu uygulayıp uygulamadığı hâlâ teyit gerektirir. Güvenli yol: program koşullarında ve hazır paylaşım metninde "Reklam" ibaresi ve marka adı.
 - Marka, ortak ve etkileyiciyle birlikte sorumludur; etiket kuralını sözleşmeye yaz ve yayından önce kontrol et.
 
 Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları"). Hukuki tavsiye değildir.
 
 ### Kişiye ödenen ödül ve komisyonda vergi
 
-Bireysel bir kişiye ödenen komisyon, nakit ödül veya hediyenin gelir vergisi, kesinti (stopaj) ve hangi belgeyle (fatura, serbest meslek makbuzu, gider pusulası vb.) ödeneceği, ortağın vergi mükellefi olup olmamasına göre değişebilir. Bu konu `pazarlama-mevzuati` skill'inde yer almıyor; skill oran veya yöntem önermez. **Programı açmadan önce mali müşavirine danış** ve ortaklık koşullarına "vergi ve belge yükümlülükleri" maddesini onun önerisiyle yaz. Hukuki ve mali tavsiye değildir.
+Bireysel bir kişiye ödenen komisyon, nakit ödül veya hediyenin gelir vergisi, kesinti (stopaj) ve hangi belgeyle (fatura, serbest meslek makbuzu, gider pusulası vb.) ödeneceği, ortağın vergi mükellefi olup olmamasına göre değişebilir. Genel kesinti ve belge kuralları ile içerik üreticisi istisnası `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 13 ve 14'te; arızi tavsiye ödüllerinin ve ortaklık komisyonunun gelir türü ise hâlâ teyit listesinde ("Bireylere yapılan ödemelerde vergi ve belge"). Bu skill oran veya yöntem önermez. **Programı açmadan önce mali müşavirine danış** ve ortaklık koşullarına "vergi ve belge yükümlülükleri" maddesini onun önerisiyle yaz. Hukuki ve mali tavsiye değildir.
 
 ### Kendi tasarımından doğan riskler
 
-- **Çok katmanlı ödül** (davet edilenin getirdiklerinden de pay almak, alt ortaklar): kazanç yeni katılımcı getirmeye dayanıyorsa piramit satış yasağıyla ilişkisi sorulmalı. Mevzuat skill'inde bu konu yok; tek katmanlı tasarımla başla, çok katmanlı kurguyu hukukçuya sor.
-- **Nakde çevrilebilen cüzdan veya bakiye**: başka yerde harcanabilen ya da paraya çevrilebilen bakiye, ödeme hizmetleri mevzuatına dokunabilir. Güvenli yol: krediyi yalnız kendi ürününde harcanır tutmak, nakde çevirmeden önce hukukçuya sormak.
+- **Çok katmanlı ödül** (davet edilenin getirdiklerinden de pay almak, alt ortaklar): katılımdan para isteyip başka katılımcı bulmaya kazanç bağlayan sistem piramit satıştır ve kurulması, tavsiye edilmesi yasaktır. Katılım bedeli istemeyen, ödülü gerçek satışa bağlayan tek katmanlı program bu tanımın unsurlarını taşımıyor görünür; bedelsiz ama çok katmanlı ödülün durumu hâlâ teyit bekliyor (`references/cekilis-ve-kampanya.md` bölüm 12). Tek katmanlı tasarımla başla, çok katmanlı kurguyu hukukçuya sor.
+- **Nakde çevrilebilen cüzdan veya bakiye**: yalnız kendi ürünlerinde harcanan, nakde çevrilemeyen ve başkasına aktarılamayan bakiye elektronik para kapsamı dışında görünür; bankaya çekilebilen veya kullanıcılar arasında aktarılabilen bakiye ödeme hizmeti ya da elektronik para riskini doğurur (aynı bölüm). Güvenli yol: krediyi yalnız kendi ürününde harcanır tutmak, nakde çevirmeden önce hukukçuya sormak.
 - **Kişisel veri**: kimin kimi davet ettiği, ortak takip çerezleri, ortakların kimlik ve IBAN bilgileri kişisel veridir; aydınlatma ve gerektiğinde çerez onayı gerekir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ---
@@ -275,7 +275,7 @@ Orijinal pakete göre (kaynak verilmemiş, büyük ölçüde ABD verisi): tavsiy
 - [ ] Takip ve atıf kurulumunu yap
 - [ ] Sahtecilik kurallarını tanımla
 - [ ] Kampanya koşulları sayfasını yaz (ödül, şartlar, başlangıç-bitiş, hakediş, iptal ve iade durumu)
-- [ ] Kurgu kurayla ödül veriyor mu? Veriyorsa çekiliş izni
+- [ ] Kurgu kurayla veya "en çok davet eden kazanır" sıralamasıyla ödül veriyor mu? Veriyorsa çekiliş izni
 - [ ] Davet iletilerini kim gönderiyor? İşletme gönderiyorsa İYS ve KVKK kontrolü
 - [ ] Ödülün vergi ve belge tarafını mali müşavirle netleştir
 - [ ] Tüm akışı baştan sona test et

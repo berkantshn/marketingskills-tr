@@ -82,7 +82,7 @@ Aboneliği uygulamanın içinden değil, satın aldığın uygulama mağazasın�
 **Kısacası:** [Farklı ihtiyaçlara göre 1-2 cümlelik öneri]
 ```
 
-Rakip markalarla karşılaştırma yapıyorsan bilgiler doğru, güncel ve kanıtlanabilir olmalı; karşılaştırmalı reklam kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Rakip markalarla karşılaştırma yapıyorsan bilgiler doğru, güncel ve kanıtlanabilir olmalı. Türkiye'deki kitleye yönelik kendi sitende ürününü öne çıkaran karşılaştırma ticari reklam sayılır ve tabloda rakibin adı, markası ve logosu yer almaz; rakip sütunlarını kategori veya "diğer çözümler" düzeyinde kur (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir).
 
 ### Artı/eksi bloğu
 

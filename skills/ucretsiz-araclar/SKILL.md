@@ -165,6 +165,7 @@ Hesaplayıcı sayfasında görünür biçimde:
 
 - Vergi, maaş, kira ve e-fatura gibi araçların formülü ve açıklama metni yayından önce bir mali müşavir veya hukukçu tarafından kontrol edilmeli. Bu skill hesap formülünü ve aracın yapısını planlar; vergi veya hukuk yorumu yapmaz.
 - Genel bir hesap aracı sunmak ile kişiye özel vergi veya hukuk danışmanlığı vermek farklı şeylerdir. Sonuç metnini "Senin ödemen gereken vergi budur" gibi kesin ve kişiye özel bir tavsiye diliyle değil, "Girdiğin değerlere göre tahmini sonuç" diliyle yaz.
+- Yetkisi olmayan bir işletme, vergi veya maaş aracında "mali müşavir" unvanını ya da ona benzeyen ibareleri kullanamaz; "bilgilendirme amaçlıdır" notunun tek başına sorumluluğu kaldırdığını da varsayma. Aracı bir mali müşavirlik bürosu kendi işini büyütmek için yayımlayacaksa meslek mensuplarının reklam yasağı ve ücretsiz hizmet yasağı sürüyor; önce bağlı olduğu odanın kurallarına bakılmalı (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 15, `references/sektorel-kisitlar.md` bölüm 12).
 - Mevzuat konuları (fiyat gösterimi, "ücretsiz" iddiası, KVKK, ticari ileti) için kısa özet aşağıda; ayrıntı `pazarlama:pazarlama-mevzuati` içindedir. Hukuki tavsiye değildir.
 
 ---
@@ -198,7 +199,7 @@ Kısa özet; ayrıntı ve kaynak `pazarlama:pazarlama-mevzuati` içindedir. Huku
 
 - **Aydınlatma:** E-posta veya telefon isteyen formda aydınlatma metnine ayrı ve görünür bir bağlantı olsun; aydınlatma ile açık rıza tek kutuda birleştirilmez. → `references/kvkk.md`
 - **Ticari ileti onayı:** Raporu gönderdikten sonra tanıtım, kampanya veya bülten gönderecek misin? Bunun için ayrı, işaretsiz başlayan ve kanal başına ayrı bir onay kutusu koy; site üzerinden alınan onay İYS'ye kaydedilir. → `references/iys-ticari-ileti.md`
-- **Sonucu onaya bağlama:** Aracın sonucunu ticari ileti onayı vermeye bağlamanın mevzuatla ilişkisi mevzuat skill'inde ayrıca doğrulanmış değil; **teyit gerekli**. Güvenli yol: sonucu (veya raporu) onay vermeyen de alabilsin, ticari ileti onayı isteğe bağlı kalsın. → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları")
+- **Sonucu onaya bağlama:** Mevzuat, ürün veya hizmetin "teminini" ticari ileti onayına bağlamayı yasaklıyor ve ücretli-ücretsiz ayrımı yapmıyor; bu yüzden ücretsiz bir aracın sonucunu onaya bağlamak bu kurala aykırı düşme riski taşır. KVKK tarafında da Kurul, hizmeti reklam onayına bağlamanın rızanın özgür iradeyle verilmesini bozduğunu söyledi. Ücretsiz içeriğe özgü bir Bakanlık açıklaması hâlâ yok. Güvenli yol: sonucu (veya raporu) onay vermeyen de alabilsin, ticari ileti onayı isteğe bağlı ve işaretsiz kalsın. → `references/iys-ticari-ileti.md` bölüm 4, `references/kvkk.md` bölüm 3, `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları")
 - **"Ücretsiz" demek:** "Ücretsiz" denilen bir şey bir yükümlülüğe bağlıysa (ör. üyelik, e-posta, ödeme) bu koşul ana mesajda açıkça yazılmalı. "Ücretsiz hesaplayıcı" deyip sonucu ücretli pakete bağlamak yanıltıcı sayılabilir. → `references/reklam-ve-etkileyici.md`
 - **Fiyat ve taksit gösteren araçlar:** Taksit veya fiyat sonucu veren bir araç aynı zamanda fiyat bilgisi içeren bir tanıtım sayfasıdır; tüketiciye gösterilen fiyatın vergiler dâhil ve TL olması, taksitte toplam fiyatın görünmesi gibi kurallar için → `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md`
 
@@ -210,8 +211,8 @@ Hesaplayıcıya girilen maaş, kira, borç gibi tutarlar tek başına kimseyi ta
 
 - **Gereken kadar topla:** Hesap tarayıcıda yapılabiliyorsa girdileri sunucuya gönderme. Kaydetmen gerekiyorsa amacını aydınlatma metninde yaz ve yalnız o amaç için sakla.
 - **Analiz aracına girdi gönderme:** Analiz olaylarına (GA4 vb.) maaş, kira, borç tutarı, ad, e-posta veya telefon gibi değerler koyma. "Hesap yapıldı", "rapor istendi" gibi olaylar ve gerekiyorsa kaba aralıklar ("0-50 bin", "50-100 bin") yeterlidir. Ölçüm kurgusu için `pazarlama:analitik`; çerez onayı verilmeden reklam ve analiz etiketlerinin çalışmaması için yine `references/kvkk.md`.
-- **Hassas girdiler:** Sağlık bilgisi gibi bazı veriler KVKK'da daha sıkı korunan özel nitelikli veriler arasındadır. Sağlık, inanç veya benzeri bilgi soran bir aracı (ör. kilo, hastalık, ilaç soran test) mümkünse hiçbir girdiyi saklamadan tasarla ve yayından önce bir hukukçuya danış (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Pazarlamada özel nitelikli kişisel veri ve çocuklar").
-- **Yurt dışı araçlar:** Aracı yurt dışında çalışan bir form, kodsuz araç (no-code) veya e-posta servisiyle kurmak yurt dışına veri aktarımı anlamına gelebilir. → `references/kvkk.md`
+- **Hassas girdiler:** Sağlık bilgisi gibi bazı veriler KVKK'da daha sıkı korunan özel nitelikli veriler arasındadır. Sağlık, inanç veya benzeri bilgi soran bir aracı (ör. kilo, hastalık, ilaç soran test) mümkünse hiçbir girdiyi saklamadan tasarla ve yayından önce bir hukukçuya danış. Özel nitelikli veri pazarlamada genellikle yalnız açık rızayla ve sektör mevzuatı izin veriyorsa işlenebilir; sağlık iddialı test ve hesaplayıcılara özgü Kurul kararı hâlâ yok (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 11, `references/teyit-gerekenler.md`, "Pazarlamada özel nitelikli kişisel veri ve çocuklar").
+- **Yurt dışı araçlar:** Aracı sunucusu yurt dışında olan bir form, kodsuz araç (no-code) veya e-posta servisiyle kurmak, Kurum'a göre yurt dışına veri aktarımı sayılır; aktarım kurallarına (ör. standart sözleşme ve bildirimi) uyulması gerekir. → `references/kvkk.md` bölüm 7
 
 ### Düzenlenmiş alanlar
 

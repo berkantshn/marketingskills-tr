@@ -12,7 +12,7 @@ Garanti tasarlamadan önce şu üç noktayı bil. Her biri kısa özettir; kayna
 - **"İade yok" her yerde kurulamaz.** Tüketiciye satışta "iade yok" ancak yasal cayma istisnalarından birine giren durumlarda (anında teslim edilen dijital içerik, tüketicinin onayıyla ifasına başlanan hizmet, kişiye özel üretilen ürün gibi) ve tüketici bu konuda doğru bilgilendirildiyse mümkündür. → `references/tuketici-ve-abonelik.md`
 - **Uygulama içi satın almada iadeyi mağaza yönetir.** App Store ve Google Play üzerinden satılan abonelikte mağazanın sunmadığı bir iade sözünü uygulama metnine yazma. → `references/tuketici-ve-abonelik.md`
 
-İşletmelere (B2B) satışta tüketici kurallarının nasıl uygulanacağı belirsiz noktalar içerir; müşterinin tüketici olup olmadığı belirsizse tüketici kurallarına göre davran (`references/teyit-gerekenler.md`).
+İşletmelere (B2B) satışta belirleyici olan alımın amacıdır: işi için satın alan şirket, şahıs işletmesi veya serbest meslek sahibi kural olarak tüketici sayılmaz. Karma amaçlı alımlar hâlâ belirsizdir; müşterinin tüketici olup olmadığı belirsizse tüketici kurallarına göre davran (`references/tuketici-ve-abonelik.md` bölüm 15, `references/teyit-gerekenler.md`).
 
 **Ad seçimi:** Türkçede "garanti" kelimesi ürünün arızaya karşı garantisi (garanti belgesi) anlamında da kullanılır. Teklifte karışıklık olmasın diye "para iade garantisi", "memnuniyet garantisi", "sonuç garantisi", "teslim süresi garantisi" gibi neyi garanti ettiğini söyleyen adlar kullan.
 
@@ -68,7 +68,7 @@ Karar ağacı:
 
 **Zayıf:** "%100 para iade garantisi." Koşul olmayınca hiç emek vermeyen müşteri için iade mıknatısı olur.
 
-Not: Kursa başlandığında cayma hakkı istisnasına dayanacaksan tüketicinin "hizmete hemen başlansın" onayını almak ve kaydetmek gerekir (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir).
+Not: Kursa başlandığında cayma hakkı istisnasına dayanacaksan cayma hakkının kullanılamayacağını ön bilgilendirmede bildirmen, tüketicinin "hizmete hemen başlansın" onayını almak ve kaydetmek gerekir; onayın biçimi mevzuatta tarif edilmediği için ayrı ve işaretsiz bir onay güvenli yoldur (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 5; hukuki tavsiye değildir).
 
 ### Koçluk / danışmanlık
 
@@ -136,7 +136,7 @@ Garanti metni önemlidir. İşe yarayan kalıplar:
 **İşe yaramayan kalıplar:**
 
 - "%100 memnuniyet garantisi!": genel, güven vermez
-- "Ömür boyu garanti": şartsız bir şey ifade etmez
+- "Ömür boyu garanti": şartsız bir şey ifade etmez; kimin ömrü ve neyi kapsadığı yazılmayan "ömür boyu" vaadi Reklam Kurulu kararlarında yanıltıcı bulundu (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 16; hukuki tavsiye değildir)
 - Üst üste yığılmış birden çok garanti: bilinçli müşterinin gözünde teklifi ucuzlatır
 - Hukuk diliyle dolu garantiler: müşteri göz gezdirir ve en kötüsünü varsayar
 

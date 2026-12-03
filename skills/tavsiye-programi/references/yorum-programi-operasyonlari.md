@@ -24,7 +24,7 @@ Bu işlemler zaten yetkilendirilmemişse gönderimden veya iş akışı yapılan
 
 Daveti olgusal tut. Hazır yazılmış müşteri iddiaları, beş yıldız isteği, suçluluk duygusu veya yoruma bağlanmış bir hizmet çözümü kullanma. Seçilen platformun izin verdiği bir teşvik varsa o platformun onaylı şartlarını ve açıklamalarını kullan; genel bir ödül notu uydurma.
 
-E-posta veya SMS ile gidiyorsa ticari iletinin zorunlu unsurlarını (gönderen kimliği, iletişim bilgisi, ret yolu) ekle ve yalnız İYS'de onayı olan alıcıya gönder; yorum isteğinin bilgilendirme iletisi sayılıp sayılmayacağı teyit gerektiriyor. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/teyit-gerekenler.md` (hukuki tavsiye değildir). Uygulama ve yazım için `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp`.
+E-posta veya SMS ile gidiyorsa ticari iletinin zorunlu unsurlarını (gönderen kimliği, iletişim bilgisi, ret yolu) ekle ve yalnız İYS'de onayı olan alıcıya gönder. İYS'nin aktardığı Bakanlık görüşüne göre satın alma sonrası makul sürede, tek seferlik ve hiçbir ürün özendirilmeden gönderilen memnuniyet anketi onaysız gönderilebilir; platformda yorum bırakma isteğinin ve tekrarlayan anketlerin bilgilendirme iletisi sayılıp sayılmayacağı hâlâ teyit gerektiriyor. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md` (hukuki tavsiye değildir). Uygulama ve yazım için `pazarlama:eposta-akislari`, `pazarlama:sms-ve-whatsapp`.
 
 Sınırlı bir hatırlatma, belirtilen bir aralıktan sonra cevap vermeyen uygun kişilere aynı tarafsız isteği tekrarlayabilir. Gerçek geçmiş davetleri tekilleştir, ret edenlere uy ve kabul edilen sınırdan sonra dur. Cevap vermemeyi başka kanallar için izin olarak yorumlama.
 

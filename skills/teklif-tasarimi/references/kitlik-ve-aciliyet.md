@@ -52,7 +52,7 @@ Uygun olduğu işler: kurslar, programlar, grup koçluğu, eş zamanlı yürüye
 
 > "Kurucu üye fiyatı ilk 50 üyeye geçerli. 50'ye ulaşınca aylık fiyat [yeni fiyat] olacak."
 
-Uygun olduğu işler: SaaS, topluluklar, üyelikler, mobil uygulama abonelikleri. Kritik nokta: 50'ye ulaşınca fiyatı gerçekten yükselt. Yoksa yalandı. Kurucu fiyatını üstü çizili bir "normal fiyat"la gösteriyorsan o fiyatın daha önce gerçekten uygulanmış olması gerekir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`; hukuki tavsiye değildir).
+Uygun olduğu işler: SaaS, topluluklar, üyelikler, mobil uygulama abonelikleri. Kritik nokta: 50'ye ulaşınca fiyatı gerçekten yükselt. Yoksa yalandı. Kurucu fiyatını üstü çizili bir "normal fiyat"la gösteriyorsan o fiyatın daha önce gerçekten uygulanmış olması gerekir; hiç satılmamış üründe üstü çizili liste fiyatıyla "lansman indirimi" gösterilemez. Gelecekteki fiyatı üstü çizmeden, "50'ye ulaşınca fiyat şu olacak" diye yaz (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 9; hukuki tavsiye değildir).
 
 ### Stoka bağlı kıtlık
 

@@ -257,7 +257,7 @@ Puan veya yorum karşılığında ödül verme. Google Play bunu açıkça yasak
 ### Fiyat, abonelik ve gizlilik
 
 - Mağaza sayfasında görünen fiyat ve uygulama içi satın alma adları dönüşümü etkiler. Türkiye fiyatını ve kademelerini belirlemek için `pazarlama:fiyatlandirma`; uygulama içindeki abonelik ekranı ve mağazanın o ekranda istediği bilgiler için `pazarlama:odeme-duvari`.
-- Sayfadaki indirim ve "ücretsiz" ifadeleri indirimli satış ve reklam kurallarına uymalı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Hukuki tavsiye değildir.
+- Sayfadaki indirim ve "ücretsiz" ifadeleri indirimli satış ve reklam kurallarına uymalı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Deneme sonunda kendiliğinden ücretli aboneliğe geçen bir kurguyu açıklamada "ücretsiz deneme" diye sunmak Reklam Kurulu kararlarında yanıltıcı bulundu; aboneliğin ve sonraki fiyatın açıkça yazıldığı dil kullan (`references/tuketici-ve-abonelik.md` bölüm 12). Hukuki tavsiye değildir.
 - Apple gizlilik etiketleri ve Google Play veri güvenliği bölümü, uygulamanın gerçek veri işleme pratiğiyle ve Türkçe gizlilik politikası ile KVKK aydınlatma metniyle tutarlı olmalı. Kısa özet ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ### Türkiye takvimi

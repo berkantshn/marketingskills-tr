@@ -104,7 +104,7 @@ Modellerin tekrarladığı bir zayıflığı onarmak için onu herkesin önünde
 - **İki biçimi birlikte yürüt.** Terim için bir çözüm sayfası ve bir alıcı rehberi listesi; motorlar şu anda bunlara farklı ağırlık veriyor (bkz. [bicim-oynakligi.md](bicim-oynakligi.md)).
 - **Kazanılmış üçüncü taraf kanıtını büyüt.** G2 tablosu yerleşimlerini, analist anılmalarını, Türkiye'de sektör ödüllerini ve haber kapsamını yalnız toplamakla kalma, yayımla ve duyur.
 - **Sonuç sayfasında birkaç yeri birden tut.** Yalnız kendi sayfan değil; YouTube videon, içerik üreticisi kapsamı, yorum profillerin ve basın. Google ile Bing sonuçlarını karşılaştır; farklı motorlar farklı altyapılardan beslenir.
-- **Lideri dürüstçe sırala.** "Y için en iyi X" rehberinde kategori liderini başa koyup senin nerede daha ileri gittiğini göstermek, kendini 1 numaraya koymaktan daha iyi işleyebilir (bkz. [kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md) içindeki kendini öven liste riski). Karşılaştırmalı ifadeler için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- **Lideri dürüstçe sırala.** "Y için en iyi X" rehberinde kategori liderini başa koyup senin nerede daha ileri gittiğini göstermek, kendini 1 numaraya koymaktan daha iyi işleyebilir (bkz. [kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md) içindeki kendini öven liste riski). Türkiye'deki kitleye yönelik kendi sitende böyle bir rehber ticari reklam sayılır ve karşılaştırmalı reklamda rakibin adı ve markası yer almaz; lideri adıyla anmak bu kurala takılır (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4 ve 10; hukuki tavsiye değildir).
 
 ---
 

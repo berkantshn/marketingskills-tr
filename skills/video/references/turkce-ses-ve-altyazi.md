@@ -11,7 +11,7 @@ Araçların Türkçe desteği yalnız satıcının resmî sayfasıyla doğruland
 | Yol | Neye uyar | Dikkat |
 |---|---|---|
 | **Kendi sesin veya kurucunun sesi** | Samimi kurucu içeriği, kısa sosyal video | Sessiz bir oda ve iyi bir mikrofon; tek seferde değil cümle cümle kaydet |
-| **Seslendirme sanatçısı** | Reklam, marka filmi, uzun açıklayıcı | Sözleşmede kullanım alanı (organik, reklam, TV), süre ve bölge açık yazılsın |
+| **Seslendirme sanatçısı** | Reklam, marka filmi, uzun açıklayıcı | Sözleşmede kullanım alanı (organik, reklam, TV), süre ve bölge açık yazılsın; sesle yapay zekâ üretimi veya başka dile aktarma düşünülüyorsa o da ayrıca yazılsın (bkz. bölüm 6) |
 | **Metinden sese (TTS)** | Demo anlatımı, sık güncellenen eğitim videoları, toplu sürümler | Telaffuzu dinleyerek kontrol et (bölüm 3) |
 | **Avatarın sesi** | Avatar videosu | Dudak senkronunu ve Türkçe vurguyu kısa bir denemeyle kontrol et |
 | **Video çeviri / dublaj** | Var olan videonun başka dilde sürümü | Çeviriyi bir anadil konuşuruna okut; yasal ifadeleri ayrıca kontrol ettir |
@@ -125,4 +125,4 @@ muhasebecine gönder.
 
 ## 6. Ses, yüz ve klonlama hakları
 
-Gerçek bir kişinin sesini veya yüzünü kullanmak, klonlamak ya da çevirmek; müzik lisansı; yurt dışındaki araçlara kişisel veri yüklemek için SKILL.md'deki "Gerçek kişiler, ses klonlama ve müzik" bölümüne ve `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` dosyasına bak (hukuki tavsiye değildir). Kısaca: izin yazılı, kapsamı belirli ve ispatlanabilir olsun; video çeviri bir kişinin sesini yeni bir dilde konuşturduğu için bu kullanım da iznin kapsamında açıkça yer alsın.
+Gerçek bir kişinin sesini veya yüzünü kullanmak, klonlamak ya da çevirmek; müzik lisansı; yurt dışındaki araçlara kişisel veri yüklemek için SKILL.md'deki "Gerçek kişiler, ses klonlama ve müzik" bölümüne ve `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` dosyasına bak (hukuki tavsiye değildir). Kısaca: izin yazılı, kapsamı belirli ve ispatlanabilir olsun; video çeviri bir kişinin sesini yeni bir dilde konuşturduğu için bu kullanım da iznin kapsamında açıkça yer alsın. Metnin çeviri izni seslendirmeyi kendiliğinden kapsamaz ve seslendirme sanatçısının ayrı icracı hakkı vardır; sözleşmede yazılmayan yapay zekâ dil aktarımının izne girip girmediği belirsizdir (`pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` bölüm 13).

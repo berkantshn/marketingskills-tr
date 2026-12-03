@@ -76,7 +76,7 @@ Paket veya set, fiyatı düşürmeden değeri artırmanın e-ticaretteki karşı
 | **Duyuru** | Hediyenin miktarı ve geçerlilik süresi açıklanır | İzin bilgisi dâhil zorunlu ibareler yer alır |
 | **Teklif gücü** | Kesin, her müşteri alır; inancı artırır | Belirsiz, çoğu müşteri kazanmaz; heyecan yaratır |
 
-Kaynak ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`. Sosyal medyadaki "takip et, beğen, kazan" kurgularının durumu belirsizdir; kurayla kazanan belirleniyorsa başvuru yapmak güvenli yoldur (`references/teyit-gerekenler.md`).
+Kaynak ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`. Sosyal medyadaki "takip et, beğen, kazan" kurguları da kazanan kurayla belirleniyorsa izne tabidir; izinsiz sosyal medya çekilişlerine erişim engeli uygulanıyor (bölüm 5). Nakit, altın veya döviz ödül verilemez (bölüm 10).
 
 Teklif açısından çoğu zaman "herkese hediye" daha güçlüdür: her müşteri alır, yasal yükü hafiftir ve bonus yığınının mantığına uyar. Çekilişi yalnız bilinirlik ve etkileşim hedefiyle, izin süresini takvime koyarak planla. Etkileyici (influencer) üzerinden yapılan çekilişte reklam ibaresi de gerekir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir).
 
@@ -84,7 +84,7 @@ Teklif açısından çoğu zaman "herkese hediye" daha güçlüdür: her müşte
 
 Teklif satın alma anında bitmez. Mevcut müşteriye yapılan teklif, yeni müşteri kazanmaktan ucuzdur ve indirim yapmanın meşru olduğu yerdir.
 
-- **Sepete ek (order bump):** Ödeme sayfasında, ana ürünü tamamlayan küçük bir ek ürünü tek tıkla ekleme seçeneği. Ek ürünü önceden işaretli bir kutuyla sepete koyma; müşteri kendisi seçsin. Önceden işaretli ek ücret güveni bozar ve ödeme yükümlülüğünün açıkça gösterilmesi kuralıyla çatışabilir (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`).
+- **Sepete ek (order bump):** Ödeme sayfasında, ana ürünü tamamlayan küçük bir ek ürünü tek tıkla ekleme seçeneği. Ek ürünü önceden işaretli bir kutuyla sepete koyma; müşteri kendisi seçsin. Esas bedel dışındaki her ek bedel için tüketicinin ayrı açık onayı gerekir; önceden seçili ek yüzünden alınan ödeme iade edilir ve Reklam Kurulu ödeme adımında önceden seçili üyelik ve ek paketlere ceza verdi (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 13).
 - **Satın alma sonrası teklif:** Teşekkür sayfasında, az önce alınan ürünle ilgili tek seferlik bir teklif (ör. setin tamamlayıcı ürünü, kursun birebir inceleme eki).
 - **Üst pakete geçiş:** Abonelikte veya hizmette bir üst kademeye geçiş teklifi. Mevcut müşteriyi ödüllendiren indirim burada mantıklıdır.
 - **Sonraki sipariş teklifi:** Siparişle birlikte giden, sonraki alışverişte geçerli hediye çeki. Şartlarını ve geçerlilik süresini açıkça yaz (`pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`; hukuki tavsiye değildir). Bu teklifi kargo bildirimi SMS'ine eklersen ileti, onay gerektiren ticari iletiye dönüşür (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir).

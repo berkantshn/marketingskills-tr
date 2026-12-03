@@ -185,7 +185,7 @@ Aynı toplam fiyat, farklı yapılarla çok farklı dönüşür:
 | **Aylık abonelik** | SaaS, mobil uygulama, süregelen hizmet | Düzenli gelir, abone kaybı (churn) riski |
 | **Sonuca göre ödeme** | Teslimattan çok emin olduğun, bilinçli müşteri | Nakit akışı gecikir, anlaşmazlık azalır |
 | **Ön ödeme (kapora) + teslimde kalan** | Aşamalı teslim edilen hizmetler | Kalan tutar riski sonda |
-| **Ücretsiz deneme → ücretli** | Sürtünmesi düşük SaaS ve uygulamalar, dijital ürünler | Deneme sonunda düşüş; ücretli geçiş ve fiyat ödeme düğmesinden önce açıkça yazılmalı (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir) |
+| **Ücretsiz deneme → ücretli** | Sürtünmesi düşük SaaS ve uygulamalar, dijital ürünler | Deneme sonunda düşüş; ücretli geçiş ve fiyat ödeme düğmesinden önce açıkça yazılmalı. Kart bilgisi alıp otomatik ücretli aboneliğe geçiren kurguya "ücretsiz deneme" denmez, "ilk ay ücretsiz, sonra … TL" gibi aboneliği açıkça söyleyen dil kullanılır (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12; hukuki tavsiye değildir) |
 
 Çoğu zaman doğru hamle fiyatı düşürmek değil, ödeme planı eklemektir. Aynı tutar, "bugün tek çekim" yerine "üç ayda üç eşit ödeme" olarak sunulunca çok farklı dönüşür. Kartla taksitte kaç taksit sunabileceğin ürün grubuna, ödeme altyapına ve karta göre değişir; ödeme kuruluşuna veya bankana sor. Taksit tutarını öne çıkaran reklamda toplam fiyat ve taksit sayısı da görünür olmalıdır (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir). Taksit, havale/EFT ve kapıda ödemenin ayrıntısı için [turkiye-teklif-pratikleri.md](turkiye-teklif-pratikleri.md).
 
