@@ -10,3 +10,6 @@ build/
 !.env.example
 .superpowers/
 yerel/
+
+# Tarayıcı aracının geçici dosyaları
+.playwright-mcp/
