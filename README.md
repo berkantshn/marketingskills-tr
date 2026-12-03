@@ -222,6 +222,17 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 
 `pazarlama-mevzuati` skill'i bilgilendirme amaçlıdır; **hukuki tavsiye değildir.** Mevzuat sık değişir. Skill; telif ve marka (FSEK/SMK) ile düzenlenmiş sektörlerin (sağlık, finans, alkol vb.) kısıtlarını da kapsar. İçindeki her bilgi bir doğrulama tarihiyle verilir; karar vermeden önce resmî metinleri (Resmî Gazete, ilgili kurumun sitesi) kontrol edin. Riskli ya da büyük kararlarda bir avukata danışın.
 
+**Doğrulanmamış ve yoruma açık konular.** Skill'in henüz kesin cevap vermediği konular [`teyit-gerekenler.md`](skills/pazarlama-mevzuati/references/teyit-gerekenler.md) dosyasında madde madde tutulur. 2026-12-03 tarihli araştırmada bu listedeki 80 maddenin 17'si resmî kaynaklarla çözüldü, 55'i kısmen çözüldü, 8'i açık kaldı. Skill bu konularda kesin hüküm vermez; "doğrulanmadı" der, varsa güvenli yolu önerir ve kime danışılacağını söyler. Açık kalanlar:
+
+- WhatsApp ile gönderilen tanıtım mesajlarının İYS'de hangi kanal onayıyla değerlendirileceği ve çeşitli mesaj türlerinin (ekip daveti, terk edilen sepet, bekleme listesi vb.) ticari ileti sayılıp sayılmadığı
+- Aylık otomatik yenilenen dijital aboneliğin "belirli" mi "belirsiz" süreli mi sayılacağı
+- Uygulama mağazası satışlarında cayma ve iade sorumluluğunun geliştirici ile mağaza arasında paylaşımı
+- Karşılaştırmalı içerikteki bazı sınır durumlar (ör. rakipten gelen müşterinin çıkış bedelini üstlenmek)
+- Yapay zekâ çıktılarının telif durumu (TBMM'de bekleyen bir kanun teklifi var, henüz yürürlükte değil)
+- Etkinlik ve fuarda toplanan katılımcı verisi, abone listelerinin devri ve otomatik lead puanlaması
+
+Ayrıca: Yargıtay içtihadı bu araştırmada taranmadı; ceza tutarları, çekiliş bedelleri ve vergi eşikleri gibi rakamlar 2026 için geçerlidir ve her yılbaşında güncellenir.
+
 ## Bakım
 
 Orijinal paket sık güncelleniyor. Takip için:
