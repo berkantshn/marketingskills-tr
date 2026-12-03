@@ -77,10 +77,10 @@ Bir ikna taktiğini önermeden veya değerlendirmeden önce şu beş soruyu sor.
 | Uydurma önceki fiyat | Kampanyadan önce fiyatı yükseltip üstünü çizmek; hiç uygulanmamış "piyasa fiyatı" | Gerçekten uygulanmış önceki fiyat; kurala uygun hesap |
 | Gizli maliyet | Kargo ve hizmet bedelinin ödeme adımında ortaya çıkması; yalnız taksit tutarını büyük yazmak | Toplam fiyat ve kargo baştan görünür; taksitte toplam tutar ve taksit sayısı yanında |
 | Sahte veya seçilmiş yorum | Satın almamış kişilerin yorumu, yalnız olumlu yorumları göstermek, para karşılığı yorum | Satın alması doğrulanmış yorumlar, olumsuzlar dâhil |
-| Önceden işaretli kutu | Ticari ileti onayı veya ek ürün kutusunun işaretli gelmesi | Onay kutuları boş gelir; ek ürün müşterinin seçimiyle eklenir |
+| Önceden işaretli kutu | Ticari ileti onayı, ek ürün veya plan seçiminin işaretli gelmesi | Onay kutuları ve ücretli ekler boş gelir; ek ürün müşterinin seçimiyle eklenir |
 | İptal labirenti | Üyelik iki tıkla, iptal yalnız telefonla veya beş ekranlık ikna akışıyla | İptal, kayıt yolu kadar kolay; tek bir elde tutma teklifi yeterli |
 | Utandırarak reddettirme (confirmshaming) | "Hayır, para biriktirmek istemiyorum" düğmesi | Nötr ret düğmesi: "Hayır, teşekkürler" |
-| Gizli abonelik | Ücretsiz denemenin ücretli plana geçtiğinin küçük harfle yazılması | Deneme bitiş tarihi, fiyat ve iptal yolu ödeme düğmesinden önce açık |
+| Gizli abonelik | Ücretsiz denemenin ücretli plana geçtiğinin küçük harfle yazılması; kart bilgisi alıp ücretli aboneliğe geçiren kurguya "ücretsiz deneme" demek (Reklam Kurulu yanıltıcı buldu) | "İlk ay ücretsiz, sonra aylık X TL" gibi aboneliğin başladığını söyleyen dil; bitiş tarihi, fiyat ve iptal yolu ödeme düğmesinden önce açık |
 
 **Mevzuat:** Sahte aciliyet ve kıtlık, gerçeğe aykırı önceki fiyat, gizli maliyet, sahte yorum, önceden işaretli onay kutusu ve iptali zorlaştırma Türkiye'de tüketici, reklam ve ticari ileti kurallarına takılabilir. Kısa özet ve kaynaklar için `pazarlama:pazarlama-mevzuati`:
 
@@ -185,7 +185,7 @@ Bir şey ne kadar uzun süre ayakta kaldıysa, o kadar uzun süre kalması olas�
 ### Varsayılan etkisi (Default Effect)
 İnsanlar önceden seçilmiş seçeneği kabul etme eğilimindedir. Varsayılanlar güçlüdür.
 
-**Pazarlamada:** Müşterinin seçmesini istediğin planı (ör. yıllık plan) önceden seçili göster. Sınır: varsayılan, müşterinin aleyhine bir şeyi sessizce eklememeli. Ticari ileti onayı ve açık rıza kutuları boş gelir; sepete müşterinin seçmediği ek ürün veya hizmet eklenmez (açık rıza kutusunun resmî dayanağı ve önceden eklenmiş ücretli ekler teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Önceden eklenmiş ücretli ekler ve işaretli kutular"); deneme sonrası ücretli geçiş açıkça yazılır. Mevzuat bağlantıları için yukarıdaki dürüstlük testi.
+**Pazarlamada:** Müşterinin seçmesini istediğin planı (ör. yıllık plan) sıralama, görsel vurgu ve gerçek veriye dayanan bir rozetle öne çıkar; ödeme ekranında önceden seçili getirme. Reklam Kurulu, bir planın veya ücretli ekin (üyelik, destek paketi, sigorta) önceden seçili sunulmasını yönlendirici arayüz saydı; ek ödeme doğuran her seçenek için tüketicinin açık onayı ayrıca alınır ve önceden seçili ek yüzünden alınan ödeme iade edilir. Ticari ileti onayı ve açık rıza kutuları boş gelir; Kurul kararlarına göre açık rıza kişinin bilinçli bir eylemiyle (opt-in) verilir (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12 ve 13, `references/kvkk.md` bölüm 3). Deneme sonrası ücretli geçiş açıkça yazılır. Mevzuat bağlantıları için yukarıdaki dürüstlük testi.
 
 ### Seçim paradoksu (Paradox of Choice)
 Çok fazla seçenek bunaltır ve felç eder. Daha az seçenek çoğu zaman daha çok karar demektir.
@@ -251,7 +251,7 @@ Bu modeller müşterinin kararını dürüst yollarla etkilemeye yardım eder.
 ### Otorite yanlılığı (Authority Bias)
 İnsanlar uzmanlara ve otorite figürlerine güvenir. Belgeler ve uzmanlık güven yaratır.
 
-**Pazarlamada:** Uzman onayları, sertifikalar, "basında biz" logoları ve düşünce liderliği içeriği kullan. Her belge ve "basında biz" logosu gerçek olmalı. Zorunlu ruhsat, izin veya kayıt belgesini rakiplerden üstünlük gibi sunma (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Sağlık, gıda takviyesi, finans ve sigorta gibi düzenlenmiş alanlarda Türkiye'de reklam ve uzman ya da "onaylı" iddiaları ciddi biçimde kısıtlıdır; kesin hüküm verme, kullanıcıyı `pazarlama:pazarlama-mevzuati`'ne (açık sorular: `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam") ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
+**Pazarlamada:** Uzman onayları, sertifikalar, "basında biz" logoları ve düşünce liderliği içeriği kullan. Her belge ve "basında biz" logosu gerçek olmalı. Zorunlu ruhsat, izin veya kayıt belgesini rakiplerden üstünlük gibi sunma (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Sağlık, gıda takviyesi, finans ve sigorta gibi düzenlenmiş alanlarda Türkiye'de reklam ve uzman ya da "onaylı" iddiaları ciddi biçimde kısıtlıdır: reklamda doktor, eczacı veya sağlık kuruluşunun ürün için sağlık beyanında bulunduğu izlenimi verilemez, bir kurumun onayını gerçeğe aykırı iddia etmek her durumda haksızdır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 5, 6 ve 7; sağlık beyanı içermeyen genel "uzman onaylı" ifadesinin sınırı gibi açık sorular için `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam". Kesin hüküm verme, bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
 
 ### Sevme ve benzerlik (Liking / Similarity Bias)
 İnsanlar sevdikleri ve kendilerine benzeyen kişilere "evet" der.
@@ -301,7 +301,7 @@ Bir şeyin nasıl sunulduğu nasıl algılandığını değiştirir. Aynı olgu,
 ### Karşıtlık etkisi (Contrast Effect)
 Bir şey neyle karşılaştırıldığına göre farklı görünür.
 
-**Pazarlamada:** "Öncesi" durumunu açıkça göster; "sonrası" ile karşıtlık iyileşmeyi canlı kılar. Öncesi ve sonrası gerçek ve temsil edici olmalı. Sağlık, güzellik ve zayıflama gibi düzenlenmiş alanlarda öncesi/sonrası iddiaları Türkiye'de ciddi biçimde kısıtlıdır; kesin hüküm verme, `pazarlama:pazarlama-mevzuati`'ne (açık sorular: `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam") ve bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
+**Pazarlamada:** "Öncesi" durumunu açıkça göster; "sonrası" ile karşıtlık iyileşmeyi canlı kılar. Öncesi ve sonrası gerçek ve temsil edici olmalı. Sağlık, güzellik ve zayıflama gibi düzenlenmiş alanlarda öncesi/sonrası iddiaları Türkiye'de ciddi biçimde kısıtlıdır: sağlık kuruluşlarında hasta görselleri ayrı kurallara (açık rıza, aynı çekim koşulları, zorunlu uyarı) bağlıdır, kozmetikte görsel ürünün sahip olmadığı bir etkiyi ima edemez. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 5 ve 6; açık sorular için `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam". Kesin hüküm verme, bir hukukçuya yönlendir. Bu bilgiler hukuki tavsiye değildir.
 
 ---
 

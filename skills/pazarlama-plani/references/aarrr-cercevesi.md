@@ -116,7 +116,7 @@ Her müşteride bir veya iki AARRR aşaması bağlayıcı kısıttır. Plan haml
 - Abonelik ve ileti tercih merkezleri
 - İptal ölçümlerinin uzlaştırılması (ölçüm tanımları farklı panellerde çoğu zaman tutmaz)
 - Donanımdan yazılıma aktivasyon yolları (karma işletmelerde)
-- Yıllık planı varsayılan yapmak veya fiyat yapısı (Gelir'le kesişir)
+- Yıllık planı öne çıkarmak (önceden seçili getirmeden: ödeme ekranında planı önceden seçili sunmak Reklam Kurulu kararlarında yönlendirici arayüz sayıldı; `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12) veya fiyat yapısı (Gelir'le kesişir)
 - Pazarlama aracı olarak destek (hikâye doğuran yoğun ilgi anları; Şikayetvar ve pazaryeri yorumlarına verilen cevaplar dâhil)
 - Topluluk ve uygulayıcı ağları
 
@@ -144,7 +144,7 @@ Her müşteride bir veya iki AARRR aşaması bağlayıcı kısıttır. Plan haml
 
 **Sık görülen gelir hamleleri:**
 - Fiyat denetimi (bugün gerçekte tahsil edilen ile listelenen fiyat karşılaştırması; indirimler, taksit vade farkı, havale/EFT indirimi ve pazaryeri komisyonu dâhil)
-- Yıllık planı varsayılan yapmak
+- Yıllık planı öne çıkarmak (önceden seçili getirmeden)
 - Donanım ile yazılımı paketlemenin resmîleştirilmesi
 - Mağaza ve satış sayfası iyileştirme
 - B2B başarı hikâyeleri ve satış materyali

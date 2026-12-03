@@ -8,7 +8,7 @@
 - **Çeviri kokan kalıplardan kaçın:** "sadece X değil, aynı zamanda Y", "X'in gücünü keşfedin", "bir sonraki seviyeye taşıyın", art arda ünlem, gereksiz emoji.
 - **Hitabı karıştırma.** Başlıkta "sen", düğmede "siz" olmasın. Düğmelerde emir kipi hitapla uyumlu olsun: "Başla" / "Başlayın".
 - **Türkçe karakterleri ve ekleri doğru yaz.** Kesme işareti özel adlarda kullanılır: "Pro'ya geç", "Premium'a geçin". Plan adı küçük harfle yazılan bir kelimeyse kesme yok: "artı plana geç".
-- **Ücretsiz dediğin şeyin koşulunu aynı yerde yaz.** Deneme sonunda otomatik ücretli plana dönüyorsa bu, "ücretsiz" kelimesinin hemen yanında görünür (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir).
+- **Ücretsiz dediğin şeyin koşulunu aynı yerde yaz.** Ücretsiz dönem sonunda otomatik ücretli plana dönüyorsa bu, "ücretsiz" kelimesinin hemen yanında görünür. Kart bilgisi alıp kendiliğinden ücretli aboneliğe geçiren kurguya "ücretsiz deneme" deme; Reklam Kurulu bunu yanıltıcı buldu. "İlk 7 gün ücretsiz" gibi aboneliğin başladığını söyleyen dili kullan (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/tuketici-ve-abonelik.md` bölüm 12; hukuki tavsiye değildir).
 - **Suçluluk duygusuna oynama.** "Hayır, verimli olmak istemiyorum" gibi ret düğmeleri güveni bozar.
 
 ## Başlıklar
@@ -17,7 +17,7 @@
 |---|---|---|
 | Özellik kilidi | Raporları Excel'e aktarmak Pro'da | Raporları Excel'e aktarmak Pro planda |
 | Kullanım limiti | Bu ayki 20 faturanın hepsini kestin | Bu ayki 20 fatura hakkınızın tamamını kullandınız |
-| Deneme bitişi | Denemen 3 gün sonra bitiyor | Deneme süreniz 3 gün sonra bitiyor |
+| Deneme bitişi | Ücretsiz dönemin 3 gün sonra bitiyor | Ücretsiz döneminiz 3 gün sonra bitiyor |
 | Kişisel sonuç (mobil) | Planın hazır: günde 15 dakikayla 3 ayda B1 | Planınız hazır: günde 15 dakikayla 3 ayda B1 |
 | Ücretli üyelik (e-ticaret) | Bu siparişte kargoya X TL ödedin; üyelikle kargo bedava | Bu siparişte kargoya X TL ödediniz; üyelikle kargo ücretsiz |
 
@@ -25,11 +25,13 @@
 
 | Sen | Siz |
 |---|---|
-| 7 gün ücretsiz dene | 7 gün ücretsiz deneyin |
+| Aboneliği başlat, ilk 7 gün ücretsiz | Aboneliği başlatın, ilk 7 gün ücretsiz |
 | Pro'ya geç | Pro'ya geçin |
 | Sınırsız faturaya başla | Sınırsız faturaya başlayın |
 | Pro ile devam et | Pro ile devam edin |
 | Yıllık planı seç | Yıllık planı seçin |
+
+"7 gün ücretsiz dene" yalnız kart istemeyen ve süre sonunda kendiliğinden biten bir denemede uygundur.
 
 Çıkış yolu: "Şimdi değil", "Ücretsiz devam et" / "Ücretsiz devam edin", "Sonra hatırlat" / "Daha sonra hatırlatın".
 
@@ -38,10 +40,10 @@
 Mobil abonelikte mağazalar; yenileme fiyatının, sürenin, deneme varsa süresinin ve bitince alınacak ücretin, otomatik yenilemenin ve iptal yolunun ekranda açıkça görünmesini istiyor (kaynaklar: [mobil-abonelik-odeme-duvarlari.md](mobil-abonelik-odeme-duvarlari.md)). Aşağıdaki metinler bu bilgileri sade bir dille verir; mağazanın güncel kuralına ve hukukçunun görüşüne göre uyarla.
 
 **Yıllık plan, denemeli (sen):**
-> 7 gün ücretsiz, sonra yıllık X TL (KDV dâhil). Deneme bitmeden iptal etmezsen aboneliğin her yıl otomatik yenilenir ve X TL ücretlendirilir. İstediğin zaman App Store / Google Play abonelik ayarlarından iptal edebilirsin.
+> İlk 7 gün ücretsiz, sonra yıllık X TL (KDV dâhil). İlk 7 gün bitmeden iptal etmezsen aboneliğin her yıl otomatik yenilenir ve X TL ücretlendirilir. İstediğin zaman App Store / Google Play abonelik ayarlarından iptal edebilirsin.
 
 **Yıllık plan, denemeli (siz):**
-> 7 gün ücretsiz, ardından yıllık X TL (KDV dâhil). Deneme bitmeden iptal etmezseniz aboneliğiniz her yıl otomatik olarak yenilenir ve X TL ücretlendirilir. Dilediğiniz zaman App Store / Google Play abonelik ayarlarından iptal edebilirsiniz.
+> İlk 7 gün ücretsiz, ardından yıllık X TL (KDV dâhil). İlk 7 gün bitmeden iptal etmezseniz aboneliğiniz her yıl otomatik olarak yenilenir ve X TL ücretlendirilir. Dilediğiniz zaman App Store / Google Play abonelik ayarlarından iptal edebilirsiniz.
 
 **Aylık plan, web'den ödeme (sen):**
 > Aylık X TL (KDV dâhil), her ay kartından otomatik çekilir. Hesap > Abonelik sayfasından tek dokunuşla iptal edebilirsin.
@@ -53,20 +55,20 @@ Mobil abonelikte mağazalar; yenileme fiyatının, sürenin, deneme varsa süres
 
 Haftalık karşılık parantez içinde ve daha küçük durur; faturalanacak tutar en belirgin fiyat bilgisidir.
 
-Türk mevzuatı açısından: Yıllık bir aboneliğin tüketicinin onayı olmadan kendiliğinden yenilenmesi risklidir; mağaza üzerinden satışta ve aylık planlarda kuralın nasıl uygulanacağı teyit bekliyor. Bu yüzden "otomatik yenilenir" demek tek başına yeterli güvence değildir; yıllık planda yenilemeden önce açık bildirim ve onay akışını hukukçuyla netleştir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` ve `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+Türk mevzuatı açısından: Belirli süreli bir abonelik, süre bitmeden tüketicinin talebi veya onayı alınmadan uzatılamaz; onaysız sunulan hizmet için bedel istenemez. Yükümlülük ayrı bir bildirim değil, onaydır. Bu yüzden "otomatik yenilenir" demek tek başına yeterli güvence değildir; yıllık planda süre bitmeden kullanıcıdan yenileme onayı alan bir akış kur. Mağaza üzerinden satışta ve aylık planlarda kuralın nasıl uygulanacağı hâlâ teyit bekliyor; bunu hukukçuyla netleştir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 7 ve `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
 
 ## Deneme bitişi hatırlatması
 
 Bu iletiler yalnız aboneliğin durumunu bildirdiği sürece bilgilendirme iletisidir. İçine indirim kodu veya başka bir ürünün tanıtımını eklersen ticari ileti olur; önceden onay ve İYS kontrolü gerekir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir).
 
 **Bildirim / SMS (sen):**
-> Ücretsiz denemen 3 gün sonra, 12 Aralık'ta bitiyor. Sonra kartından yıllık X TL çekilir. Devam etmek istemiyorsan abonelik ayarlarından iptal edebilirsin.
+> Ücretsiz dönemin 3 gün sonra, 12 Aralık'ta bitiyor. Sonra kartından yıllık X TL çekilir. Devam etmek istemiyorsan abonelik ayarlarından iptal edebilirsin.
 
 **E-posta konu satırı (siz):**
-> Deneme süreniz 12 Aralık'ta bitiyor
+> Ücretsiz döneminiz 12 Aralık'ta bitiyor
 
 **E-posta gövdesi (siz):**
-> Deneme süresince 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'ta kartınızdan yıllık X TL (KDV dâhil) çekilecek. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
+> Ücretsiz dönemde 34 fatura kestiniz ve 3 raporu Excel'e aktardınız. 12 Aralık'ta kartınızdan yıllık X TL (KDV dâhil) çekilecek. Pro'yu kullanmaya devam etmek için bir şey yapmanız gerekmiyor. Devam etmek istemiyorsanız Hesap > Abonelik sayfasından iptal edebilirsiniz.
 
 ## Vazgeçme teklifi
 

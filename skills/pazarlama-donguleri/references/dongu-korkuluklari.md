@@ -45,7 +45,7 @@ Her kuralı yönettiği döngülerle eşleştir. Kısa özettir; kaynak ve ayrı
 - Bilgilendirme iletileri (devam eden abonelik, tahsilat, satın alma ve teslimat bildirimleri) onay gerektirmez, ama içlerinde ürün veya hizmet tanıtılamaz. Başarısız ödeme hatırlatmasına indirim kodu veya ürün önerisi eklemek iletiyi ticari iletiye çevirir.
 - Her ticari iletide gönderenin kimliği, erişilebilir bir iletişim bilgisi ve aynı kanaldan kolay, ücretsiz ret yolu bulunur. Ret gelince gönderim mevzuattaki süre içinde durur ve ret İYS'ye bildirilir.
 - Onay, tanıtım iletisi gönderilerek istenemez. Bir döngü "izin verirseniz kampanyalarımızı göndereceğiz" diye toplu ileti atamaz.
-- Ücretsiz plan kullanıcısına giden kurulum ve ipucu iletileri, terk edilen sepet hatırlatması, yorum ve memnuniyet isteği, iptal sonrası geri kazanım iletisi ve WhatsApp ile tanıtım gibi sınır durumlar teyit listesindedir (`references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"). Döngü bunları kesin hükümle "bilgilendirme" saymaz; güvenli yol onaylı alıcılara göndermek veya uygulama içi mesaj kullanmaktır.
+- İptal sonrası "geri dön, indirim" türü geri kazanım iletisi ve başka paket öneren ödeme hatırlatması tanıtımdır, onay ister (`references/iys-ticari-ileti.md` bölüm 5). Ücretsiz plan kullanıcısına giden kurulum ve ipucu iletileri, terk edilen sepet hatırlatması, tekrarlayan yorum ve memnuniyet istekleri ve WhatsApp ile tanıtım gibi sınır durumlar teyit listesindedir (`references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"). Döngü bunları kesin hükümle "bilgilendirme" saymaz; güvenli yol onaylı alıcılara göndermek veya uygulama içi mesaj kullanmaktır.
 
 ### Soğuk B2B erişim
 
@@ -61,23 +61,23 @@ Her kuralı yönettiği döngülerle eşleştir. Kısa özettir; kaynak ve ayrı
 **Hangi döngüler:** kayıp sinyali, sinyal tarama ve zenginleştirme, sosyal dinleme, marka anılma, müşterinin sesi, yorum toplama, PQL ve yükseltme niyeti, yeniden hedefleme temizliği. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`.
 
 - Veriyi belirli ve meşru bir amaçla, amaçla bağlantılı, sınırlı ve ölçülü işle; toplandığı amacın dışında kullanma (destek kaydını reklam hedeflemesine çevirmek gibi).
-- Pazarlama amaçlı işlemenin hangi hukuki sebebe dayanacağı ayrıca değerlendirilir; ticari ileti onayıyla KVKK'nın ilişkisi teyit listesindedir (`references/teyit-gerekenler.md` → "Ticari ileti onayı ile KVKK açık rızasının ilişkisi").
+- Pazarlama amaçlı işlemenin hangi hukuki sebebe dayanacağı ayrıca değerlendirilir. Kurul kararlarına göre ticari ileti onayı ile KVKK açık rızası ayrı kutularda, ayrı metinlerle alınır ve hiçbiri hizmetin ön şartı yapılmaz (`references/kvkk.md` bölüm 3); pazarlama iletisinde meşru menfaatin yetip yetmediği teyit listesindedir (`references/teyit-gerekenler.md` → "Ticari ileti onayı ile KVKK açık rızasının ilişkisi").
 - Aydınlatma yapılmış olmalı; silme ve bilgi taleplerini döngü kendi başına cevaplamaz, insana iletir.
 - Yurt dışındaki analiz, e-posta, zenginleştirme ve CRM araçlarına veri göndermek yurt dışına aktarım sayılabilir; dayanağını belirle.
 - Herkese açık paylaşımları, yorumları ve şikâyetleri kullanıcı adıyla toplamanın ve kişileri puanlamanın sınırı teyit listesindedir (`references/teyit-gerekenler.md` → "Herkese açık paylaşım, yorum ve şikâyetleri toplamak"). Dinleme döngüleri konuyu ve markayı izler, kişi profili biriktirmez.
-- Müşteri listelerini reklam platformlarına yüklemek de teyit listesindedir (`references/teyit-gerekenler.md` → "Müşteri verisini reklam platformlarına göndermek ve ziyaretçi tanımlama"); yeniden hedefleme döngüsü liste yüklemesini insan onayına bağlar.
+- Karma (hash) alınmış müşteri listesi de kişisel veridir ve yurt dışındaki platforma yüklemek aktarımdır (`references/kvkk.md` bölüm 14); yüklemenin hukuki sebebi teyit listesindedir (`references/teyit-gerekenler.md` → "Müşteri verisini reklam platformlarına göndermek ve ziyaretçi tanımlama"); yeniden hedefleme döngüsü liste yüklemesini insan onayına bağlar.
 
 ### Reklam, etkileyici ve tüketici yorumları
 
 **Hangi döngüler:** yorum ve kullanıcı içeriği toplama, yorum sitesi yönetimi, tavsiye dürtme, üretici keşif, başarı hikâyesi bulma, sosyal medya gönderileri. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
 
 - Reklam olduğu anlaşılmalı; örtülü reklam yasaktır. Ödül, indirim veya ürün karşılığında yapılan paylaşımlarda ilişki açıkça belirtilir.
-- Müşteri yorumunu, adını veya fotoğrafını yalnız izinle kullan; hukuki sebep sorusu teyit listesindedir (`references/teyit-gerekenler.md` → "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep").
-- Sahte yorum yazma veya yazdırma. Reklamda kullanılan yorumlar kaynak mecradaki genel tabloyu yansıtmalı ve satın alması doğrulanmış kişilerden gelmeli; yalnız olumluları seçerek yanıltıcı tablo çizme. Yorum için teşvik vermek teyit listesindedir (`references/teyit-gerekenler.md` → "Gerçek yorumlar için teşvik").
+- Müşteri yorumunu, adını veya fotoğrafını yalnız izinle kullan: Kurul bu kullanım için meşru menfaati yeterli bulmadı, güvenli yol aydınlatma ve ayrı açık rızadır (`references/kvkk.md` bölüm 3). Kişinin herkese açık platformda kendi paylaştığı yorumun durumu teyit listesindedir (`references/teyit-gerekenler.md` → "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep").
+- Sahte yorum yazma veya yazdırma. Reklamda kullanılan yorumlar kaynak mecradaki genel tabloyu yansıtmalı ve satın alması doğrulanmış kişilerden gelmeli; yalnız olumluları seçerek yanıltıcı tablo çizme. Teşviki olumlu yoruma veya yüksek puana bağlama; koşulsuz teşvikin serbest olup olmadığı teyit listesindedir (`references/teyit-gerekenler.md` → "Gerçek yorumlar için teşvik").
 
 ### Kampanya, indirim, abonelik ve düzenlenmiş sektörler
 
-- İndirim veya üstü çizili fiyat yayımlayan döngüler (fiyat sayfası deneyi, kampanya dönemi döngüleri): `references/indirim-ve-fiyat.md`. Rastgele fiyat testleri teyit listesindedir (`references/teyit-gerekenler.md` → "Rastgele fiyat testleri").
+- İndirim veya üstü çizili fiyat yayımlayan döngüler (fiyat sayfası deneyi, kampanya dönemi döngüleri): `references/indirim-ve-fiyat.md`. Kişisel veriye dayanan fiyat farkı kişiselleştirilmiş fiyat kuralına tabidir (`references/indirim-ve-fiyat.md` bölüm 8); tamamen rastgele fiyat testleri teyit listesindedir (`references/teyit-gerekenler.md` → "Rastgele fiyat testleri").
 - Çekiliş veya yarışma başlatan döngüler: `references/cekilis-ve-kampanya.md`; çekilişi döngü başlatmaz, insan kurar.
 - Abonelik, iptal ve yenileme dokunan döngüler (başarısız ödeme kurtarma, genişleme, kayıp sinyali): `references/tuketici-ve-abonelik.md`. İptali zorlaştıran bir adım ekleme.
 - Düzenlenmiş sektörler (bahis, kripto, sağlık, alkol ve tütün, finans, sigorta): döngü içerik yayımlamadan veya ileti göndermeden önce `references/sektorel-kisitlar.md` kontrolü insan onayına bağlanır.

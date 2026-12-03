@@ -20,8 +20,8 @@ Kısa özet bilgi amaçlıdır, hukuki tavsiye değildir. Kaynak ve ayrıntı: `
 
 - **Aday listesindeki kişi bilgileri kişisel veridir.** Karar vericinin adı, ünvanı, iş e-postası, telefonu, LinkedIn adresi; şahıs işletmesinde işletme bilgileri de çoğu zaman sahibine aittir. Bunları toplamak, saklamak ve zenginleştirmek KVKK kapsamında değerlendirilir.
 - **Ölçülü topla, kaynağını kaydet, gerektiği kadar sakla.** Yalnız erişim için gereken alanları al; her satırın kaynağını ve tarihini yaz; nitelendirilemeyenleri sil. İsteyen kişinin verisini silebilmen ve kaynağını söyleyebilmen gerekir.
-- **Hangi hukuki sebebe dayandığın ve aydınlatmanın nasıl yapılacağı** soğuk erişimde resmî kaynakta netleşmedi; kesin hüküm verme, hukukçuya onaylat.
-- **Kazıma, e-posta tahmini ve zenginleştirme** temkinli yapılır: platformlar kazınmaz, tahmin ve zenginleştirme yalnız gerektiğinde ve kaynak kaydıyla, kaynağı belirsiz liste satın alınmaz. Yurt dışındaki veri araçlarına liste yüklemek yurt dışına aktarım sayılabilir.
+- **Hukuki sebep ve aydınlatma.** Kurum'a göre verinin üçüncü kişilerden (şirket sitesi, veri sağlayıcı, tavsiye) elde edilmiş olması onu pazarlamada kullanmak için tek başına dayanak değildir; arama motorunda bulunan iş e-postası da yalnız mesleki iletişim için alenileştirilmiş sayılır. Kişiden alınmayan veride aydınlatma en geç ilk iletişimde yapılır ve verinin kaynağını ispat yükü sendedir. B2B soğuk erişimde meşru menfaatin yetip yetmeyeceği hâlâ netleşmedi; kesin hüküm verme, hukukçuya onaylat.
+- **Kazıma, e-posta tahmini ve zenginleştirme** temkinli yapılır: platformlar kazınmaz, tahmin ve zenginleştirme yalnız gerektiğinde ve kaynak kaydıyla, kaynağı belirsiz liste satın alınmaz. Yurt dışındaki veri araçlarına liste yüklemek veya orada tutmak yurt dışına aktarım sayılır.
 - **Listeden gönderime:** Soğuk satış e-postası ve satış araması ticari elektronik iletidir. Alıcı tacir veya esnafsa önceden onay zorunlu değildir, ama gönderimden önce adresler İYS'ye kaydedilir ve ret kontrolü yapılır. Bu yüzden listede her hesabın neden tacir veya esnaf sayıldığı (şirket türü, sicil kaydı) kaynağıyla yazılır.
 
 Ayrıntı, net olmayan durumlar ve güvenli yollar: [references/uyum-ve-kvkk.md](references/uyum-ve-kvkk.md). Aldatıcı veya platform koşullarını aşan hiçbir veri toplama yöntemi önerme.
@@ -312,7 +312,7 @@ Kurulum için orijinal paketin [araç listesi](https://github.com/coreyhaines31/
 
 Türkiye notları:
 
-- Bu araçların çoğu yurt dışında çalışır; kişi verisini yüklemek veya zenginleştirmek yurt dışına aktarım sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
+- Bu araçların çoğu yurt dışında çalışır; kişi verisini yüklemek veya zenginleştirmek yurt dışına aktarım sayılır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 7; hukuki tavsiye değildir).
 - Global veri tabanlarının Türk şirketlerindeki kapsamı sınırlı olabilir; bağlanmadan önce kendi deneme ölçümünü yap.
 - Türkiye'deki resmî kaynaklar (Ticaret Sicili Gazetesi, KAP, oda ve fuar listeleri, EKAP) bu araçların yerine değil yanında kullanılır: [references/veri-kaynaklari.md](references/veri-kaynaklari.md).
 

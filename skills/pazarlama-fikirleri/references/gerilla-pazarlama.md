@@ -9,8 +9,8 @@ Aşağıdaki her şeyi iki çalışma ilkesi yönetir:
 
 Türkiye için iki ek not:
 
-- **Hediye gönderimi kolay, adres bilgisi hassas.** Kargo ve kurye ağı geniş olduğu için fiziksel gönderim Türkiye'de pratik bir kanaldır. Ama alıcının ad ve adresi kişisel veridir: adresi nereden aldığını açıklayabilmelisin. Satın alınmış listeye gönderim yapma. En temiz yol adresi kişinin kendisinden (etkinlik kaydı, toplantı, form) almaktır; kamuya açık kaynaklardan derlenen adreslerin pazarlamada kullanımı ayrı bir KVKK sorusudur. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/teyit-gerekenler.md`.
-- **Kamusal alan, rakip ve kişiler.** Kamusal alanda gösteri, afiş veya yansıtma yerel izin gerektirebilir (bu konu mevzuat skill'inde yer almıyor; belediyeye ve hukukçuya danış). Rakibin adını veya markasını kullanan gösteri, Türkiye'de karşılaştırmalı reklam ve marka hakkı kurallarına takılır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (karşılaştırmalı reklam), `references/telif-ve-marka.md`. Gösteride görüntüsü kullanılan kişilerden yazılı izin al. Bu notlar hukuki tavsiye değildir.
+- **Hediye gönderimi kolay, adres bilgisi hassas.** Kargo ve kurye ağı geniş olduğu için fiziksel gönderim Türkiye'de pratik bir kanaldır. Ama alıcının ad ve adresi kişisel veridir: adresi nereden aldığını açıklayabilmelisin. Satın alınmış listeye gönderim yapma. En temiz yol adresi kişinin kendisinden (etkinlik kaydı, toplantı, form) almaktır; kamuya açık bir adres yalnız yayımlanma amacıyla bağlantılı kullanılabilir ve üçüncü kişiden elde edilmiş olmak pazarlama için tek başına dayanak değildir; derlenen adreslerin somut sınırı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 12 ve 13, `references/teyit-gerekenler.md`.
+- **Kamusal alan, rakip ve kişiler.** Kamusal alanda gösteri, afiş veya yansıtma yerel izin gerektirebilir: belediye sınırlarında her türlü ilan ve reklam İlan ve Reklam Vergisine tabidir, pano standartlarını ve stant ile numune dağıtımı izinlerini her belediye kendi düzenler (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17); ilgili belediyeye ve hukukçuya danış. Rakibin adını veya markasını kullanan gösteri, Türkiye'de karşılaştırmalı reklam ve marka hakkı kurallarına takılır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (karşılaştırmalı reklam), `references/telif-ve-marka.md`. Gösteride görüntüsü kullanılan kişilerden yazılı izin al. Bu notlar hukuki tavsiye değildir.
 
 ---
 
@@ -28,7 +28,7 @@ Nitelendirilmemiş bir adaya pahalı bir paket göndermek, işini kötü yapmakt
 
 - **Harcamadan önce nitelendir.** Pahalı gönderileri, anlaşma büyüklüğünün maliyeti haklı çıkardığı, adı belli hesaplara ve ulaşılması zor karar vericilere ayır.
 - **Büyütmeden önce küçük dene.** Önce birkaç kişiye gönder. Cevap ve toplantı oranlarını ölç. Yalnız gerçekten cevap getiren sürümü büyüt.
-- **Kurumsal kuralları hesaba kat.** Bazı şirketler ve kamu kurumları çalışanlarının hediye kabulünü sınırlar. Kamu kurumlarındaki karar vericilere hediye göndermeden önce bu kuralları kontrol et; bu konu mevzuat skill'inde yer almıyor, hukukçuya danış.
+- **Kurumsal kuralları hesaba kat.** Bazı şirketler ve kamu kurumları çalışanlarının hediye kabulünü sınırlar. Kamu görevlilerine hediye vermemek temel ilkedir; yasağın dışında kalanlar herkese dağıtılan sembolik tanıtım eşyası gibi sınırlı istisnalardır. Kamu kurumlarındaki karar vericilere hediye gönderme; özel şirketlerde de kurumun kuralını kontrol et (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17; hukuki tavsiye değildir).
 
 ### Corey'nin şişme unicorn kampanyası
 

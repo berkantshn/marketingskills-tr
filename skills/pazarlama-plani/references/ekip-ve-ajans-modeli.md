@@ -212,7 +212,7 @@ Türkiye'de serbest çalışanlar ve ajanslar çoğu zaman şu modellerden biriy
 
 Planın 3. bölümünde dışarıya ödenen her kalemi, aylık toplam pazarlama harcaması içindeki payıyla göster (ör. "ajans ve serbest çalışan ücretleri: pazarlama harcamasının %X'i"). Dövizle çalışan yurt dışındaki serbest çalışanları ayrı satırda yaz.
 
-Faturalama biçimi, serbest çalışana yapılan ödemelerde vergi ve belge düzeni muhasebecinin işidir; bu pakette doğrulanmadı: `pazarlama:pazarlama-mevzuati` (bkz. `references/teyit-gerekenler.md`, "Bireylere yapılan ödemelerde vergi ve belge"). Mali ve hukuki tavsiye değildir.
+Faturalama biçimi, serbest çalışana yapılan ödemelerde vergi ve belge düzeni muhasebecinin işidir. Serbest meslek ödemelerinde kesinti ve serbest meslek makbuzu, belge düzenleme yükümlülüğü olmayan kişilerde gider pusulası, içerik üreticisi istisnası gibi temel kurallar `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 13 ve 14'te; arızi ödül ve komisyon gibi sınır durumlar `references/teyit-gerekenler.md`'de ("Bireylere yapılan ödemelerde vergi ve belge"). Mali ve hukuki tavsiye değildir.
 
 ## Ajansları başarıya hazırlamak
 

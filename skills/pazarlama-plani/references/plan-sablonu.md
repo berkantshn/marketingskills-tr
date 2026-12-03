@@ -232,7 +232,7 @@ Numaralı "hamleler". Her hamle kanalı, tezi ve somut işi anlatan bir paragraf
 - Abonelik ve ileti tercih merkezleri
 - İptal ölçümlerinin uzlaştırılması (ölçüm tanımları farklı panellerde çoğu zaman tutmaz)
 - Donanımdan yazılıma aktivasyon yolları (karma işletmelerde)
-- Yıllık planı varsayılan yapma testleri (Gelir'le kesişir)
+- Yıllık planı öne çıkarma testleri (önceden seçili getirmeden: ödeme ekranında planı önceden seçili sunmak Reklam Kurulu kararlarında yönlendirici arayüz sayıldı; `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12) (Gelir'le kesişir)
 - Başarısız ödeme kurtarma (kart süresi dolması, limit yetersizliği)
 - Yorum ve şikâyet yönetimi (Google Yorumları, Şikayetvar, pazaryeri ve uygulama mağazası yorumları)
 
@@ -273,7 +273,7 @@ Numaralı "hamleler". Her hamle kanalı, tezi ve somut işi anlatan bir paragraf
 
 **Sık görülen hamleler:**
 - Fiyat denetimi (bugün gerçekte tahsil edilen ile listelenen; taksit vade farkı, havale/EFT indirimi, pazaryeri komisyonu dâhil)
-- Yıllık planı varsayılan yapma testleri
+- Yıllık planı öne çıkarma testleri (önceden seçili getirmeden)
 - Donanım ile yazılımı paketlemenin resmîleştirilmesi (karma işletmelerde)
 - Mağaza ve satış sayfası iyileştirme
 - Teklif tasarımı (paket, hediye, garanti, kampanya dönemleri)

@@ -9,7 +9,7 @@ Döngü kataloğunun ikinci dosyası: aktivasyon, elde tutma, gelir, tavsiye ve 
 Bu dosyadaki birçok döngü müşteriye veya kullanıcıya ileti gönderir. Her gönderimden önce, döngü ne olursa olsun:
 
 1. **İletinin türünü belirle.** Tanıtım, teklif, indirim veya ürün önerisi içeren e-posta, SMS ve sesli arama ticari elektronik iletidir ve alıcının önceden onayını ister; onay İYS'de, kanal bazında görünmelidir. Devam eden abonelik, tahsilat, sipariş ve teslimat bildirimleri gibi bilgilendirme iletileri onay istemez, ama içlerinde ürün veya hizmet tanıtılamaz (`references/iys-ticari-ileti.md`).
-2. **Sınır durumda kesin hükümle davranma.** Ücretsiz plan veya deneme kullanıcısına giden kurulum ve ipucu iletileri, yorum, puan ve memnuniyet (NPS) isteği, ekip arkadaşı daveti, terk edilen sepet hatırlatması, iptal sonrası geri kazanım ve uygulama bildirimiyle (push) tanıtım teyit listesindedir ("Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Güvenli yol onaylı alıcılara göndermek veya uygulama içi mesaj kullanmaktır. WhatsApp ile tanıtım da teyit listesindedir ("WhatsApp ve benzeri mesajlaşma uygulamaları").
+2. **Sınır durumda kesin hükümle davranma.** Netleşenler: "geri dön, indirim" türü iptal sonrası geri kazanım iletisi tanıtımdır ve onay ister; başarısız ödeme hatırlatmasında başka paket önermek de onay ister; satın alma sonrası tek seferlik ve tanıtımsız memnuniyet anketi onaysız gönderilebilir; doğrulama kodu (OTP) bilgilendirmedir, içine tanıtım konamaz (`references/iys-ticari-ileti.md` bölüm 5). Hâlâ teyit listesinde olanlar: ücretsiz plan veya deneme kullanıcısına giden kurulum ve ipucu iletileri, tekrarlayan NPS ve yorum istekleri, ekip arkadaşı daveti, terk edilen sepet hatırlatması ve uygulama bildirimiyle (push) tanıtım ("Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Güvenli yol onaylı alıcılara göndermek veya uygulama içi mesaj kullanmaktır. WhatsApp ile tanıtım da teyit listesindedir ("WhatsApp ve benzeri mesajlaşma uygulamaları").
 3. **Engel listesine, ret kayıtlarına ve İYS durumuna bak**; alıcı başına bekleme süresine uy. Her ticari iletide gönderenin kimliği, erişilebilir bir iletişim bilgisi ve aynı kanaldan ücretsiz ret yolu bulunur.
 4. **Yeni şablonu ve yeni segmenti insan onaylar** (onay sınıfı "Yasal onay"). Onaylanmış şablonla ve kontrolden geçen alıcılarla döngü tavanlar içinde çalışabilir.
 
@@ -49,7 +49,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Gerçek bir düşüş demeden önce takip kırılmasını ele.
 - **Durum ve tekrar güvenliği**: Açık gerilemeleri ve süren testleri tut; çakışan bir test başlatma.
 - **Durma ve çıkış**: Gerileme ve teste değer bir fikir yoksa atla.
-- **Mevzuat kontrolü**: Önerilen değişiklik ticari ileti onay kutusunu önceden işaretleyemez (`references/iys-ticari-ileti.md`); kaydı ileti onayına bağlamak sınır durumdur ("Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Ödeme adımında önceden eklenmiş ücretli ekler teyit listesinde ("Önceden eklenmiş ücretli ekler ve işaretli kutular").
+- **Mevzuat kontrolü**: Önerilen değişiklik ticari ileti onay kutusunu önceden işaretleyemez (`references/iys-ticari-ileti.md`); kaydı ileti onayına bağlamak sınır durumdur ("Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Ödeme adımında ücretli ek, üyelik veya plan önceden seçili gelemez: ek bedel için tüketicinin açık onayı ayrıca alınır ve Reklam Kurulu önceden seçili seçenekleri yönlendirici arayüz saydı (`references/tuketici-ve-abonelik.md` bölüm 13); açık rıza kutuları da boş başlar (`references/kvkk.md` bölüm 3).
 - **Türkiye notu**: Ödeme adımında 3D Secure, taksit, kapıda ödeme ve havale/EFT seçeneklerini ve misafir alışverişi ayrı adımlar olarak izle; bir ödeme sağlayıcısı değişikliği tek başına bir gerileme açıklayabilir.
 - **Çıktı**: `pazarlama:ab-testi` için öncelikli bir deney brifi.
 
@@ -66,7 +66,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Varlık başına toplama oranının anlamlı olması için yeterli trafik var mı?
 - **Durum ve tekrar güvenliği**: Varlık başına son iyileştirme tarihini tut; yeniden dokunmadan önce bekleme süresi.
 - **Durma ve çıkış**: Bütün varlıklar sağlıklıysa atla.
-- **Mevzuat kontrolü**: "Daha az sürtünme" için ticari ileti onay kutusunu kaldırıp yine de bülten göndermek önerilmez; ücretsiz içeriği indirmeyi ileti onayına bağlamak teyit listesindedir ("Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Formda aydınlatma metni kalır (`references/iys-ticari-ileti.md`, `references/kvkk.md`).
+- **Mevzuat kontrolü**: "Daha az sürtünme" için ticari ileti onay kutusunu kaldırıp yine de bülten göndermek önerilmez; ücretsiz içeriği indirmeyi ileti onayına bağlamak, onayın mal veya hizmet teminine ön şart yapılması yasağına aykırı düşme riski taşır; içeriği onaysız da ver, onay kutusunu isteğe bağlı ve işaretsiz bırak (`references/iys-ticari-ileti.md` bölüm 4; açık kalan kısım: "Mesaj türü sınır durumları (bilgilendirme mi, ticari ileti mi)"). Formda aydınlatma metni kalır (`references/iys-ticari-ileti.md`, `references/kvkk.md`).
 - **Türkiye notu**: Hesaplayıcıların ve ücretsiz araçların dayandığı oranlar ve kurallar (KDV, kira artışı, asgari ücret gibi) Türkiye'de sık değişir; bu döngüde aracın sonuçlarını güncellik açısından da kontrol et (teyit: "Hesaplayıcıların dayandığı kurallar ve sorumluluk").
 - **Çıktı**: Düşük performanslı her varlık için öncelikli bir düzeltme.
 
@@ -83,7 +83,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Özellik o kesim için gerçekten değerli mi, yoksa dürtme gürültü mü olur? İnsanların mantıklı bir nedenle atladığı özellikleri itme.
 - **Durum ve tekrar güvenliği**: Kimin hangi özellik için dürtüldüğünü tut; bekleme süresine uy; benimseyenleri çıkar.
 - **Durma ve çıkış**: Net bir özellik × kesim açığı yoksa atla.
-- **Mevzuat kontrolü**: Önce uygulama içi mesajı tercih et. Ücretli pakete geçiş veya ek ürün öneren e-posta ya da SMS ticari iletidir (ortak kontrol). Mevcut abonelikteki bir özelliğin nasıl kullanılacağını anlatan ileti bilgilendirme sayılabilir, ama içine yükseltme veya yeni ürün tanıtımı eklenemez; sınır netleşmediğinde onaylı alıcılara gönder.
+- **Mevzuat kontrolü**: Önce uygulama içi mesajı tercih et. Ücretli pakete geçiş veya ek ürün öneren e-posta ya da SMS ticari iletidir (ortak kontrol). Abonenin planında zaten bulunan bir özelliğin nasıl kullanılacağını anlatan ileti "temin edilen hizmetin kullanımı"na ilişkindir ve onaysız gönderilebilir; planında olmayan ücretli özelliği veya üst paketi öne çıkarırsa tanıtımdır (`references/iys-ticari-ileti.md` bölüm 5). Plana dahil yeni bir özelliğin duyurusu gibi sınır durumlarda onaylı alıcılara gönder.
 - **Türkiye notu**: Mobil uygulamalarda uygulama içi mesaj ve bildirim kullan; bildirimle tanıtımın durumu ortak kontroldeki sınır durumlardandır.
 - **Çıktı**: Onaya sunulmuş bir benimseme dürtmesi.
 
@@ -172,7 +172,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Bir tema gerçek bir kalıp mı, yoksa tek bir yüksek ses mi? Harekete geçmeden önce asgari bir sayı iste.
 - **Durum ve tekrar güvenliği**: İşlenen geri bildirim kimliklerini tut; aynı kaydı asla iki kez yönlendirme.
 - **Durma ve çıkış**: Yeni geri bildirim yoksa atla. Hassas veya hukuki şikâyetleri ve KVKK başvurusu niteliğindeki talepleri insana ilet.
-- **Mevzuat kontrolü**: Birebir alıntılar iç kullanım içindir; müşterinin adıyla veya tanınabilir biçimde reklamda ya da sitede kullanmak izin ister (`references/kvkk.md`; teyit: "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep"). Görüşme ve çağrı kayıtlarının kullanımı teyit listesinde ("Görüşme ve çağrı kayıtları"). Sağlık gibi özel nitelikli veri içeren geri bildirimi pazarlama girdisine aktarma.
+- **Mevzuat kontrolü**: Birebir alıntılar iç kullanım içindir; müşterinin adıyla veya tanınabilir biçimde reklamda ya da sitede kullanmak izin ister (`references/kvkk.md`; teyit: "Müşteri adı, fotoğrafı ve yorumunun reklamda kullanılmasında hukuki sebep"). Görüşme ve çağrı kaydında kısa bir "kayıt alınmaktadır" anonsu tek başına aydınlatma sayılmaz ve rızasız kayıt ceza hukukunda da suçtur (`references/kvkk.md` bölüm 15); araştırma kayıtlarının hukuki sebebi ve saklama süresi teyit listesinde ("Görüşme ve çağrı kayıtları"). Sağlık gibi özel nitelikli veri içeren geri bildirimi pazarlama girdisine aktarma.
 - **Türkiye notu**: Kaynaklar: Şikayetvar, pazaryeri yorumları ve soru-cevapları, Google Yorumları, App Store / Google Play, Ekşi Sözlük, WhatsApp destek konuşmaları (`pazarlama:musteri-arastirmasi` → `references/kaynak-rehberleri.md`). Şikâyet platformları şikâyeti yayımlamadan önce işletmeye cevap süresi tanır; bu döngüden çıkan şikâyetleri bekletme (`references/reklam-ve-etkileyici.md`).
 - **Çıktı**: Yönlendirilmiş eylemler ve pazarlama için bir dil ve içgörü özeti.
 
@@ -193,7 +193,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Kullanıcı ücretli teklifin karşılık bulacağı kadar aktive mi, yoksa önce daha fazla değer görmesi mi gerekiyor?
 - **Durum ve tekrar güvenliği**: Deneme başına gönderilen dürtmeleri tut; sıklığa uy; dönüşenleri çıkar.
 - **Durma ve çıkış**: Harekete geçilecek aşamada deneme yoksa atla. Tek bir deneme kullanıcısına aşırı ileti gönderme.
-- **Mevzuat kontrolü**: Henüz satın alma yapmamış deneme kullanıcısına giden kullanım ipucu sınır durumdur (ortak kontrol); ücretli pakete geçiş çağrısı, indirim veya teklif içeren ileti ticari iletidir. Onayı olmayana uygulama içi mesaj göster. Denemenin otomatik olarak ücretliye dönmesi ve cayma konusu `references/tuketici-ve-abonelik.md` ve teyit listesinde ("Deneme süreleri ve cayma istisnası").
+- **Mevzuat kontrolü**: Henüz satın alma yapmamış deneme kullanıcısına giden kullanım ipucu sınır durumdur (ortak kontrol); ücretli pakete geçiş çağrısı, indirim veya teklif içeren ileti ticari iletidir. Onayı olmayana uygulama içi mesaj göster. Kart bilgisi alıp otomatik ücretli aboneliğe geçiren kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; dönüşüm iletilerinde de aboneliğin başladığını açıkça söyleyen dil kullan (`references/tuketici-ve-abonelik.md` bölüm 12). Cayma istisnasında onayın biçimi teyit listesinde ("Deneme süreleri ve cayma istisnası").
 - **Türkiye notu**: Bitişe yakın hatırlatmada KDV dâhil TL tutarı ve otomatik yenileme bilgisini açık yaz. Mobil uygulamada deneme ve abonelik App Store / Google Play üzerinden yönetilir (`pazarlama:odeme-duvari`).
 - **Çıktı**: Onaya sunulmuş, aşamaya uygun deneme dürtmeleri.
 
@@ -228,7 +228,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Durum ve tekrar güvenliği**: Süren testi ve sonuçlanan testlerin günlüğünü `acik_isler` içinde tut; aynı sayfada çakışan bir test başlatma.
 - **Durma ve çıkış**: Test sürüyorsa bekle. **Dönüşümü artırıp ziyaretçi başına geliri düşüren veya iadeleri ya da kaybı artıran bir varyantı yayına alma.**
 - **Mevzuat kontrolü**: Fiyatlar tüm vergiler dâhil TL gösterilir; üstü çizili fiyat ve indirim gösterimi önceki fiyat kuralına uyar (`references/indirim-ve-fiyat.md`).
-- **Türkiye notu**: Ziyaretçilere rastgele farklı fiyat gösteren testler teyit listesindedir ("Rastgele fiyat testleri"). Hukukçu teyidine kadar bu döngü paket yapısını, metni, düzeni, yıllık/aylık sunumu ve taksit gösterimini test eder; aynı paket için farklı kişilere farklı fiyat göstermez. Enflasyon döneminde bir zammın ardından gelen dönüşüm düşüşünü test sonucu sanma.
+- **Türkiye notu**: Test grubuna atama çerez, cihaz, konum veya üyelik geçmişi gibi kişisel verilere dayanıyorsa kişiselleştirilmiş fiyat kuralı uygulanır ve bu bilgi güncel fiyatla aynı alanda gösterilir (`references/indirim-ve-fiyat.md` bölüm 8); hiç kişisel veri kullanmayan tamamen rastgele atamanın durumu teyit listesindedir ("Rastgele fiyat testleri"). Hukukçu teyidine kadar bu döngü paket yapısını, metni, düzeni, yıllık/aylık sunumu ve taksit gösterimini test eder; aynı paket için farklı kişilere farklı fiyat göstermez. Enflasyon döneminde bir zammın ardından gelen dönüşüm düşüşünü test sonucu sanma.
 - **Çıktı**: Bir test sonucu ve sonraki hipotez.
 
 ### Ödeme duvarı iyileştirme döngüsü
@@ -261,7 +261,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Hesap, üst satışın ilişkiyi bozmayacağı kadar sağlıklı mı? Risk altındaki hesaba üst satış yapma; o kayıp sinyali döngüsünün işidir.
 - **Durum ve tekrar güvenliği**: Hesap başına üst satış temaslarını tut; sıklığa uy.
 - **Durma ve çıkış**: Genişlemeye hazır hesap yoksa atla. Stratejik hesapları insana yönlendir.
-- **Mevzuat kontrolü**: Çapraz satış teklifi ve yükseltme e-postası ticari iletidir: bireysel müşteride İYS onayı, kurumsal müşteride tacir/esnaf dayanağı ve İYS kaydı. Kullanım sınırı bildirimi gibi bir bilgilendirme iletisine teklif ekleme. Yükseltme ve yenileme koşulları `references/tuketici-ve-abonelik.md`; kurumsal aboneliklere uygulanması teyit listesinde ("Tüketici mevzuatının kurumsal (B2B) aboneliklere uygulanması").
+- **Mevzuat kontrolü**: Çapraz satış teklifi ve yükseltme e-postası ticari iletidir: bireysel müşteride İYS onayı, kurumsal müşteride tacir/esnaf dayanağı ve İYS kaydı. Kullanım sınırı bildirimi gibi bir bilgilendirme iletisine teklif ekleme. Yükseltme ve yenileme koşulları `references/tuketici-ve-abonelik.md`; işi için abonelik alan şirket, şahıs işletmesi veya serbest meslek sahibi kural olarak tüketici sayılmaz (`references/tuketici-ve-abonelik.md` bölüm 15); hem iş hem kişisel kullanım gibi karma durumlar teyit listesinde ("Tüketici mevzuatının kurumsal (B2B) aboneliklere uygulanması").
 - **Türkiye notu**: Kur ve enflasyon nedeniyle yenilemede fiyat artışı varsa onu üst satışla aynı iletide birleştirme; önce fiyat değişikliğini açıkça bildir (`pazarlama:fiyatlandirma`).
 - **Çıktı**: Hazırlanmış hareketleriyle öncelikli bir genişleme listesi.
 
@@ -278,7 +278,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Başarısızlık istemsiz mi (kart sorunu), yoksa bilinçli bir iptal mi? Ayrılmayı seçen birine hatırlatma gönderme.
 - **Durum ve tekrar güvenliği**: Hesap başına kurtarma aşamasını `sayaclar` içinde tut; yeniden deneme takvimine uy; ödeme alınınca dur.
 - **Durma ve çıkış**: Son denemeden sonra politikaya göre insana ilet veya hesabı devre dışı bırak; sonsuza kadar dönme.
-- **Mevzuat kontrolü**: Ödeme hatırlatması bilgilendirme iletisidir; içine indirim kodu, ürün önerisi veya tanıtım eklenirse ticari iletiye dönebilir (`references/iys-ticari-ileti.md`). "Planını düşür" gibi alternatif paket önerisinin türü netleşmediği için hatırlatma yalnız kart güncellemeye odaklanır. Erişimi kesme, ek süre ve iptal koşulları `references/tuketici-ve-abonelik.md`'ye uyar. Şablonları bir kez insan onaylar; döngü onaylı şablonlarla kendi başına çalışır.
+- **Mevzuat kontrolü**: Ödeme hatırlatması bilgilendirme iletisidir; içine indirim kodu, ürün önerisi veya tanıtım eklenirse ticari iletiye dönebilir (`references/iys-ticari-ileti.md`). Tahsilat ve borç hatırlatmasında hiçbir mal veya hizmet özendirilemez; "Planını düşür" gibi başka paket önermek özendirmedir ve onay gerektirir (`references/iys-ticari-ileti.md` bölüm 5). Bu yüzden hatırlatma yalnız borç, tutar ve kart güncellemeye odaklanır. Erişimi kesme, ek süre ve iptal koşulları `references/tuketici-ve-abonelik.md`'ye uyar. Şablonları bir kez insan onaylar; döngü onaylı şablonlarla kendi başına çalışır.
 - **Türkiye notu**: Ret nedenlerini Türkiye'ye göre sınıfla (limit yetersiz, internet alışverişine kapalı kart, 3D Secure, sanal kart); limit yetersizliğinde yeniden denemeyi ekstre ve maaş dönemlerinden sonraya kaydır (`pazarlama:abone-kaybi` → `references/basarisiz-odeme-kurtarma.md`). iyzico, PayTR ve uygulama mağazası aboneliklerinde yeniden deneme altyapının kendi kurallarına bağlıdır.
 - **Çıktı**: Etkin bir kurtarma kuyruğu ve kurtarma durumu.
 
@@ -299,7 +299,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Gerçekten mutlu bir an mı, yoksa herhangi bir olay mı? Kötü zamanlanmış istek iyi niyeti aşındırır.
 - **Durum ve tekrar güvenliği**: Bekleme süresine uy: aynı kullanıcıdan pencere içinde asla iki kez isteme.
 - **Durma ve çıkış**: Mutlu anda kimse yoksa atla.
-- **Mevzuat kontrolü**: Tavsiye ve yorum isteği iletisi ile tavsiye edenin verdiği arkadaşa sistemin gönderdiği davet sınır durumlardır (ortak kontrol); güvenli yol uygulama içi istek veya onaylı alıcılar. Ödüllü tavsiyede paylaşımın ödüllü olduğu belirtilir; yorum karşılığı teşvik ("Gerçek yorumlar için teşvik") ve çok seviyeli ödül ("Çok seviyeli tavsiye ve nakde çevrilebilir bakiye") teyit listesinde. Kura veya yarışma kurgusu `references/cekilis-ve-kampanya.md`'ye bakar.
+- **Mevzuat kontrolü**: Tavsiye ve yorum isteği iletisi ile tavsiye edenin verdiği arkadaşa sistemin gönderdiği davet sınır durumlardır (ortak kontrol); güvenli yol uygulama içi istek veya onaylı alıcılar. Ödüllü tavsiyede paylaşımın ödüllü olduğu belirtilir. Teşviki olumlu yoruma veya yüksek puana bağlamak kurallara aykırılık riski taşır, yorumu yalnız satın alanlar yapabilir (`references/reklam-ve-etkileyici.md` bölüm 11). Katılım için ödeme isteyen ve alt seviyelerden pay dağıtan kurgular piramit satış riskidir (`references/cekilis-ve-kampanya.md` bölüm 12). Koşulsuz yorum teşviki ("Gerçek yorumlar için teşvik") ve bedelsiz çok seviyeli ödül ile nakde çevrilebilir bakiye ("Çok seviyeli tavsiye ve nakde çevrilebilir bakiye") teyit listesinde. Kura veya yarışma kurgusu `references/cekilis-ve-kampanya.md`'ye bakar.
 - **Türkiye notu**: Mutlu an örnekleri: e-ticarette teslimattan sonra olumlu değerlendirme, SaaS'ta ilk ayın kilometre taşı, mobil uygulamada bir seri. Paylaşım bağlantısının WhatsApp'ta düzgün önizleme verdiğini kontrol et. Uygulama ayrıntısı: `pazarlama:tavsiye-programi` → `references/turkiye-uygulamasi.md`.
 - **Çıktı**: Onaya sunulmuş, zamanı iyi seçilmiş bir tavsiye isteği.
 
@@ -389,7 +389,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: En üstteki fikir mevcut trafikle gerçekten test edilebilir mi, yoksa ICE puanı şişirilmiş mi?
 - **Durum ve tekrar güvenliği**: Gelen hipotezleri kuyrukla karşılaştırıp tekrarları ayıkla; canlı testleri `acik_isler` içinde tut.
 - **Durma ve çıkış**: Kuyruk dolu ve bir test sürüyorsa yalnız yeni fikirleri kaydet. `pazarlama:ab-testi`'nin işini tekrarlama.
-- **Mevzuat kontrolü**: Fiyat ve indirim içeren hipotezler fiyat sayfası deney döngüsündeki kısıta tabidir; deney araçlarının çerez kategorisi teyit listesinde ("Deney ve ürün analitiği araçlarının çerez kategorisi").
+- **Mevzuat kontrolü**: Fiyat ve indirim içeren hipotezler fiyat sayfası deney döngüsündeki kısıta tabidir; Kurul kararları kesinlikle gerekli olmayan analitik çerezler için de açık rıza istediğinden deney ve analitik araçlarını kullanıcı "Kabul et" demeden çalıştırma (`references/kvkk.md` bölüm 6); araç türlerine özgü kategori teyit listesinde ("Deney ve ürün analitiği araçlarının çerez kategorisi").
 - **Türkiye notu**: Trafiği düşük sitelerde testlerin çoğu anlamlılığa haftalarca ulaşmaz; sıralamada test edilebilirliğe ağırlık ver (`pazarlama:ab-testi` → `references/orneklem-rehberi.md`, `references/turkiye-senaryolari.md`). Testi bayram veya Efsane Cuma haftasında başlatma ya da bitirme.
 - **Çıktı**: Güncellenmiş, sıralı bir kuyruk (asıl kayıt `pazarlama:ab-testi`'dedir).
 
@@ -440,7 +440,7 @@ SMS ve WhatsApp ayrıntısı: `pazarlama:sms-ve-whatsapp` → `references/onay-v
 - **Öz kontrol**: Gerçekten bozuk mu, yoksa beklenen bir değişiklik mi? Bilinen sağlam bir temel çizgiyle karşılaştır.
 - **Durum ve tekrar güvenliği**: Açık takip sorunlarını tut; yeniden açmak yerine güncelle.
 - **Durma ve çıkış**: Bütün takip sağlıklıysa "temiz" diye kaydet. **Bozuk bir gelir veya dönüşüm olayını hemen insana ilet**: düzeltilene kadar ona bağlı bütün döngüler kördür.
-- **Mevzuat kontrolü**: Takip etiketlerinin çerez tercihine uyduğunu da kontrol et: onay gerektiren çerezler onay verilmeden çalışmamalı (`references/kvkk.md`); reklam piksellerinin durumu teyit listesinde ("Reklam pikselleri ve benzeri teknolojiler").
+- **Mevzuat kontrolü**: Takip etiketlerinin çerez tercihine uyduğunu da kontrol et: onay gerektiren çerezler onay verilmeden çalışmamalı (`references/kvkk.md`); reklam pikselleri reklam çerezleriyle aynı rıza kapsamında tutulur ve kullanıcı kabul etmeden çalışmaz (`references/kvkk.md` bölüm 14); sunucu tarafı dönüşüm araçlarına özgü Kurul tutumu teyit listesinde ("Reklam pikselleri ve benzeri teknolojiler").
 - **Türkiye notu**: Türk e-ticaret altyapılarının hazır entegrasyonları ile elle eklenen etiketler aynı olayı iki kez sayabilir; altyapıya özgü kontroller `pazarlama:donusum-takibi` → `references/e-ticaret-altyapilari.md`. Pazaryeri satışları site analitiğinde görünmez; ayrı bir kaynak olarak raporla. GA4 ile CRM veya altyapı paneli arasındaki farklar için `pazarlama:donusum-takibi` → `references/rakam-farklari.md`.
 - **Çıktı**: Öncelikli düzeltmeleriyle bir takip doğrulama raporu.
 

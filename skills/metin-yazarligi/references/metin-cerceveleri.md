@@ -308,7 +308,7 @@ Kurumsal alıcının kaygılarını karşılar. Güvenlik bölümündeki her ifa
 7. Aciliyetli CTA (yalnız gerçek bir bitiş tarihi varsa)
 ```
 
-Product Hunt lansmanları, teknoloji basınına (Webrazzi, Egirisim gibi) duyurular ve yeni sürümler için uygundur. Lansmana özel indirimde indirim kuralları geçerlidir: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` (hukuki tavsiye değildir).
+Product Hunt lansmanları, teknoloji basınına (Webrazzi, Egirisim gibi) duyurular ve yeni sürümler için uygundur. Lansmana özel indirimde indirim kuralları geçerlidir: daha önce hiç satılmamış bir ürün için üstü çizili "liste fiyatı" gösterilmez, çünkü uygulanmış bir önceki fiyat yoktur; süreli lansman fiyatında süre ve stok yazılır ve süre bitince gerçekten uygulanır: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 9 (hukuki tavsiye değildir).
 
 ---
 
