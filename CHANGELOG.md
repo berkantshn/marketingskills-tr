@@ -12,6 +12,7 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ### Değiştirilenler
 - Diğer 54 skill'deki mevzuat notları araştırmayla eşitlendi: artık çözülmüş konulardaki "doğrulanmadı" cümleleri kısa özet ve referans bölümüne yönlendirmeyle değiştirildi; yeni bulgularla çelişen öneriler (önceden seçili plan, kartlı denemeye "ücretsiz deneme" demek, "en çok davet eden kazanır" yarışması, sağlık hizmeti reklam metni vb.) düzeltildi.
+- `yapay-zeka-seo` (1.1.0): karşılaştırma ve liste stratejisi Türkiye'ye göre yeniden yazıldı; rakip adı ve logosu geçmeyen anonim karşılaştırma, kategori seçim rehberleri ve bağımsız kaynaklarda kazanılmış yer esas alındı (yeni `references/turkiye-karsilastirma-stratejisi.md`).
 
 ### Düzeltilenler
 - `pazarlama-mevzuati`: 6502 md. 48/5'in iptal edildiği bilgisi yanlıştı (iptal edilen md. 47/A ve 48/6-d); mali müşavirlerde reklam yasağı kalkmamış, md. 45'e taşınmış; İYS onay kuralındaki "satın alma" ifadeleri yönetmelikteki "temin" ifadesine göre düzeltildi; ticari ileti kayıtlarının saklama süresindeki 3 yıl / 10 yıl farkı yazıldı.

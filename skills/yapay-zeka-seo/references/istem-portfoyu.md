@@ -34,6 +34,8 @@ Anahtar kelime listesini mekanik olarak soruya çevirme. "ön muhasebe programı
 
 Aileleri iş değerine göre ağırlıklandır. Bir tanım sorusundaki kaynak gösterilme nadiren bir şey satar; SKILL.md'deki denetim adımındaki gelir süzgecine bak.
 
+**Rakip adı iç izlemede serbesttir.** İstem portföyü yayımlanmaz; "[sen] mi [rakip] mi", "[rakip] alternatifi" gibi istemler rakip adlarıyla kurulur, çalıştırılır ve raporlanır. Kısıt yayımlanan içerikle ilgilidir: bu istemlerde kaybettiğin bir konuyu düzeltirken Türkiye'deki kitleye yayımlanan içerikte rakip adı geçmez; düzeltme kategori rehberi, kendi fiyat ve özellik sayfaların ve üçüncü taraf kaynaklarla yapılır ([turkiye-karsilastirma-stratejisi.md](turkiye-karsilastirma-stratejisi.md)).
+
 **Türkçe varyant kuralları** (gerçek kullanımdan):
 - **Karaktersiz yazım:** Her önemli çekirdek istemin bir karaktersiz varyantını ekle ("güvenilir mi" → "guvenilir mi", "şikayet" → "sikayet"). Sayfaya karaktersiz yazım koyma; bu yalnız istem testi içindir.
 - **Ekli biçimler aynı niyettir:** "kargo takip", "kargom nerede", "kargomu takip etmek istiyorum" tek bir çekirdek istemdir. Hepsini ayrı ayrı izleme; ifade duyarlılığını ölçmek istiyorsan varyant olarak ekle.
@@ -77,7 +79,7 @@ Kaybettiğin konular için:
 1. **Rakipler kazandığında motorun gösterdiği kaynakları aç.** Sayfayı, alan adını, sayfa türünü ve hangi rakibi andığını kaydet. 20-30 istemden sonra aynı sayfalar ve alan adları tekrar eder (Türkçe istemlerde çoğu zaman pazaryeri listeleri, Şikayetvar, haber siteleri ve karşılaştırma blogları).
 2. **Kazanması gereken bir sayfan zaten var mı kontrol et.** Varsa, yenisini yazmadan önce neden çıkmadığını bul (yanlış niyet, eskimiş, cevap gömülü, kazanan sayfadaki kanıt veya karşılaştırma eksik). Aynı konuda iki zayıf sayfa, düzeltilmiş tek sayfadan kötüdür.
 3. **Bir şeyi yeniden yazmadan önce teknik katmanı ele** (dizine alma, tarayıcı erişimi, iç bağlantılar; bkz. [ajan-hazirligi.md](ajan-hazirligi.md)).
-4. **Düzeltmeye karar ver:** yeni bir sayfa, daha iyi bir mevcut sayfa, güncellenmiş bilgiler veya üçüncü taraf kaynaklar (yer almadığın karşılaştırma sayfaları ve tartışmalar).
+4. **Düzeltmeye karar ver:** yeni bir sayfa, daha iyi bir mevcut sayfa, güncellenmiş bilgiler veya üçüncü taraf kaynaklar (yer almadığın karşılaştırma sayfaları ve tartışmalar; kazanılmış yer serbest, ücretli yerleşim "Reklam" ibaresi ister). Kazanan sayfa rakip adlı bir karşılaştırmaysa Türkiye'deki kitle için kendi karşılığın anonim karşılaştırma veya kategori rehberidir.
 5. **Değişiklikler tarandıktan sonra aynı portföyü yeniden çalıştır**, aynı istemler ve motorlarla; konu bazında karşılaştır.
 
 *Konu açığı yöntemi, orijinal paketin aktardığına göre Jam'in yapay zekâ araması denetiminden (Ekim 2026) uyarlandı.*
