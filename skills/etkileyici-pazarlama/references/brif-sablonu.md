@@ -52,9 +52,9 @@ Kopyala, köşeli parantezleri doldur. Bir sayfayı geçmesin.
 ## 5. Reklam etiketi (zorunlu)
 - Açıklamanın EN BAŞINDA, diğer etiketlerden önce: "Reklam" veya "Tanıtım" + [marka adı]
 - Videoda da ilk saniyelerde ekranda okunur biçimde (güvenli yol); içerik birden çok hikâye karesine yayılıyorsa her karede
-- Platformun ücretli ortaklık / ticari içerik etiketi açık, [marka hesabı] etiketli
+- Platformun ücretli ortaklık / ticari içerik etiketi açık, [marka hesabı] etiketli (ek olarak; metindeki "Reklam" veya "Tanıtım" ibaresinin yerine geçmez)
 - Yalnız sesli içerikte: yayının başında, tanıtımdan önce sözlü olarak
-- "#işbirliği" tek başına yeterli sayılmaz
+- "#işbirliği", "#sponsor" gibi etiketler tek başına yetmez; ancak "Reklam" veya "Tanıtım" ibaresinin yanında kullanılabilir
 
 ## 6. Söylenmeyecekler
 - [Ürünün yapmadığı bir şey: ör. "kalıcı sonuç", "garanti"]

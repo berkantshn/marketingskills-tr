@@ -94,6 +94,7 @@ Sayı ve süre içeren her başlık gerçek ve kanıtlanabilir olmalı; reklamda
 - Düğme metni yalnız eylemi değil, değeri de anlatıyor mu?
   - Zayıf: "Gönder", "Kaydol", "Daha fazla bilgi"
   - Güçlü: "Ücretsiz denemeyi başlat", "Raporumu gönder", "Fiyatları gör", "Teklifimi hazırla"
+  - "Ücretsiz deneme" ifadesini yalnız kart bilgisi istemeyen veya süre sonunda kendiliğinden ücretli aboneliğe geçmeyen denemede kullan (aşağıda "Türkiye'de yasal çerçeve" → "Ücretsiz deneme")
 - E-ticarette "Sepete ekle" düğmesi fiyat, taksit bilgisi ve beden/renk seçimiyle aynı bakışta görünüyor mu?
 
 **CTA hiyerarşisi:**
@@ -264,11 +265,13 @@ Dönüşüm önerisi verirken en sık takılınan noktalar aşağıda. Her biri 
 - **Yorumlar ve puanlar:** Yalnız satın alanların yorumları; olumsuzlar da yayınlanır; satın alması doğrulanmamış yorum reklamda kullanılmaz. → `references/reklam-ve-etkileyici.md`
 - **Yasal hakkı avantaj gibi sunma:** Cayma ve iptal hakkını "bize özel güvence" diye pazarlama. → `references/reklam-ve-etkileyici.md`
 - **Satıcı bilgileri:** Kendi sitesinden satış yapan satıcının ünvan, adres ve iletişim bilgilerini ana sayfadan ulaşılan bir "İletişim" alanında göstermesi gerekir. → `references/pazaryeri-ve-vergi.md`
-- **ETBİS kaydı:** Kayıt ve bildirim yükümlülüğünün ayrıntıları doğrulanmadı; sitede nasıl gösterileceğini kesin söyleme. ETBİS portalı (https://etbis.ticaret.gov.tr) karekod uygulamasının sonlandırıldığını duyurmuş; eski "ETBİS karekodu" rozetini güven işareti olarak önerme. → `references/teyit-gerekenler.md`
+- **ETBİS kaydı:** Kendi sitesinde veya uygulamasında satış yapanlar faaliyete başlamadan önce e-Devlet üzerinden ücretsiz kaydolur ve ek bilgileri mevzuattaki süre içinde bildirir; Ticaret Bakanlığına göre yalnız yurt içi pazaryerlerinde veya yalnız sosyal medyada satanların kayıt yükümlülüğü yok. Kaydı yapmamanın idari para cezası var ama uygulanacak tutar resmî kaynaklarda çelişiyor; kesin rakam verme. ETBİS portalı (https://etbis.ticaret.gov.tr) karekod uygulamasının sonlandırıldığını duyurmuş; eski "ETBİS karekodu" rozetini güven işareti olarak önerme. → `references/pazaryeri-ve-vergi.md` bölüm 7
 - **Formda kişisel veri ve onaylar:** Yalnız amaç için gerekli alanları iste; aydınlatma metni ayrı bağlantı, açık rıza gerekiyorsa ayrı ve boş kutu; ticari ileti onayı ayrı, işaretsiz ve satın almaya bağlanmamış bir kutu. → `references/kvkk.md`, `references/iys-ticari-ileti.md`
-- **Çerez bandı:** Reklam ve davranışsal reklam çerezleri rızadan önce çalışmaz; "Reddet" seçeneği "Kabul et" kadar görünür olmalı. Çerez bandında yapılacak dönüşüm testleri bu dengeyi bozamaz. → `references/kvkk.md`
-- **Kişiselleştirilmiş fiyat:** Ziyaretçinin davranışına göre farklı fiyat gösteriyorsan bunu belirtmen gerekir. → `references/reklam-ve-etkileyici.md`
-- **Çekilişle ödül:** Form doldurana veya alışveriş yapana kurayla ödül veriyorsan izin gerekebilir. → `references/cekilis-ve-kampanya.md`
+- **Çerez bandı:** Reklam ve davranışsal reklam çerezleri rızadan önce çalışmaz; analitik çerezlerde KVKK Çerez Rehberi ile Kişisel Verileri Koruma Kurulu kararları çelişiyor, güvenli yol onları da rızadan sonra çalıştırmak; "Reddet" seçeneği "Kabul et" kadar görünür olmalı. Çerez bandında yapılacak dönüşüm testleri bu dengeyi bozamaz. → `references/kvkk.md`
+- **Kişiselleştirilmiş fiyat:** Ziyaretçinin davranışına göre farklı fiyat gösteriyorsan bunu belirtmen gerekir. → `references/reklam-ve-etkileyici.md`, `references/indirim-ve-fiyat.md` bölüm 8
+- **Önceden seçili ücretli ekler:** Ödeme adımında sigorta, destek paketi, üyelik veya bağış kutusu önceden seçili gelmez; esas bedel dışındaki her ilave bedel için açık onay ayrıca alınır, "hayır" seçeneği "evet" kadar görünür ve tarafsız olur. Reklam Kurulu önceden seçili üyelik ve ek paket kutularını cezalandırdı. → `references/tuketici-ve-abonelik.md` bölüm 13
+- **"Ücretsiz deneme":** Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren kurguya "ücretsiz deneme" denmez; Reklam Kurulu bunu yanıltıcı buldu. Böyle bir kurguda "İlk ay ücretsiz, sonra aylık şu kadar TL, istediğin an iptal" gibi aboneliğin başladığını açıkça söyleyen dil kullan; plan seçimi önceden işaretli gelmesin. → `references/tuketici-ve-abonelik.md` bölüm 12
+- **Çekilişle ödül:** Form doldurana veya alışveriş yapana kurayla ödül veriyorsan, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerekir; nakit, altın veya döviz ödül verilemez. → `references/cekilis-ve-kampanya.md`
 
 ---
 
@@ -295,7 +298,7 @@ Deney önerirken şu alanlarda test düşün:
 6. E-ticaretse: hangi ödeme yöntemlerini sunuyorsun, hangi altyapıyla? Ücretsiz kargo eşiğin ve iade koşulların ne?
 7. Marka sesi sen mi, siz mi?
 
-Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu yurt dışında çalışır: çerez onayı ve yurt dışı aktarım açısından `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`) dosyasına bak, form alanlarındaki girdileri kayıtta maskele. Hukuki tavsiye değildir. Ölçüm kurulumu için `pazarlama:analitik`.
+Isı haritası ve oturum kaydı araçları kişisel veri toplayabilir ve çoğu yurt dışında çalışır; yurt dışındaki sunucuya veri göndermek yurt dışına aktarımdır. Bu araçların çerez kategorisi için doğrudan resmî tutum yok; güvenli yol onları kullanıcı "Kabul et" demeden çalıştırmamak (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 6 ve 7). Form alanlarındaki girdileri kayıtta maskele. Hukuki tavsiye değildir. Ölçüm kurulumu için `pazarlama:analitik`.
 
 ---
 

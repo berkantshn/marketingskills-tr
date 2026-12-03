@@ -102,7 +102,7 @@ Açıklamadaki reklam iletişim adresini arayıp başka ne sattığını gör; p
 ## Mevzuat ve sektör uyarısı
 
 - **Düzenlenmiş konular:** Kripto varlık, şans oyunları ve bahis, sağlık ve finans konularında Türkiye'de reklam ciddi biçimde kısıtlıdır. Bu kanallarda reklam vermeden veya bu ürünleri tanıtmadan önce `pazarlama:pazarlama-mevzuati` skill'ine bak ve hukukçuya danış (hukuki tavsiye değildir). Lisanssız bahis gibi yasa dışı faaliyetler için reklam planlama.
-- **Telegram Ads'te ödeme:** Telegram'ın sayfası reklam bedelinin bir kripto varlıkla ödendiğini söylüyor ([Telegram Ads](https://ads.telegram.org/), İngilizce). Türkiye'deki bir işletmenin bu yolla ödeme yapmasının hukuki ve muhasebe tarafı bu çalışmada doğrulanmadı; ödeme yapmadan önce mali müşavirine ve hukukçuna sor.
+- **Telegram Ads'te ödeme:** Telegram'ın sayfası reklam bedelinin bir kripto varlıkla ödendiğini söylüyor ([Telegram Ads](https://ads.telegram.org/), İngilizce). Türkiye'de Merkez Bankası yönetmeliği kripto varlıkların ödemelerde doğrudan veya dolaylı kullanılmasını yasaklıyor; reklam bedelini kriptoyla ödemek bu yasağa takılma riski taşır. Güvenli yol bedeli banka veya kartla, belge karşılığı ödemek. Yasağın yurt dışındaki alıcıya yapılan ödemede nasıl uygulanacağı ve vergi belgesi hâlâ açık (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 13, `references/teyit-gerekenler.md`); ödeme yapmadan önce mali müşavirine ve hukukçuna sor.
 - **Doğrudan anlaşmalarda belge:** Kanal yöneticisine yapılan ödemenin belgesi ve vergisi için [sozlesme-ve-odeme.md](sozlesme-ve-odeme.md).
 
 ## Araçlar

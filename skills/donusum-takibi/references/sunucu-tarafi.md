@@ -14,7 +14,7 @@ Sunucu tarafı takip dönüşümü dinler ve platformlara tarayıcı yerine bir 
 Değiştiremedikleri de var:
 
 - **Onay reddi kurtarılmaz ve kurtarılmamalıdır.** Çerez bandında takibi reddeden ziyaretçi takip dışı kalır. Sunucu tarafı verinin nasıl taşındığını değiştirir, toplamaya izin olup olmadığını değil. Sunucudan gönderirken de ziyaretçinin onay durumunu siparişle veya lead'le birlikte sakla ve reklam onayı yoksa reklam platformlarına gönderme.
-- **KVKK yükü azalmaz.** Sunucudan giden karma e-posta ve telefon da kişisel veridir ve araçların çoğu yurt dışında çalışır; aracın veriyi nerede tuttuğu yurt dışı aktarım sorusunu doğrudan etkiler. Kısa çerçeve SKILL.md'de, ayrıntı `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` içinde (hukuki tavsiye değildir).
+- **KVKK yükü azalmaz.** Sunucudan giden karma e-posta ve telefon da kişisel veridir ve araçların çoğu yurt dışında çalışır; veriyi yurt dışındaki bir araca veya platforma göndermek (orada depolamak dâhil) yurt dışına aktarımdır ve kendi dayanağını ister (`references/kvkk.md` bölüm 7 ve 14). Kısa çerçeve SKILL.md'de, ayrıntı `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` içinde (hukuki tavsiye değildir).
 
 ## Daha az önemli olduğu durumlar
 

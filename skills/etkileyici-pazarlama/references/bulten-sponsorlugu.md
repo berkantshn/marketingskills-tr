@@ -17,7 +17,7 @@ Bülteni kimin okuduğuna ve önceki sponsorların ne aldığına göre değerle
 
 Sponsorluk pazar yerleri (orijinal paket örnek olarak Passionfroot, Paved ve beehiiv'in reklam ağını anıyor; global) bülten bulmayı ve yer ayırtmayı hızlandırır. Türkçe bültenleri ne kadar kapsadıklarını kendi sayfalarından kontrol et. Yukarıdaki denetim soruları yine geçerlidir.
 
-**Listenin izinli olup olmadığını sor.** Tanıtım içeren e-posta Türkiye'de ticari elektronik ileti kurallarına tabi olabilir ve e-postada onay ve İYS yükümlülüğü gönderendedir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Başkasının bülteninde reklamı yer alan sponsorun bu konuda bir sorumluluğu olup olmadığı mevzuat skill'inde ele alınmıyor. Senin adın da iletide geçtiği için yayıncıya listenin nasıl toplandığını ve onayların kayıtlı olup olmadığını sor; emin olamazsan hukukçuna danış.
+**Listenin izinli olup olmadığını sor.** Tanıtım içeren e-posta Türkiye'de ticari elektronik ileti kurallarına tabidir ve e-postada onay ve İYS yükümlülüğü gönderendedir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; hukuki tavsiye değildir). Başkasının bülteninde reklamı yer alan sponsorun, bülten sahibinin onaysız gönderiminden ayrıca sorumlu tutulup tutulamayacağı hâlâ açık (`references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"); en yakın ipuçları: başkası adına yapılan iletide kimin adına yapıldığı belirtilir ve iletinin içeriği alıcının verdiği onaya uygun olmalıdır (`references/iys-ticari-ileti.md` bölüm 7). Senin adın da iletide geçtiği için yayıncıya listenin nasıl toplandığını ve onayların kayıtlı olup olmadığını sor; emin olamazsan hukukçuna danış.
 
 ## Yeniden yer almadan önce geçmiş sonuçları oku
 
@@ -58,7 +58,7 @@ Türkçe metin İngilizceden genelde daha uzun kelimelerle akar; kelime sınır�
 - **Listeye uy.** Bir yazılımcı bülteni, ana sayfan başka bir şeyle açılsa bile yazılımcı açısını ve kanıtını alır.
 - **Yalnız arkasında durabileceğin iddiaları kullan.** Onaylı iddialar ve kanıtlardan bir liste tut, oradan seç.
 - **Bültenin sesine uy.** Birçok yazar sponsor metnini kendi sesiyle yeniden yazar ve bu sürümler genelde daha iyi çalışır. Konuşma noktalarını, zorunlu satırları (teklif, link, reklam ibaresi) ve geri kalanını yeniden yazma iznini gönder. Hitabı bültenin diline göre seç (sen/siz).
-- **Reklam olduğunu belirt.** Yerleşimin reklam olduğu açıkça anlaşılmalı ve editoryal içerikten ayrılmalı; örtülü reklam her mecrada yasaktır. Güvenli yol, yerleşimin başında "Reklam" veya "Tanıtım" ibaresi ve marka adıdır (SKILL.md, **Reklam etiketi ve mevzuat**; hukuki tavsiye değildir). "Sunar" veya "katkılarıyla" gibi ifadelerin tek başına yeterli olup olmadığı belirsizdir.
+- **Reklam olduğunu belirt.** Yerleşimin reklam olduğu açıkça anlaşılmalı ve editoryal içerikten ayrılmalı; örtülü reklam her mecrada yasaktır. Güvenli yol, yerleşimin başında "Reklam" veya "Tanıtım" ibaresi ve marka adıdır (SKILL.md, **Reklam etiketi ve mevzuat**; hukuki tavsiye değildir). "Sunar" veya "katkılarıyla" gibi ifadelerin tek başına yeterli olup olmadığı ve bülten sahibinin etkileyici etiket kurallarına tabi olup olmadığı belirsizdir (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Reklam açıklama yükümlülüğünün sınırları"); belirsizlikte "Reklam" ibaresini seç.
 
 Metnin kendisi için `pazarlama:metin-yazarligi`, taslağı sıkılaştırmak için `pazarlama:metin-duzeltme`.
 

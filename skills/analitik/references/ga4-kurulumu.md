@@ -388,6 +388,6 @@ Google'ın politikaları, kişiyi tanımlayabilecek verinin Analytics'e gönderi
 
 ### Kitle aktarımı
 
-GA4'te oluşturulan kitleler Google Ads'te yeniden pazarlama ve hariç tutma için kullanılabilir. Bu kitleler reklam kişiselleştirme (`ad_personalization`) onayına bağlıdır; onay vermeyen ziyaretçiler kitleye katkı vermez. Onay kurulumu: [gtm-kurulumu.md](gtm-kurulumu.md) → "Onay yönetimi".
+GA4'te oluşturulan kitleler Google Ads'te yeniden pazarlama ve hariç tutma için kullanılabilir. Bu kitleler reklam kişiselleştirme (`ad_personalization`) onayına bağlıdır; onay vermeyen ziyaretçiler kitleye katkı vermez. Onay kurulumu: [gtm-kurulumu.md](gtm-kurulumu.md) → "Onay yönetimi". Bu kitlelerle yapılan yeniden pazarlama hedefli reklamdır: mevzuat, reklamın hangi ölçütlerle gösterildiğine ve bunun nasıl değiştirilebileceğine dair kolay erişilebilir bilgi istiyor ve platformda reklam veren işletme bu bilgilendirmeden kendisinin sorumlu olduğunu varsaymalı. Platformun "Bu reklamı neden görüyorum?" aracının yeterli olup olmadığı hâlâ açık; güvenli yol hedefleme ölçütlerini ve platformun reklam tercihleri sayfasının bağlantısını gizlilik ve çerez metninde de göstermek (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 9; hukuki tavsiye değildir).
 
 Dönüşümlerin Google Ads'e doğru aktarılması, gelişmiş dönüşümler ve sunucu tarafı ölçüm için `pazarlama:donusum-takibi`.

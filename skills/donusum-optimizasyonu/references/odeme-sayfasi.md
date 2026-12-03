@@ -125,7 +125,7 @@ Genel form ilkeleri için [formlar.md](formlar.md). Ödeme sayfasına özgü nok
 
 ### Fatura
 - "Bireysel" ve "Kurumsal" seçimi. Kurumsal alanları (firma ünvanı, vergi dairesi, vergi numarası) yalnız "Kurumsal" seçilince göster.
-- T.C. kimlik numarasını yalnız gerçekten gerekiyorsa ve nedenini yazarak iste ("Faturan için gerekli"); ne zaman zorunlu olduğunu ve e-Arşiv / e-Fatura ayrımını mali müşavirine sor. Kişisel veriyi amaçla sınırlı tutma ilkesi için `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`), e-belge eşikleri için `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+- T.C. kimlik numarasını yalnız gerçekten gerekiyorsa ve nedenini yazarak iste ("Faturan için gerekli"); ne zaman zorunlu olduğunu ve e-Arşiv / e-Fatura ayrımını mali müşavirine sor. Kişisel veriyi amaçla sınırlı tutma ilkesi için `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`), e-Fatura ve e-Arşiv eşikleri için `references/pazaryeri-ve-vergi.md` bölüm 8. Hukuki tavsiye değildir.
 - Vergi numarası alanında sayı klavyesi aç ve hane sayısını yazarken denetle.
 
 ## Güven işaretleri
@@ -136,7 +136,7 @@ Logolarla dolu bir alt bilgi (footer), gerçek ve doğrulanabilir bilgilerin yer
 - **İade ve değişim:** Kısa ve sade bir özet ("Beden olmadıysa değiştir, iade kodunu hesabından al") ve tam koşullara bağlantı. İade süresini ve iade kargosunun kimden olduğunu yazarken mevzuattan aktar, kendin uydurma: `references/tuketici-ve-abonelik.md`. Cayma hakkını "bize özel iade garantisi" gibi sunma (`references/reklam-ve-etkileyici.md`). Mevzuatın üstünde bir iade kolaylığı sunuyorsan bunu ayrı ve açık yaz.
 - **Güvenli ödeme:** Ödeme altyapısının logosu, 3D Secure ve kart bilgisinin senin sunucunda tutulmadığı bilgisi (doğruysa). Doğrulayamadığın teknik iddiaları ("%100 güvenli", belirli bir şifreleme düzeyi) yazma.
 - **Yorumlar ve puan:** Yalnız satın alanların yorumları; olumsuzlar da görünür (`references/reklam-ve-etkileyici.md`). Pazaryeri mağaza puanını veya Google Yorumları puanını gösteriyorsan güncel değeri ve kaynağını yaz.
-- **ETBİS:** E-ticaret yapanların ETBİS kaydı ve bildirim yükümlülüğünün ayrıntıları bu pakette doğrulanmadı (`references/teyit-gerekenler.md`; resmî portal: https://etbis.ticaret.gov.tr). Portaldaki duyuruya göre ETBİS karekod uygulaması sonlandırılmış; eski karekod rozetini güven işareti diye önerme.
+- **ETBİS:** Kendi sitesinde veya uygulamasında satış yapanlar faaliyete başlamadan önce e-Devlet üzerinden ücretsiz kaydolur; yalnız yurt içi pazaryerlerinde veya yalnız sosyal medyada satanların kayıt yükümlülüğü yok. Ceza tutarı resmî kaynaklarda çelişiyor (`references/pazaryeri-ve-vergi.md` bölüm 7, `references/teyit-gerekenler.md`; resmî portal: https://etbis.ticaret.gov.tr). Portaldaki duyuruya göre ETBİS karekod uygulaması sonlandırılmış; eski karekod rozetini güven işareti diye önerme.
 - **Kargo ve teslim:** Kargo firması, tahmini teslim süresi, sipariş takibi bağlantısı.
 - **Fiziksel varlık:** Mağaza, showroom veya üretim yeri varsa adresi ve fotoğrafı; Google İşletme Profili bağlantısı.
 
@@ -208,4 +208,4 @@ Bu adımlar deney konusu değildir: onay kutusunu kaldırmak, önceden işaretle
 - Tarayıcı tarafı ve sunucu tarafı ölçüm birlikte kullanılıyorsa aynı siparişin iki kez sayılmasını önle.
 - Çerez onayı vermeyen ziyaretçiler tarayıcı tarafı ölçümde görünmeyebilir; adımlar arası oranlar bu yüzden kayabilir. Onay ve ölçüm ilişkisi: `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`). Hukuki tavsiye değildir.
 
-Kurulum ayrıntısı için `pazarlama:donusum-takibi` ve `pazarlama:analitik`. Terk edilen sepet hatırlatmaları için `pazarlama:eposta-akislari` ve `pazarlama:sms-ve-whatsapp`; sepet hatırlatmasının bilgilendirme mi ticari ileti mi sayılacağı teyit bekliyor (`references/teyit-gerekenler.md`), doğrulanana kadar yalnız onayı olan alıcıya gönder.
+Kurulum ayrıntısı için `pazarlama:donusum-takibi` ve `pazarlama:analitik`. Terk edilen sepet hatırlatmaları için `pazarlama:eposta-akislari` ve `pazarlama:sms-ve-whatsapp`; sepet hatırlatmasının türü hâlâ resmî olarak açıklanmadı; henüz satın alma olmadığı ve amacı satışı tamamlatmak olduğu için tanıtım niteliği ağır basar (`references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md`), yalnız onayı olan alıcıya gönder.
