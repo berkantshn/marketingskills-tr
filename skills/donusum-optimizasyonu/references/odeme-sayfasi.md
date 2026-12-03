@@ -157,15 +157,16 @@ Genel toplam (KDV dâhil): 1.249,90 TL
 
 [ ] Ön Bilgilendirme Formu'nu ve Mesafeli Satış Sözleşmesi'ni okudum, onaylıyorum.
 
-[ ] Kampanya ve yeniliklerden e-posta ve SMS ile haberdar olmak istiyorum.
-    (İsteğe bağlı. İstediğin zaman vazgeçebilirsin.)
+Kampanya ve yeniliklerden haberdar olmak istersen (isteğe bağlı, istediğin zaman vazgeçebilirsin):
+[ ] E-posta ile
+[ ] SMS ile
 
 Kişisel verilerinin nasıl işlendiğini Aydınlatma Metni'nde bulabilirsin.
 
 [Siparişi onayla ve öde]
 ```
 
-- **Ticari ileti onayı** kendi kutusudur: önceden işaretli olamaz ve satın alma bu onaya bağlanamaz (`references/iys-ticari-ileti.md`).
+- **Ticari ileti onayı** kendi kutusudur: önceden işaretli olamaz ve satın alma bu onaya bağlanamaz (`references/iys-ticari-ileti.md`). İYS onayları kanal bazında (arama, mesaj, e-posta) tuttuğu için kanalları ayrı kutularla almak kaydı netleştirir. Kurum da farklı amaçlar (ör. sipariş bildirimi ve kampanya) için tek onay yerine ayrı seçim istiyor (`references/kvkk.md` bölüm 3).
 - **KVKK aydınlatması** ayrı bir bağlantıdır; açık rıza gerekiyorsa ayrı ve boş bir kutuyla alınır, aydınlatmayla tek kutuda birleştirilmez (`references/kvkk.md`).
 - Onay kutularının ve düğmenin tam metnini, işletmene göre hukukçuna kontrol ettir.
 
