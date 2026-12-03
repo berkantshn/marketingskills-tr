@@ -121,7 +121,7 @@ Potansiyel müşteri formu, işletmenin kişisel veri topladığı yerdir. Kısa
 - **Aydınlatma metni** formun altında ayrı bir bağlantı olarak durur. Açık rıza gerekiyorsa ayrı ve boş başlayan bir kutuyla alınır; "Aydınlatma metnini okudum, onaylıyorum" diye tek kutuda birleştirme. → `references/kvkk.md`
 - **Ticari ileti onayı** (kampanya e-postası, SMS, arama) kendi kutusudur: önceden işaretli olamaz ve teklif, içerik veya hizmet bu onaya bağlanamaz. Bülten formu da bir ticari ileti onayı toplama formudur; onay metni formda açıkça yazmalı. → `references/iys-ticari-ileti.md`
 - **"Spam yok" sözü gerçek olmalı.** "Bilgilerini kimseyle paylaşmayız" gibi bir cümle aydınlatma metninle çelişmemeli; veriyi bir CRM veya e-posta aracına aktarıyorsan bu cümle yanlış olabilir.
-- **Form doldurana çekiliş:** "Formu doldur, çekilişe katıl" kurgusu izne tabi olabilir. → `references/cekilis-ve-kampanya.md`
+- **Form doldurana çekiliş:** "Formu doldur, çekilişe katıl" kurgusu, katılım ücretsiz olsa da kazananı kura belirliyorsa kural olarak Milli Piyango İdaresi iznine tabidir; nakit ödül verilemez. Daha güvenli yol: şartı sağlayan herkese aynı ödül. → `references/cekilis-ve-kampanya.md` bölüm 1, 4 ve 10
 
 Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati`. Hukuki tavsiye değildir. Onay metinlerinin tam hâlini hukukçuna kontrol ettir.
 
@@ -279,7 +279,7 @@ Düğme metnini sayfanın hitabıyla uyumlu yaz ("Teklifimi al" / "Teklifimi al�
 - Karşılığında ne alınacağı açık
 - Ek soruları indirmeden sonra sormayı düşün
 - Yalnız e-posta ile e-posta + ad arasında test et
-- İçeriğin teslim iletisi ve sonrasında gönderilecek e-postaların bilgilendirme mi ticari ileti mi sayılacağı teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`); doğrulanana kadar sonraki kampanya e-postaları için ayrı onay al
+- İstenen içeriğin tek seferlik teslim iletisi bilgilendirme kapsamına girmeye elverişli ama içine tanıtım eklenemez; teslimden sonra ürün tanıtan besleme (nurture) e-postaları ticari iletidir ve onay ister (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5). İçeriği onay verilmeden de ver; sonraki kampanya e-postaları için ayrı, işaretsiz onay kutusu kullan
 - İçeriğin kendisi için `pazarlama:lead-miknatisi`
 
 ### İletişim formu
@@ -305,7 +305,7 @@ Düğme metnini sayfanın hitabıyla uyumlu yaz ("Teklifimi al" / "Teklifimi al�
 - İlerleme çubuğu şart
 - Ekran başına tek soru
 - Yanıta göre atlama mantığı
-- Tamamlama için teşvik düşün; teşvik kurayla dağıtılacaksa izin gerekebilir (`pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`). Hukuki tavsiye değildir.
+- Tamamlama için teşvik düşün; teşvik kurayla dağıtılacaksa kural olarak çekiliş izni gerekir, katılanların hepsine verilen küçük bir teşvik daha güvenlidir (`pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`). Hukuki tavsiye değildir.
 
 ---
 

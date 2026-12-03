@@ -317,7 +317,7 @@ Meta tarafındaki kurulum, Conversions API ve çift sayımın önlenmesi için `
 
 ### Önce yasal çerçeve
 
-Reklam ve davranışsal reklam çerezleri açık rıza ister ve rıza çerezden önce alınır. Birinci taraf analitik çerezleri için KVKK Çerez Rehberi'nin bağlayıcı olmayan, koşullu bir görüşü vardır; veri Google'a gittiği için GA4'ü de onaydan sonra tam ölçümle çalıştırmak temkinli varsayılandır. Reklam pikselleri Rehber'in kapsamı dışındadır; güvenli yol, onları reklam çerezleriyle aynı rızaya bağlamaktır. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md`. Bu bilgiler hukuki tavsiye değildir.
+Reklam ve davranışsal reklam çerezleri açık rıza ister ve rıza çerezden önce alınır. Birinci taraf analitik çerezleri için KVKK Çerez Rehberi'nin bağlayıcı olmayan, koşullu bir görüşü vardır; Kişisel Verileri Koruma Kurulu kararları ise analitik dâhil kesinlikle gerekli olmayan çerezlerde önceden açık rıza istiyor. Bu çelişki ve verinin Google'a gitmesi nedeniyle GA4'ü de onaydan sonra tam ölçümle çalıştırmak temkinli varsayılandır. Reklam pikselleri Rehber'in kapsamı dışındadır; güvenli yol, onları reklam çerezleriyle aynı rızaya bağlamaktır. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md`. Bu bilgiler hukuki tavsiye değildir.
 
 ### Consent Mode (onay modu) kodu
 

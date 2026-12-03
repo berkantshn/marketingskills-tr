@@ -64,7 +64,7 @@ ilişkin aydınlatma metinleri: [bağlantı A] · [bağlantı B]
 
 ### Kurgu C: Bir şirket toplar, diğerine aktarır
 
-Formu bir şirket işletir, toplanan veriyi ortağa verir. En çok soru doğuran kurgudur: aktarımın hukuki sebebi, aydınlatmada alıcının belirtilmesi, iki şirketin rolü (her biri ayrı veri sorumlusu mu, biri diğeri adına veri işleyen mi), saklama ve silme sorumluluğu. Ortaklar arası aktarım mevzuat skill'inde açık soru (`references/teyit-gerekenler.md` → "Veri paylaşımı ve veri sorumlusu rolleri (ortak kampanya, topluluk platformları)"); bu kurguyu seçmeden önce hukukçuna danış. Ortak yurt dışındaysa yurt dışı aktarım kuralları da gündeme gelir.
+Formu bir şirket işletir, toplanan veriyi ortağa verir. En çok soru doğuran kurgudur: aktarımın hukuki sebebi, aydınlatmada alıcının belirtilmesi, iki şirketin rolü (her biri ayrı veri sorumlusu mu, biri diğeri adına veri işleyen mi), saklama ve silme sorumluluğu. Netleşenler: listeyi ortağa vermek açık rıza veya Kanundaki başka bir şart gerektiren bir aktarımdır, aydınlatmada alıcı ve amaç yazılır; rolü sözleşmedeki etiket değil, işlemeye fiilen kimin karar verdiği belirler; listeyi alan ortak ilk iletişimde kendi aydınlatmasını yapar (`references/kvkk.md` bölüm 13). Ortak kampanyada meşru menfaatin aktarım için yetip yetmeyeceği hâlâ açık (`references/teyit-gerekenler.md` → "Veri paylaşımı ve veri sorumlusu rolleri (ortak kampanya, topluluk platformları)"); bu kurguyu seçmeden önce hukukçuna danış. Ortak yurt dışındaysa yurt dışı aktarım kuralları da uygulanır.
 
 Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (aydınlatma, açık rıza, hukuki sebepler, yurt dışı aktarım) ve `references/iys-ticari-ileti.md` (onay, İYS, kanal bazında onay) (hukuki tavsiye değildir).
 
@@ -72,8 +72,8 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (aydınlatma,
 
 ## Ortak webinar ve etkinlik
 
-- **Kayıt platformu:** Webinar araçlarının çoğu yurt dışında barındırılır; kayıt verisi yurt dışına gidebilir. Aracın veri işleme belgesini kontrol et ve aydınlatma metnine yaz.
-- **Hatırlatma ve kayıt sonrası e-postalar:** "Webinar yarın 14.00'te" gibi kayda bağlı hatırlatmalar ile webinardan sonra gönderilen ürün tanıtımı farklı değerlendirilebilir. Tanıtım içeren iletiler için onay arandığını varsay. Ayrıntı: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
+- **Kayıt platformu:** Webinar araçlarının çoğu yurt dışında barındırılır; kayıt verisini böyle bir araçta toplamak yurt dışına aktarımdır (`references/kvkk.md` bölüm 7). Aracın veri işleme belgesini kontrol et, aktarımın dayanağını kur ve aydınlatma metnine yaz.
+- **Hatırlatma ve kayıt sonrası e-postalar:** Kayıt onayı, katılım bağlantısı, "Webinar yarın 14.00'te" gibi hatırlatmalar ve kayıt (replay) bağlantısı, kişinin kendi talebine bağlı işlevsel bildirimler olarak onaysız gönderilmeye elverişlidir; ama içlerine başka ürün veya etkinlik tanıtımı eklenemez. Webinardan sonra gönderilen satış ve tanıtım iletileri onay gerektirir. Ücretsiz etkinliğin bu istisnaya girdiğine dair Bakanlık açıklaması yok. Ayrıntı: `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 - **Kayıt ve görüntü:** Webinar kaydını yayımlayacaksan katılımcıların görüntü ve sesine dikkat et; konuşmacılarla kayıt ve yeniden kullanım iznini yazılı olarak al (`references/telif-ve-marka.md`).
 - **Takvim:** Bayram arifelerinden, uzun tatillerden ve kitlenin yoğun dönemlerinden (ör. mali müşavirler için beyanname dönemleri, e-ticarette Efsane Cuma haftası) kaçın; en uygun gün ve saati kendi kitlenle sına.
 
@@ -85,8 +85,9 @@ Etkinliğin planlanması ve tanıtımı için `pazarlama:etkinlikler`.
 
 - Kurayla ödül dağıtılan kampanya, katılım ücretsiz olsa da kural olarak çekiliş izni gerektirir; izin alınmadan kampanyanın tanıtımı da yapılamaz.
 - Önceden ilan edilen şartı taşıyan herkese ödül vermek ("ilk 500 kayda ortak indirim kodu") veya kazananı önceden ilan edilen ölçütlerle seçmek farklı değerlendirilir.
-- İki şirketin birlikte düzenlediği çekilişte başvuruyu kimin yapacağı, duyurulardaki zorunlu ibarelerin kimin adına yazılacağı ve sorumluluğun paylaşımı mevzuat skill'inde ayrıca ele alınmadı; başvurudan önce netleştir ve anlaşmaya yaz.
-- Etkileyici üzerinden yapılan ortak çekilişte etkileyicinin reklam açıklaması da gerekir.
+- Ticari işbirliğine dayanan ortak çekiliş mümkündür; ajans kendi adına başvuramaz, başvuru ve teminat düzenleyici adına olur. Ortaklardan hangisinin başvuracağı, duyurulardaki zorunlu ibarelerin kimin adına yazılacağı ve sorumluluğun paylaşımı hâlâ teyit bekliyor; güvenli yol başvuruyu ve teminatı tek bir düzenleyicinin üstlenmesi, ortaklığın katılım koşullarında açıkça yazılması ve ortaklar arasında yazılı sözleşme.
+- Çekilişte nakit, altın veya döviz ödül verilemez; hediye çeki gibi ödüllerin durumu açık, düşünülüyorsa başvuruda İdareye sor.
+- Etkileyici üzerinden yapılan ortak çekilişte etkileyicinin paylaşımında da "Reklam" veya "Tanıtım" ibaresi gerekir.
 
 Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` ve `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
@@ -109,9 +110,9 @@ Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.m
 - Ortağın marka kullanım kılavuzuna uy: logonun hangi sürümü, renk, boşluk, yanında hangi ifade.
 - Ortağın adını kendi markandan öne çıkarma; "resmî ortağı", "onaylı" gibi ifadeleri yalnız ortak bunu kabul ettiyse kullan.
 - Ortaklık bittiğinde logoyu ve ortak sayfaları kaldır veya güncelle.
-- Ortaklık olmadan yalnız "X ile uyumlu" demek dürüst kullanım sınırında kalabilir; logo kullanımı ve "X muadili" gibi ifadeler mevzuat skill'inde açık soru olarak duruyor.
+- Ortaklık olmadan yalnız "X ile uyumlu" demek dürüst kullanım sınırında kalabilir. "X muadili" gibi ürünü bir markanın taklidi veya eşdeğeri olarak sunan ifadeler reklam mevzuatına takılma riski taşır; kullanma. Entegrasyon sayfası ve logo duvarı için somut sınır hâlâ açık soru.
 
-Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` ve `references/teyit-gerekenler.md` ("Telif ve marka hakları (FSEK/SMK)") (hukuki tavsiye değildir).
+Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` bölüm 14 ve `references/teyit-gerekenler.md` ("Telif ve marka hakları (FSEK/SMK)") (hukuki tavsiye değildir).
 
 ---
 

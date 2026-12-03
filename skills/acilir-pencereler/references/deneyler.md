@@ -90,7 +90,7 @@ Bu sınırların kaynağı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.
 - Gezilen sayfalara göre içerik (kategoriye göre teklif)
 - Aşamalı profilleme (zamanla biraz daha fazla bilgi isteme)
 
-Ziyaretçiye davranışına göre farklı indirim oranı göstermek kişiselleştirilmiş fiyat sayılabilir; bunu belirtme kuralı için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Ziyaretçiye davranışına veya başka kişisel verisine göre farklı indirim oranı göstermek kişiselleştirilmiş fiyattır ve bunun belirtilmesi gerekir; Reklam Kurulu seçilmiş müşterilere bu bilgiyi vermeden özel indirim sunan bir kampanyayı cezalandırdı. Herkese aynı uygulanan, belirli bir kişi veya grubu hedeflemeyen genel indirim bu kurala girmez: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 8, `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 **Kitle hedefleme**
 - Yeni ve geri dönen ziyaretçi mesajı

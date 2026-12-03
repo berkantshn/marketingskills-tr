@@ -192,7 +192,7 @@ Hepsinin ayrıntısı ve kaynağı `pazarlama:pazarlama-mevzuati` skill'indedir;
 **Lead paylaşımı (KVKK ve İYS).** Ortak e-kitap, rapor veya webinar formunda toplanan kişisel veriyi ortağa vermek bir veri aktarımıdır. Temkinli kurgu:
 
 - Formdaki aydınlatma metninde iki şirketi, verinin hangi amaçla ve kime aktarılacağını açıkça yaz. Aydınlatma ile açık rıza ayrı ayrı yapılır.
-- Aktarımın hangi hukuki sebebe dayanacağını ve iki şirketin rolünü (her biri ayrı veri sorumlusu mu, biri diğeri adına mı işliyor) baştan belirle; emin değilsen hukukçuna sor.
+- Aktarım açık rıza veya Kanunda sayılan başka bir şart gerektirir; Kurul, veriyi ilk amacından farklı olarak başka bir şirketin reklamı için kullanmayı cezalandırdı. İki şirketin rolünü (her biri ayrı veri sorumlusu mu, biri diğeri adına mı işliyor) sözleşmedeki etiket değil, işlemeye fiilen kimin karar verdiği belirler; baştan belirle. Ortak kampanyada meşru menfaatin aktarım için yetip yetmeyeceği hâlâ açık; emin değilsen hukukçuna sor (`references/kvkk.md` bölüm 13).
 - Ticari ileti onayını **her şirket için ayrı** ve önceden işaretlenmemiş kutularla al; İYS onayları gönderen şirket ve kanal bazında tutulur. Bir şirkete verilen onayla ortağı tanıtım gönderemez.
 - En temiz yol: Her ortak kendi kayıt sayfasıyla kendi lead'ini toplar, liste el değiştirmez.
 
@@ -200,13 +200,13 @@ Ayrıntı: `references/kvkk.md` (aydınlatma, açık rıza, hukuki sebepler, yur
 
 **Bülten takası ve ortak e-posta.** Ortağın tanıtımını kendi listene göndermek, senin adına bir ticari iletidir; listen bunun için onaylı olmalı ve ret yolu iletide bulunmalı. Başkasının bülteninde sponsor olmanın sorumluluğu mevzuat skill'inde açık soru olarak duruyor (`references/teyit-gerekenler.md`, "Mesaj türü sınır durumları").
 
-**Ortak çekiliş.** Kurayla hediye dağıtılan ortak kampanya çekiliş izni gerektirebilir; izin alınmadan tanıtımı da yapılamaz. İki şirketin birlikte düzenlediği çekilişte başvuruyu kimin yapacağı ve sorumluluğun nasıl paylaşılacağı mevzuat skill'inde ayrıca ele alınmadı; başvurudan önce netleştir. Ayrıntı: `references/cekilis-ve-kampanya.md`.
+**Ortak çekiliş.** Kurayla hediye dağıtılan ortak kampanya, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; izin alınmadan tanıtımı da yapılamaz ve nakit, altın veya döviz ödül verilemez. Ticari işbirliğine dayanan ortak çekiliş mümkündür; ajans kendi adına başvuramaz, başvuru ve teminat düzenleyici adına olur. Ortaklardan hangisinin başvuracağı ve sorumluluğun nasıl paylaşılacağı hâlâ teyit bekliyor; güvenli yol başvuruyu ve teminatı tek bir düzenleyicinin üstlenmesi, ortaklığın katılım koşullarında açıkça yazılması ve ortaklar arasında yazılı sözleşme. Ayrıntı: `references/cekilis-ve-kampanya.md` bölüm 1, 10 ve 11.
 
 **Ortak markalı reklam ve içerik.** Reklam veren, ajans ve mecra reklam kurallarına birlikte uymakla yükümlüdür; ortak reklamda iki marka da sorumluluk taşıyabilir. Karşılık verilerek yayımlanan tanıtım içeriği (ortağın blogunda ücretli yazı, sponsorlu bülten, etkileyiciyle ortak kampanya) reklam olduğu anlaşılacak biçimde yayımlanır. Ayrıntı: `references/reklam-ve-etkileyici.md` (örtülü reklam, etkileyiciler, ortak sorumluluk).
 
 **Ortağın logosu ve markası.** Ortağın logosunu "birlikte daha iyi" sayfasında, ortak görselde veya sunumda kullanmak için yazılı izin al ve marka kullanım kılavuzuna uy. Ortaklık bittiğinde logoyu kaldır. Ayrıntı: `references/telif-ve-marka.md`.
 
-**Komisyon ve ödemeler.** Bayi ve satış ortaklarına ödenen komisyon ve ücretlerde vergi ve belge konusu mevzuat skill'inde açık soru olarak duruyor (`references/teyit-gerekenler.md`, "Bireylere yapılan ödemelerde vergi ve belge"); mali müşavirine danış.
+**Komisyon ve ödemeler.** Bayi ve satış ortaklarına ödenen komisyon ve ücretlerde vergi kesintisi ve belge (serbest meslek makbuzu, gider pusulası, içerik üreticisi istisnası gibi) alıcının vergi durumuna göre değişir (`references/pazaryeri-ve-vergi.md` bölüm 13 ve 14). Ortaklık (affiliate) komisyonunun hangi gelir türüne girdiği hâlâ açık soru (`references/teyit-gerekenler.md`, "Bireylere yapılan ödemelerde vergi ve belge"); ödemeden önce alıcının vereceği belgeyi yazılı netleştir ve mali müşavirine danış.
 
 ---
 

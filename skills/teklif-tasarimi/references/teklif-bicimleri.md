@@ -154,7 +154,7 @@ Satış görüşmesiyle şirketlere satıyorsun; yıllık sözleşme değeri (AC
 - **Satın alma süreci teklifin parçasıdır**: ödeme şartları, fatura vadesi, bilgi güvenliği değerlendirmesi, çerçeve sözleşme ve KVKK soruları (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir) teklifin parçasıdır; katı şartlar iş kaybettirir
 - **Pilot teklifler bilinçli alıcıyı dönüştürür**: "30 günlük ücretli pilot, sonunda devam kararı" karar riskini azaltır
 - **Müşteri başarı yöneticisi teklifin parçasıdır**: alıcılar satış sonrası ilişkiyi tutarlı biçimde teklifin değerine sayar
-- **Fiyatın para birimi**: Türkiye'deki müşteriyle dövizli veya dövize endeksli sözleşme kurmanın sınırları ayrı bir konudur (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`; hukuki tavsiye değildir)
+- **Fiyatın para birimi**: Türkiye'de üretilen yazılım veya hizmet, Türkiye'de yerleşik müşteriye (şirket dâhil) kural olarak TL bedelle satılır; döviz cinsinden veya dövize endeksli bedel ancak yurt dışında üretilen yazılım gibi sayılı istisnalarda mümkündür, yurt dışındaki müşteri bu kurala tabi değildir. Kısmen yurt dışında geliştirilen yazılım gibi sınır durumlar hâlâ teyit listesinde; mali müşavirine danış (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10, `references/teyit-gerekenler.md`; hukuki tavsiye değildir)
 
 ---
 
@@ -199,7 +199,7 @@ Kademeli abonelikle bir araç satıyorsun.
 ### Dikkat edilecekler
 
 - **Paket yapısı teklif kurgusundan önce gelir**: self-servis SaaS'ta paketleme ve değer ölçütü, garanti ve bonuslardan daha çok iş görür. `pazarlama:fiyatlandirma` skill'ini kullan.
-- **Ücretsiz deneme tasarımı teklif tasarımıdır**: süre, kısıtlanan özellikler, kart istenip istenmemesi, otomatik geçiş. Her biri bir teklif kararıdır. Deneme sonunda ücretli geçiş ve fiyat ödeme düğmesinden önce açıkça yazılmalıdır (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir).
+- **Ücretsiz deneme tasarımı teklif tasarımıdır**: süre, kısıtlanan özellikler, kart istenip istenmemesi, otomatik geçiş. Her biri bir teklif kararıdır. Deneme sonunda ücretli geçiş ve fiyat ödeme düğmesinden önce açıkça yazılmalıdır. Kart bilgisi alıp otomatik ücretli aboneliğe geçiren kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; bu kurguda aboneliğin başladığını açıkça söyleyen dil kullan ("İlk ay ücretsiz, sonra aylık … TL") (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12; hukuki tavsiye değildir).
 - **Yıllık peşin ödeme teklif kaldıracıdır**: aynı ürün, farklı taahhüt, aylığa göre indirimli. Bu, daha uzun taahhüde verilen kalıcı bir fiyattır; [saas-ve-uygulama-teklifleri.md](saas-ve-uygulama-teklifleri.md) dosyasının uyardığı müşteri kazanma indirimi değildir. Türkiye'de yıllık plan ayrıca bir "fiyat kilidi" sunar; yıllık tutarı taksitle ödeme seçeneği en büyük engeli (tek seferde büyük tutar) kaldırır. İndirim oranı ve net gelir için `pazarlama:fiyatlandirma`.
 
 SaaS için bu skill tamamlayıcıdır. Önce `pazarlama:fiyatlandirma`'yı oku.

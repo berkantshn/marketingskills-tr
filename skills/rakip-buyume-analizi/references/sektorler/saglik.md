@@ -62,7 +62,7 @@ Bu rehberi hedef bir klinik, muayenehane, ağız ve diş sağlığı merkezi, de
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Sağlık verisi ve izleme:** Sağlık bilgisi KVKK'da özel nitelikli kişisel veri sayılabilir; hasta bilgisinin reklam piksellerine gitmesi ciddi risk taşır. Rakibin izleme kurulumunu kopyalamak ihlal yaratabilir: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` (sağlık verisinin pazarlamada işlenmesi orada ayrıca işlenmiyor; hukukçuya danış).
+- **Sağlık verisi ve izleme:** Sağlık bilgisi KVKK'da özel nitelikli kişisel veridir; pazarlamada yalnız açık rızayla ve sektör mevzuatı izin veriyorsa işlenir, sektör mevzuatı tanıtımı yasaklıyorsa açık rıza da dayanak olmaz. Hasta bilgisinin reklam piksellerine gitmesi ciddi risk taşır; rakibin izleme kurulumunu kopyalamak ihlal yaratabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 11). Sağlık kategorisine dayalı hedefleme ve pikselden sağlık bilgisi çıkarımı hâlâ açık; hukukçuya danış.
 - **Sağlık hizmeti, ilaç ve cihaz reklamı:** Yukarıdaki uyarıya bak. Hangi hizmetin veya ürünün tanıtılabileceği, kime ve hangi dille, ayrı kurallara bağlıdır; reçeteli ilaçların halka tanıtımı ve sağlık beyanları özellikle sınırlıdır.
 - **İddiaların kanıtlanması:** Sağlık iddiaları bilimsel kanıt ister; öncesi-sonrası iddiaları tipik sonuç bağlamı ister: `references/reklam-ve-etkileyici.md`.
 - **Platform politikaları:** Orijinal pakete göre Google'ın sağlık ve ilaç politikası bazı kategoriler (çevrim içi eczaneler, bağımlılık hizmetleri) için sertifika ister; Meta hedeflemeyi ve kişisel sağlık varsayımı içeren ifadeleri ("... ile mi mücadele ediyorsunuz?") kısıtlar. Güncel resmî politika sayfasını kontrol et.

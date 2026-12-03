@@ -2,7 +2,7 @@
 
 Orijinal paketteki WhatsApp referansının Türkiye uyarlaması. Platformla ilgili bilgiler Meta'nın resmî geliştirici belgelerinden alındı ve Kasım 2026'da kontrol edildi; her bilginin yanında kaynağı var (İngilizce). **Meta fiyatları, şablon kurallarını ve limitleri sık değiştirir. Bir müşteriye maliyet söylemeden veya akış kurmadan önce Meta'nın güncel belgesini kontrol et.**
 
-Türk mevzuatı açısından WhatsApp'ın durumu ayrıca belirsiz; aşağıdaki "İzin ve ret" bölümünü atlama.
+Türk mevzuatı açısından WhatsApp tanıtımının da önceden onay gerektirdiği varsayılmalı, ama İYS'deki karşılığı hâlâ belirsiz; aşağıdaki "İzin ve ret" bölümünü atlama.
 
 ## İçindekiler
 - WhatsApp mı, SMS mi?
@@ -91,16 +91,16 @@ Kaynak: https://developers.facebook.com/documentation/business-messaging/whatsap
 
 ### Türkiye'de durum
 
-İYS onayları sesli arama, kısa mesaj ve e-posta kanalları için tutulur. WhatsApp'tan gönderilen tanıtım mesajının hangi kanal onayıyla değerlendirileceği resmî kaynakta netleşmedi. Bu belirsizlik giderilene kadar güvenli yol:
+Mevzuat ticari iletinin gönderildiği araçları açık uçlu sayar; telefon numarasına WhatsApp'tan gönderilen tanıtımın önceden onay kuralı dışında kaldığını söyleyen resmî bir metin yok, metin kuralın uygulanacağı yönünde okunmaya elverişli. İYS ise onayları yalnız sesli arama, kısa mesaj ve e-posta kanalları için tutar; WhatsApp onayının İYS'de hangi kanal onayıyla karşılanacağı ve İYS kontrolünün nasıl yapılacağı hâlâ netleşmedi. Bu belirsizlik giderilene kadar güvenli yol:
 
 1. WhatsApp tanıtım mesajları için **ayrı, açık bir izin** al. İzin metninde işletmenin adı ve "WhatsApp" geçsin; kutu boş başlasın; satın alma veya üyelik bu izne bağlanmasın.
 2. Sipariş ve randevu bilgileri (hizmet) ile kampanyalar (pazarlama) için ayrı kutu kullan.
 3. Ticari iletide aranan unsurları (gönderen kimliği, iletişim bilgisi, kolay ret yolu) WhatsApp şablonuna da koy.
 4. İzin kayıtlarını (zaman, kaynak, gösterilen metin) sakla.
 
-Ayrıntı ve güncel durum: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+Ayrıntı ve güncel durum: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 3 ve `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
 
-**KVKK:** Telefon numarası ve yazışma içeriği kişisel veridir. WhatsApp Business Platform'u ve çoğu çözüm ortağını kullanmak verinin yurt dışında işlenmesi anlamına gelebilir; aydınlatma metninde bunu belirt ve yurt dışı aktarım şartlarını hukukçunla değerlendir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
+**KVKK:** Telefon numarası ve yazışma içeriği kişisel veridir. WhatsApp Business Platform'u ve çoğu çözüm ortağını kullanmak verinin yurt dışında işlenmesi anlamına gelebilir; yurt dışındaki bir sunucuda tutulan veya oradan erişilebilen müşteri verisi kural olarak yurt dışına aktarım sayılır. Aydınlatma metninde bunu belirt ve yurt dışı aktarım şartlarını (ör. standart sözleşme) hukukçunla değerlendir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
 
 **Örnek ödeme sayfası izni (işaretsiz başlar):**
 

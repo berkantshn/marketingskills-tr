@@ -120,7 +120,7 @@ Basamakları önceden yaz ve herkese aynı uygula; keyfî görünen bir yasaklam
 - **Kimi seç:** Zaten başkasına yardım eden, sakin, kuralları benimsemiş ve en az birkaç aydır aktif üyeler.
 - **Ne ver:** Yazılı görev tanımı (hangi işlemleri yapabilir, hangilerini yöneticiye sorar), ortak bir moderatör kanalı, zor durumlar için hazır cevaplar.
 - **Ne verme:** Gereğinden fazla yetki. Gönüllü moderatörün üye listesini dışa aktarma, ödeme bilgisine veya müşteri kayıtlarına erişme yetkisi olmamalı.
-- **Karşılığı:** Tanınma (rozet, özel rol), erken erişim, ürün ekibiyle doğrudan görüşme. Ücret veya ayni karşılık veriliyorsa ve moderatör markayı topluluk dışında da tanıtıyorsa, iş birliğinin anlaşılır olması gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- **Karşılığı:** Tanınma (rozet, özel rol), erken erişim, ürün ekibiyle doğrudan görüşme. Ücret veya ayni karşılık veriliyorsa ve moderatör markayı topluluk dışında da tanıtıyorsa, paylaşımlarında "Reklam" veya "Tanıtım" ibaresiyle iş birliğinin anlaşılır olması gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 ---
 

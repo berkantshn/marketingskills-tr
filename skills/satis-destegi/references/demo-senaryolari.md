@@ -2,7 +2,7 @@
 
 Farklı görüşme türleri için süreli, konuşma metinli ve etkileşim noktalı sahne sahne şablonlar. Konuşma metinleri "siz" hitabıyla yazıldı. Ezberleme; yapıyı içselleştir ve kendi sözlerinle söyle. Selamlamada "Ayşe Hanım", "Murat Bey" doğal ve yaygındır; cinsiyeti addan tahmin etme, emin değilsen adı ve soyadıyla hitap et.
 
-Görüşmeyi kaydetmek veya yapay zekâ not aracıyla yazıya dökmek istiyorsan bunun KVKK boyutu teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"). En azından görüşmenin başında karşı tarafa söyle ve onayını al; hukuki tavsiye değildir.
+Görüşmeyi kaydetmek veya yapay zekâ not aracıyla yazıya dökmek istiyorsan görüşmenin başında karşı tarafa söyle ve onayını al: karşı tarafın rızası olmadan kayıt suç oluşturabilir, "kayıt altına alınmaktadır" demek de tek başına aydınlatma sayılmaz, tam aydınlatma metnine yönlendir. Not aracı yurt dışındaysa bu yurt dışına aktarımdır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 15). Satış koçluğu gibi amaçlarla yapılan kaydın hukuki sebebi hâlâ açık (`references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"); hukuki tavsiye değildir.
 
 ## Keşif görüşmesi
 

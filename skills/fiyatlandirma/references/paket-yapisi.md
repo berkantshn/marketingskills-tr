@@ -96,7 +96,7 @@ Fiyat sayfasında her fiyatın yanına KDV dâhil mi hariç mi olduğunu yaz.
 
 **E-ticaret yazılımı örneği:** Paketleri aylık sipariş sayısına, pazaryeri entegrasyonu sayısına ve e-Fatura/e-Arşiv entegrasyonuna göre ayırmak yaygındır.
 
-**Mobil uygulama örneği:** Genellikle ücretsiz sürüm + tek bir premium abonelik; premium içinde aylık ve yıllık seçenek, bazen ömür boyu erişim. Paket sayısını artırmak yerine dönem seçeneklerini net göster. Uygulama içi yükseltme ekranı için `pazarlama:odeme-duvari`.
+**Mobil uygulama örneği:** Genellikle ücretsiz sürüm + tek bir premium abonelik; premium içinde aylık ve yıllık seçenek, bazen ömür boyu erişim. "Ömür boyu" sunuyorsan kimin ömrü olduğunu ve sınırını (ör. "uygulama yayında kaldığı sürece") teklifte açıkça yaz; sınırsız süre algısı yaratan ifade yanıltıcı sayılabilir: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 16. Paket sayısını artırmak yerine dönem seçeneklerini net göster. Uygulama içi yükseltme ekranı için `pazarlama:odeme-duvari`.
 
 ---
 
@@ -184,7 +184,7 @@ Farklı müşterilerin şunları farklıdır:
 - Deneme sayısı daha düşük
 - Daha nitelikli adaylar
 
-Türkiye'de kartı baştan istemek ayrıca güven sorusu doğurur ("kartımı girersem iptal edebilir miyim?"). Kart istiyorsan deneme bitiş tarihini, sonrasında çekilecek tutarı ve iptal yolunu ödeme düğmesinden önce açıkça yaz. Deneme sonrası ücretli plana geçişte tüketici kuralları ve cayma hakkının denemeye nasıl uygulanacağı için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` (deneme süresi ve cayma istisnası henüz teyit bekliyor: `references/teyit-gerekenler.md`).
+Türkiye'de kartı baştan istemek ayrıca güven sorusu doğurur ("kartımı girersem iptal edebilir miyim?"). Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren bir kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; "deneme" sözü kullanmadan aboneliğin baştan başladığını, ücretsiz dönemin bitiş tarihini, sonrasında çekilecek tutarı ve iptal yolunu ödeme düğmesinden önce açıkça yaz ve plan seçimini önceden işaretli getirme. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12. Cayma hakkının ücretsiz dönemden ücretli döneme geçişte nasıl işleyeceği hâlâ teyit bekliyor (`references/teyit-gerekenler.md`, "Deneme süreleri ve cayma istisnası"). Hukuki tavsiye değildir.
 
 ### Karma yaklaşımlar
 
@@ -211,7 +211,7 @@ Türkiye'de kartı baştan istemek ayrıca güven sorusu doğurur ("kartımı gi
 - Güvenlik ve uyum gereksinimleri varsa
 - Satın alma birimi süreçleri devredeyse
 
-Türkiye'de kurumsal satın almada ayrıca şunlar beklenir: resmî teklif belgesi, e-Fatura, ödeme vadesi (ör. fatura tarihinden itibaren belirli gün sayısı), çok yıllı sözleşmelerde fiyat güncelleme maddesi (ör. TÜFE gibi bir endekse bağlı yıllık güncelleme). Dövize endeksli fiyat düşünüyorsan önce mali müşavir veya hukukçuyla teyit et.
+Türkiye'de kurumsal satın almada ayrıca şunlar beklenir: resmî teklif belgesi, e-Fatura, ödeme vadesi (ör. fatura tarihinden itibaren belirli gün sayısı), çok yıllı sözleşmelerde fiyat güncelleme maddesi (ör. TÜFE gibi bir endekse bağlı yıllık güncelleme). Türkiye'de geliştirilen yazılımı veya SaaS'ı Türkiye'de yerleşik bir şirkete döviz cinsinden veya dövize endeksli bedelle satamazsın; bedel TL olur, istisnalar yurt dışında üretilen yazılım gibi dar durumlardır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10; işine uyan istisna için mali müşavire danış (hukuki tavsiye değildir).
 
 ### Kurumsal paketin öğeleri
 

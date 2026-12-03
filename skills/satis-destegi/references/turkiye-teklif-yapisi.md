@@ -106,8 +106,8 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 
 - **Kalem kalem yaz.** Lisans, kurulum, veri aktarımı, eğitim, donanım, kargo ve yıllık bakım ayrı satırlarda. Satın alma tekliflerini kalem bazında karşılaştırır; tek satırlık "toplam" şüphe uyandırır.
 - **KDV'yi açık yaz.** Kurumsal tekliflerde birim fiyatlar çoğu zaman KDV hariç verilir. Tablonun altına "Fiyatlarımıza KDV dâhil değildir" veya "KDV dâhildir" ibaresini koy, KDV tutarını ve genel toplamı ayrıca göster. KDV dâhil mi hariç mi belirsiz kalan teklif, karşılaştırmada ya pahalı ya da güvenilmez görünür (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md`, "Fiyatlar KDV dâhil").
-- **Alıcı tüketiciyse** (işi için değil kişisel olarak alan birey) fiyat tüm vergiler dâhil TL toplam olarak verilir (`references/indirim-ve-fiyat.md`). Şahıs işletmesi veya serbest meslek sahibinin tüketici sayılıp sayılmayacağı sınır durumdur (`references/teyit-gerekenler.md`, "Tüketici mevzuatının kurumsal (B2B) aboneliklere uygulanması").
-- **KDV oranını tahmin etme.** Ürün ve hizmete göre değişir; oranı mali müşavirinden al (`references/teyit-gerekenler.md`, "KDV oranları ve dijital hizmet vergisi").
+- **Alıcı tüketiciyse** (işi için değil kişisel olarak alan birey) fiyat tüm vergiler dâhil TL toplam olarak verilir (`references/indirim-ve-fiyat.md`). Belirleyici olan alımın amacıdır: işi için alan şirket, şahıs işletmesi veya serbest meslek sahibi kural olarak tüketici sayılmaz (`references/tuketici-ve-abonelik.md` bölüm 15). Hem iş hem kişisel kullanım gibi karma durumlar hâlâ açık (`references/teyit-gerekenler.md`, "Tüketici mevzuatının kurumsal (B2B) aboneliklere uygulanması").
+- **KDV oranını tahmin etme.** Genel oran ve indirimli oranlar mevzuatta belli, ama ürün ve hizmete göre değişir; ürününün hangi listede olduğunu mali müşavirinden al (`references/pazaryeri-ve-vergi.md` bölüm 9).
 - **Para birimi:** Teklifi Türk lirası olarak hazırla. Döviz cinsinden veya dövize endeksli teklif için aşağıdaki "Fiyat güncellemesi ve kur" bölümüne bak.
 - **İndirimi görünür yaz.** Liste fiyatı, indirim ve net fiyat ayrı sütunlarda; indirimin koşulu (yıllık peşin, kullanıcı sayısı, karar tarihi) yanında.
 
@@ -147,14 +147,14 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 
 - **Fiyatın ne zaman ve nasıl güncelleneceğini baştan yaz.** Yıllık veya çok yıllı sözleşmede: güncelleme yalnız yenileme döneminde mi, kaç gün önceden ve hangi yolla bildirilecek? Belirsiz bırakılan güncelleme, yenilemede müşteri kaybıdır. Enflasyonda fiyat güncellemesini duyurmak için `pazarlama:fiyatlandirma` → `references/turkiye-fiyat-pratikleri.md`.
 - **Kur kaygısına öngörülebilirlikle cevap ver:** belirli bir süre sabit TL fiyat, peşin ödemeyle fiyat kilidi, güncellemenin önceden bildirilmesi (itiraz cevabı: [itiraz-kutuphanesi.md](itiraz-kutuphanesi.md), kur riski).
-- **Döviz cinsinden veya dövize endeksli teklif.** Türkiye'de yerleşik kişiler arasındaki sözleşmelerde bedelin döviz cinsinden veya dövize endeksli kararlaştırılması kısıtlı olabilir; istisnaların SaaS, yazılım ve ithal ürünlere nasıl uygulanacağı teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Maliyetin dövize bağlı olsa da teklifi dövizle yazmadan önce mali müşavirine ve hukukçuna danış. Yurt dışındaki müşteriye yapılan tekliflerde durum farklı olabilir; yine teyit et.
+- **Döviz cinsinden veya dövize endeksli teklif.** Türkiye'de yerleşik kişiler (şirketler dâhil) arasındaki sözleşmelerde bedel, sayılı istisnalar dışında döviz cinsinden veya dövize endeksli kararlaştırılamaz. Türkiye'de üretilen yazılım ve SaaS, Türkiye'deki müşteriye TL bedelle satılır; istisna yurt dışında üretilen yazılım ile yurt dışında üretilen donanım ve yazılımın lisans ve hizmet sözleşmeleri gibi sınırlı durumlar içindir. Aykırılıkta sözleşmenin iki tarafına da idari para cezası uygulanır. Yurt dışında yerleşik müşteriyle döviz cinsinden sözleşme yapılabilir (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10). Kısmen yurt dışında geliştirilen yazılım ve uygulama mağazası satışları hâlâ açık (`references/teyit-gerekenler.md`, "Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Maliyetin dövize bağlı olsa da teklifi dövizle yazmadan önce mali müşavirine danış.
 
 ---
 
 ## Fatura ve e-Fatura notu
 
 - **Fatura bilgilerini iste:** müşterinin ticaret unvanı, vergi dairesi, vergi kimlik numarası (şahıs işletmesinde T.C. kimlik numarası), fatura adresi ve faturanın gönderileceği e-posta. Bunları teklifte değil onay aşamasında iste; teklif belgesinde gereksiz kişisel veri dolaşmasın.
-- **e-Fatura mı e-Arşiv mi:** Faturanın hangi türde düzenleneceğini iki tarafın e-belge durumu ve mevzuat belirler; bunu muhasebe ve mali müşavir netleştirir. Teklife yalnız "faturanız [e-Fatura / e-Arşiv] olarak düzenlenecektir" notunu yaz. Gelir İdaresi Başkanlığı'nın e-belge sitesi e-Fatura ve e-Arşiv için mevzuat, kılavuz ve kayıtlı kullanıcılar listesine bağlantı verir: https://ebelge.gib.gov.tr (2026-12-01'de bakıldı). Geçiş eşikleri ve zorunluluklar bu pakette doğrulanmadı (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "e-Fatura ve e-Arşiv zorunlulukları").
+- **e-Fatura mı e-Arşiv mi:** Faturanın hangi türde düzenleneceğini iki tarafın e-belge durumu ve mevzuat belirler; bunu muhasebe ve mali müşavir netleştirir. Teklife yalnız "faturanız [e-Fatura / e-Arşiv] olarak düzenlenecektir" notunu yaz. Gelir İdaresi Başkanlığı'nın e-belge sitesi e-Fatura ve e-Arşiv için mevzuat, kılavuz ve kayıtlı kullanıcılar listesine bağlantı verir: https://ebelge.gib.gov.tr (2026-12-01'de bakıldı). e-Fatura eşikleri (e-ticaret yapanlar için daha düşük eşik dâhil) ve eşik altındakilerin e-Arşiv Fatura zorunluluğu mevzuatta belirlenmiştir; işletmene özgü geçiş tarihini mali müşavirinle netleştir (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 8).
 - **Fatura ile teklif tutarlı olsun.** Kalem adları, KDV gösterimi ve tutarlar teklifle aynı kalırsa satın alma ve mali işler faturayı hızlı onaylar; uyumsuzluk ödemeyi geciktirir.
 - **Muhasebe entegrasyonu** soruluyorsa yalnız gerçekten var olan entegrasyonu yaz. Türkiye'deki CRM ve muhasebe entegrasyonları: `pazarlama:gelir-operasyonlari`.
 
@@ -163,7 +163,7 @@ Mektup dilinde "Sayın" teklif ve resmî yazışmada yerindedir (soğuk e-postad
 ## Onay ve sözleşme
 
 - Teklifin nasıl onaylanacağını yaz: imzalı teklif, sipariş formu, müşterinin satın alma siparişi veya ayrı bir sözleşme. Hangisinin bağlayıcı olacağını ve hangi genel şartların (sözleşme, hizmet seviyesi, gizlilik, veri işleme) uygulanacağını hukukçunla netleştir.
-- Teklifi şirketinin ticaret unvanı ve iletişim bilgileriyle ver. Tacirin ticari mektuplarında ve belgelerinde ticaret unvanı, sicil numarası, işletme merkezi ve (yükümlüyse) tescilli internet sitesi adresi gösterilir; teklif e-postasının ve PDF teklifin bu kapsama girip girmediği açık soru (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "B2B teklif ve iş yazışmalarında ticari hukuk"). Güvenli yol: bu bilgileri teklif şablonunun altına koy; şablonunu bir kez hukukçuna veya mali müşavirine kontrol ettir.
+- Teklifi şirketinin ticaret unvanı ve iletişim bilgileriyle ver. Tacirin ticari mektuplarında ve belgelerinde ticaret unvanı, sicil numarası, işletme merkezi ve (yükümlüyse) tescilli internet sitesi adresi gösterilir; TTK ticari mektubu bir ticari işe ilişkin tüm yazışmalar diye tanımladığı için teklif e-postası ve PDF teklif de ticari mektuptur ve mevzuattaki süre boyunca saklanır (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "B2B teklif ve iş yazışmalarında ticari hukuk"). Bu bilgileri teklif şablonunun altına koy; şablonunu bir kez hukukçuna veya mali müşavirine kontrol ettir.
 - Müşteri kişisel veri işleyeceğin bir hizmet alıyorsa (müşteri listesi, çalışan verisi) veri işleme şartlarını ve yurt dışı aktarım durumunu sözleşme aşamasında konuş (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`).
 - Abonelik ürünlerinde iptal, yenileme ve fesih şartlarını açık yaz. Müşteri tüketici sayılıyorsa abonelik kuralları uygulanır (`references/tuketici-ve-abonelik.md`).
 
@@ -189,7 +189,7 @@ Kamu kurumları kamu ihale mevzuatına göre satın alır. Teklif biçimi, isten
 - [ ] Fiyat tablosu kalem kalem; ara toplam, KDV ve genel toplam ayrı
 - [ ] "KDV dâhil" veya "KDV hariç" ibaresi tablonun altında
 - [ ] Ödeme şekli, vade ve taksit seçenekleri toplam tutarlarıyla yazılı
-- [ ] Fiyat güncellemesi kuralı yazılı; teklif TL cinsinden (döviz ise teyit alındı)
+- [ ] Fiyat güncellemesi kuralı yazılı; teklif TL cinsinden (döviz ise istisnaya girdiği mali müşavirle doğrulandı)
 - [ ] Fatura türü notu var; fatura bilgileri onay aşamasında istenecek
 - [ ] Referanslar ve logolar için izin var
 - [ ] Rakip adı, markası veya logosu yok

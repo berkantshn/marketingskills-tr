@@ -71,7 +71,7 @@ Isındırma ağları yeni kutulara hâlâ yardım eder, ama tek etkileşimi ıs�
 - **Tıklama takibini** gerekmedikçe kapat; gerekiyorsa yalnız özel izleme alan adıyla kullan.
 - **İlk e-posta kısa olsun.** Orijinal paket yaklaşık 80 İngilizce kelimenin altını önerir; Türkçe eklemeli olduğu için aynı içerik daha az kelimeyle yazılır, 50-70 kelimeyi üst sınır say.
 - **Metni çeşitlendir.** Binlerce gönderimde aynı gövde toplu posta gibi görünür. Segmente özel metin ve gerçek kişiselleştirme bunu doğal olarak çözer. Kelime döndürmeyi (spintax) son çare olarak tut; Türkçede ekler yüzünden döndürülmüş cümleler kolayca bozulur.
-- **Kimlik ve ret satırı.** İmzada ticaret unvanı, MERSİS numarası ve iletişim bilgisi; düz metin bir ret satırı ("Bu konu sizin için uygun değilse 'hayır' yazmanız yeterli, bir daha yazmam."). Örnekler: [turkce-sablonlar.md](turkce-sablonlar.md). Mevzuat: [ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md).
+- **Kimlik ve ret satırı.** İmzada ticaret unvanı, MERSİS numarası ve iletişim bilgisi; düz metin bir ret satırı ("Bu konu sizin için uygun değilse 'hayır' yazmanız yeterli, bir daha yazmam.") ve yanında yalnız ret için ayrılmış tek tıklık bir çıkış bağlantısı (cevapla ret tek başına yeterli mi, netleşmedi). Örnekler: [turkce-sablonlar.md](turkce-sablonlar.md). Mevzuat: [ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md).
 
 ## Göndermeden önce doğrula
 

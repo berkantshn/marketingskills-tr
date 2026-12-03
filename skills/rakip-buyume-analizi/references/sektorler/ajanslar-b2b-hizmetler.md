@@ -63,7 +63,7 @@ Bu rehberi işletmelere satış yapan pazarlama, tasarım ve yazılım ajanslar�
 - **Müşteri gizliliği:** Başarı hikâyesi müşterinin iznini ister. Rakibin başarı hikâyesi biçimini kendi müşterinin ayrıntılarıyla, onun onayı olmadan kopyalama. Müşteri adı, logosu ve yorumunun reklamda kullanımı için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md`.
 - **İş ortağı programı kuralları:** Platformların iş ortağı programları rozet ve kademelerin nasıl gösterileceğini belirler; programın güncel kurallarını oku.
 - **Referans ve yorum kuralları:** Reklamda kullanılan yorumların, karşılaştırmalı ve kanıtlanabilir iddiaların kuralları hizmet firmaları için de geçerlidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
-- **Personel ve işe alım:** İş ilanlarında ayrımcı ifadelerden kaçın; aday verisi kişisel veridir (`references/kvkk.md`). İşe yerleştirme hizmeti veren firmalar için ayrı izin şartı olabilir; güncel durumu İŞKUR'dan ve bir hukukçudan teyit et. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
+- **Personel ve işe alım:** İş ilanlarında ayrımcı ifadelerden kaçın; aday verisi kişisel veridir (`references/kvkk.md`). İŞKUR izni olmadan internet dâhil hiçbir araçla iş ve işçi bulmaya aracılık yapılamaz ve izinsiz aracılık yapanların ilanları yayımlanamaz; işe yerleştirme hizmeti veren bir rakibi model almadan önce izin durumunu kontrol et (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17).
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

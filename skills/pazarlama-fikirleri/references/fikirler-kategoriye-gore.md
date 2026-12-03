@@ -145,7 +145,7 @@ ABD şirketlerinin adı geçen örnekler "global örnek"tir; Türkiye'de aynı s
     - Skill: `pazarlama:reklam-yonetimi`
 
 25. **Facebook reklamları** (Facebook Ads): Meta'nın ayrıntılı hedeflemesiyle belirli kitlelere ulaş. Kreatif varyasyonlarını test et, yeniden hedeflemeyi kullan.
-    - Durum: **Türkiye'de uygulanabilir.** Piksel ve dönüşüm API'si kurulumu KVKK'ya bağlıdır (24. fikir).
+    - Durum: **Türkiye'de uygulanabilir.** Piksel ve dönüşüm API'si kurulumu KVKK'ya bağlıdır (24. fikir): güvenli yol, reklam pikselini reklam çerezleriyle aynı rıza kapsamında tutmak ve kullanıcı kabul etmeden çalıştırmamaktır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 14).
     - Skill: `pazarlama:reklam-yonetimi`, `pazarlama:reklam-kreatifi`, `pazarlama:donusum-takibi`
 
 26. **Instagram reklamları** (Instagram Ads): Güçlü görseli olan ürünler için görsel öncelikli reklam. Hikâye ve Reels reklamları dikkat çeker.
@@ -177,7 +177,7 @@ ABD şirketlerinin adı geçen örnekler "global örnek"tir; Türkiye'de aynı s
     - Skill: `pazarlama:reklam-yonetimi`, `pazarlama:video`
 
 33. **Platformlar arası yeniden hedefleme** (Cross-Platform Retargeting): Kullanıcıyı farklı platformlarda tutarlı mesajla takip et.
-    - Durum: **Uyarlanarak uygulanabilir.** Yeniden hedefleme çerezleri ve müşteri listesi yüklemeleri KVKK'ya bağlıdır; reklamın hangi ölçütle gösterildiğini açıklama yükümlülüğü de vardır. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/reklam-ve-etkileyici.md` (hedefli reklamcılık).
+    - Durum: **Uyarlanarak uygulanabilir.** Yeniden hedefleme çerezleri açık rıza ister. Karma (hash) müşteri listesi anonim sayılmaz, kişisel veridir; yurt dışındaki platforma yüklemek yurt dışına aktarımdır, güvenli yol bu amaç için ayrı açık rızadır. Reklamın hangi ölçütle gösterildiğini ve bunun nasıl değiştirileceğini açıklama yükümlülüğünden platformda reklam veren işletme kendisini sorumlu saymalıdır; platformun kendi "Bu reklamı neden görüyorum?" aracının yetip yetmediği teyit listesinde. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 6 ve 14, `references/reklam-ve-etkileyici.md` bölüm 9 (hedefli reklamcılık).
     - Skill: `pazarlama:reklam-yonetimi`, `pazarlama:donusum-takibi`
 
 34. **Mesajlaşmaya yönlendiren reklamlar** (Click-to-Messenger Ads): Açılış sayfası yerine doğrudan sohbet başlatan reklamlar.
@@ -197,7 +197,7 @@ ABD şirketlerinin adı geçen örnekler "global örnek"tir; Türkiye'de aynı s
     - Skill: `pazarlama:topluluk-pazarlama`
 
 37. **Forumlardan dil araştırması** (Reddit Keyword Research): Kitlenin kullandığı gerçek dili Reddit'ten çıkar; acı noktalarını ve isteklerini keşfet.
-    - Durum: **Uyarlanarak uygulanabilir.** Türkçe karşılıkları Ekşi Sözlük, Şikayetvar, pazaryeri ürün yorumları, Google yorumları ve sektör forumlarıdır. Kişi adı veya profil bağlantısıyla toplu veri toplamak (kazıma) KVKK sorusu doğurur: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** Türkçe karşılıkları Ekşi Sözlük, Şikayetvar, pazaryeri ürün yorumları, Google yorumları ve sektör forumlarıdır. Herkese açık bir paylaşım yalnız paylaşılma amacıyla bağlantılı ve sınırlı işlenebilir; söyleneni toplu ve anonim kullan. Kişi adı veya profil bağlantısıyla toplu veri toplamanın (kazıma) sınırı teyit listesinde: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 12, `references/teyit-gerekenler.md`.
     - Skill: `pazarlama:musteri-arastirmasi`
 
 38. **Forum ve topluluk pazarlaması** (Reddit Marketing): İlgili topluluklarda samimi biçimde yer al; önce değer ver.
@@ -259,7 +259,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
     - Skill: `pazarlama:eposta-akislari`
 
 51. **İlk kullanım e-postaları** (Onboarding Emails): Yeni kullanıcıyı hedefli dizilerle aktivasyona taşı.
-    - Durum: **Türkiye'de uygulanabilir.** Henüz satın almamış kullanıcıya giden ipucu e-postalarının bilgilendirme sayılıp sayılmadığı teyit listesindedir; tanıtım içeriğini ayrı tut.
+    - Durum: **Türkiye'de uygulanabilir.** Ürünün kurulumu ve kullanımıyla sınırlı ipuçları onay gerektirmeyen bilgilendirme kapsamına girmeye elverişlidir; ücretli plana geçişi veya kampanyayı öne çıkaran içerik tanıtımdır ve onay ister. Ücretsiz plan ve deneme kullanıcısı için Bakanlık açıklaması yok; tanıtım içeriğini ayrı tut. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md`.
     - Skill: `pazarlama:eposta-akislari`, `pazarlama:ilk-kullanim`
 
 52. **Geri kazanım e-postaları** (Win-back Emails): Ayrılan kullanıcıyı geri dönmek için güçlü bir nedenle yeniden yakala.
@@ -279,7 +279,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
     - Skill: `pazarlama:tavsiye-programi`, `pazarlama:baglanti-kazanma`
 
 55. **Etkileyici hesabından reklam** (Influencer Whitelisting): Reklamı etkileyicinin hesabı üzerinden yayınlayarak daha samimi erişim sağla.
-    - Durum: **Uyarlanarak uygulanabilir.** Paylaşım reklam etiketini taşımalı; etiketin biçimi ve yeri kurala bağlıdır. Sözleşmeye kullanım süresini ve hakkını yaz. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (sosyal medya etkileyicileri), `references/telif-ve-marka.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** Paylaşımda "Reklam" veya "Tanıtım" ibaresi ve reklam verenin adı, ilk bakışta görünecek biçimde ve diğer etiketlerden önce yer alır; "#işbirliği" veya platformun "ücretli ortaklık" etiketi tek başına yetmez. Sözleşmeye kullanım süresini ve hakkını yaz. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (sosyal medya etkileyicileri), `references/telif-ve-marka.md`.
     - Skill: `pazarlama:etkileyici-pazarlama`, `pazarlama:reklam-yonetimi`
 
 56. **Bayi ve yeniden satıcı programları** (Reseller Programs): Ajansların ürününü yeniden satmasını sağla. Beyaz etiket (white-label) seçeneği dağıtım ortağı yaratır.
@@ -299,7 +299,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
     - Skill: `pazarlama:halkla-iliskiler`
 
 60. **Piksel paylaşımı** (Pixel Sharing): Tamamlayıcı şirketlerle yeniden pazarlama kitlelerini paylaş.
-    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Ziyaretçi ve müşteri kitlesini başka bir şirketle paylaşmak kişisel verinin üçüncü kişiye aktarılmasıdır; ayrı hukuki sebep, aydınlatma ve çoğu durumda açık rıza gerekir, araçlar yurt dışındaysa aktarım kuralları da eklenir. Piksel ve müşteri listesi yükleme konuları ayrıca teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/teyit-gerekenler.md`. Yerine kitle paylaşmadan ortak içerik veya ortak etkinlik yap (63, 65. fikirler).
+    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Ziyaretçi ve müşteri kitlesini başka bir şirketle paylaşmak kişisel verinin üçüncü kişiye aktarılmasıdır; ayrı hukuki sebep, aydınlatma ve çoğu durumda açık rıza gerekir, araçlar yurt dışındaysa aktarım kuralları da eklenir. Karma (hash) müşteri listesi de kişisel veridir; piksel ve liste yüklemenin hangi hukuki sebebe dayanacağı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`, `references/teyit-gerekenler.md`. Yerine kitle paylaşmadan ortak içerik veya ortak etkinlik yap (63, 65. fikirler).
     - Skill: `pazarlama:ortak-pazarlama`
 
 61. **Ortak Slack kanalları** (Shared Slack Channels): İş ortakları ve müşterilerle ortak kanallar aç.
@@ -307,7 +307,7 @@ Bu kategorideki tanıtım içerikli e-postalar ticari elektronik iletidir: alıc
     - Skill: `pazarlama:topluluk-pazarlama`
 
 62. **Satış ortaklığı programı** (Affiliate Program): Tavsiye edenlere yapılandırılmış komisyon programı.
-    - Durum: **Uyarlanarak uygulanabilir.** Bireylere yapılan komisyon ödemelerinin vergi ve belge düzeni ile komisyonlu bağlantının reklam olarak belirtilmesi teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, `references/reklam-ve-etkileyici.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** Komisyon alan içerik üreticisi paylaşımında "Reklam" veya "Tanıtım" ibaresi kullanır; blog ve kupon sitelerindeki komisyonlu bağlantılar da örtülü reklam yasağına tabidir, işaretleme biçimi teyit listesinde. Bireylere yapılan komisyon ödemelerinde vergi kesintisi ve belge alıcının vergi durumuna göre değişir; komisyonun gelir türü açık soru. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve 7, `references/pazaryeri-ve-vergi.md` bölüm 13, `references/teyit-gerekenler.md`.
     - Skill: `pazarlama:tavsiye-programi`
 
 63. **Entegrasyon pazarlaması** (Integration Marketing): Entegrasyon ortaklarıyla ortak pazarlama yap.
@@ -361,7 +361,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
 ## Halkla ilişkiler ve medya (73-76)
 
 73. **Medya satın alma** (Media Acquisitions as Marketing): Alanındaki bültenleri, podcast'leri veya yayınları satın al.
-    - Durum: **Uyarlanarak uygulanabilir.** Bülten satın alırken abonelerin ticari ileti onaylarının yeni sahibe geçip geçmediği ve İYS kaydı netleşmeden tanıtım gönderme; bu konu mevzuat skill'inde açıkça yer almıyor, hukukçuya danış. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** Ticari ileti onayı onu alan işletmeye özgüdür; şirket birleşmesi dışındaki bir liste ediniminde onayların yeni sahibe geçtiğini söyleyen bir hüküm veya açıklama yok ve konu teyit listesinde açık. Bu netleşmeden satın alınan listeye tanıtım gönderme; onayı yeniden almak gerekirse bunu ticari ileti göndererek isteyemezsin. Hukukçuya danış. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 13, `references/kvkk.md`, `references/teyit-gerekenler.md`.
     - Skill: `pazarlama:halkla-iliskiler`
 
 74. **Basında yer alma** (Press Coverage): Haber değeri olan hikâyeleri ilgili yayınlara anlat.
@@ -397,7 +397,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
     - Skill: `pazarlama:teklif-tasarimi`
 
 81. **Erken erişim fiyatı** (Early Access Pricing): Lansmana indirimli erken erişim paketleriyle başla.
-    - Durum: **Uyarlanarak uygulanabilir.** "Erken erişime özel indirim" diye gösterilen fiyat indirim kurallarına girer; indirimsiz bir "kurucu üye fiyatı" olarak sunmak daha temiz olabilir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`.
+    - Durum: **Uyarlanarak uygulanabilir.** "Erken erişime özel indirim" diye gösterilen fiyat indirim kurallarına girer; daha önce hiç satılmamış bir ürün için üstü çizili "liste fiyatı" gösterilemez, çünkü ortada uygulanmış bir önceki fiyat yoktur. İndirimsiz bir "kurucu üye fiyatı" olarak sunmak daha temizdir; fiyat bir süreye veya stoğa bağlıysa bunlar yazılır ve süre bitince gerçekten uygulanır. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 9.
     - Skill: `pazarlama:fiyatlandirma`, `pazarlama:lansman`
 
 82. **Product Hunt alternatifleri** (Product Hunt Alternatives): Orijinal pakete göre BetaList, Launching Next, AlternativeTo gibi platformlarda lansman yap.
@@ -405,11 +405,11 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
     - Skill: `pazarlama:dizin-kayitlari`, `pazarlama:lansman`
 
 83. **X'te takip et-paylaş çekilişi** (Twitter Giveaways): Takip veya paylaşım şartlı, etkileşim artıran çekilişler.
-    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Kazananın kurayla belirlendiği kampanya, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; izinsiz çekiliş düzenlemek ve duyurmak yasaktır. Sosyal medyadaki "takip et, paylaş, kazan" kurgularının ayrıntısı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. İzinsiz yol: şartı yerine getirenlerin tamamına hediye vermek (kapsam dışı durumlar aynı dosyada).
+    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** Kazananın kurayla belirlendiği kampanya, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; izinsiz çekiliş düzenlemek ve duyurmak yasaktır. Sosyal medyadaki "takip et, paylaş, kazan" kurguları da izne tabidir; Milli Piyango İdaresi izinsiz sosyal medya çekilişlerine erişim engeli aldırdığını ve suç duyurusunda bulunduğunu açıklıyor. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` bölüm 5. İzinsiz yol: şartı yerine getirenlerin tamamına hediye vermek (kapsam dışı durumlar aynı dosyada).
     - Skill: `pazarlama:sosyal-medya`
 
 84. **Çekilişler** (Giveaways): Planlı çekilişlerle dikkat çek ve aday topla.
-    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** 83. fikirdeki izin kuralı; duyurularda zorunlu ibareler ve 18 yaş sınırı vardır. Etkileyici üzerinden yapılan çekilişte reklam etiketi de gerekir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`.
+    - Durum: **Türkiye'de uygun değil/düzenlenmiş.** 83. fikirdeki izin kuralı; duyurularda zorunlu ibareler ve 18 yaş sınırı vardır, nakit, altın veya döviz ödül verilemez. Etkileyici üzerinden yapılan çekilişte paylaşımda "Reklam" veya "Tanıtım" ibaresi de gerekir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`.
     - Skill: `pazarlama:teklif-tasarimi`, `pazarlama:etkileyici-pazarlama`
 
 85. **Tatil çekilişleri** (Vacation Giveaways): Büyük ödüllü çekilişler çok etkileşim getirir.
@@ -417,7 +417,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
     - Skill: `pazarlama:teklif-tasarimi`
 
 86. **Ömür boyu lisans** (Lifetime Deals): Tek ödemeli kampanyalar nakit ve kullanıcı getirir.
-    - Durum: **Uyarlanarak uygulanabilir.** Yüksek enflasyonda tek ödemeyle verilen sınırsız hizmetin maliyeti hızla büyür; kapsamı (hangi özellikler, hangi sürüm) yazılı ve net tut, "ömür boyu" ifadesi ürünün ömrüyle ilgili yanıltıcı bir izlenim vermesin; ürün kapanırsa bu ifadenin nasıl değerlendirileceği teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (yanıltmama), `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md` ("Ömür boyu" lisans ifadesi).
+    - Durum: **Uyarlanarak uygulanabilir.** Yüksek enflasyonda tek ödemeyle verilen sınırsız hizmetin maliyeti hızla büyür; kapsamı (hangi özellikler, hangi sürüm) yazılı ve net tut. Reklam Kurulu, kapsamı ve kimin ömrü olduğu yazılmayan "ömür boyu" ve "ömürlük" vaatlerini yanıltıcı buldu; "ürün yayında kaldığı sürece", "şu sürüm ve güncellemeler dâhil" gibi sınırı teklifin kendisinde yaz. Dijital lisansa özgü karar ve ürün kapanırsa tüketicinin hakları teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 16, `references/reklam-ve-etkileyici.md` (yanıltmama), `references/teyit-gerekenler.md` ("Ömür boyu" lisans ifadesi).
     - Skill: `pazarlama:fiyatlandirma`, `pazarlama:teklif-tasarimi`
 
 ---
@@ -433,7 +433,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
     - Skill: `pazarlama:ilk-kullanim`, `pazarlama:karsilastirma-sayfalari`
 
 89. **Sözleşme devralma** (Contract Buyouts): Müşterinin rakiple olan sözleşmesinden çıkış masrafını üstlen.
-    - Durum: **Uyarlanarak uygulanabilir.** Sözleşmenin usulüne uygun sona erdirilme masrafını karşılamak ile müşteriyi sözleşmeyi ihlal etmeye yöneltmek farklı şeylerdir; ikincisi haksız rekabet riski taşıyabilir. Bu konu mevzuat skill'inde yer almıyor; hukukçuya danış.
+    - Durum: **Uyarlanarak uygulanabilir.** Sözleşmenin usulüne uygun sona erdirilme masrafını karşılamak ile müşteriyi sözleşmeyi ihlal etmeye yöneltmek farklı şeylerdir: Türk Ticaret Kanunu müşterileri başkalarıyla yaptıkları sözleşmelere aykırı davranmaya yöneltmeyi haksız rekabet sayar. Doğrudan düzenleyen hüküm veya karar yok (teyit listesinde açık). Güvenli yol: kampanyada rakip adını anmamak, koşulları genel ve açık yazmak ("mevcut sözleşmenizden doğan cayma bedelini belge karşılığı belirli bir tutara kadar karşılıyoruz"), müşteriyi sözleşmesini ihlale yöneltmemek; hukukçuya danış. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Karşılaştırmalı içerikte açık sorular").
     - Skill: `pazarlama:teklif-tasarimi`
 
 90. **Tek tıkla kayıt** (One-Click Registration): Google, Apple gibi hesaplarla girişle kayıt sürtünmesini azalt.
@@ -489,7 +489,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:icerik-stratejisi`, `pazarlama:musteri-arastirmasi`
 
 102. **Paylaşılabilir ekran görüntüleri** (Social Screenshots): Sosyal kanıt için paylaşılabilir ekran görüntüsü şablonları tasarla.
-     - Durum: **Uyarlanarak uygulanabilir.** Müşteri yorumunu reklamda kullanmanın kuralları vardır (satın alma doğrulaması, genel tabloyu yansıtma); müşterinin adı ve fotoğrafı için izin al. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları), `references/teyit-gerekenler.md`.
+     - Durum: **Uyarlanarak uygulanabilir.** Müşteri yorumunu reklamda kullanmanın kuralları vardır (satın alma doğrulaması, genel tabloyu yansıtma); müşterinin adı ve fotoğrafı için aydınlatma yapıp ayrı açık rıza al, Kurul bu kullanım için meşru menfaati yeterli bulmadı (`references/kvkk.md` bölüm 3). Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları), `references/teyit-gerekenler.md`.
      - Skill: `pazarlama:gorsel`, `pazarlama:sosyal-medya`
 
 103. **Çevrim içi kurslar** (Online Courses): Otorite kuran ve aday getiren eğitim kursları.
@@ -529,7 +529,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:halkla-iliskiler`
 
 111. **Meydan okuma kampanyaları** (Challenges as Marketing): Kendiliğinden yayılan meydan okumalar başlat.
-     - Durum: **Uyarlanarak uygulanabilir.** Ödül varsa kazananı kura değil önceden ilan edilen ölçüt belirlesin; ölçüte dayalı yarışmaların sınır durumları teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. Tehlikeli davranışa özendiren meydan okumalardan kaçın.
+     - Durum: **Uyarlanarak uygulanabilir.** Ödül varsa kazananı kura değil önceden ilan edilen ölçüt belirlesin. Milli Piyango İdaresi yarışma istisnasını yalnız katılımcıdan bedel istenmeyen ve satış amacı taşımayan bilgi-beceri yarışmalarına tanıyor; satışı artırmaya yönelik "en çok ... yapan kazanır" kurgularında kazananın izinli çekilişle belirlenmesini istiyor. Ölçüte dayalı yarışmaların sınır durumları teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md`, `references/teyit-gerekenler.md`. Tehlikeli davranışa özendiren meydan okumalardan kaçın.
      - Skill: `pazarlama:sosyal-medya`
 
 112. **Gerçeklik programı tarzı içerik** (Reality TV Marketing): Gerçek müşterileri izleyen gerçeklik programı tarzında içerik üret.
@@ -549,7 +549,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:icerik-stratejisi`, `pazarlama:eposta-akislari`
 
 116. **Hibe ve destek programı** (Grants as Marketing): Müşterilere veya topluluk üyelerine hibe ver.
-     - Durum: **Uyarlanarak uygulanabilir.** Seçimi önceden ilan edilen ölçütlerle yap (kura değil); bireylere yapılan ödemelerin vergi ve belge düzeni teyit listesindedir, mali müşavirle kur. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`. Ücretsiz ürün kredisi vermek nakit hibeden daha basittir.
+     - Durum: **Uyarlanarak uygulanabilir.** Seçimi önceden ilan edilen ölçütlerle yap (kura değil); bireylere yapılan ödemelerde vergi kesintisi ve belge alıcının vergi durumuna göre değişir, arızi ödüllerin gelir türü teyit listesindedir; mali müşavirle kur. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 13, `references/teyit-gerekenler.md`. Ücretsiz ürün kredisi vermek nakit hibeden daha basittir.
      - Skill: `pazarlama:topluluk-pazarlama`
 
 117. **Ürün yarışmaları** (Product Competitions): Ürününün kullanıldığı yarışmalara sponsor ol.
@@ -561,7 +561,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:etkileyici-pazarlama`
 
 119. **Açık hava reklamı** (OOH Advertising): Ev dışı reklam: billboard, toplu taşıma reklamları.
-     - Durum: **Uyarlanarak uygulanabilir.** Yer, süre ve izin koşullarını (yerel yönetim izni gerekip gerekmediği dâhil) reklam alanını satan şirketle yazılı netleştir; açık hava izinleri mevzuat skill'inde yer almıyor. Reklamın içeriği genel reklam kurallarına tabidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
+     - Durum: **Uyarlanarak uygulanabilir.** Belediye sınırlarında her türlü ilan ve reklam İlan ve Reklam Vergisine tabidir; pano ve tabela standartlarını belediyeler belirler ve her belediyenin düzenlemesi ayrıdır (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17). Yer, süre ve izin koşullarını reklam alanını satan şirketle yazılı netleştir. Reklamın içeriği genel reklam kurallarına tabidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`.
      - Skill: `pazarlama:reklam-kreatifi`
 
 120. **Dikkat çekici gösteriler** (Marketing Stunts): Cesur, dikkat çeken pazarlama anları.
@@ -573,7 +573,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:musteri-adayi-bulma`
 
 122. **Mizah pazarlaması** (Humor Marketing): Öne çıkmak ve akılda kalmak için mizah kullan.
-     - Durum: **Uyarlanarak uygulanabilir.** Türkçe mizah yerel göndermelerle güçlenir; dinî ve millî değerler, siyaset, afet ve anma günleri üzerinden mizah ciddi itibar riski taşır. Millî bayramlarda ve anma günlerinde ticari içerikle ilgili açık soru teyit listesindedir: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`.
+     - Durum: **Uyarlanarak uygulanabilir.** Türkçe mizah yerel göndermelerle güçlenir; dinî ve millî değerler, siyaset, afet ve anma günleri üzerinden mizah ciddi itibar riski taşır. Millî bayramlarda ve anma günlerinde ticari içerik paylaşmayı yasaklayan özel bir kural bulunamadı, ama Türk Bayrağı'nın görsellerde kullanımı kurallara bağlıdır; güvenli yol bu günlerde satış odaklı paylaşımı ertelemektir: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("İçerik takvimi sınır durumları").
      - Skill: `pazarlama:metin-yazarligi`, `pazarlama:sosyal-medya`
 
 ---
@@ -604,7 +604,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:dizin-kayitlari`
 
 129. **Yorum siteleri** (Review Sites): Yorum platformlarındaki varlığını aktif yönet.
-     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de Şikayetvar, Google İşletme Profili ve pazaryeri yorumları öne çıkar (adresler `tools/TURKIYE.md` → "Yorum ve itibar"). Sahte yorum yazdırmak yasaktır; teşvikli yorumun sınırı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları), `references/teyit-gerekenler.md`.
+     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de Şikayetvar, Google İşletme Profili ve pazaryeri yorumları öne çıkar (adresler `tools/TURKIYE.md` → "Yorum ve itibar"). Sahte yorum yazdırmak yasaktır; değerlendirmeyi yalnız ürünü satın alanlar yapabilir ve teşviki olumlu yoruma veya yüksek puana bağlamak kurallara aykırılık riski taşır. Koşulsuz teşvikin serbest olup olmadığı ve işaretlenmesi teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (tüketici yorumları), `references/teyit-gerekenler.md`.
      - Skill: `pazarlama:musteri-arastirmasi`, `pazarlama:pazaryeri-listeleme`
 
 130. **Canlı sesli yayın** (Live Audio): Orijinal pakete göre Twitter Spaces, Clubhouse veya LinkedIn sesli etkinlikleri düzenle.
@@ -620,7 +620,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:pazarlama-plani`
 
 132. **Fiyat yerelleştirme** (Price Localization): Fiyatı yerel alım gücüne göre ayarla.
-     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de tüketiciye fiyat TL ve vergiler dâhil gösterilir; döviz cinsinden fiyatın durumu teyit listesindedir. Uygulama mağazalarında Türkiye fiyat kademeleri ayrıca ayarlanır. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/teyit-gerekenler.md`.
+     - Durum: **Uyarlanarak uygulanabilir.** Türkiye'de tüketiciye fiyat TL ve vergiler dâhil gösterilir. Türkiye'de geliştirilen bir yazılım veya SaaS, Türkiye'de yerleşik müşteriye (tüketici veya şirket) TL bedelle satılır; yurt dışında yerleşik müşteriyle döviz cinsinden sözleşme yapılabilir. Kısmen yurt dışında geliştirilen yazılım ve mağaza satışları teyit listesindedir. Uygulama mağazalarında Türkiye fiyat kademeleri ayrıca ayarlanır. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/teyit-gerekenler.md`.
      - Skill: `pazarlama:fiyatlandirma`, `pazarlama:uygulama-magazasi`
 
 ---
@@ -652,7 +652,7 @@ Etkinlik kayıt formlarında aydınlatma metni ve ayrı ticari ileti onayı gere
      - Skill: `pazarlama:tavsiye-programi`
 
 138. **Podcast turu** (Podcast Tours): Hedef kitlene ulaşan birçok podcast'e konuk ol.
-     - Durum: **Türkiye'de uygulanabilir.** Konukluk karşılığı ödeme varsa reklam açıklaması gerekebilir; podcast sahiplerine ilişkin açıklama sınırı teyit listesindedir.
+     - Durum: **Türkiye'de uygulanabilir.** Ücret karşılığı konuklukta konuşma bir marka veya ürünü tanıtıyorsa reklam olduğu açıkça belirtilir; sesli yayında bu yayının başında söylenir. Podcast sahibinin "sosyal medya etkileyicisi" biçim kurallarına tabi olup olmadığı teyit listesindedir. Kaynak: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve 7.
      - Skill: `pazarlama:halkla-iliskiler`
 
 139. **Müşteri dili** (Customer Language): Pazarlamada müşterinin kullandığı kelimelerin aynısını kullan.

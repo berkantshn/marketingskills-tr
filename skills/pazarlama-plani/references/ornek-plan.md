@@ -323,7 +323,7 @@ Siteden sonraki en kaldıraçlı varlık. Marka sesiyle yeniden yaz. Meditasyon-
 14 günlük, 8 e-postalık ilk kullanım dizisi taslak ve markaya uygun. Yayını bekletiyoruz; çünkü e-postalar ilk kullanımın yeniden kurulması sırasında değişecek ekranlara atıf yapıyor. Kazanan varyant çıkınca Akış 2'nin metni son arayüze göre tazelenir ve yayına girer.
 
 **Hamle 5: Ödeme duvarı ve fiyat gözden geçirmesi (Gelir'le kesişir).**
-Bugünkü deneme yapısı ne? Süre, ödeme duvarı tetikleyicisi, tanıtım fiyatı? Huninin biçimi "35 günde artış" iken denemeyi uzatmak, erken ve sert bir duvardan daha iyi dönüştürebilir. Ç1'de denetlenecek. Deneme ve otomatik yenileme bildirimleri için `pazarlama:pazarlama-mevzuati` (bkz. `references/tuketici-ve-abonelik.md`). → `pazarlama:odeme-duvari`
+Bugünkü deneme yapısı ne? Süre, ödeme duvarı tetikleyicisi, tanıtım fiyatı? Huninin biçimi "35 günde artış" iken denemeyi uzatmak, erken ve sert bir duvardan daha iyi dönüştürebilir. Ç1'de denetlenecek. Kart bilgisi alıp ücretli aboneliğe geçiren kurguya "ücretsiz deneme" denmemesi ve otomatik yenilemede tüketici onayı için `pazarlama:pazarlama-mevzuati` (bkz. `references/tuketici-ve-abonelik.md` bölüm 7 ve 12). → `pazarlama:odeme-duvari`
 
 ### 90 günlük aktivasyon hamleleri
 
@@ -382,8 +382,8 @@ Uyku bandı alıcısının Premium aboneye dönüşmesi yatırımcı sunumunda i
 **Hamle 7: Elde tutma ölçütünü uzlaştır.**
 "%38 on iki aylık elde tutma"nın gerçek tanımı ne? Dönem grubu mu? Plan türü (aylık mı yıllık mı)? Cevap rahatsız edici olsa bile bu yapılır; ekip ve yatırımcılar aynı ölçütten söz etmeli. → `pazarlama:abone-kaybi`
 
-**Hamle 8: Varsayılan olarak yıllık plan (Gelir'le kesişir).**
-Orijinal pakete göre yıllığı varsayılan yapmak iptal kaygısını azaltır ve LTV'yi iyileştirir. Ç2'de test edilir. Otomatik yenileme ve bildirim kuralları: `references/tuketici-ve-abonelik.md`.
+**Hamle 8: Yıllık planı öne çıkar (Gelir'le kesişir).**
+Orijinal pakete göre yıllığı varsayılan yapmak iptal kaygısını azaltır ve LTV'yi iyileştirir. Türkiye'de ödeme ekranında bir planı önceden seçili getirmek Reklam Kurulu kararlarında yönlendirici arayüz sayıldı; bu yüzden yıllık plan sıralama ve görsel vurguyla öne çıkarılır, seçim kullanıcıya bırakılır. Ç2'de test edilir. Yıllık aboneliğin uzaması için süre bitmeden tüketicinin onayı gerekir: `references/tuketici-ve-abonelik.md` bölüm 7 ve 12.
 
 ### 90 günlük elde tutma hamleleri
 
@@ -479,8 +479,8 @@ Donanım tavsiyesi nadir ve güçlüdür. *"Bir arkadaşına Sakinova uyku band�
 **Hamle 1: Fiyat denetimi.**
 Bugün gerçekte ne tahsil ediliyor? Liste fiyatı, yaygın plan karışımı, tanıtım fiyatı, iptal kurtarma teklifleri, ücretsiz kodlar? Abone başına 41 TL temiz bir hikâye anlatmıyor; değişiklik önermeden önce gerçek veri gerekiyor. → `pazarlama:fiyatlandirma`
 
-**Hamle 2: Varsayılan olarak yıllık plan (test).**
-Orijinal pakete göre yaygın bir örüntü; Elde tutma'yla kesişir. Ç2'de test. → `pazarlama:ab-testi`
+**Hamle 2: Yıllık planı öne çıkar (test).**
+Orijinal pakete göre yaygın bir örüntü; Elde tutma'yla kesişir. Planı önceden seçili getirmeden, sıralama ve görsel vurguyla (bkz. Hamle 8). Ç2'de test. → `pazarlama:ab-testi`
 
 **Hamle 3: Donanım ile uygulamanın paketlenmesini resmîleştir.**
 Yatırımcı sunumuna göre oyun, donanım → uygulama aboneliği üzerinden harmanlanmış CAC. Bugün uyku bandı alan biri tam olarak ne alıyor? Ücretsiz Premium mu? Deneme kodu mu? Denetle ve resmîleştir. Uyku bandı giriş ürünü; uygulama LTV'nin kendisi. → `pazarlama:teklif-tasarimi`

@@ -162,7 +162,7 @@ Customer.io'nun resmî belgesine göre Customer.io MCP, hesabı Model Context Pr
 | Araç | Ne sağlar |
 |---|---|
 | **Dub.co** ([belge](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/dub-co.md)) | Elçi atfı, kısa bağlantılar, elçi başına takip |
-| **Ödeme altyapısı** | Komisyon muhasebesi; bireylere ödemede vergi ve belge düzeni teyit listesinde (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Bireylere yapılan ödemelerde vergi ve belge") |
+| **Ödeme altyapısı** | Komisyon muhasebesi; bireylere ödemede vergi kesintisi ve belge alıcının vergi durumuna göre değişir (`pazarlama:pazarlama-mevzuati` → `references/pazaryeri-ve-vergi.md` bölüm 13), komisyonun gelir türü teyit listesinde (`references/teyit-gerekenler.md`, "Bireylere yapılan ödemelerde vergi ve belge") |
 | **GitHub** | Elçi başına açılış sayfaları |
 | **E-posta ve otomasyon aracı** | Elçi yaşam döngüsü (davet → ilk kullanım → aylık özet → ödeme bildirimi) |
 | **Satış ortaklığı yönetim araçları** (Rewardful: [belge](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/rewardful.md), Tolt: [belge](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tolt.md), Mention Me: [belge](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/mention-me.md)) | Dub'a alternatifler; Türk ödeme altyapılarıyla uyumunu araç belgesinden kontrol et |

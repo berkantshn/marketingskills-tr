@@ -280,7 +280,7 @@ Randevu formu gönderildi
 1. Telefon numarasını CRM kişisiyle eşleştir veya yeni lead oluştur
 2. İlk temas kanalını (WhatsApp / telefon) ve kaynak dayanağını yaz: hazır mesaj kodu veya kanala özel numara varsa `kod_bagli`, müşteri söylediyse `beyan`, yoksa "bilinmiyor" (`pazarlama:atif-modeli`)
 3. Yönlendirme kurallarıyla ata ve SLA görevini başlat
-**Not:** Konuşma içeriğini CRM'e topluca kopyalama; yalnız satış için gereken özeti yaz. Görüşme ve çağrı kayıtlarında aydınlatma ve saklama konusu teyit gerektirir (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"; hukuki tavsiye değildir)
+**Not:** Konuşma içeriğini CRM'e topluca kopyalama; yalnız satış için gereken özeti yaz. Görüşme kaydını baştan söyle ve tam aydınlatma metnine yönlendir; "kayıt altına alınmaktadır" anonsu tek başına aydınlatma sayılmadı (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 15). Ses kaydının saklama süresi gibi kalan sorular: `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları" (hukuki tavsiye değildir)
 
 ### 3. Randevu alındı → CRM + hazırlık e-postası
 
@@ -307,7 +307,7 @@ Randevu formu gönderildi
 **Tetikleyici:** CRM'de lead puanı MQL eşiğini geçti
 **Eylemler:**
 1. Pazarlama otomasyonu platformunda durumu güncelle
-2. Yeniden hedefleme kitlesine ekle (Meta, Google Ads): müşteri e-postası veya telefonunu (karma alınmış olsa bile) reklam platformuna göndermek KVKK açısından aydınlatma, hukuki sebep ve yurt dışı aktarım sorusudur; teyit gerektirir (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Müşteri verisini reklam platformlarına göndermek ve ziyaretçi tanımlama"; hukuki tavsiye değildir). Kurulum: `pazarlama:donusum-takibi`
+2. Yeniden hedefleme kitlesine ekle (Meta, Google Ads): karma (hash) alınmış e-posta veya telefon listesi anonim sayılmaz, kişisel veri olarak kalır ve yurt dışındaki platforma yüklemek yurt dışına aktarımdır. Yüklemenin hangi hukuki sebebe dayanacağı açık soru; güvenli yol bu amaç için aydınlatma yapıp ayrı açık rıza almak ve rıza vermeyenleri listeden çıkarmak (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 14; `references/teyit-gerekenler.md`, "Müşteri verisini reklam platformlarına göndermek ve ziyaretçi tanımlama"; hukuki tavsiye değildir). Kurulum: `pazarlama:donusum-takibi`
 3. SDR erişim dizisini tetikle (kanal onayı ve ret kontrolüyle)
 4. Olayı analitiğe kaydet (Mixpanel, Amplitude; kişisel veri göndermeden)
 

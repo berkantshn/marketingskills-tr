@@ -134,7 +134,7 @@ Uygulama içi yükseltme ekranları için `pazarlama:odeme-duvari`.
 **Tetikleyici**: Müşteri kilometre taşı (30/60/90. gün, önemli bir başarı, çözülmüş destek talebi)
 **Amaç**: G2, Capterra, App Store, Google Play, Google İşletme Profili veya pazaryeri yorumlarında sosyal kanıt üretmek
 **Biçim**: Tek e-posta
-**İleti türü**: Belirsiz; tanıtım içermese de güvenli yol onaylı listeye göndermek. Teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
+**İleti türü**: Belirsiz. Satın almadan sonra tek seferlik, tanıtımsız memnuniyet anketi İYS'nin aktardığı Bakanlık görüşüne göre onaysız gidebilir; platformda yorum bırakma isteği bu görüşte açıkça yer almıyor. Güvenli yol: onaylı listeye göndermek ya da onaysızlara tanıtımsız tek bir istekle yetinmek. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 
 **En iyi zamanlama**:
 - Olumlu bir destek deneyiminden sonra
@@ -202,7 +202,7 @@ Risk sinyalleri ve elde tutma stratejisi için `pazarlama:abone-kaybi`.
 **Tetikleyici**: Zamana bağlı (çeyreklik) veya olaya bağlı (kilometre taşı sonrası)
 **Amaç**: Memnuniyeti ölçmek, tavsiye edenleri ve kötüleyenleri belirlemek
 **Biçim**: Tek e-posta
-**İleti türü**: Belirsiz; anket tanıtım içermiyorsa bilgilendirmeye yakındır, sınır durumda hukukçuna sor. Teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
+**İleti türü**: Belirsiz. İYS'nin aktardığı Bakanlık görüşü yalnız satın almadan sonra, makul sürede ve bir defaya mahsus gönderilen tanıtımsız memnuniyet anketini onaysız sayıyor; çeyreklik gibi tekrarlayan NPS anketleri bu görüşün kapsamında açıkça yok. Güvenli yol: tekrarlayan anketi onaylı listeye göndermek, sınır durumda hukukçuna sormak. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları").
 
 NPS (Net Promoter Score, tavsiye puanı): "Bizi bir arkadaşına tavsiye etme olasılığın 0-10 arası kaç?" sorusuna dayanan ölçüt.
 
@@ -281,7 +281,7 @@ Dizi yapısı, Türkiye'ye özgü ret nedenleri (kart limiti, internet alışver
 **Tetikleyici**: Kullanıcı aboneliğini iptal eder
 **Amaç**: Nedeni öğrenmek, kurtarma fırsatı
 **Biçim**: Tek e-posta (hemen), uygulama içi anketi atlayanlara
-**İleti türü**: Anket bilgilendirmeye yakın; anketin yanına geri dönüş teklifi eklenince ticari
+**İleti türü**: Belirsiz; Bakanlık görüşü satın alma sonrası tek seferlik anketten söz ediyor, iptal sonrası anketi açıkça kapsamıyor. Tanıtımsız ve tek seferlik tut; anketin yanına geri dönüş teklifi eklenince ticari (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5)
 
 Anket seçenekleri ve nedene göre teklif eşlemesi: `pazarlama:abone-kaybi`. İptal onayı ayrıca kalıcı bir yolla (e-posta) bildirilmeli; anket bu onayın yerine geçmez.
 
@@ -299,7 +299,7 @@ Anket seçenekleri ve nedene göre teklif eşlemesi: `pazarlama:abone-kaybi`. İ
 - Ödeme bilgisini veya paketi nasıl güncelleyeceği, nasıl iptal edeceği
 - Fiyat veya özelliklerde değişiklik (varsa)
 
-Belirli süreli bir aboneliğin tüketicinin onayı olmadan kendiliğinden aynı süre uzaması mevzuatta sınırlanmıştır; yıllık plan için bu e-posta yalnız hatırlatma değil, açık onay isteme yeri olabilir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir.
+Belirli süreli bir aboneliğin tüketicinin onayı olmadan kendiliğinden aynı süre uzaması mevzuatta sınırlanmıştır; yıllık plan için bu e-posta yalnız hatırlatma değil, açık onay isteme yeri olabilir. Dijital abonelikte yenilemeden önce ayrıca bildirim gönderme yükümlülüğü yok; belirli süreli planda yükümlülük süre bitmeden onay almaktır. Aylık planın durumu hâlâ açık. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 7. Hukuki tavsiye değildir.
 
 ---
 
@@ -489,7 +489,7 @@ Bu bölümdeki e-postaların hepsi ticaridir.
 - Mümkünse mevcut müşteriye eski fiyatı bir süre koru
 - Seçenek sun (yıllık plana geçip fiyat sabitleme, paket düşürme, iptal)
 
-**Önemli**: Zam bile olsa dürüstlük ve önceden haber güven kurar. Türkiye'de zamlar sık olduğundan duyuru dili zamanla müşterinin gözünde bir alışkanlığa dönüşür; her seferinde aynı kalıp cümleyi kullanma. Abonelikte koşul değişikliğinin tüketiciye fesih hakkı doğurabileceği gibi kurallar için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` (hukuki tavsiye değildir). Zam iletişimi için `pazarlama:fiyatlandirma`.
+**Önemli**: Zam bile olsa dürüstlük ve önceden haber güven kurar. Türkiye'de zamlar sık olduğundan duyuru dili zamanla müşterinin gözünde bir alışkanlığa dönüşür; her seferinde aynı kalıp cümleyi kullanma. Abonelikte koşul değişikliği tüketiciye fesih hakkı doğurabilir. Mevzuat zam için asgari bir bildirim süresi koymuyor (yukarıdaki çizelge iyi uygulamadır); güvenli yol artışı yürürlükten makul süre önce e-postayla bildirmek, artış yöntemini sözleşmede açık yazmak ve kabul etmeyene cezasız, kolay iptal sunmak: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 14 (hukuki tavsiye değildir). Zam iletişimi için `pazarlama:fiyatlandirma`.
 
 ---
 

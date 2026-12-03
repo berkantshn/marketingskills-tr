@@ -31,7 +31,7 @@ Huni üstü/ortası/altı (TOFU/MOFU/BOFU) ayrımı dönüşümde biter. B2B gel
 
 **En hızlı geri dönüş için aşağıdan yukarı kur:** Genişlet → Canlandır → Hızlandır/Etkinleştir → Yakala → Yarat. Alt aşamalar ucuz, küçük kitleli ve hızlı geri öder; Yarat en büyük ve en yavaş yatırımdır. Çoğu ekip yukarıdan aşağı kurar ve aylarca geri dönüş bekler.
 
-Hesap listelerini reklam platformuna yüklemek kişisel veri aktarımıdır; müşteri ve fırsat listeleri için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
+Hesap listelerini reklam platformuna yüklemek kişisel veri işlemektir; karma (hash) alınmış liste de kişisel veri sayılır ve platform yurt dışındaysa yükleme yurt dışına aktarımdır; müşteri ve fırsat listeleri için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ## Aşamaya göre bütçe
 

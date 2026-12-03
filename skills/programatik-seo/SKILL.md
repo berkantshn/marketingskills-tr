@@ -50,7 +50,7 @@ Kullanıcı verisinden türeyen istatistik yayımlıyorsan veriyi toplulaştır 
 Slug'larda Türkçe harfleri çevir, küçük harf ve tire kullan, kesme işaretini at; tek kaynak `pazarlama:seo-denetimi` → `references/turkce-seo.md`. Hiyerarşi ve iç bağlantı için `pazarlama:site-mimarisi`.
 
 ### 4. Arama niyetine gerçekten cevap ver
-Sayfa, arayanın aradığı şeyi vermeli. "Kadıköy diş kliniği" arayan kişi adres, randevu ve fiyat ister; ilçe hakkında genel bilgi istemez.
+Sayfa, arayanın aradığı şeyi vermeli. "Kadıköy diş kliniği" arayan kişi adres, randevu ve fiyat ister; ilçe hakkında genel bilgi istemez. (Sağlık kuruluşlarının tanıtımında ücret, indirim ve kampanya bilgisi yasaktır; bkz. `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 5. Hukuki tavsiye değildir.)
 
 ### 5. Nicelikten önce nitelik
 100 iyi sayfa, 10.000 ince sayfadan iyidir.
@@ -132,7 +132,7 @@ SaaS ve uygulamalarda sektöre veya role özel sayfalar: "kuaförler için rande
 Türk SaaS ve e-ticaret yazılımlarında sık arananlar: pazaryeri (Trendyol, Hepsiburada, n11), kargo (Yurtiçi, Aras, MNG), ödeme (iyzico, PayTR), e-Fatura/e-Arşiv entegratörü, muhasebe yazılımı. Değer şartı: entegrasyon gerçekten çalışıyor olmalı, hangi verinin hangi yönde aktığı, kurulum adımları ve sınırları yazılmalı. Ortağın adını ve logosunu kullanma koşulları için ortağın marka veya iş ortaklığı kurallarını kontrol et. Entegre olduğun ürün aynı zamanda rakibinse sayfa karşılaştırmaya kayar; aşağıdaki karşılaştırma notu geçerlidir.
 
 ### Karşılaştırma ve alternatif setleri
-Onlarca rakip için şablondan "X alternatifi" veya "X vs Y" sayfası üretmek Türkiye'deki kitle için uygun değildir: karşılaştırmalı reklamda rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına yer verilmez ve kendi sitendeki tanıtım sayfası da ticari reklamdır. Böyle bir seti kurmadan önce `pazarlama:karsilastirma-sayfalari` → "Türkiye'de rakip adı: önce bunu oku" bölümünü uygula: Türkiye'deki kitle için rakip adı geçmeyen sayfalar (Biçim 0); rakip adı geçen sayfalar yalnız yurt dışı pazarlar için, o ülkenin hukukçusuna danışılarak ve kaynaklı, tarihli iddialarla. Kurallar `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (karşılaştırmalı reklam bölümü). Hukuki tavsiye değildir. Ölçek burada riski çarpar: tek bir yanlış fiyat veya özellik iddiası şablon yüzünden yüzlerce sayfaya yayılır.
+Onlarca rakip için şablondan "X alternatifi" veya "X vs Y" sayfası üretmek Türkiye'deki kitle için uygun değildir: karşılaştırmalı reklamda rakibin adına, markasına, logosuna, ticaret unvanına ve işletme adına yer verilmez ve kendi sitendeki tanıtım sayfası da ticari reklamdır. Böyle bir seti kurmadan önce `pazarlama:karsilastirma-sayfalari` → "Türkiye'de rakip adı: önce bunu oku" bölümünü uygula: Türkiye'deki kitle için rakip adı geçmeyen sayfalar (Biçim 0); rakip adı geçen sayfalar yalnız yurt dışı pazarlar için, o ülkenin hukukçusuna danışılarak ve kaynaklı, tarihli iddialarla. Karşılaştırma yapmadan rakip adını yalnız arama için kullanan "X muadili", "X eşdeğeri" sayfaları da ürünü tescilli bir markanın taklidi veya kopyası gibi sunma yasağına, rakibin itibarından haksız yararlanma yasağına ve marka hukukuna takılabilir; uyumluluk bilgisi gerekiyorsa "X ile uyumlu" gibi kullanım amacını belirten ifade daha güvenlidir. Kurallar `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (bölüm 4). Hukuki tavsiye değildir. Ölçek burada riski çarpar: tek bir yanlış fiyat veya özellik iddiası şablon yüzünden yüzlerce sayfaya yayılır.
 
 ---
 

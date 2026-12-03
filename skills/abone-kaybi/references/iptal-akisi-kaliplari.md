@@ -52,7 +52,7 @@ Hacim düşük, kayıp büyük. Birebir temas maliyetine değer.
 
 **Gelire göre yönlendirme:**
 
-Orijinal pakette en büyük hesaplarda kendi kendine iptal kapatılıp görüşme şart koşuluyor. Türkiye'de bunu yapma: Tüketici için iptalin kayıttan zor olamayacağı kuralı açık; işletme müşterisinde hangi kuralların uygulanacağı sözleşmeye ve müşterinin tüketici sayılıp sayılmadığına bağlı, bunu hukukçuna sor. Güvenli yol, iptali her kademede açık tutup görüşmeyi yanında önermektir.
+Orijinal pakette en büyük hesaplarda kendi kendine iptal kapatılıp görüşme şart koşuluyor. Türkiye'de bunu yapma: Tüketici için iptalin kayıttan zor olamayacağı kuralı açık. İşi için abonelik alan şirket kural olarak tüketici sayılmaz ve ilişki sözleşmeye göre yürür; ama karma kullanımda (hem iş hem kişisel) ölçüt belirsiz, bunu hukukçuna sor (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 15; hukuki tavsiye değildir). Güvenli yol, iptali her kademede açık tutup görüşmeyi yanında önermektir.
 
 | Hesabın aylık geliri (ortalama hesaba göre) | İptal akışı |
 |-------------|-------------|

@@ -27,7 +27,7 @@ Temaslar arasındaki aralığı giderek aç:
 
 **Gün ve saat:** Orijinal paket salı-perşembeyi ve alıcının yerel saatiyle 09.00-11.00 veya 13.00-15.00'ı önerir; pazartesi sabahı (dolu gelen kutusu) ve cuma öğleden sonrasından kaçınır. Bu öneriler ABD verisine dayanır; Türkiye'de kendi gönderimlerinle test et.
 
-**Türkiye takvimi:** Ramazan ve Kurban Bayramı tatilleri (her yıl kayar; arife günü ve köprü günleri dâhil), yılbaşı haftası ve ağustostaki yoğun izin dönemi diziyi bekletmek için iyi nedenlerdir; bu günlerde gelen e-posta çoğu zaman okunmadan geçer. Diziyi tatile denk gelmeyecek biçimde kaydır, tatilden hemen sonraki ilk sabaha da yığma. Ticari ileti için mevzuatta saat sınırı bulunamadı, ama mesai dışında göndermemek iyi uygulamadır (`references/teyit-gerekenler.md` → "Gönderim saatleri").
+**Türkiye takvimi:** Ramazan ve Kurban Bayramı tatilleri (her yıl kayar; arife günü ve köprü günleri dâhil), yılbaşı haftası ve ağustostaki yoğun izin dönemi diziyi bekletmek için iyi nedenlerdir; bu günlerde gelen e-posta çoğu zaman okunmadan geçer. Diziyi tatile denk gelmeyecek biçimde kaydır, tatilden hemen sonraki ilk sabaha da yığma. İYS mevzuatında ticari ileti için saat sınırı yok, ama mesai dışında göndermemek iyi uygulamadır (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 12).
 
 ## Açı değişimi
 

@@ -25,12 +25,13 @@ example.com · 0 (212) 000 00 00
 
 Örnek Yazılım A.Ş. · MERSİS: 0000000000000000
 Bu konu sizin için uygun değilse "hayır" yazmanız yeterli, bir daha yazmam.
+Tek tıkla listeden çıkmak için: example.com/cikis
 Verilerinizi nasıl işlediğimiz: example.com/kvkk
 ```
 
 İsteğe bağlı kaynak cümlesi (ilk e-postada, gövdenin sonunda veya imzanın üstünde): "Adresinize şirketinizin sitesindeki iletişim sayfasından ulaştım." Gerçek kaynağı yaz.
 
-Ret satırı gizlenmez, küçük gri yazıyla saklanmaz, "abonelik" gibi okurun hiç olmadığı bir şeyi ima etmez.
+Ret satırı gizlenmez, küçük gri yazıyla saklanmaz, "abonelik" gibi okurun hiç olmadığı bir şeyi ima etmez. Yalnız "cevap yazmanız yeterli" satırının retin kolay olması şartını tek başına karşılayıp karşılamadığı netleşmedi; güvenli yol, yanına tek tıkla çalışan ve yalnız ret için ayrılmış bir bağlantı koymak ve cevapla gelen retleri de İYS'ye bildirmektir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 8). İmzadaki aydınlatma bağlantısı, verisini kişinin kendisinden almadığın soğuk erişimde ilk iletişimde aydınlatma yapmanın pratik yoludur (`references/kvkk.md` bölüm 4).
 
 ## İlk e-posta örnekleri
 

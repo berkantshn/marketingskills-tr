@@ -83,7 +83,7 @@ Yıllık planlarda ve yüksek tutarlı aboneliklerde:
 - Ödeme yöntemini güncelleme bağlantısı ekle
 - Yenilemenin neleri kapsadığını göster
 
-Türkiye'de belirli süreli bir aboneliğin tüketicinin onayı olmadan kendiliğinden uzaması mevzuatta sınırlanmıştır; yıllık planı yenilemeden önce açık onay almak güvenli yoldur. Aylık otomatik yenilenen planlar ve yenileme öncesi bildirim zorunluluğu teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
+Türkiye'de belirli süreli bir aboneliğin tüketicinin onayı olmadan kendiliğinden uzaması mevzuatta sınırlanmıştır; yıllık planı yenilemeden önce açık onay almak güvenli yoldur. Dijital aboneliklerde yenilemeden önce ayrıca bildirim gönderme yükümlülüğü yok; belirli süreli planda yükümlülük süre bitmeden tüketicinin onayını almaktır, bu yüzden yukarıdaki bildirim aynı zamanda onayı almanın yoludur. Aylık otomatik yenilenen planın hangi gruba girdiği ise hâlâ açık (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 7, `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
 
 ---
 

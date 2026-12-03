@@ -214,7 +214,7 @@ Soğuk erişimde tacir/esnaf istisnası, ret hakkı ve İYS konuları: `pazarlam
 - Etkileyici ve içerik üreticisi elçiler
 
 **Gelir:**
-- Yıllık planı varsayılan yapmak en büyük tek hamledir (MRR'yi sıkıştırır ama LTV'yi iyileştirir)
+- Yıllık planı öne çıkarmak en büyük tek hamledir (MRR'yi sıkıştırır ama LTV'yi iyileştirir); planı ödeme ekranında önceden seçili getirme, Reklam Kurulu bunu yönlendirici arayüz saydı (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12)
 - Kademe iyileştirme (Ücretsiz → Premium → Premium+)
 - Uygulama içi yükseltmeler
 

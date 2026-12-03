@@ -43,7 +43,7 @@ O kişi hakkında, çözdüğün sorunla bağlantılı, somut ve güncel gözlem
 | Podcast ve konuşmalar | YouTube, podcast'ler, etkinlik videoları | "X konusundaki konuşmanızı izledim" |
 | Site değişiklikleri | Elle inceleme | "Yeni fiyat sayfanız dikkatimi çekti. Nasıl dönüştürdüğünü merak ediyorum" |
 
-Türkiye servislerinin bir kısmının resmî adresleri `tools/TURKIYE.md`'de; veri toplarken her sitenin kullanım koşullarına uy. Sinyali toplamak kişisel veri işlemektir; yalnız gerekeni al, kaynağını kaydet ve kazıma araçlarında temkinli ol ([ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md); `references/teyit-gerekenler.md` → "Herkese açık paylaşım, yorum ve şikâyetleri toplamak").
+Türkiye servislerinin bir kısmının resmî adresleri `tools/TURKIYE.md`'de; veri toplarken her sitenin kullanım koşullarına uy. Sinyali toplamak kişisel veri işlemektir. Kişinin herkese açık paylaşması onu her amaçla kullanılabilir yapmaz: alenileştirilmiş veri yalnız kişinin paylaşma amacıyla bağlantılı ve sınırlı işlenebilir, kaynağı ispat yükü de sendedir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 12). Yalnız gerekeni al, kaynağını kaydet, kişi bazlı profil veri tabanı kurma ve kazıma araçlarında temkinli ol; kazımanın sınırları hâlâ açık ([ticari-ileti-ve-kvkk.md](ticari-ileti-ve-kvkk.md); `references/teyit-gerekenler.md` → "Herkese açık paylaşım, yorum ve şikâyetleri toplamak").
 
 ## Üç dakikalık kişiselleştirme sistemi
 

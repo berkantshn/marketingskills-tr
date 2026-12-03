@@ -48,7 +48,7 @@ CRM zaten engel listesini ve aşamaları tutuyorsa doğru kaynak olarak onu kull
 
 Aylık, yaklaşık 30 olumlu cevap biriktiğinde: cevaplardan genişleme döngüsü, cevap verenlerden yeni segmentler önerir. Her yeni segmenti bir insan onaylar.
 
-Ticari ileti için mevzuatta bir saat kısıtı bulunamadı; mesai saatleri içinde göndermek iyi uygulamadır (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "Gönderim saatleri"). Bayram tatillerinde gönderimi durdurmayı takvime ekle.
+Ticari ileti mevzuatında gün veya saat kısıtı yoktur; mesai saatleri içinde göndermek iyi uygulamadır, tüketiciye ısrarlı ve uygunsuz saatlerde gönderim ise saldırgan ticari uygulama değerlendirmesinde aleyhe sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 12). Bayram tatillerinde gönderimi durdurmayı takvime ekle.
 
 ## Gönderim öncesi uyum kapısı
 

@@ -196,7 +196,7 @@ Uygulama içi ilk kullanımla birlikte planla. E-posta destekler, aynısını te
 - Ürünün nasıl kullanılacağı, bakımı, saklanması
 - İade ve cayma hakkının nasıl kullanılacağına bağlantı
 
-**E-posta 4: Yorum isteği (teslimattan 7-10 gün sonra)** · Belirsiz; güvenli yol onaylı listeye göndermek
+**E-posta 4: Yorum isteği (teslimattan 7-10 gün sonra)** · Belirsiz; satın alma sonrası tek seferlik, tanıtımsız memnuniyet anketi onaysız gidebilir, ama platformda yorum isteği bu görüşte açıkça yok. Güvenli yol onaylı listeye göndermek (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5)
 - Kısa, tek istek
 - Doğrudan yorum sayfasına bağlantı
 - Yorumu herkesten iste, yalnız memnun olduğunu düşündüğün müşteriden değil; yorum karşılığı hediye veya indirim tabloyu çarpıtır. Yorumu yalnız ürünü satın alanların yapabilmesi gibi kurallar için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)

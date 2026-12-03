@@ -129,7 +129,7 @@ Yüksek niyetli sorgular ve ürün benimsemesi birlikte gelir.
 - "Sosyal medya içerik takvimi şablonu", "stok takip excel şablonu", "teklif formu örneği" gibi aramaları hedefle
 - Şablon ürün olmadan da işe yaramalı
 - Ürünün şablonu nasıl kolaylaştırdığını göster
-- Hukuki belge şablonu (sözleşme, aydınlatma metni) yayımlayacaksan bir hukukçuya kontrol ettir ve "hukuki tavsiye değildir" notu ekle (sorumluluk sorusu: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "İçerik takvimi sınır durumları")
+- Hukuki belge şablonu (sözleşme, aydınlatma metni) yayımlayacaksan bir hukukçuya kontrol ettir ve "hukuki tavsiye değildir, avukata danışın" notu ekle; hukuki mütalaa vermek ve evrak düzenlemek avukatlara ait olduğu için şablonu kişiye özel danışmanlık gibi sunma. Herkese açık genel şablonun bu kapsama girip girmediği açık soru (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "İçerik takvimi sınır durumları")
 
 Şablon veya rehberi e-posta karşılığında veriyorsan: `pazarlama:lead-miknatisi`.
 
@@ -309,7 +309,7 @@ Türkiye'de keşif yalnız Google aramasından gelmez; birçok kategoride YouTub
 - **LinkedIn:** B2B SaaS ve hizmetlerde düşünce liderliği ve vaka çalışmaları için ana dağıtım kanalı.
 - **TikTok ve X:** TikTok genç kitle ve ürün keşfinde, X gündem ve haber akışında. Kitlen oradaysa deneysel %10'dan başla.
 
-Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarlama:sosyal-medya`. Etkileyici iş birliğiyle üretilen içerikte reklam olduğunun açıkça belirtilmesi gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Platform uygulaması, gönderi şablonları ve biçim sınırları için `pazarlama:sosyal-medya`. Etkileyici iş birliğiyle üretilen içerikte reklam olduğu açıkça belirtilir: paylaşımın başında, diğer etiketlerden önce "Reklam" veya "Tanıtım" ibaresi ve reklam verenin adı; "#işbirliği" gibi etiketler ve platformun "ücretli ortaklık" etiketi tek başına yetmez: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 7 (hukuki tavsiye değildir).
 
 ---
 

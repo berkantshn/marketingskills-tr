@@ -58,7 +58,7 @@ Türk hedeflerde ABD'ye özgü `filings` komutunun yerine geçen tarihli kaynakl
 | **Ortaklık (affiliate)** | Şirketin alan adını `?ref=`, `?aff=`, `?via=`, `?utm_source=` veya `/go/` bağlantılarıyla ara; inceleme ve karşılaştırma sitelerindeki ortaklık bağlantıları |
 | **Kupon ve fırsat siteleri** | `"[şirket] indirim kodu"`, `"[şirket] kupon"`, `"[şirket] promosyon kodu"` aramaları ve fırsat siteleri; pazaryerlerinde kupon ve kampanya katılımı. Yoğun varlık, indirimle müşteri edinmeyi gösterir |
 | **Konferans ve etkinlikler** | Kategorinin başlıca etkinliklerinin sponsor sayfaları; şirketin kendi etkinlik sayfası ve `etkinlik.` alt alan adı |
-| **Etkileyici ve üretici programları** | `ureticiler.`, `elciler.` alt alan adları veya `/is-ortaklari` sayfaları ile 2. aşamada bulunan üretici videoları. İş birliği etiketi ve reklam ibaresi kullanılıp kullanılmadığını not et (bkz. `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`) |
+| **Etkileyici ve üretici programları** | `ureticiler.`, `elciler.` alt alan adları veya `/is-ortaklari` sayfaları ile 2. aşamada bulunan üretici videoları. İş birliği etiketi ve reklam ibaresi kullanılıp kullanılmadığını not et; Türkiye'de içerikte "Reklam" veya "Tanıtım" ibaresi gerekir, "#işbirliği" ve platform etiketi tek başına yetmez (bkz. `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 7) |
 
 Her biri için: tarih, yerleşim, teklif veya kod ve açılış sayfası. Özel adresler ve kodlar hangi yerleşimleri satın almaya devam ettiklerini gösterir.
 

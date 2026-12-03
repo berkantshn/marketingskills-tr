@@ -49,7 +49,7 @@ Bu listede olmayan bir Türk dizinini önermeden önce aşağıdaki "Yeni bir T�
 
 **Ortak kurallar:**
 - Form doldurmak haber veya liste garantisi değildir; yayın kendi karar verir.
-- Ücretli tanıtım yazısı reklamdır ve öyle işaretlenmelidir; haber görünümlü ilan örtülü reklam riskidir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir). İçindeki bağlantı `sponsored` olmalıdır (`pazarlama:baglanti-kazanma`).
+- Ücretli tanıtım yazısı reklamdır ve öyle işaretlenmelidir; haber görünümlü ilan örtülü reklamdır ve Reklam Kurulu bu tür yazılar için haber sitesinin mecra kuruluşuna durdurma cezası verdi. Güvenli yol başlığın üstünde ve yazının başında "Reklam" ibaresi (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3; hukuki tavsiye değildir). İçindeki bağlantı `sponsored` olmalıdır (`pazarlama:baglanti-kazanma`).
 - Haber değeri ve basın ilişkisi: `pazarlama:halkla-iliskiler`. Lansmanla birlikte planlama: `pazarlama:lansman`.
 - Diğer teknoloji yayınları: depo kökündeki `tools/TURKIYE.md` → "Girişim medyası ve dizinleri".
 

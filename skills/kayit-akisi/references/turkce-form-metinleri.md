@@ -130,7 +130,7 @@ Bu örnek aydınlatmayı rızayla ve ticari ileti onayıyla tek kutuda birleşti
 
 | Sen | Siz |
 |---|---|
-| Denemen 14 gün ücretsiz. 14 günün sonunda iptal etmezsen aylık plan başlar ve kartından ücret alınır. İstediğin zaman Hesap > Abonelik bölümünden iptal edebilirsin. | Denemeniz 14 gün ücretsiz. 14 günün sonunda iptal etmezseniz aylık plan başlar ve kartınızdan ücret alınır. İstediğiniz zaman Hesap > Abonelik bölümünden iptal edebilirsiniz. |
+| Aboneliğin bugün başlıyor; ilk 14 gün ücretsiz. 14 günün sonunda aylık [fiyat] TL kartından çekilir. İstediğin zaman Hesap > Abonelik bölümünden iptal edebilirsin. | Aboneliğiniz bugün başlıyor; ilk 14 gün ücretsiz. 14 günün sonunda aylık [fiyat] TL kartınızdan çekilir. İstediğiniz zaman Hesap > Abonelik bölümünden iptal edebilirsiniz. |
 | Bankan doğrulama için SMS şifresi gönderebilir. | Bankanız doğrulama için SMS şifresi gönderebilir. |
 
-Fiyatı, yenileme dönemini ve iptal yolunu ödeme düğmesinin hemen yanında göster. Otomatik yenileme ve iptal kuralları: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir.
+Fiyatı, yenileme dönemini ve iptal yolunu ödeme düğmesinin hemen yanında göster. Kart alıp kendiliğinden ücretli plana geçen bu kurguda "deneme" sözünü kullanma: Reklam Kurulu bu kurgulara "ücretsiz deneme" denmesini yanıltıcı buldu; aboneliğin başladığını açıkça yazan dil aykırı bulunmadı. Bu yüzden kartlı adımda "Ücretsiz denemeyi başlat" düğmesi yerine "Aboneliği başlat" gibi bir düğme kullan. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12 (otomatik yenileme ve iptal kuralları da orada). Hukuki tavsiye değildir.

@@ -60,7 +60,7 @@
 - Aylık, yıllık veya ikisi birden (geçiş düğmesiyle)
 - Yıllık plandaki tasarrufu TL tutarı olarak mı, yüzde olarak mı göstermek
 - Günlük fiyat çerçevesi ("günde bir çay parası"). Faturalanacak gerçek tutar ve dönem yine en belirgin fiyat bilgisi olarak kalmalı
-- Deneme sonrası fiyatı göstermek ile "Ücretsiz başla"yı öne çıkarmak. Deneme ödeme bilgisi istiyor ve sonunda ücretli plana dönüyorsa bu koşul ana mesajda yazılmalı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
+- Deneme sonrası fiyatı göstermek ile "Ücretsiz başla"yı öne çıkarmak. Teklif ödeme bilgisi istiyor ve sonunda ücretli plana dönüyorsa bu koşul ana mesajda yazılmalı ve teklife "ücretsiz deneme" denmemeli: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`, `references/tuketici-ve-abonelik.md` bölüm 12 (hukuki tavsiye değildir)
 - Fiyatı belirgin göstermek ile tıklanana kadar geri planda tutmak
 - Yıllık planda taksit seçeneğini göstermek (toplam tutarla birlikte) ile göstermemek (web'den ödemede)
 
@@ -69,7 +69,7 @@
 - Hedef plana "En çok tercih edilen" rozeti (gerçek veriye dayanıyorsa)
 - Görünen plan sayısı (2 ile 3)
 - Kurumsal/özel teklif paketini göstermek ile gizlemek
-- Aboneliğin yanında tek seferlik satın alma (ömür boyu erişim) seçeneği
+- Aboneliğin yanında tek seferlik satın alma (ömür boyu erişim) seçeneği. "Ömür boyu" ifadesi kimin ömrü ve kapsamı yazılmadıkça yanıltıcı sayılabilir; "ürün yayında kaldığı sürece" gibi sınırı teklifin kendisinde yaz (`references/tuketici-ve-abonelik.md` bölüm 16)
 
 ### İndirim ve teklifler
 
@@ -94,7 +94,7 @@
 - Sosyal kanıtlı başlık ("10.000'den fazla Pro kullanıcısına katıl"; yalnız gerçek rakamla)
 
 ### Eylem çağrıları (CTA)
-- "Ücretsiz denemeyi başlat" ile "Şimdi yükselt" ile "Pro ile devam et"
+- "Ücretsiz denemeyi başlat" ile "Şimdi yükselt" ile "Pro ile devam et" ("deneme" dili yalnız kart istemeyen ve süre sonunda kendiliğinden biten denemede; kart alıp ücretli plana geçiren kurgu için aşağıdaki nota bak)
 - Birinci tekil şahıs ("Denememi başlat") ile ikinci şahıs ("Denemeni başlat" / "Denemenizi başlatın")
 - Değere özgü ("Sınırsızı aç") ile genel ("Yükselt")
 - Aciliyet eklemek ("Bugün yükselt") ile baskısız
@@ -118,7 +118,7 @@
 - Etkin kullanıcılara deneme uzatma teklifi
 - Süresi dolmuş veya ayrılmış kullanıcılara ikinci deneme
 
-Deneme bitince ücretli plana otomatik geçiş ve cayma hakkının denemeye uygulanışı teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`, `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
+Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren kurgulara "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; "İlk ay ücretsiz, sonra aylık X TL" gibi aboneliğin başladığını açıkça söyleyen dil ve önceden seçili olmayan plan seçimi kullanılır. Cayma hakkının bu kurguya uygulanışı (onayın biçimi, cayma süresinin başladığı an) hâlâ teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 5 ve 12, `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
 
 ### Deneme bitişi
 - Geri sayımın görünürlüğü (her zaman ile yalnız sona yakın)
@@ -138,7 +138,7 @@ Deneme bitince ücretli plana otomatik geçiş ve cayma hakkının denemeye uygu
 
 ## Kişiselleştirme deneyleri
 
-Davranışa göre kişiselleştirilmiş **fiyat** gösteriyorsan (yalnız metin değil), bunun kişiselleştirilmiş fiyat olduğunu güncel fiyatla birlikte belirtmen gerekir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Davranışa göre kişiselleştirilmiş **fiyat** gösteriyorsan (yalnız metin değil), bunun kişiselleştirilmiş fiyat olduğunu güncel fiyatla birlikte belirtmen gerekir. Test grubuna atama çerez, cihaz, konum veya üyelik geçmişi gibi kişisel verilere dayanıyorsa bu kural fiyat testlerine de uygulanır; hiç kişisel veri kullanmayan tamamen rastgele atamanın durumu hâlâ teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 5, `references/indirim-ve-fiyat.md` bölüm 8 (hukuki tavsiye değildir).
 
 ### Kullanıma göre
 - Ödeme ekranı metnini kullanılan özelliklere göre kişiselleştirmek

@@ -15,8 +15,9 @@ Bazı yerel kategorilerde müşterinin kendi tanıtımı ciddi biçimde kısıtl
 - **Hekimler, diş hekimleri, özel sağlık kuruluşları:** sağlık hizmetinde reklam yasağı, hasta yorumu ve öncesi-sonrası görsel kuralları, sponsorlu kayıt sınırı
 - **Avukatlar:** reklam yasağı, çevrim içi reklam ve arama motorunda öne çıkarma yasağı
 - **Emlak ofisleri:** yetki belgesi ve ilan kuralları
-- **Mali müşavirler ve diğer meslekler:** tanıtım kuralları netleşmedi
-- **Kreş, huzurevi gibi izne bağlı ünvan kullanan işletmeler:** ünvan ve izin konuları teyit listesinde
+- **Mali müşavirler:** reklam yasağı sürüyor; iş elde etmek için reklam sayılabilecek faaliyet, ücretsiz hizmet ve meslek kuruluşunun saydığı sınırların dışında internet tanıtımı yasak, üçüncü kişilerin onlar için reklam yapmasına da izin veremezler (`references/sektorel-kisitlar.md` bölüm 12)
+- **Eczacılar ve veteriner hekimler:** eczacı kendi reklamını yapamaz, eczane adına internet sitesi açılamaz; veteriner hekimin ilanı reklam niteliğinde olamaz. Diğer meslek kuruluşlarının kuralları kısmen netleşti (bölüm 12)
+- **Kreş, huzurevi gibi izne bağlı hizmetler:** açılış izni olmadan hizmete başlayan kuruluş kapatılır; bu adların izinsiz işletme adında kullanılması teyit listesinde (bölüm 15)
 
 Kaynak ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` ve `references/teyit-gerekenler.md` → "Düzenlenmiş sektörlerde reklam". Bu kategorileri hedefleyeceksen teklifini o kurallara göre kur ya da kategoriyi "Atla" yap. Avukatlar için arama reklamı ve öne çıkarma teklifi Türkiye'de uygulanamaz.
 

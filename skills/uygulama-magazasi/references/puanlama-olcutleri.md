@@ -199,7 +199,7 @@ Orijinal ölçüt dil sayısını mutlak sayıyla (10+, 5+) ölçüyordu. Bu uya
 - Açıklamada basın haberleri veya ödüller (Webrazzi, sektör ödülleri gibi; yalnız gerçek olanlar)
 - Aynı geliştiricinin diğer uygulamaları (portföy güveni)
 - Gizlilik uygulamalarının şeffaflığı
-- "Ücretsiz" ifadesi gerçekten ücretsiz mi; deneme sonrası ücretli plana dönüşüyorsa bu açık mı (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir)
+- "Ücretsiz" ifadesi gerçekten ücretsiz mi; deneme sonrası ücretli plana dönüşüyorsa bu açık mı. Kart bilgisi alıp otomatik ücretli aboneliğe geçiren kurguya "ücretsiz deneme" denmesi Reklam Kurulu kararlarında yanıltıcı bulundu (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12, `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir)
 
 ---
 

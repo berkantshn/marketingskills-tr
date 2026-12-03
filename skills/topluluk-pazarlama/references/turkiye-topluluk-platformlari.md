@@ -53,7 +53,7 @@ Telegram'ın resmî SSS sayfasına göre gruplar 200.000 üyeye kadar büyüyebi
 
 - Büyük ve herkese açık gruplar spam ve sahte "yönetici" hesaplarının hedefidir. Kurallara "yöneticiler sana asla önce yazmaz, ödeme veya şifre istemez" uyarısını koy ve sabitle.
 - Telegram'da kripto, bahis ve "yatırım sinyali" grupları yaygındır. Bu alanlarda topluluk kurmak ciddi mevzuat kısıtlarına tabidir: `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` (hukuki tavsiye değildir).
-- Telegram kanalı sahibinin sponsorlu paylaşımlarında reklam açıklamasının nasıl yapılacağı mevzuat skill'inde açık soru olarak duruyor (`references/teyit-gerekenler.md`, "Reklam açıklama yükümlülüğünün sınırları").
+- Örtülü reklam yasağı her iletişim aracında geçerlidir: Telegram kanalındaki ücretli tanıtım, reklam olduğu açıkça belirtilerek yapılır. Kanal sahibinin etkileyici kurallarının biçim şartlarına (ibarenin yeri ve sırası) tabi olup olmadığı hâlâ açık soru; güvenli yol her ücretli paylaşımın başında "Reklam" ibaresi ve reklam verenin adı (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve 7, `references/teyit-gerekenler.md`, "Reklam açıklama yükümlülüğünün sınırları"; hukuki tavsiye değildir).
 
 ---
 
@@ -67,7 +67,7 @@ Discord'un geliştirici belgesine göre herhangi bir sunucu topluluk sunucusuna 
 
 - Yeni gelen için karmaşıktır; katılım akışında en fazla birkaç soru sor ve onu doğrudan doğru kanala götür.
 - Kanal sayısını az tut. Boş kanallar topluluğu ölü gösterir; yeni kanalı ancak mevcut kanal taşınca aç.
-- Oyun ve eğitim topluluklarında çocuk üyeler olabilir. Yaş sınırı ve veri işleme için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md` ("Pazarlamada özel nitelikli kişisel veri ve çocuklar") (hukuki tavsiye değildir).
+- Oyun ve eğitim topluluklarında çocuk üyeler olabilir. Kanunda yaş sınırı yok, ama Kurul küçük çocuklardan ebeveyn izni olmadan veri toplanmasını cezalandırdı; veli onayı ve yaş doğrulaması güvenli yoldur. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 11; geçerli rıza yaşı hâlâ açık: `references/teyit-gerekenler.md` ("Pazarlamada özel nitelikli kişisel veri ve çocuklar") (hukuki tavsiye değildir).
 
 ---
 
@@ -108,7 +108,7 @@ Hem forum hem barındırılan araçlarda verinin nerede saklandığı yurt dış
 
 Bu yerlerde topluluk kurmazsın, var olan topluluğa katılırsın. Getirdiği şey anılma, geri bildirim ve güvendir; doğrudan satış beklentisiyle girme.
 
-- **Kendi kimliğinle katıl, şirketle bağını açıkla.** Sahte hesapla veya "sıradan kullanıcı" kılığında yazılan övgü fark edilir, ters teper ve örtülü reklam riski taşır. Çalışanların forumlarda veya Ekşi Sözlük gibi platformlarda işverenlerini adsız tanıtmasının nasıl değerlendirileceği mevzuat skill'inde açık soru olarak duruyor: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları") (hukuki tavsiye değildir).
+- **Kendi kimliğinle katıl, şirketle bağını açıkla.** Sahte hesapla veya "sıradan kullanıcı" kılığında yazılan övgü fark edilir, ters teper ve örtülü reklam riski taşır. Çalışanın veya işletme adına hareket eden birinin forumlarda ya da Ekşi Sözlük gibi platformlarda işverenini gizleyip kendini sıradan kullanıcı gibi tanıtması, her durumda haksız sayılan ticari uygulamalar listesindedir. İşyerini belli ederek kendi adıyla paylaşım yapan çalışanın durumu ise hâlâ açık soru; güvenli yol işveren bağını açıkça belirtmek: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve `references/teyit-gerekenler.md` ("Reklam açıklama yükümlülüğünün sınırları") (hukuki tavsiye değildir).
 - **Önce katkı ver.** Sorulara ürününü anmadan faydalı cevap ver; ürün gerçekten çözümse sonunda ve açıkça an.
 - **Kurallara uy.** Her alt topluluğun ve forumun kendi tanıtım kuralları vardır; paylaşmadan önce oku.
 - **Şikayetvar ve yorum siteleri:** Burası kamuya açık bir müşteri hizmeti alanıdır. Hızlı, kişisel ve çözüm odaklı cevap, sonradan sana gönüllü savunucu kazandırabilir. Yorum ve itibar araçları için `tools/TURKIYE.md` ("Yorum ve itibar").

@@ -35,7 +35,7 @@ Kurallar:
 
 ## Görüşme soruları
 
-Karardan 2-4 hafta sonra sor. Mümkünse satışı yürüten temsilci dışında biri yapsın. Görüşme daveti tanıtım içermesin; görüşmeyi kaydedeceksen başta söyle ve onay al. Görüşme kaydının KVKK boyutu teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"); davet ve aydınlatma için `pazarlama:musteri-arastirmasi` → `references/gorusme-ve-anketler.md`. Hukuki tavsiye değildir.
+Karardan 2-4 hafta sonra sor. Mümkünse satışı yürüten temsilci dışında biri yapsın. Görüşme daveti tanıtım içermesin; görüşmeyi kaydedeceksen başta söyle ve onay al. Kayıt anonsu tek başına aydınlatma sayılmaz, tam aydınlatma metnine yönlendir; ispat amacı taşımayan araştırma kayıtları için ayrıca açık rıza almak güvenli yoldur, hukuki sebepleri hâlâ açık (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 15; `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"); davet ve aydınlatma için `pazarlama:musteri-arastirmasi` → `references/gorusme-ve-anketler.md`. Hukuki tavsiye değildir.
 
 - Değerlendirme nasıl başladı, anlatır mısınız? Ne tetikledi?
 - Başka kimlere baktınız, kısa liste nasıl oluştu?

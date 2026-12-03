@@ -282,7 +282,7 @@ Bunlar dizin değil, güvenilir sitelerdeki liste yazılarıdır; yazara ulaşı
 
 **Dikkat:**
 - Ücretsiz hesap, kredi veya hediyeyi listeye girme ya da bağlantı verme şartına bağlama. Google, ürün gönderip karşılığında hakkında yazmasını ve bağlantı vermesini istemeyi bağlantı spam'i örnekleri arasında sayar ([spam politikaları](https://developers.google.com/search/docs/essentials/spam-policies), İngilizce). Deneme hesabı yalnız incelemeyi kolaylaştırsın.
-- Karşılığında ödeme veya ürün verdiysen içerik reklam sayılabilir ve öyle işaretlenmelidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- Karşılığında ödeme, ücretsiz ürün veya hesap verdiysen içerik reklamdır ve reklam olduğu açıkça belirtilmelidir; bu, blog ve liste siteleri dâhil her mecrada geçerlidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 - Yazara e-posta göndermenin İYS ve KVKK yönü ve erişim yöntemi: `pazarlama:baglanti-kazanma` (erişim şablonları ve notları orada).
 
 **Hedef (orijinal pakete göre):** 30 günde 10 listeye girmek.
@@ -323,7 +323,7 @@ Burada bağlantı, gerçek kullanımın sonucudur: kodunu GitHub'da tutarsın, t
 | **SlideShare / Scribd / Issuu** | 92-95 | Belge | Rehber, rapor, sunum; gerçekten okunacak içerik |
 | **Behance / ArtStation** | 88-93 | Tasarım | Tasarım odaklı ürünler |
 | **Dun & Bradstreet** | 93 | B2B güvenilirlik | Şirket kaydı; yurt dışında B2B satıyorsan |
-| **AppSumo** | 84 | SaaS fırsat pazarı | Lansman görünürlüğü; ömür boyu lisans fiyatlandırmasının etkisini `pazarlama:fiyatlandirma` ile düşün |
+| **AppSumo** | 84 | SaaS fırsat pazarı | Lansman görünürlüğü; ömür boyu lisans fiyatlandırmasının etkisini `pazarlama:fiyatlandirma` ile düşün. Türk alıcıya "ömür boyu" vaadinde kimin ömrü ve kapsamı (ör. "ürün yayında kaldığı sürece") açıkça yazılmazsa ifade yanıltıcı sayılabilir: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 16 |
 | **Etsy / eBay** | 93-94 | Fiziksel veya dijital ürün | Yalnız gerçekten orada satıyorsan |
 
 Orijinal paketteki diğer profil platformları (ör. Blogger, Tumblr, Weebly, Pastebin, Imgur, Gravatar, About.me, 4Shared, Penzu) bu uyarlamada listeye alınmadı: orijinalin önerdiği kullanım, ürünle gerçek bir ilişkisi olmadan bağlantı için profil veya blog açmaktır.

@@ -67,7 +67,7 @@ Form metni örneği: [duyuru-sablonlari.md](duyuru-sablonlari.md) → 5.
 ## Beta kullanıcılarından kanıt toplamak
 
 - Beta kullanıcısının yorumunu adıyla, fotoğrafıyla veya şirket adıyla lansman sayfasında kullanmak için ayrıca izin al; kullanım konusunu açıkça anlat ve izni sakla. Hangi hukuki sebebin yeterli olduğu tam net değildir; güvenli yol açık rızadır (`references/kvkk.md`).
-- Yorumu değiştirme, olumsuzları gizleyerek tablo çizme. Reklamda kullanılan tüketici yorumları için satın alma doğrulaması aranır (`references/reklam-ve-etkileyici.md` → tüketici yorumları). Ürünü ücretsiz betada kullanmış, hiç satın almamış birinin sözünü reklamda veya lansman sayfasında kullanmanın bu kural karşısındaki durumu net değildir; güvenli yol, betadan ücretliye geçmiş müşterilerin yorumlarını kullanmak veya alıntıyı "beta kullanıcısı" diye açıkça işaretleyip kullanmadan önce hukukçuya sormaktır.
+- Yorumu değiştirme, olumsuzları gizleyerek tablo çizme. Reklamda kullanılan tüketici yorumları için satın alma doğrulaması aranır (`references/reklam-ve-etkileyici.md` → tüketici yorumları). Ürünü ücretsiz betada kullanmış, hiç satın almamış birinin sözü tüketici değerlendirmesi olarak değil, ancak gerçek tecrübesine dayanan bir tanıklık olarak kullanılabilir (`references/reklam-ve-etkileyici.md` bölüm 11); betanın "satın alma" sayılıp sayılmadığı açık soru. Güvenli yol, betadan ücretliye geçmiş müşterilerin yorumlarını kullanmak veya alıntıyı "beta kullanıcısı" diye açıkça işaretleyip kullanmadan önce hukukçuya sormaktır.
 - Rakam kullanacaksan ölçülmüş olsun ("beta süresince 120 kullanıcı"), tahmin olmasın.
 - Görüşme ve anket yöntemi: `pazarlama:musteri-arastirmasi`.
 

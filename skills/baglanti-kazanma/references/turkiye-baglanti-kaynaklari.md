@@ -26,8 +26,8 @@ Türkiye'de birçok haber sitesi "tanıtım yazısı", "sponsorlu haber", "bası
 1. **Neyi satın aldığını adlandır.** Ücretli yayımlanan her yazı reklamdır; içindeki bağlantı ücretli bağlantıdır.
 2. **İki kuralı ver, birer kez.**
    - Google: Bağlantı sıralama değeri aktarıyorsa bağlantı spam'idir; `rel="sponsored"` veya `rel="nofollow"` ise politikanın içindedir. Yazının yalnız sitenin gücünden yararlanmak için konduğu durumlar site itibarını kötüye kullanma politikasına da girebilir ([risk-ve-politika.md](risk-ve-politika.md)).
-   - Reklam mevzuatı: Reklamın reklam olduğu açıkça anlaşılmalı, editoryal içerikten ayrılmalı; etiketsiz "haber" görünümlü tanıtım örtülü reklam sayılabilir. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
-3. **Daha güvenli biçimi tarif et.** Yazının başında görünür bir "Reklam" veya "Tanıtım" ibaresi, `sponsored` bağlantı, marka adı veya sade çapa metni, konuyla ilgili bir kategori ve okura gerçekten bilgi veren bir içerik. Yayıncının bunu kabul ettiğini yazılı olarak al.
+   - Reklam mevzuatı: Reklamın reklam olduğu açıkça anlaşılmalı, editoryal içerikten ayrılmalı; etiketsiz "haber" görünümlü tanıtım örtülü reklamdır; Reklam Kurulu bu tür firma tanıtım yazıları için haber sitesinin mecra kuruluşuna durdurma cezası verdi. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md` bölüm 3). Hukuki tavsiye değildir.
+3. **Daha güvenli biçimi tarif et.** Başlığın üstünde ve yazının başında görünür bir "Reklam" ibaresi, editoryal içerikten ayrı bir görsel çerçeve, `sponsored` bağlantı, marka adı veya sade çapa metni, konuyla ilgili bir kategori ve okura gerçekten bilgi veren bir içerik. Yayıncının bunu kabul ettiğini yazılı olarak al.
 4. **Değeri doğru ölç.** Yönlendirme trafiği, marka araması, yapay zekâ cevaplarında anılma. SEO artışı vaat etme.
 5. **Kullanıcı yine de etiketsiz ve takipli yazı alırsa** kararı onundur; [risk-ve-politika.md](risk-ve-politika.md) dosyasındaki site kontrollerini her siteye ayrı uygula ve iki riski de bir kez yazdığını kayda geçir.
 

@@ -78,7 +78,7 @@ Bulma yöntemleri, etki sırasıyla:
 
 **Teşvikte üç Türkiye sınırı:**
 
-- **Çekiliş kurma.** "Anketi dolduranlar arasından bir kişiye telefon" gibi kurayla kazanan belirlenen kurgular çekiliş izni gerektirebilir. Herkese küçük ve kesin bir teşvik vermek daha basittir. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/cekilis-ve-kampanya.md`). Hukuki tavsiye değildir.
+- **Çekiliş kurma.** "Anketi dolduranlar arasından bir kişiye telefon" gibi kurayla kazanan belirlenen kurgular, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gerektirir; mevzuattaki küçük ödül sınırının altında kalan düzenlemeler kapsam dışıdır ve çekilişte nakit, altın veya döviz ödül verilemez. Herkese küçük ve kesin bir teşvik vermek daha basittir. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/cekilis-ve-kampanya.md` bölüm 1, 4 ve 10). Hukuki tavsiye değildir.
 - **Teşviki yoruma bağlama.** Araştırma teşviki ile "olumlu yorum karşılığı hediye" ayrı şeylerdir. Teşviki asla olumlu cevaba, puana veya herkese açık bir yoruma bağlama. Gerçeğe aykırı yorum yazdırmaya yönelik anlaşmalar mevzuatta yasaktır: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
 - **İndirim kodunu teşvik yapma.** İndirim kodu yalnız yeniden alacak kişiye değer taşır (örneklemi bozar) ve davet mesajını tanıtıma çevirir (bkz. aşağıda "Davet mesajı ve ticari ileti").
 
@@ -122,7 +122,7 @@ Notlar:
 
 ### Davet mesajı ve ticari ileti
 
-Davet e-postayla veya SMS ile gidiyorsa ve içinde teşvik, kampanya veya ürün tanıtımı varsa ticari ileti sayılabilir. Memnuniyet, yorum ve anket isteklerinin hangi gruba girdiği mevzuatta tek tek sayılmıyor ve teyit bekliyor. Doğrulanana kadar güvenli yol: daveti yalnız İYS'de onayı kayıtlı alıcıya göndermek ya da daveti uygulama içinde, sipariş sonrası sayfada veya yüz yüze yapmak; davet metnine tanıtım koymamak. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). WhatsApp için ayrıca aynı dosyadaki "WhatsApp ve benzeri mesajlaşma uygulamaları" maddesi. Hukuki tavsiye değildir.
+Davet e-postayla veya SMS ile gidiyorsa ve içinde teşvik, kampanya veya ürün tanıtımı varsa ticari ileti sayılabilir. İYS'nin aktardığı Bakanlık görüşüne göre satın alma sonrası makul sürede, tek seferlik ve hiçbir ürün özendirilmeden gönderilen memnuniyet anketi onaysız gönderilebilir (`references/iys-ticari-ileti.md` bölüm 5). Görüşme daveti, tekrarlayan (dönemsel) anketler ve yorum istekleri için durum hâlâ teyit bekliyor. Bu durumlarda güvenli yol: daveti yalnız İYS'de onayı kayıtlı alıcıya göndermek ya da daveti uygulama içinde, sipariş sonrası sayfada veya yüz yüze yapmak; davet metnine tanıtım koymamak. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). WhatsApp için ayrıca aynı dosyadaki "WhatsApp ve benzeri mesajlaşma uygulamaları" maddesi. Hukuki tavsiye değildir.
 
 ---
 

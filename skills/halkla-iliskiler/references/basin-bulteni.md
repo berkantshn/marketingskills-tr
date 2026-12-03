@@ -24,7 +24,7 @@ Basın bülteni nasıl yazılır ve nereye gönderilir. Bülten, bir şeyin oldu
 Şu durumlarda atla:
 - Haber küçük bir özellik veya blog yazısı büyüklüğünde bir güncellemeyse. Sürüm notlarına (changelog) yaz.
 - Plan "bülteni dağıtıma verip büyük bir yayının aramasını beklemek" ise. Ücretli dağıtım çoğunlukla haber sitelerinde bültenin aynen yayımlanmış kopyalarını üretir; büyük yayınların muhabirleri girişim haberlerini nadiren dağıtım servislerinden alır.
-- Halka açık bir şirketin yatırımcıyı etkileyebilecek bir gelişmesiyse. Borsa İstanbul'da işlem gören şirketlerde bu tür gelişmelerin kamuya açıklanması Kamuyu Aydınlatma Platformu (KAP) ve sermaye piyasası kurallarına tabidir; bülten yatırımcı ilişkileri ve hukuk ekibiyle hazırlanır. Bu rehber bunu kapsamaz (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "Halka açık şirketlerde basın açıklaması ve özel durum açıklaması").
+- Halka açık bir şirketin yatırımcıyı etkileyebilecek bir gelişmesiyse. Borsa İstanbul'da işlem gören şirketlerde bu tür gelişmelerin kamuya açıklanması Kamuyu Aydınlatma Platformu (KAP) ve sermaye piyasası kurallarına tabidir; bülten yatırımcı ilişkileri ve hukuk ekibiyle hazırlanır. Özel durum basına duyurulacaksa KAP açıklaması bundan önce veya en geç aynı anda yapılır ve özel durum açıklaması pazarlama amacıyla kullanılamaz; içsel bilgiyi gazeteciye önceden verme. Bu rehber bunun ayrıntısını kapsamaz (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 16; ambargo notunun yeterliliği gibi açık noktalar `references/teyit-gerekenler.md` → "Halka açık şirketlerde basın açıklaması ve özel durum açıklaması").
 
 ---
 
@@ -151,7 +151,7 @@ Kimse ödeme yapmadan önce beklentiyi ayarla:
 - **Az doğrudan trafik.** Haber sitelerinin bülten bölümlerini okuyan azdır. Dağıtım raporundaki "potansiyel kitle" sitelerin toplam okurudur, bülteninin okuru değil.
 - **Bağlantılardan sıralama değeri yok.** Yerleşimler çoğu zaman `nofollow`'dur veya bağlantı hiç içermez; Google anahtar kelimeli dağıtım bağlantılarını zaten spam sayar.
 - **Gerçek ama sınırlı değer.** Marka aramalarında sonuçlar, yapay zekâ asistanları için alıntılanabilir bir kaynak, ortaklara gönderebileceğin bir bağlantı.
-- **Okura reklam olduğunu göster.** Yayın için ücret ödendiyse içerik reklamdır; haber görünümlü etiketsiz tanıtım örtülü reklam riskidir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Hangi ibarenin yeterli olduğu ve sorumluluğun kimde olduğu net değildir (`references/teyit-gerekenler.md` → "Reklam açıklama yükümlülüğünün sınırları"). Dağıtım servisine ve yayına sor; hukuki tavsiye değildir.
+- **Okura reklam olduğunu göster.** Yayın için ücret ödendiyse içerik reklamdır; haber görünümlü etiketsiz tanıtım örtülü reklamdır (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3). Hangi ibarenin yeterli olduğu ve reklam verene ayrıca yaptırım uygulanıp uygulanmadığı net değildir (`references/teyit-gerekenler.md` → "Reklam açıklama yükümlülüğünün sınırları"); güvenli yol başlığın üstünde ve yazının başında "Reklam" ibaresi. Dağıtım servisine ve yayına sor; hukuki tavsiye değildir.
 - **"... yayınında yer aldık" deme.** Bir sitedeki dağıtım kopyası o yayının haberi değildir. Logosunu haber yapılmış gibi kullanmak okuru yanıltır, yayını rahatsız eder; marka kullanımı için `references/telif-ve-marka.md`.
 
 ---

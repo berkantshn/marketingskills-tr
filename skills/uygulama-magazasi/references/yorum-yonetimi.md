@@ -134,6 +134,6 @@ Kapsamlı kullanıcı araştırması için `pazarlama:musteri-arastirmasi`.
 ## Yasal sınırlar
 
 - Sahte yorum yazdırmak veya bunun için hizmet satın almak Türkiye'de tüketici yorumlarına ilişkin reklam kurallarına aykırıdır.
-- Mağaza yorumlarını reklamda veya mağaza açıklamasında kullanacaksan kaynak mecradaki genel tabloyu yansıtmalı; Google Play açıklamada kaynağı belirtilmemiş, isimsiz kullanıcı yorumuna da izin vermiyor.
+- Mağaza yorumlarını reklamda veya mağaza açıklamasında kullanacaksan kaynak mecradaki genel tabloyu yansıtmalı ve satın alması doğrulanmış kişilerden olmalı; ücretsiz uygulama veya deneme kullanıcısının yorumunun bu şartı karşılayıp karşılamadığı hâlâ teyit listesinde ("Gerçek yorumlar için teşvik"). Google Play açıklamada kaynağı belirtilmemiş, isimsiz kullanıcı yorumuna da izin vermiyor.
 
-Kısa özet ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
+Kısa özet ve ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 11. Hukuki tavsiye değildir.

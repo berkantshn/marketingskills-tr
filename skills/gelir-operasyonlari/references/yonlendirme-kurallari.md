@@ -216,7 +216,7 @@ Kaynak (orijinal paketin aktardığı): Lead Connect, InsideSales.com. Veri bu p
 6. 30 dk içinde etkinlik yoksa → yöneticiyi uyar
 7. 60 dk içinde etkinlik yoksa → kararlaştırılmış kural varsa sırayla dağıtımla yeniden ata
 
-**Hangi kanaldan dönülecek:** Lead'in formda izin verdiği kanaldan dön (telefon, WhatsApp, e-posta). Talebe verilen ilk cevabın ticari ileti sayılıp sayılmadığı her durumda net değildir; güvenli yol, formda her kanal için ayrı ve boş başlayan izin kutusu kullanmak ve onayı kayda geçirmektir (bkz. [turkiye-crm-ve-uyum.md](turkiye-crm-ve-uyum.md)).
+**Hangi kanaldan dönülecek:** Lead'in formda izin verdiği kanaldan dön (telefon, WhatsApp, e-posta). Henüz hiçbir şey satın almamış kişiye satış amaçlı dönüş onaysız bilgilendirme istisnasına girmez ve "beni arayın" talebinin tek başına onay sayılıp sayılmadığı net değildir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 4); güvenli yol, formda her kanal için ayrı ve boş başlayan izin kutusu kullanmak ve onayı kayda geçirmektir (bkz. [turkiye-crm-ve-uyum.md](turkiye-crm-ve-uyum.md)).
 
 ### İlk dönüş hızını ölçmek
 

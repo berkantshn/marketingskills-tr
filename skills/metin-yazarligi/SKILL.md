@@ -280,7 +280,7 @@ Sağ sütundaki her sayı ve süre gerçek olmalı; değilse kalıbı koru, raka
 
 **Türkçeye özgü:** Türkçe kelimeler uzundur ve ek alır; düğme metnini mobilde tek satıra sığacak kadar kısa tut. Düğmeyi büyük harfle yazdırıyorsan Türkçe dil ayarıyla çevir, yoksa "İNDİR" yerine "INDIR" görünür. Değişkene ve marka adına ek getirme ("{ürün}'ü indir" yerine "Uygulamayı indir").
 
-Düğmede "ücretsiz" yazıyorsan ve deneme sonunda otomatik ücretlendirme, kart bilgisi veya başka bir koşul varsa koşulu ana mesajda, düğmenin hemen yanında yaz (aşağıda "Reklam mevzuatına takılan iddialar").
+Düğmede "ücretsiz" yazıyorsan ve deneme sonunda otomatik ücretlendirme, kart bilgisi veya başka bir koşul varsa koşulu ana mesajda, düğmenin hemen yanında yaz. Kart alıp ücretli plana geçiren kurguda "Ücretsiz dene" yerine aboneliğin başladığını söyleyen bir düğme kullan ("Aboneliği başlat, ilk ay ücretsiz"); "deneme" dili kart istemeyen ve süre sonunda kendiliğinden biten denemeye uyar (aşağıda "Reklam mevzuatına takılan iddialar").
 
 ---
 
@@ -350,7 +350,7 @@ Sayfa metni de reklamdır. Aşağıdakiler yalnız kısa özettir; kaynak, ayrı
 
 - **Kanıtlanabilirlik:** Reklam veren iddialarının doğruluğunu kanıtlamakla yükümlüdür. "En iyi", "en ucuz", "en hızlı", "Türkiye'nin 1 numarası", "%30 daha hızlı" gibi ölçülebilir iddialar yayın döneminde geçerli bir belge ister. Belge yoksa iddiayı yazma; kanıt yolunu söyle. → `references/reklam-ve-etkileyici.md`
 - **Karşılaştırma:** Rakiple karşılaştırma ancak sıkı koşullarla yapılabilir: rakibin adı, markası ve logosu metinde geçmez, karşılaştırma objektif ve doğrulanabilir özellikler üzerinden yapılır, rakip kötülenmez. Güvenli yol, rakip yerine eski yöntemle ("Excel", "defter", "elle takip") kıyaslamaktır. → `references/reklam-ve-etkileyici.md`
-- **"Ücretsiz", "bedava":** Koşula bağlıysa (kart bilgisi, sepet tutarı, deneme sonunda ücretli plana geçiş) koşul ana mesajda açıkça yazılır. Teslimat dışında ödeme gerektiren bir şeye "bedava" denmez. Deneme sonrası ücretli geçiş için ayrıca → `references/tuketici-ve-abonelik.md`. Genel kural → `references/reklam-ve-etkileyici.md`
+- **"Ücretsiz", "bedava":** Koşula bağlıysa (kart bilgisi, sepet tutarı, deneme sonunda ücretli plana geçiş) koşul ana mesajda açıkça yazılır. Teslimat dışında ödeme gerektiren bir şeye "bedava" denmez. Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; "İlk ay ücretsiz, sonra aylık X TL" gibi aboneliğin başladığını söyleyen dil kullanılır. → `references/tuketici-ve-abonelik.md` bölüm 12. Genel kural → `references/reklam-ve-etkileyici.md`
 - **Fiyat ve taksit:** Tüketiciye fiyat vergiler dâhil ve TL gösterilir; taksit tutarı öne çıkarılıyorsa toplam fiyat ve taksit sayısı da okunur büyüklükte görünür. → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`
 - **İndirim:** "Önceki fiyat" rastgele seçilemez, mevzuattaki kurala göre belirlenir; indirim ilanında başlangıç ve bitiş tarihi gerekir. "%70'e varan indirim" gibi ifadeler gerçek ürün dağılımını yansıtmalı. → `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek olmayan "son gün", "yalnız bugün", "son 3 ürün" haksız ticari uygulama sayılabilir. → `references/reklam-ve-etkileyici.md`

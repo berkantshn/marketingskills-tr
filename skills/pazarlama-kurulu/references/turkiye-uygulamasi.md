@@ -60,7 +60,7 @@ Her not, danışman dosyasındaki bir çerçeveyi Türkiye'de uygulamanın bir y
 
 - **Test kampanyası:** Küçük bütçeli reklam testleri; kanal başına ayrı indirim kodu veya UTM parametresi, onun kodlu kuponunun bugünkü karşılığıdır. Uygulama: `pazarlama:ab-testi`, `pazarlama:donusum-takibi`.
 - **Özgül ve önleyici iddia:** "En çok satan" veya "%30 daha hızlı" gibi iddialar belgeyle kanıtlanmalıdır; önleyici iddia doğru olmalı ve rakibi kötülememelidir (`reklam-ve-etkileyici.md`).
-- **Numune ve deneme:** Deneme boy veya ücretsiz deneme süresi. "Ücretsiz" denen şey bir koşula bağlıysa koşul ana mesajda yazılır; denemeden ücretli aboneliğe geçişte abonelik kuralları uygulanır (`reklam-ve-etkileyici.md`, `tuketici-ve-abonelik.md`).
+- **Numune ve deneme:** Deneme boy veya ücretsiz deneme süresi. "Ücretsiz" denen şey bir koşula bağlıysa koşul ana mesajda yazılır; denemeden ücretli aboneliğe geçişte abonelik kuralları uygulanır. Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; aboneliğin başladığını açıkça söyleyen dil kullanılır (`reklam-ve-etkileyici.md`, `tuketici-ve-abonelik.md` bölüm 12).
 - **Müşteri başına maliyet:** Pazaryeri komisyonu, kargo, iade ve taksit komisyonu dâhil hesapla.
 
 ### Gary Halbert
@@ -74,7 +74,7 @@ Her not, danışman dosyasındaki bir çerçeveyi Türkiye'de uygulamanın bir y
 ### Russell Brunson
 
 - **Değer merdiveni:** Ücretsiz içerik → düşük fiyatlı giriş ürünü → ana ürün → taksitli yüksek fiyatlı paket veya abonelik. Taksit, üst basamakları daha geniş bir kitleye açar.
-- **Süreklilik (abonelik):** Otomatik yenileme bildirimi ve kolay iptal kuralları vardır; "kolay giriş, zor çıkış" Türkiye'de hukuki risktir (`tuketici-ve-abonelik.md`). Uygulama: `pazarlama:abone-kaybi`.
+- **Süreklilik (abonelik):** Belirli süreli abonelik, süre bitmeden tüketicinin talebi veya onayı alınmadan uzatılamaz ve iptal, kayıttan daha zor bir yönteme bağlanamaz; "kolay giriş, zor çıkış" Türkiye'de hukuki risktir (`tuketici-ve-abonelik.md`). Uygulama: `pazarlama:abone-kaybi`.
 - **Dream 100:** Hedef müşterinin zaten takip ettiği Türkçe YouTube kanalları, podcast'ler, Instagram hesapları, bültenler ve sektör toplulukları. Ücretli iş birliğinde reklam olduğu anlaşılmalıdır (`reklam-ve-etkileyici.md`). Uygulama: `pazarlama:ortak-pazarlama`, `pazarlama:etkileyici-pazarlama`.
 - **Webinar:** Kayıt formunda aydınlatma ve ayrı onay. Uygulama: `pazarlama:etkinlikler`.
 
@@ -129,14 +129,14 @@ Kısa özet bilgi amaçlıdır, hukuki tavsiye değildir. Ayrıntı: `pazarlama:
 | Garanti, riski tersine çevirme (Hormozi, Hopkins) | Yasal haklar fazladan avantaj gibi sunulamaz | `reklam-ve-etkileyici.md`, `tuketici-ve-abonelik.md` |
 | Aciliyet, kıtlık, geri sayım (Hormozi, Brunson) | Gerçeğe aykırı aciliyet yasaktır | `indirim-ve-fiyat.md`, `reklam-ve-etkileyici.md` |
 | İndirim, üstü çizili fiyat | İndirim öncesi fiyat kuralı ve kampanya tarihleri | `indirim-ve-fiyat.md` |
-| "Ücretsiz" numune, ücretsiz hediye, ücretsiz deneme (Hopkins, Brunson) | Koşul ana mesajda; denemeden aboneliğe geçiş kuralları | `reklam-ve-etkileyici.md`, `tuketici-ve-abonelik.md` |
-| Süreklilik ve abonelik (Brunson, Hormozi) | Otomatik yenileme bildirimi, kolay iptal | `tuketici-ve-abonelik.md` |
+| "Ücretsiz" numune, ücretsiz hediye, ücretsiz deneme (Hopkins, Brunson) | Koşul ana mesajda; kart alıp ücretliye geçiren kurguya "ücretsiz deneme" denmez; denemeden aboneliğe geçiş kuralları | `reklam-ve-etkileyici.md`, `tuketici-ve-abonelik.md` |
+| Süreklilik ve abonelik (Brunson, Hormozi) | Belirli süreli aboneliğin uzaması için tüketicinin onayı, kolay iptal; ödeme ekranında önceden seçili plan veya ücretli ek yok | `tuketici-ve-abonelik.md` |
 | İzinli liste, bülten, SMS, WhatsApp (Godin, Halbert, Handley) | Önceden onay, İYS, ret yolu; WhatsApp kanalı teyit listesinde | `iys-ticari-ileti.md`, `kvkk.md`, `teyit-gerekenler.md` |
 | Soğuk erişim (Hormozi'nin Core Four'u) | Tacir/esnaf istisnası ve ret kontrolü | `iys-ticari-ileti.md`; `pazarlama:soguk-eposta` |
 | Özgül iddia, önleyici iddia, mekanizma (Hopkins, Schwartz, Ogilvy) | Reklam veren iddiasını ispatla yükümlüdür | `reklam-ve-etkileyici.md` |
 | Alternatiflerle karşılaştırma (Dunford) | Reklamda rakibin adı ve ayırt edici unsurları yer almaz | `reklam-ve-etkileyici.md`, `telif-ve-marka.md` |
-| Ünlü, etkileyici ve Dream 100 iş birlikleri (Brunson, Vaynerchuk; Ogilvy'nin karşı çıktığı) | Reklam olduğu anlaşılmalı, örtülü reklam yasak | `reklam-ve-etkileyici.md` |
+| Ünlü, etkileyici ve Dream 100 iş birlikleri (Brunson, Vaynerchuk; Ogilvy'nin karşı çıktığı) | Reklam olduğu anlaşılmalı, örtülü reklam yasak; etkileyici paylaşımında "Reklam" veya "Tanıtım" ibaresi zorunlu, "#işbirliği" tek başına yetmez | `reklam-ve-etkileyici.md` |
 | Müşteri hikâyesi ve yorumu kanıt olarak (Brunson, Hopkins) | Gerçek ve doğrulanabilir yorum; sahte yorum yok | `reklam-ve-etkileyici.md` |
-| Çekiliş, hediye kampanyası | İzin ve kampanya kuralları | `cekilis-ve-kampanya.md` |
+| Çekiliş, hediye kampanyası | Kurayla kazanan belirlenen kampanya (sosyal medya çekilişleri dâhil) izin ister; nakit, altın veya döviz ödül verilemez; satış amaçlı "en çok ... yapan kazanır" kurgusu da çekiliş izni riski taşır | `cekilis-ve-kampanya.md` |
 | Başkasının ilanını, müziğini, görselini kullanmak (Halbert alıştırması, Vaynerchuk parçalama) | İzinsiz kullanım telif riski | `telif-ve-marka.md` |
 | Düzenlenmiş sektörler (sağlık, finans, alkol, bahis vb.) | Kurulun hiçbir taktiği sektör kısıtlarını aşmaz; kesin hüküm verilmez | `sektorel-kisitlar.md` |

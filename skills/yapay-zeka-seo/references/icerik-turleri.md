@@ -76,7 +76,7 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 - Adil ve dengeli anlatım (orijinal pakete göre yapay zekâ açıkça taraflı karşılaştırmaları geri plana atıyor)
 - Puan veya değerlendirmeli belirli ölçütler
 - Güncel fiyat ve özellik bilgisi (tarihiyle)
-- Rakip hakkındaki her bilgi doğru ve kanıtlanabilir olmalı; karşılaştırmalı reklam kuralları için `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir)
+- Rakip hakkındaki her bilgi doğru ve kanıtlanabilir olmalı. **Türkiye notu:** Türkiye'deki kitleye yönelik kendi sitende ürününü öne çıkaran bir "en iyi X" listesi, "Biz vs X" veya "X alternatifi" sayfası ticari reklam sayılır ve karşılaştırmalı reklamda rakibin adı, markası, logosu ve diğer ayırt edici unsurları yer almaz; ticari bağı gizleyip tarafsız inceleme gibi sunmak da örtülü reklamdır. Ürünü bir markanın "muadili" diye sunmak da taklit yasağına takılma riski taşır; "X ile uyumludur" gibi kullanım amacını belirten ifade daha güvenlidir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir)
 - Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`; ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
 
 ---

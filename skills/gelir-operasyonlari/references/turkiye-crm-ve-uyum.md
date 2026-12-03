@@ -34,11 +34,11 @@ Bu kurallar, onay durumunun CRM'de bir alan olarak tutulmasını gerektirir. Diz
 | `tacir_dayanagi` | Şirket türü, ticaret sicili ilanı, vergi levhası, kurumsal alan adı + kaynak | `pazarlama:musteri-adayi-bulma` → `references/uyum-ve-kvkk.md` ile aynı alan |
 | `whatsapp_izni` | izin / yok + tarih ve metin | İYS kanallarından ayrı; aşağıya bak |
 
-**Belirsiz durumlar:** Şahıs işletmesi sahibinin kişisel numarası, serbest meslek erbabı, kişisel görünen adresler gibi sınır durumlarda "tacir/esnaf" sayılıp sayılmayacağı netleşmedi (`references/teyit-gerekenler.md` → "Tacir/esnaf istisnasının sınırları"). Bu kayıtları `belirsiz` işaretle ve güvenli yolu seç: onay al.
+**Belirsiz durumlar:** Şahıs işletmesi sahibinin kişisel numarası, serbest meslek erbabı, kişisel görünen adresler gibi sınır durumlarda "tacir/esnaf" sayılıp sayılmayacağı netleşmedi (`references/teyit-gerekenler.md` → "Tacir/esnaf istisnasının sınırları"). Kamu kurumları, kamu yararına çalışan dernekler ve benzeri kuruluşlar ticari işletme işletseler bile tacir sayılmadığı için istisnanın dışında görünür (`references/iys-ticari-ileti.md` bölüm 6). Bu kayıtları `belirsiz` işaretle ve güvenli yolu seç: onay al.
 
 **Formlarda:** Her kanal için ayrı, boş başlayan izin kutusu; KVKK aydınlatma metni ayrı bir bağlantı; KVKK açık rızası gerekiyorsa o da ayrı kutu. Ürünü veya hizmeti almak ticari ileti onayı vermeye bağlanamaz. Ayrıntı `references/iys-ticari-ileti.md` ve `references/kvkk.md`.
 
-**Demo veya teklif talebine dönüş:** Formu dolduran kişiyi arayıp yazmanın, kişinin kendi talebine cevap mı yoksa ticari ileti mi sayılacağı her durumda net değildir. Güvenli yol: formda "Beni telefonla arayabilirsiniz", "Bana WhatsApp'tan yazabilirsiniz" gibi kanal izinlerini ayrıca almak ve ilk dönüşte talebin konusunda kalmak.
+**Demo veya teklif talebine dönüş:** Onay gerektirmeyen bilgilendirme istisnası yalnız temin edilmiş mal veya hizmetin kullanımına ilişkindir; henüz hiçbir şey satın almamış kişiye yapılan satış araması bu istisnaya girmez. Form onay şartlarını taşıyorsa onay yerine geçebilir, ama "beni arayın" talebinin tek başına onay sayılıp sayılmadığı açık soru (`references/iys-ticari-ileti.md` bölüm 4; `references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"). Güvenli yol: formda "Beni telefonla arayabilirsiniz", "Bana WhatsApp'tan yazabilirsiniz" gibi kanal izinlerini ayrıca almak ve ilk dönüşte talebin konusunda kalmak.
 
 ### Otomasyon kuralları
 
@@ -46,7 +46,7 @@ Bu kurallar, onay durumunun CRM'de bir alan olarak tutulmasını gerektirir. Diz
 - Tacir/esnaf gönderiminden önce İYS'de ret kontrolü yapılır; kontrol tarihi kayda yazılır.
 - Herhangi bir kanaldan gelen ret, o kanaldaki bütün dizileri durdurur; "listeden çıkarın" gibi genel bir ret bütün kanalları durdurur. Tarif: [otomasyon-tarifleri.md](otomasyon-tarifleri.md), tarif 9.
 - Bilgilendirme iletileri (sipariş, fatura, teslimat, tahsilat) onay gerektirmez; içine tanıtım eklenirse ticari iletiye dönüşür. Türü belirsiz iletilerde (`references/teyit-gerekenler.md` → "Mesaj türü sınır durumları") ileti ticari sayılır.
-- İYS kayıtlarının CRM ile nasıl eşitleneceği (İYS'nin kendi ekranları, aracı hizmet sağlayıcın veya bir entegrasyon) kullandığın araçlara göre değişir; İYS'nin güncel belgelerine bak: https://iys.org.tr. Bu pakette İYS'nin entegrasyon belgeleri doğrulanmadı; "otomatik eşitleniyor" varsayımıyla süreç kurma, eşitlemenin gerçekten çalıştığını örnek kayıtlarla test et.
+- İYS kayıtlarının CRM ile nasıl eşitleneceği (İYS'nin kendi ekranları, aracı hizmet sağlayıcın veya bir entegrasyon) kullandığın araçlara göre değişir; İYS'nin güncel belgelerine bak: https://iys.org.tr. İYS'nin açıklamasına göre izinler web ekranından tek tek, dosyayla toplu veya İYS API ile eklenir; ret değişiklikleri günlük raporla veya API ile alınır (`references/iys-ticari-ileti.md` bölüm 6). Yine de "otomatik eşitleniyor" varsayımıyla süreç kurma, eşitlemenin gerçekten çalıştığını örnek kayıtlarla test et.
 
 Soğuk erişim tarafı (ileti içeriği, ret satırı, tacir istisnasının uygulanması) `pazarlama:soguk-eposta` → `references/ticari-ileti-ve-kvkk.md`'de.
 
@@ -67,9 +67,9 @@ Kısa özet, kaynak `references/kvkk.md` (hukuki tavsiye değildir):
 
 **En aza indirme:** Puanlama ve yönlendirme için gerekmeyen alanı toplama. T.C. kimlik numarası gibi verileri satış hattının başında isteme; şahıs müşterilerde fatura için gerekiyorsa yalnız "Kazanıldı" aşamasında ve fatura amacıyla al (fatura gibi hukuki yükümlülükler, `references/kvkk.md`'de sayılan hukuki sebeplerdendir).
 
-**Saklama:** Lead, kaybedilen fırsat ve zenginleştirme verisi için bir saklama ve silme planı yaz; süreyi işine göre belirle ve hukukçuna onaylat (açık soru: `references/teyit-gerekenler.md` → "CRM verisinin saklama süresi"). Fatura ve muhasebe kayıtlarının saklanması ayrı kurallara tabidir; mali müşavirine sor. Satış verisini silerken muhasebede tutulması gereken kayıtlara dokunma.
+**Saklama:** Lead, kaybedilen fırsat ve zenginleştirme verisi için bir saklama ve silme planı yaz; aday kayıtları için mevzuatta bir süre yok, süreyi işine göre belirle, süresi dolanı düzenli sil veya anonimleştir ve hukukçuna onaylat (`references/kvkk.md` bölüm 16; açık kalan kısım `references/teyit-gerekenler.md` → "CRM verisinin saklama süresi"). Fatura, muhasebe kayıtları ve ticari işe ilişkin yazışmalar ayrı kanuni sürelere tabidir; CRM'deki hangi yazışmanın bu kapsama girdiğini mali müşavirine sor. Kanuni saklama yalnız o yükümlülük için yürütülür; bu kayıtları pazarlamada kullanmaya devam etme. Satış verisini silerken muhasebede tutulması gereken kayıtlara dokunma.
 
-**Yurt dışı aktarım:** Yurt dışındaki sunucularda çalışan CRM, otomasyon, randevu ve zenginleştirme araçları yurt dışına aktarım sayılabilir; her araç için aktarım dayanağını belirle (`references/kvkk.md`; yönetmelik ayrıntısı `references/teyit-gerekenler.md` → "Yurt dışı aktarım yönetmeliği ve standart sözleşmeler").
+**Yurt dışı aktarım:** Yurt dışındaki sunucularda çalışan CRM, otomasyon, randevu ve zenginleştirme araçlarında müşteri verisi tutmak, Kurum'un rehberine göre yurt dışına aktarım sayılır; düzenli aktarımda arızi hallere (ör. tek tek açık rıza) dayanılamaz; yeterlilik kararı yoksa standart sözleşme gibi bir güvence (ve sözleşmenin Kurum'a bildirimi) gerekir. Her araç için aktarım dayanağını belirle (`references/kvkk.md` bölüm 7; yeterlilik kararı ve büyük sağlayıcılarla sözleşmenin fiilen nasıl yapılacağı `references/teyit-gerekenler.md` → "Yurt dışı aktarım yönetmeliği ve standart sözleşmeler").
 
 **Otomatik puanlama:** Kişinin, yalnız otomatik sistemlerle yapılan analizin aleyhine sonucuna itiraz hakkı vardır (`references/kvkk.md`, ilgili kişinin hakları; B2B puanlamaya uygulanışı `references/teyit-gerekenler.md` → "Otomatik lead puanlama ve profilleme"). Puan kişiyi kendiliğinden dışlamasın; reddi insan versin, puanın bileşenleri açıklanabilsin.
 
@@ -95,8 +95,8 @@ Alan adları ve dayanak türleri `pazarlama:atif-modeli` ile aynıdır: `kod_bag
 
 - **Tek numara, ortak hesap:** WhatsApp ve telefon taleplerini temsilcilerin kişisel numaraları yerine şirketin hattına ve şirket hesabına al; temsilci ayrılınca müşteri ilişkisi ve kayıt şirkette kalır. Kullandığın WhatsApp Business veya santral aracının CRM entegrasyonu resmî sayfasında yoksa, temsilcinin her yeni talepte elle kayıt açmasını SLA'nın parçası yap.
 - **Konuşmanın tamamı değil, özeti:** CRM'e satış için gereken özeti (ihtiyaç, bütçe, sonraki adım) yaz; konuşma dökümünü topluca kopyalama.
-- **Görüşme ve çağrı kaydı:** Aramaları kaydediyor veya yapay zekâ araçlarıyla yazıya döküyorsan hukuki sebep, aydınlatma, saklama ve yurt dışı aktarım soruları belirsizdir (`references/teyit-gerekenler.md` → "Görüşme ve çağrı kayıtları"). Kaydetmeden önce karşı tarafı bilgilendir ve hukukçuna danış.
-- **WhatsApp'tan tanıtım:** Bir talebe cevap vermek ile WhatsApp'tan kampanya veya tanıtım mesajı göndermek farklıdır. WhatsApp tanıtımının hangi İYS kanal onayıyla değerlendirileceği netleşmedi; güvenli yol ayrıca açık izin almak (`references/teyit-gerekenler.md` → "WhatsApp ve benzeri mesajlaşma uygulamaları"). Kanal kurulumu ve Meta'nın kuralları: `pazarlama:sms-ve-whatsapp`.
+- **Görüşme ve çağrı kaydı:** Müşteri görüşmesi kaydı bir Kurul kararında hakkın korunması ve meşru menfaat şartlarına dayalı kabul edildi; ama "kayıt altına alınmaktadır" anonsu tek başına aydınlatma sayılmadı ve rıza olmadan kayıt suç olabilir. Kaydı baştan söyle ve tam aydınlatma metnine yönlendir; yapay zekâ transkript aracı yurt dışındaysa yurt dışı aktarım kuralları uygulanır (`references/kvkk.md` bölüm 15). Satış koçluğu kaydının hukuki sebebi ve ses kaydının saklama süresi hâlâ açık (`references/teyit-gerekenler.md` → "Görüşme ve çağrı kayıtları"); hukukçuna danış.
+- **WhatsApp'tan tanıtım:** Bir talebe cevap vermek ile WhatsApp'tan kampanya veya tanıtım mesajı göndermek farklıdır. Önceden onay kuralının WhatsApp'a uygulanmadığını gösteren resmî bir ifade yok; hangi İYS kanal onayıyla değerlendirileceği ise netleşmedi. Güvenli yol ayrıca açık izin almak (`references/teyit-gerekenler.md` → "WhatsApp ve benzeri mesajlaşma uygulamaları"). Kanal kurulumu ve Meta'nın kuralları: `pazarlama:sms-ve-whatsapp`.
 - **Ret her kanalda geçerli:** WhatsApp'ta "yazmayın" diyen kişinin tercihi CRM'e işlensin ve diğer kanallardaki dizileri de durdursun.
 
 ---
@@ -119,7 +119,7 @@ Anlaşma kazanıldığında satışın işi faturanın doğru kesilmesi ve tahsi
 | Sipariş, sözleşme veya teklif numarası | Muhasebedeki kayıtla eşleşme için |
 | Müşterinin satın alma sipariş numarası (varsa) | Kurumsal müşteriler faturada bu numarayı isteyebilir |
 
-**e-Fatura mı, e-Arşiv mi:** Faturanın hangi türde düzenleneceğini iki tarafın e-belge durumu ve mevzuat belirler; bunu muhasebe ve mali müşavir netleştirir. Geçiş eşikleri ve zorunluluklar bu pakette doğrulanmadı (`references/teyit-gerekenler.md` → "e-Fatura ve e-Arşiv zorunlulukları"). CRM'in işi, muhasebenin karar vermesi için gereken bilgiyi eksiksiz taşımaktır. Teklifteki fatura notu: `pazarlama:satis-destegi` → `references/turkiye-teklif-yapisi.md`.
+**e-Fatura mı, e-Arşiv mi:** Faturanın hangi türde düzenleneceğini iki tarafın e-belge durumu ve mevzuat belirler; bunu muhasebe ve mali müşavir netleştirir. Geçiş eşikleri ve e-Arşiv zorunluluğu `references/pazaryeri-ve-vergi.md` bölüm 8'de; işletmeye özgü geçiş tarihi için mali müşavir. CRM'in işi, muhasebenin karar vermesi için gereken bilgiyi eksiksiz taşımaktır. Teklifteki fatura notu: `pazarlama:satis-destegi` → `references/turkiye-teklif-yapisi.md`.
 
 ### Devir akışı
 

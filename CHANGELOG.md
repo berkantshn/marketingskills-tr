@@ -10,6 +10,9 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 - `soguk-eposta`'ya bilgi notu: orijinal pakette önerilen ama bu uyarlamada önerilmeyen üç taktiğin ne olduğu ve Türkiye'de neden riskli olduğu.
 - `pazarlama-mevzuati`: teyit listesindeki 80 madde resmî kaynaklardan araştırıldı; 17'si çözüldü, 55'i kısmen çözüldü, 8'i açık kaldı. Bulgular (2026 ceza tutarları, Kurul ve Reklam Kurulu kararları, çekiliş bedelleri, e-Fatura eşikleri, kenevir ve elektronik sigara kuralları vb.) referans dosyalarına kaynak ve tarihiyle eklendi.
 
+### Değiştirilenler
+- Diğer 54 skill'deki mevzuat notları araştırmayla eşitlendi: artık çözülmüş konulardaki "doğrulanmadı" cümleleri kısa özet ve referans bölümüne yönlendirmeyle değiştirildi; yeni bulgularla çelişen öneriler (önceden seçili plan, kartlı denemeye "ücretsiz deneme" demek, "en çok davet eden kazanır" yarışması, sağlık hizmeti reklam metni vb.) düzeltildi.
+
 ### Düzeltilenler
 - `pazarlama-mevzuati`: 6502 md. 48/5'in iptal edildiği bilgisi yanlıştı (iptal edilen md. 47/A ve 48/6-d); mali müşavirlerde reklam yasağı kalkmamış, md. 45'e taşınmış; İYS onay kuralındaki "satın alma" ifadeleri yönetmelikteki "temin" ifadesine göre düzeltildi; ticari ileti kayıtlarının saklama süresindeki 3 yıl / 10 yıl farkı yazıldı.
 

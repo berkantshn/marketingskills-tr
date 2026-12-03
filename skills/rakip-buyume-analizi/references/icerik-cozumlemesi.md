@@ -64,7 +64,7 @@ Bir kanalda 24'ten az oturmuş gönderi varsa rakamlarıyla listele ve kalıp il
 - **Carousel'ler:** slayt sayısı ve son slaytın ne istediği
 - **Açıklama:** "devamı"ndan önce görünen satır
 - **Izgara:** tekrar eden renkler, yazı tipi, çerçeveler, logo konumu
-- **İş birliği etiketi:** ücretli iş birliği etiketi veya "reklam" ibaresi kullanılıyor mu (etkileyici gönderilerinde); kurallar `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`
+- **İş birliği etiketi:** ücretli iş birliği etiketi veya "reklam" ibaresi kullanılıyor mu (etkileyici gönderilerinde). Türkiye'de içerikte, diğer etiketlerden önce "Reklam" veya "Tanıtım" ibaresi gerekir; "#işbirliği" ve platformun ücretli ortaklık etiketi tek başına yetmez. Rakip yalnız platform etiketi kullanıyorsa bunu model alma: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 7
 
 ### X
 - "Daha fazla göster"den önce görünen **ilk satır** ve toplam uzunluk

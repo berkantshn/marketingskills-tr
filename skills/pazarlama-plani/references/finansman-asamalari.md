@@ -27,7 +27,7 @@ Türkiye'deki müşterilerin önemli bir kısmı girişim sermayesi turuyla değ
 - **Kredi:** Banka kredisi bütçeyi bir defada büyütebilir ama geri ödeme takvimi vardır. Kredinin finanse ettiği ücretli kanal, geri ödeme vadesinden önce kendini geri ödemiyorsa nakit sıkışması doğar; bunu 13. bölümde açık karar olarak yaz.
 - **Kamu destek ve hibe programları:** Örneğin KOSGEB'in "Girişimci Destek Programı" gibi destekleri ([kosgeb.gov.tr](https://www.kosgeb.gov.tr)) ve TÜBİTAK'ın BiGG programı ([bigg.tubitak.gov.tr](https://bigg.tubitak.gov.tr)). Hangi giderlerin desteklendiği, harcama kuralları ve çağrı tarihleri programa göre değişir ve sık güncellenir; planı destekten finanse etmeden önce güncel çağrıyı programın resmî sayfasından oku. Desteğin pazarlama harcamasına izin verdiğini varsayma.
 - **Melek yatırım ve tohum turu:** Klasik kademe ilerleyişi en çok bu müşterilere uyar.
-- **Paya dayalı kitle fonlaması:** Sermaye Piyasası Kurulu'nun sitesinde "Kitle Fonlama Platformları" başlığı vardır ([spk.gov.tr](https://spk.gov.tr)). Kampanya dönemi aynı zamanda bir pazarlama anıdır; kampanyanın tanıtımına ilişkin kurallar bu pakette doğrulanmadı, platformun ve kurumun güncel kurallarını kendin oku.
+- **Paya dayalı kitle fonlaması:** Sermaye Piyasası Kurulu'nun sitesinde "Kitle Fonlama Platformları" başlığı vardır ([spk.gov.tr](https://spk.gov.tr)). Kampanya dönemi aynı zamanda bir pazarlama anıdır: tanıtımdaki bilgiler yanlış, yanıltıcı, abartılı veya eksik olamaz ve platformdaki bilgi formuyla tutarlı olmalıdır; getiri vaadi verme, duyuruyu platformun kampanya sayfasına yönlendir (`pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` bölüm 13). Girişimin kendi kanallarındaki ek uyarılar teyit listesinde; platformun güncel kurallarını da oku.
 - **A serisi ve sonrası:** Girişim sermayesi fonlarından gelen büyük turlar.
 
 Bu liste bir finansman tavsiyesi değildir; planın görevi, finansmanın biçimini pazarlama yeteneğine çevirmektir. Kesin rakamlar, destek kuralları ve vergi konuları muhasebeci ve hukukçuyla teyit edilir.
@@ -256,7 +256,7 @@ Kurucunun aşamasına göre fazla parası varsa:
 
 Bazı şirketler kademe atlar:
 - **Tanınmış kurucu,** alışılmışın üstünde bir tur toplar: 1. kademeden doğrudan 3. kademeye geçebilir
-- **Basın anı yakalayan donanım şirketi:** doğru ürün anıyla (ör. çok izlenen bir içerik üreticisinin kendiliğinden övgüsü) 3. kademe düzeyinde harcayabilir. Ücretli iş birliğinde reklam etiketi zorunludur: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
+- **Basın anı yakalayan donanım şirketi:** doğru ürün anıyla (ör. çok izlenen bir içerik üreticisinin kendiliğinden övgüsü) 3. kademe düzeyinde harcayabilir. Ücretli iş birliğinde ve hediye ürün gönderiminde paylaşımda "Reklam" veya "Tanıtım" ibaresi zorunludur, "#işbirliği" tek başına yetmez: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md` bölüm 7). Hukuki tavsiye değildir.
 - **Niyet mektubu (LOI) almış B2B SaaS,** adı belli kurumsal sözleşmelerle pilot dağıtımı sözleşme değerinden finanse edebilir
 - **Yoğun sezonu olan e-ticaret satıcısı:** Kasım indirim dönemi veya bayram öncesi ciro sıçraması, kısa süreli olarak bir üst kademenin ücretli bütçesini finanse edebilir; sezon bitince kademe geri iner
 

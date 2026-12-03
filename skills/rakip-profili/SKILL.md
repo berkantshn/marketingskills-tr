@@ -88,7 +88,7 @@ Profil iç çalışma belgesidir, ama içeriği sonra karşılaştırma sayfası
 - Gerçek kişileri profile koyma: rakibin çalışanlarının, ortaklarının veya yorum yazan müşterilerin adını, fotoğrafını, iletişim bilgisini kaydetme. Rol düzeyinde yaz ("yeni bir pazarlama direktörü ilanı açılmış"). Kişisel veri için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`.
 - Profildeki bir bulguyu herkese açık bir karşılaştırmalı iddiaya dönüştürmeden önce karşılaştırmalı reklam kurallarına bak (rakip adının veya markasının kullanımı, doğrulanabilirlik ve kanıt şartı dâhil): `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir; yayımlamadan önce bir hukukçuya danış.
 - Rakip düzenlenmiş bir sektördeyse (kumar/bahis, kripto, sağlık, alkol/tütün gibi düzenlenmiş ürünler, finans, sigorta), onun reklam iddialarını "biz de yapalım" diye okuma: Türkiye'de bu sektörlerde reklam ve pazarlama ciddi biçimde kısıtlıdır. Kısa bir uyarı yaz, ayrıntı için `pazarlama:pazarlama-mevzuati`; hukuki tavsiye değildir. Yasa dışı faaliyet yürüten (ör. lisanssız bahis) bir sitenin pazarlamasını örnek alınacak model olarak profilleme.
-- Kapalı gruplara, giriş gerektiren alanlara veya rakibin müşteri paneline sahte hesapla girme. Otomatik veri toplamadan önce sitenin kullanım koşullarına bak; izin vermiyorsa veya emin değilsen elle oku.
+- Kapalı gruplara, giriş gerektiren alanlara veya rakibin müşteri paneline sahte hesapla girme. Kayıtta kabul edilen kullanım koşulları bağlayıcıdır; koşullar rakiplerin kaydını yasaklıyorsa kaydolma (`pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` bölüm 15). Otomatik veri toplamadan önce sitenin kullanım koşullarına bak; izin vermiyorsa veya emin değilsen elle oku.
 
 ---
 

@@ -20,10 +20,10 @@ Kısa özet bilgi amaçlıdır, hukuki tavsiye değildir. Kaynak ve ayrıntı: `
 
 - **Ürününü veya hizmetini tanıtan soğuk e-posta, ticari elektronik iletidir.** Telefonla yapılan satış araması da öyledir. Kural, alıcının önceden onayıdır.
 - **Alıcı tacir veya esnafsa önceden onay zorunlu değildir.** Ancak gönderimden önce bu adresler İYS'ye (İleti Yönetim Sistemi) kaydedilir ve alıcının İYS üzerinden ret hakkını kullanıp kullanmadığı kontrol edilir. Ret etmiş bir tacire veya esnafa, onayı alınmadan yeniden ticari ileti gönderilemez.
-- **Her iletide** gönderenin kimliği (tacirse ticaret unvanı ve MERSİS numarası), erişilebilir bir iletişim bilgisi ve aynı kanaldan kolay ve ücretsiz ret imkânı bulunur. İletinin niteliği içerikten açıkça anlaşılmıyorsa e-postada konu satırında belirtilir.
+- **Her iletide** gönderenin kimliği (tacirse ticaret unvanı ve MERSİS numarası), erişilebilir bir iletişim bilgisi ve aynı kanaldan kolay ve ücretsiz ret imkânı bulunur (güvenli yol: "cevap yazın" satırına ek olarak tek tıklık çıkış bağlantısı). İletinin niteliği içerikten açıkça anlaşılmıyorsa e-postada konu satırında belirtilir.
 - **Ret gelince durursun** ve reddi mevzuattaki süre içinde İYS'ye bildirirsin. Ret, gerekçe istemez.
 - **E-postada aracı kontrolü yoktur.** Toplu SMS firmaları gönderimden önce İYS'yi kontrol eder; e-postada bu yükümlülük doğrudan gönderendedir. Soğuk e-posta aracın İYS'ye senin yerine bakmaz.
-- **Alıcının e-postası ve adı kişisel veridir** (KVKK). Nereden aldığını kaydet, yalnız gerekeni tut, isteyeni sil. Yurt dışındaki gönderim ve CRM araçlarına yüklemek yurt dışına aktarım sayılabilir.
+- **Alıcının e-postası ve adı kişisel veridir** (KVKK). Nereden aldığını kaydet, yalnız gerekeni tut, isteyeni sil. Herkese açık bir iş adresi bile pazarlama için alenileştirilmiş sayılmayabilir; Kurul bu yüzden ceza verdi. Veriyi kişiden almadığın için aydınlatmayı en geç ilk e-postada yap (imzada aydınlatma metni bağlantısı). Yurt dışındaki gönderim ve CRM araçlarına yüklemek kural olarak yurt dışına aktarım sayılır.
 
 Net olmayan noktalar (adı belli bir çalışanın iş adresi, tahmin edilen veya zenginleştirme aracıyla bulunan adresler, LinkedIn mesajları, şahıs işletmeleri) ve güvenli yollar: [references/ticari-ileti-ve-kvkk.md](references/ticari-ileti-ve-kvkk.md). Kimliği gizleyen veya reddi zorlaştıran hiçbir taktik önerme.
 
@@ -247,7 +247,7 @@ Orijinal pakete göre Instantly'nin webhook'ları (cevap geldi, ilgili, geri dö
 
 Türkiye notları:
 
-- Bu araçların çoğu yurt dışında çalışır; alıcı listesini yüklemek yurt dışına veri aktarımı sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
+- Bu araçların çoğu yurt dışında çalışır; alıcı listesini yüklemek kural olarak yurt dışına veri aktarımı sayılır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
 - Hiçbiri İYS kaydını ve ret kontrolünü senin yerine yapmaz. Ret alan adresi araçtaki engel listesine ekle ve İYS'ye bildirme işini ayrı bir adım olarak takip et.
 - Türkiye'de kullanılan CRM ve muhasebe entegrasyonları için `pazarlama:gelir-operasyonlari`.
 

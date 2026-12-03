@@ -60,6 +60,6 @@ Satır kimliği, eksik alan, sağlayıcı sırası, kabul kuralı, önbellek kar
 
 Geniş bir çalışmadan önce temsilci satırlarla dene: taze isabet, süresi dolmuş isabet, gerçek eşleşme yok, belirsiz şirket, sağlayıcı hatası ve yinelenen girdi. Aynı kabul kuralı ve bütçeyle tek sağlayıcılı bir kontrol grubuyla karşılaştır. Nitelendirilmiş satırları ancak iletişim doğrulamasından sonra `pazarlama:soguk-eposta` aşamasına ver; canlı form başvurularının yönlendirilmesi için `pazarlama:gelir-operasyonlari`.
 
-**Türkiye notu:** Sıralı sorgudaki sağlayıcıların çoğu yurt dışında çalışır; kişileri bu araçlarla zenginleştirmek yurt dışına aktarım sayılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; hukuki tavsiye değildir).
+**Türkiye notu:** Sıralı sorgudaki sağlayıcıların çoğu yurt dışında çalışır; kişileri bu araçlarla zenginleştirmek yurt dışına aktarım sayılır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 7; hukuki tavsiye değildir).
 
 Orijinal pakete göre bu desenler eliasstravik'in MIT lisanslı GTM mühendisliği araç setinden uyarlanmıştır. Bu rehber mevcut sağlayıcılarla veya elle araştırmayla çalışır.

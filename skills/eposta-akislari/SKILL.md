@@ -96,7 +96,7 @@ Bağlamda yoksa şunları anla:
 
 Türkiye'de bir akışı tasarlarken ilk karar budur, çünkü kime gönderebileceğini belirler.
 
-**Mevzuat özeti (kısa):** Mal veya hizmet tanıtan, satın almaya özendiren ya da markanın tanınırlığını artırmayı amaçlayan e-posta ticari elektronik iletidir ve alıcının önceden verdiği, İYS'ye (İleti Yönetim Sistemi) kaydedilmiş onayla gönderilir. Üyelik, abonelik, sipariş, teslimat, tahsilat ve bilgi güncellemesiyle ilgili bildirimler bilgilendirme iletisidir ve onay gerektirmez; **ama içlerine bir indirim, kampanya veya başka bir ürünün tanıtımı girerse ticari iletiye dönüşürler.** Markayı öne çıkaran bayram kutlaması da ticari ileti sayılabilir. Ticari e-postada gönderenin kimliği, bir iletişim bilgisi ve kolay, ücretsiz bir ret yolu bulunur; iletinin tanıtım olduğu içerikten anlaşılmıyorsa bu konu satırında belirtilir. Ret talebi mevzuattaki süre içinde uygulanır ve İYS'ye bildirilir. Alıcı tacir veya esnafsa önceden onay şartı yoktur, ama gönderimden önce İYS'de ret kaydı kontrol edilir. Onayı olmayan birine "izin verir misin" diye ticari e-posta göndererek onay istenemez. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
+**Mevzuat özeti (kısa):** Mal veya hizmet tanıtan, satın almaya özendiren ya da markanın tanınırlığını artırmayı amaçlayan e-posta ticari elektronik iletidir ve alıcının önceden verdiği, İYS'ye (İleti Yönetim Sistemi) kaydedilmiş onayla gönderilir. Üyelik, abonelik, sipariş, teslimat, tahsilat ve bilgi güncellemesiyle ilgili bildirimler bilgilendirme iletisidir ve onay gerektirmez; **ama içlerine bir indirim, kampanya veya başka bir ürünün tanıtımı girerse ticari iletiye dönüşürler.** Markayı öne çıkaran bayram kutlaması da ticari ileti sayılabilir. Ticari e-postada gönderenin kimliği, bir iletişim bilgisi ve kolay, ücretsiz bir ret yolu bulunur; iletinin tanıtım olduğu içerikten anlaşılmıyorsa bu konu satırında belirtilir. Ret talebi mevzuattaki süre içinde uygulanır ve İYS'ye bildirilir. Alıcı tacir veya esnafsa önceden onay şartı yoktur, ama adresi İYS'ye kaydedilir ve gönderimden önce İYS'de ret kaydı kontrol edilir. Serbest meslek erbabı (ör. avukat) tacir sayılmaz; arama motorunda bulunan bir iş e-postası da pazarlama için alenileştirilmiş sayılmaz: Kişisel Verileri Koruma Kurulu böyle bir adrese izinsiz gönderilen tanıtım e-postasını cezalandırdı (`references/kvkk.md` bölüm 12). Onayı olmayan birine "izin verir misin" diye ticari e-posta göndererek onay istenemez. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
 
 **Akışlara göre genel eğilim:**
 
@@ -112,7 +112,7 @@ Türkiye'de bir akışı tasarlarken ilk karar budur, çünkü kime gönderebile
 | Bülten, ürün haberleri, sezon kampanyası | Ticari | Konu satırı ve içerik onaya uygun olsun |
 | Tavsiye programı, çapraz satış, yorum isteği | Ticari veya belirsiz | Belirsizse onaylı listeye gönder |
 
-Tablo genel eğilimdir; sınır durumlarda hukukçuna danış. Henüz satın alma yapmamış ücretsiz veya deneme kullanıcısına giden kurulum ve kullanım e-postaları, yorum isteği, ekip daveti ve iptal sonrası anket gibi sınır durumlar teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Belirsiz kaldığında güvenli yol, e-postayı ticari sayıp yalnız onaylı alıcılara göndermektir.
+Tablo genel eğilimdir; sınır durumlarda hukukçuna danış. Bazı sınır durumlar kısmen netleşti: mevzuat "satın alınan" değil "temin edilen" hizmet dediği için ücretsiz plan veya deneme kullanıcısına giden, ürünün kurulumu ve kullanımıyla sınırlı e-postalar bilgilendirme kapsamına girmeye elverişli (ücretli plana geçişi öne çıkarınca ticari); satın almadan sonra makul sürede, tek seferlik ve tanıtımsız memnuniyet anketi İYS'nin aktardığı Bakanlık görüşüne göre onaysız gidebilir. Dönemsel NPS anketi, platformda yorum isteği, ekip daveti ve iptal sonrası anket ise hâlâ belirsiz: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5, `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Belirsiz kaldığında güvenli yol, e-postayı ticari sayıp yalnız onaylı alıcılara göndermektir.
 
 **Uygulamaya çevirisi:**
 
@@ -120,7 +120,7 @@ Tablo genel eğilimdir; sınır durumlarda hukukçuna danış. Henüz satın alm
 - Kayıt, ödeme ve bülten formlarında ticari ileti onay kutusu ayrı ve boş başlasın; satın alma veya üyelik bu onaya bağlanamaz. Çift onay (double opt-in: kayıttan sonra gelen e-postadaki bağlantıyla onaylama), onayın ispatını kolaylaştırır; ispat yükü gönderendedir.
 - Her ticari e-postanın alt bilgisinde gönderen kimliği, iletişim bilgisi ve tek tıkla çalışan ret bağlantısı olsun. Ret eden kişiyi araçta ve İYS'de hemen işaretle.
 - Ret, zorunlu bilgilendirme iletilerini durdurmaz: Kampanya e-postalarından çıkan müşteri sipariş ve fatura e-postalarını almaya devam eder.
-- E-posta adresi kişisel veridir. Kayıt formunda aydınlatma metni bağlantısı bulunsun; ticari ileti onay kutusu, KVKK açık rıza kutusundan ayrı dursun. Yurt dışı sunuculu e-posta aracı (Mailchimp, Customer.io gibi) kullanmak yurt dışına veri aktarımı anlamına gelebilir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
+- E-posta adresi kişisel veridir. Kayıt formunda aydınlatma metni bağlantısı bulunsun; ticari ileti onay kutusu, KVKK açık rıza kutusundan ayrı dursun. Yurt dışı sunuculu e-posta aracı (Mailchimp, Customer.io gibi) kullanmak yurt dışına veri aktarımıdır: Kurum'a göre yurt dışındaki bulutta depolama da aktarım sayılabilir ve düzenli aktarımda istisnai hallere dayanılamaz; dayanağını (ör. standart sözleşme) kur. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ---
 
@@ -147,7 +147,7 @@ Göz önünde tut:
 - B2B (işletmeye satış): Hafta sonundan kaçın
 - B2C (bireysel müşteri): Hafta sonunu test et
 - Saat dilimi: Yurt dışına da yazıyorsan alıcının yerel saatine göre gönder
-- Gece gönderimden kaçın. Ticari ileti için mevzuatta bir saat kısıtı bulunamadı ama gece gelen kampanya e-postası şikâyet ve ret getirebilir (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
+- Gece gönderimden kaçın. Ticari ileti mevzuatında gün veya saat kısıtı yok; ama tüketiciye yönelik bir uygulamanın "saldırgan" olup olmadığı değerlendirilirken zamanı ve devamlılığı dikkate alınır, gece gelen kampanya e-postası şikâyet ve ret de getirir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 12; hukuki tavsiye değildir).
 - Ramazan'da açılma saatleri değişebilir; o ay için ayrı test et.
 
 ### Konu satırı stratejisi

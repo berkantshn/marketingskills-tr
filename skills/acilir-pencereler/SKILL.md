@@ -198,7 +198,7 @@ Pencere işi için en çok şu bölümler işe yarar:
 - Uygulamada yükleme sonrası ilk deneyim için `pazarlama:ilk-kullanim`, uygulama içi yükseltme penceresi için `pazarlama:odeme-duvari`
 
 ### Çark, kazı-kazan ve "şansını dene" pencereleri
-Türk e-ticaretinde yaygındır. Kazanılan ödül şansa göre belirleniyorsa kurgu, izin gerektiren bir çekiliş sayılabilir. Kurmadan önce `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` dosyasına bak (hukuki tavsiye değildir). Daha güvenli yol: herkese aynı, önceden ilan edilen ödül ("ilk siparişe ücretsiz kargo").
+Türk e-ticaretinde yaygındır. Kazanılan ödülü şans belirliyorsa kurgu, katılım ücretsiz olsa da kural olarak Milli Piyango İdaresi izni gereken bir çekiliştir. İdare çarkıfelek kurgularını ancak küçük ödül sınırının altında kalan, nakit olmayan ve "boş yok" mantığıyla kurulan düzenlemelerde, kendi görüşü alınarak kapsam dışı sayıyor; nakit, altın veya döviz ödül hiçbir durumda verilemez. Kurmadan önce `pazarlama:pazarlama-mevzuati` → `references/cekilis-ve-kampanya.md` bölüm 1, 4 ve 10'a bak (hukuki tavsiye değildir). Daha güvenli yol: herkese aynı, önceden ilan edilen ödül ("ilk siparişe ücretsiz kargo").
 
 ---
 
@@ -340,15 +340,15 @@ Bu sayfa (2026-11-30'da okunan hâliyle) mobili ayrıca anmıyor, bir sıralama 
 Pencerede en sık takılınan noktalar aşağıda. Her biri yalnız kısa bir özettir; kaynak ve ayrıntı `pazarlama:pazarlama-mevzuati` referanslarındadır. Kullanıcıya bir mevzuat noktası aktarırken kaynağı ve doğrulama tarihini o dosyadan al. Bu bilgiler hukuki tavsiye değildir.
 
 - **Aydınlatma:** E-posta veya telefon toplayan pencerede yalnız amaç için gerekli alanı iste ve aydınlatma metnine ayrı bir bağlantı ver. Aydınlatma ile açık rıza ayrı ayrı yapılır; "okudum, onaylıyorum" diye tek kutuda birleştirilmez. → `references/kvkk.md`
-- **Ticari ileti onayı:** Onay kutusu ayrı ve işaretsiz başlar; kanal başına ayrı kutu (e-posta ayrı, SMS ayrı). Üyelik, indirim kodu veya aydınlatma onayıyla tek kutuda paketlenmez. Satın alma onaya bağlanamaz. Site üzerinden alınan onay İYS'ye kaydedilir ve onayın alındığı, ret yolu da gösterilerek alıcıya bildirilir. → `references/iys-ticari-ileti.md`
-- **Onay karşılığı indirim:** "Listeye katıl, indirim kazan" yaygın bir kurgudur; kurgunun ayrıntısını kullanmadan önce hukukçuna danış. → `references/iys-ticari-ileti.md`
+- **Ticari ileti onayı:** Onay kutusu ayrı ve işaretsiz başlar; kanal başına ayrı kutu (e-posta ayrı, SMS ayrı). Üyelik, indirim kodu veya aydınlatma onayıyla tek kutuda paketlenmez. Ürün veya hizmetin temini onaya bağlanamaz; mevzuat ücretli ile ücretsizi ayırmadığı için ücretsiz e-kitabı veya rehberi onay kutusuna bağlamak da risklidir, içeriği onay verilmeden de ver. Site üzerinden alınan onay İYS'ye kaydedilir ve onayın alındığı, ret yolu da gösterilerek alıcıya bildirilir. → `references/iys-ticari-ileti.md`
+- **Onay karşılığı indirim:** "Listeye katıl, indirim kazan" yaygın bir kurgudur. Mevzuat onayın ürünün temini için ön şart yapılmasını yasaklıyor; onay verene ek avantaj sunmayı ise açıkça ne yasaklıyor ne serbest bırakıyor (teyit listesinde açık). Güvenli yol: indirimi onaydan bağımsız vermek; kurgunun ayrıntısını kullanmadan önce hukukçuna danış. → `references/iys-ticari-ileti.md` bölüm 4, `references/teyit-gerekenler.md`
 - **Tacir ve esnaf (B2B):** İşletmelere gönderimde onay kuralı farklıdır ama İYS kontrolü yine gerekir; belirsiz durumda onay almak güvenli yoldur. → `references/iys-ticari-ileti.md`
-- **Çerez bandı:** Reklam ve davranışsal reklam çerezleri rızadan önce çalışmaz; "Reddet" düğmesi "Kabul et" kadar görünür olmalı; tüm çerezlere onay vermeden siteyi göstermeyen çerez duvarı geçerli rıza sayılmayabilir. → `references/kvkk.md`
+- **Çerez bandı:** Reklam ve davranışsal reklam çerezleri rızadan önce çalışmaz; analitik çerezlerde KVKK Çerez Rehberi ile Kişisel Verileri Koruma Kurulu kararları çelişiyor, güvenli yol onları da rızadan sonra çalıştırmak; "Reddet" düğmesi "Kabul et" kadar görünür olmalı; tüm çerezlere onay vermeden siteyi göstermeyen çerez duvarı geçerli rıza sayılmayabilir. → `references/kvkk.md`
 - **İndirim penceresi:** İndirim duyurusunda önceki fiyat mevzuattaki kurala göre belirlenir ve indirimin başlangıç ve bitiş tarihleri yazılır. → `references/indirim-ve-fiyat.md`
 - **Sahte aciliyet:** Gerçek bir bitiş tarihi olmayan geri sayım, her ziyaretçide sıfırlanan sayaç ve gerçeğe aykırı "son birkaç ürün" söylemi haksız ticari uygulama sayılabilir. → `references/reklam-ve-etkileyici.md`
 - **"Ücretsiz" ve ücretsiz kargo:** Bir koşula bağlıysa koşul pencerenin ana mesajında yazar. → `references/reklam-ve-etkileyici.md`
 - **Kişiselleştirilmiş indirim:** Ziyaretçinin davranışına ve kişisel verisine göre farklı fiyat gösteriyorsan bunu belirtmen gerekir. → `references/reklam-ve-etkileyici.md`
-- **Çark ve şansa bağlı ödül:** Çekiliş izni gerekebilir. → `references/cekilis-ve-kampanya.md`
+- **Çark ve şansa bağlı ödül:** Kural olarak çekiliş izni gerekir; küçük ödüllü, nakitsiz, "boş yok" çark için İdarenin görüşünü al. Nakit, altın veya döviz ödül verilemez. → `references/cekilis-ve-kampanya.md`
 
 ---
 
