@@ -138,7 +138,7 @@ Yalnız SMS onayı olan ve sepette ürün bırakan kişiye gider. Sepet hatırla
 ```
 *≈144 karakter, Türkçe harfli · Türkçe tabloyla 1, UCS-2 ile 3 parça*
 
-Yorum isteği tek başına sınırda kalır; içine "yorum yaz, %15 indirim kazan" eklersen açıkça ticaridir. Belirsizse yalnız onaylı alıcıya gönder.
+Yorum isteği tek başına sınırda kalır; içine "yorum yaz, %15 indirim kazan" eklersen açıkça ticaridir. Belirsizse yalnız onaylı alıcıya gönder. Yalnız "memnun kaldın mı?" diye soran, hiçbir ürünü özendirmeyen tek seferlik memnuniyet anketi ise İYS'nin aktardığı Bakanlık görüşüne göre onaysız gidebilir; platformda yorum bırakma isteği bu görüşün kapsamında açıkça yer almıyor (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5; hukuki tavsiye değildir).
 
 ### Mesaj 5: Teslimden 14 gün sonra (çapraz satış) · Ticari
 
@@ -322,7 +322,7 @@ Kullanım süresi tahmin edilebilen ürünler için (kahve, mama, kozmetik, vita
 ```
 *≈106 karakter, Türkçe harfli · Türkçe tabloyla 1, UCS-2 ile 2 parça*
 
-Bu mesaj deneme durumunu bildirir. "Yıllık pakete geç, 2 ay bizden" eklenirse ticarileşir.
+Bu mesaj deneme durumunu bildirir. "Yıllık pakete geç, 2 ay bizden" eklenirse ticarileşir. Mevzuat "satın alınan" değil "temin edilen" hizmetten söz ettiği için deneme kullanıcısına giden, ürünün kullanımıyla sınırlı ileti bilgilendirme sayılmaya elverişli; ama bunu teyit eden bir Bakanlık açıklaması yok ve ücretli plana geçişi öne çıkaran içerik tanıtıma döner. Deneme süresi kartla otomatik ücretli plana geçiyorsa bu mesaj yaklaşan ücretlendirmeyi açıkça söylemeli; kart alınmadıysa "Paketleri gör" bağlantısını çıkarmak ya da mesajı yalnız onaylı alıcıya göndermek daha güvenli (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5; hukuki tavsiye değildir).
 
 ### Kurulum tamamlanmadı (SaaS) · Bilgilendirme
 
@@ -373,5 +373,5 @@ Harfsiz yazım daha ucuz olabilir ama okunuşu bozar ve bazı okurlara özensiz 
 - Ret eden herkesi bütün ticari SMS'lerden hemen çıkar ve reti İYS'ye bildir; bilgilendirme mesajları (sipariş, ödeme) devam eder.
 - Ticari gönderimden önce her seferinde İYS onay durumunu kontrol et (aracı sağlayıcı da kontrol eder ama listeni temiz tut).
 - Sıklık sınırı: Yeni abonede haftada 1-2, alışmış abonede haftada en fazla 3-4 kampanya SMS'i ile başla; ret oranına göre ayarla.
-- Gece kampanya gönderme. Mevzuatta saat kısıtı bulunamadı, ama gece gelen kampanya SMS'i şikâyet ve ret getirir. İyi uygulama olarak 09.00-21.00 aralığında kal; Ramazan'da iftar ve sahur saatlerini düşün (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
+- Gece kampanya gönderme. İYS mevzuatında saat kısıtı yok, ama tüketiciye yönelik uygulamanın saldırgan sayılıp sayılmadığı değerlendirilirken zamanı ve ısrarı dikkate alınır; gece gelen kampanya SMS'i de şikâyet ve ret getirir. İyi uygulama olarak 09.00-21.00 aralığında kal; Ramazan'da iftar ve sahur saatlerini düşün (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 12; hukuki tavsiye değildir).
 - İndirimle alışveriş yapan kişiye 14 gün kampanya SMS'i gönderme.

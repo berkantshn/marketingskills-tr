@@ -83,7 +83,7 @@ Diğer yararlı çıtalar (orijinal pakete göre): lead formu doldurma oranı >%
 Şirket sayfası yerine bir kişinin profilinden öne çıkarılan reklamlar; orijinal pakete göre şu an platformdaki en büyük verimlilik fırsatı:
 
 - TLA'lar genellikle şirket sayfası reklamlarının **~3-6 katı tıklama oranı** sağlar, tıklama maliyetinin küçük bir kısmıyla.
-- **Çalışan olmayan üretici/uzman TLA'ları çoğu zaman çalışan TLA'larını geçer**; uygun niş üreticiler varsa TLA bütçesinin %30-50'si ortaklıklara ayrılabilir. Ücretli iş birliğinde paylaşımın reklam olduğu açıkça anlaşılmalı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+- **Çalışan olmayan üretici/uzman TLA'ları çoğu zaman çalışan TLA'larını geçer**; uygun niş üreticiler varsa TLA bütçesinin %30-50'si ortaklıklara ayrılabilir. Ücretli iş birliğinde veya ücretsiz ürün karşılığı paylaşımda içerikte "Reklam" veya "Tanıtım" ibaresi bulunmalı, platform etiketi tek başına yetmez: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 - **Önce organik:** organik tıklama oranı ~%2-3'e ulaşan paylaşımlar TLA adayıdır; kitle zaten oy vermiştir.
 - **72 saat düzenlemesi:** organik erişim bir paylaşımın ilk ~3 gününde yoğunlaşır. Organik çalışsın, sonra paylaşımı düzenleyip çağrıyı/ürün anmasını ekle ve TLA olarak öne çıkar; önce organik güvenilirliği toplar, sonra talep yaratmaya çevirirsin.
 - Açık artırma içgörüsü: tek görselli reklamlar en çok rekabetle karşılaşır. Doküman, sohbet ve TLA biçimleri, daha az reklamveren kullandığı için çoğu zaman daha ucuz erişim alır; biçim çeşitlendirmesi yalnız kreatif çeşitlilik değil, bir *teklif* taktiğidir.

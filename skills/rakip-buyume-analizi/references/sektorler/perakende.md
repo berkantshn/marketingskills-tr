@@ -66,10 +66,10 @@ Onayla, kullanıcının gerçek kimliğiyle:
 
 - **Fiyat ve kampanyalar:** "Eski fiyat" ve indirim iddiaları kurallara bağlıdır; indirimden önceki fiyat, indirimin başlangıç ve bitiş tarihleri ve her satış kanalının kendi fiyatı ayrı ayrı değerlendirilir. Rakibin iddialarını kopyalamadan önce: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`.
 - **Sadakat ve veri:** Sadakat programları ve koşullu indirimler için özel kurallar vardır (`references/indirim-ve-fiyat.md`, sadakat programları); sadakat verisi kişisel veridir, programı aydınlatma ve gerekli rızalarla kopyala (`references/kvkk.md`).
-- **SMS ve uygulama bildirimi:** Tanıtım SMS'i ve e-postası İYS onayı ister; uygulama bildiriminin durumu açık bir sorudur: `references/iys-ticari-ileti.md`, `references/teyit-gerekenler.md`.
-- **Çekiliş ve hediye kampanyaları:** "Alışveriş yapana çekiliş" kurguları izne tabi olabilir: `references/cekilis-ve-kampanya.md`.
+- **SMS ve uygulama bildirimi:** Tanıtım SMS'i ve e-postası İYS onayı ister. Yalnız uygulama bildirimi gönderilen alıcıların bugünkü uygulamada İYS'ye bildirilmesi gerekmiyor, ama tanıtım bildiriminin önceden onay isteyip istemediği hâlâ açık; güvenli yol uygulamada ayrı ve işaretsiz bir tanıtım bildirimi tercihi: `references/iys-ticari-ileti.md` bölüm 3, `references/teyit-gerekenler.md`.
+- **Çekiliş ve hediye kampanyaları:** Kazananı kurayla belirlenen "alışveriş yapana çekiliş" kurguları kural olarak Milli Piyango İdaresi iznine tabidir; nakit, altın veya döviz ödül verilemez. "En çok alışveriş yapan kazanır" türü kurgular da izne ve çekilişe tabi olma riski taşır: `references/cekilis-ve-kampanya.md` bölüm 4, 5 ve 10.
 - **Franchise satışı:** Franchise tanıtımı ve kazanç iddiaları için [franchise.md](franchise.md) ve hukukçu.
-- **Erişilebilirlik:** Orijinal pakete göre ABD'de perakende siteleri ve uygulamaları erişilebilirlik davalarıyla karşılaşır. Siteyi WCAG'e göre kur; Türkiye'deki erişilebilirlik yükümlülükleri mevzuat skill'inde işlenmiyor, hukukçuya danış. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
+- **Erişilebilirlik:** Orijinal pakete göre ABD'de perakende siteleri ve uygulamaları erişilebilirlik davalarıyla karşılaşır. Türkiye'de de bir Cumhurbaşkanlığı Genelgesi'yle web siteleri ve mobil uygulamaların erişilebilirlik kontrol listesine ve WCAG'e uygun hâle getirilmesi istendi; elektronik ticaret yapan hizmet sağlayıcılar da kapsamda ve kendilerine tanınan bir geçiş süresi var (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17). Siteyi WCAG'e göre kur; yaptırımı ve uygulama usulü hâlâ açık, hukukçuya danış.
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

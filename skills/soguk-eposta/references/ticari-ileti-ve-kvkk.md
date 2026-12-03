@@ -16,14 +16,14 @@ Kullanıcıya cevap verirken kaynak ve tarihi bu dosyalardan aktar; burada yazma
 
 **Tacir ve esnaf istisnası.** Alıcı tacir veya esnafsa önceden onay zorunlu değildir. İstisna iki şarta bağlıdır:
 
-1. Gönderimden önce bu alıcıların adresleri İYS'ye kaydedilir.
+1. Gönderimden önce bu alıcıların adresleri İYS'ye tacir tipiyle kaydedilir; İYS'de kaydı olmayan tacire gönderim yapılamaz.
 2. Alıcının İYS üzerinden ret hakkını kullanıp kullanmadığı kontrol edilir. Ret etmiş tacir veya esnafa onayı alınmadan yeniden ticari ileti gönderilemez.
 
 **Her iletide bulunacaklar:**
 
 - Gönderenin kimliği: tacirse ticaret unvanı ve MERSİS numarası, esnafsa adı-soyadı ve kimlik veya vergi numarası
 - En az bir erişilebilir iletişim bilgisi
-- Aynı kanaldan, kolay ve ücretsiz ret imkânı (e-postada "cevap yazmanız yeterli" ve isterseniz bir çıkış bağlantısı)
+- Aynı kanaldan, kolay ve ücretsiz ret imkânı. E-postada güvenli yol, tek tıkla çalışan ve yalnız ret için ayrılmış bir çıkış bağlantısıdır; "istemiyorsanız cevap yazmanız yeterli" satırının tek başına yetip yetmediği netleşmedi, bu satırı bağlantıya ek olarak kullan (`references/iys-ticari-ileti.md` bölüm 8)
 - İletinin tanıtım olduğu içerikten açıkça anlaşılmıyorsa e-postada konu satırında bunu belirten bir ibare
 
 **Ret.** Alıcı istediği zaman, gerekçe göstermeden ret edebilir. Gönderim mevzuattaki süre içinde durdurulur ve gelen ret İYS'ye bildirilir. Soğuk erişimde ret bütün kanallarda geçerli sayılmalı (e-posta, LinkedIn, telefon): mevzuat reddi kanal bazında tutsa da başka kanaldan yazmaya devam etmek hem şikâyet hem itibar riskidir.
@@ -41,11 +41,12 @@ Kullanıcıya cevap verirken kaynak ve tarihi bu dosyalardan aktar; burada yazma
 Alıcının adı, iş e-postası, telefonu ve LinkedIn profili kişisel veridir; şirketin genel adresi olsa da içinde kişi adı geçen adres öyledir.
 
 - **Amaçla sınırlı ve ölçülü tut.** Erişim için gerekmeyen veriyi (doğum tarihi, özel hayat, kişisel sosyal medya) toplama.
-- **Hukuki sebep.** Pazarlama amaçlı veri işlemenin KVKK'da hangi sebebe dayanacağı (açık rıza mı, meşru menfaat gibi başka bir şart mı) her durumda ayrıca değerlendirilir; ticari ileti onayıyla KVKK'nın ilişkisi teyit listesindedir (`references/teyit-gerekenler.md` → "Ticari ileti onayı ile KVKK açık rızasının ilişkisi").
+- **Hukuki sebep.** Pazarlama amaçlı veri işlemenin KVKK'da hangi sebebe dayanacağı (açık rıza mı, meşru menfaat gibi başka bir şart mı) her somut olayda ayrıca değerlendirilir; "ticari ileti onayı varsa KVKK da tamamdır" diye genel bir kural yok. Kurul kararlarından çıkan çizgi: ticari ileti onayı ile KVKK açık rızası ayrı kutularda, ayrı metinlerle alınır ve hiçbiri hizmetin ön şartı yapılmaz (`references/kvkk.md` bölüm 3). B2B soğuk erişimde meşru menfaatin Kurul'ca kabul edilip edilmeyeceği hâlâ açık (`references/teyit-gerekenler.md` → "İş iletişim verisini derlemenin hukuki sebebi ve aydınlatma zamanı").
+- **Herkese açık olması her amaca açık olması demek değildir.** Kurul, arama motorunda bulunan bir avukatın iş e-postasının mesleki iletişim için alenileştirildiğini, tanıtım e-postası için kullanılamayacağını söyleyip ceza verdi; avukatları da tacir veya esnaf saymadı. Verinin kaynağını ve kişinin onu hangi amaçla açtığını ispat yükü gönderendedir (`references/kvkk.md` bölüm 12).
 - **Kaynağı kaydet ve dürüst söyle.** "Adresimi nereden buldunuz?" sorusuna gerçek kaynakla cevap ver. İlk e-postada kaynağı tek cümleyle söylemek ("Adresinize şirketinizin sitesindeki iletişim sayfasından ulaştım") güven verir ve şikâyeti azaltır.
-- **Aydınlatma.** Veri toplanırken kişiye veri sorumlusunun kimliği, amaç, aktarım, toplama yöntemi, hukuki sebep ve hakları bildirilir. Verinin kişiden değil üçüncü bir kaynaktan alındığı soğuk erişimde aydınlatmanın nasıl ve ne zaman yapılacağı mevzuat dosyasında ayrıca yazmıyor; hukukçuna sor. İyi uygulama: imzada aydınlatma metnine bağlantı.
+- **Aydınlatma.** Veri toplanırken kişiye veri sorumlusunun kimliği, amaç, aktarım, toplama yöntemi, hukuki sebep ve hakları bildirilir. Verinin kişiden değil üçüncü bir kaynaktan alındığı soğuk erişimde aydınlatma, veri iletişim için kullanılacaksa en geç ilk iletişimde yapılır: ilk e-posta aydınlatma unsurlarını içermeli ya da bunların yazılı olduğu metne yönlendirmeli (ör. imzada aydınlatma metnine bağlantı). Aydınlatma yapmak, işleme için hukuki sebep bulunduğu anlamına gelmez (`references/kvkk.md` bölüm 4).
 - **Haklar.** Kişi verisinin silinmesini veya hakkında bilgi isteyebilir. "Beni silin" diyenin verisini engel listesinde yalnız tekrar yazmamak için gereken kadar tut (bunu da aydınlatma metninde açıkla).
-- **Yurt dışına aktarım.** Yurt dışındaki gönderim, doğrulama, zenginleştirme ve CRM araçlarına liste yüklemek yurt dışına aktarım sayılabilir; dayanağını belirle (`references/kvkk.md`).
+- **Yurt dışına aktarım.** Yurt dışındaki gönderim, doğrulama, zenginleştirme ve CRM araçlarına liste yüklemek veya listeyi sunucusu yurt dışında olan bir bulutta tutmak kural olarak yurt dışına aktarım sayılır; dayanağını (ör. standart sözleşme ve bildirimi) belirle (`references/kvkk.md` bölüm 7).
 - **Satın alınmış liste kullanma.** Listedeki kişilerin verisinin sana nasıl aktarıldığı ve hangi sebebe dayandığı çoğu zaman belirsizdir; ticari ileti onayı da başkası adına toplanamaz. Ayrıca geri dönen e-posta ve şikâyet oranını yükseltir.
 
 ## Net olmayan durumlar ve güvenli yollar
@@ -59,8 +60,8 @@ Aşağıdakiler resmî kaynakta tek tek düzenlenmiş değil. Kesin hüküm verm
 | **Gmail, Hotmail gibi kişisel görünen adresler** | Adresin bir işletmeye mi kişiye mi ait olduğu belli değildir | Tacir olduğunu belgeleyemediğin adrese yazma |
 | **Tahmin edilen adresler** (`ad.soyad@` deseni) **ve zenginleştirme araçlarıyla bulunan adresler** | Herkese açık olmayan veya üretilen kişisel verinin hangi hukuki sebebe dayanacağı ve kaynak kaydının nasıl tutulacağı doğrulanmadı (`references/teyit-gerekenler.md` → "İş iletişim verisini derlemenin hukuki sebebi ve aydınlatma zamanı") | Şirketin kendi yayımladığı adresleri tercih et; tahmin ve zenginleştirmeyi `pazarlama:musteri-adayi-bulma` skill'indeki KVKK temkiniyle yap; kaynağı kaydet |
 | **LinkedIn mesajı, InMail ve bağlantı notu** | İYS onayları sesli arama, SMS ve e-posta kanallarında tutulur; platform içi mesajların ticari ileti kurallarına nasıl uygulanacağı doğrulanmadı (`references/teyit-gerekenler.md` → "Mesaj türü sınır durumları", LinkedIn mesajı alt maddesi) | Kim olduğunu açıkça söyle, istemeyene bir daha yazma, LinkedIn'de gelen reddi e-posta ve telefon için de geçerli say; LinkedIn'in kendi kullanım koşullarına uy (`linkedin-erisimi.md`) |
-| **Tek tek yazılmış, kişiye özel e-posta** | Toplu olmayan, bire bir yazılmış tanıtım e-postasının ayrı bir muamele görüp görmediği resmî metinde ayrıca düzenlenmemiş | Toplu gönderimdeki kuralların aynısını uygula |
-| **Gönderim saatleri** | Ticari ileti için saat kısıtı bulunamadı (`references/teyit-gerekenler.md` → "Gönderim saatleri") | Mesai saatleri içinde gönder; bu yasal bir sınır değil, iyi uygulamadır |
+| **Tek tek yazılmış, kişiye özel e-posta** | Mevzuat gönderim adedine değil iletinin amacına bakar; bire bir yazılmış tanıtım e-postası için ayrı bir kural yok | Toplu gönderimdeki kuralların aynısını uygula |
+| **Gönderim saatleri** | İYS mevzuatında ticari ileti için gün veya saat kısıtı yok; yalnız tüketiciye yönelik uygulamalarda zamanlama saldırganlık değerlendirmesinde dikkate alınır (`references/iys-ticari-ileti.md` bölüm 12) | Mesai saatleri içinde gönder; bu yasal bir sınır değil, iyi uygulamadır |
 
 Belirsiz durumda iletiyi onay gerektiren ticari ileti saymak güvenli yoldur. Soğuk erişimde bu, o alıcıya e-posta yerine onun seçtiği bir kanaldan (site formu, fuar standı, tanıştırma) ulaşmak demektir.
 

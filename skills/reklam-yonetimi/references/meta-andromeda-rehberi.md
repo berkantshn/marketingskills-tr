@@ -66,7 +66,7 @@ Orijinal paketin aktardığına göre Wispr Flow, Meta hesabındaki reklam sayı
 - **Yargılamadan önce her reklama yaklaşık beş gün ver.** Cuma açılan bir reklam pazartesi açılandan farklı bir kitleyle karşılaşır. Testte kazanan bir reklam, büyüklük olarak çok daha büyük bir ölçekleme bütçesine geçince de ölebilir; karşılayabileceğin adımlarla mezun et ve her adımı izle.
 - **Brifleri besleyen bir dersler dosyası tut.** Wispr Flow, her testin (reklam, açılış sayfası, bülten ve üretici iş birliği) öğrettiğini toplayan bir pazarlama deposu tutuyor ve sonraki üretici briflerini oradan taslaklıyor. Aylık kreatif değerlendirme döngüsü: `pazarlama:pazarlama-donguleri`. Kalıcı öğrenimler `.agents/urun-pazarlama.md` dosyasının "Öğrenilenler" bölümüne yazılır.
 
-Üreticileri bulmak, ödemek ve brif vermek için performansa dayalı üretici programı: `pazarlama:etkileyici-pazarlama`. Türkiye'de üretici içerikli her reklamda reklam olduğu açıkça belli olmalı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
+Üreticileri bulmak, ödemek ve brif vermek için performansa dayalı üretici programı: `pazarlama:etkileyici-pazarlama`. Türkiye'de üretici içerikli her reklamda reklam olduğu açıkça belli olmalı ("Reklam" veya "Tanıtım" ibaresi; "#işbirliği" ve platformun ücretli ortaklık etiketi tek başına yetmez): `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (hukuki tavsiye değildir).
 
 ## Reklam dizileme (tek kazanan değil, yol kur)
 

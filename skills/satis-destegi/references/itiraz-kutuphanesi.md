@@ -140,7 +140,7 @@ Türkiye'de B2B satışta ödeme şartları fiyat kadar önemlidir. Alıcı tuta
 
 **Takip sorusu:** "Bu ödeme planıyla mali işleriniz onaya gönderebilir mi?"
 
-Ticari işlerde ödeme süreleri ve gecikme faizi için kanunda kurallar bulunabilir; mevzuat skill'i bu konuyu henüz kapsamıyor. Uzun vade veya gecikme şartı yazmadan önce mali müşavirine ve hukukçuna danış (hukuki tavsiye değildir). Bazı sektörlerde çek veya senetle vadeli ödeme yaygındır; tahsilat riskini ve şartları mali müşavirinle değerlendir.
+Ticari işletmeler arasında sözleşmedeki ödeme süresine Türk Ticaret Kanunu'nda bir üst sınır var (bazı durumlarda açık anlaşmayla aşılabilir); ödeme gecikirse ihtar gerekmeden temerrüt ve gecikme faizi doğar ve faizi tümden kaldıran şartlar geçersizdir (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "B2B teklif ve iş yazışmalarında ticari hukuk"). Uzun vade veya gecikme şartı yazmadan önce mali müşavirine ve hukukçuna danış (hukuki tavsiye değildir). Bazı sektörlerde çek veya senetle vadeli ödeme yaygındır; tahsilat riskini ve şartları mali müşavirinle değerlendir.
 
 ---
 
@@ -173,7 +173,7 @@ Net gelire etkisi için `pazarlama:fiyatlandirma`, teklif dilinde taksit için `
 1. Belirsizliği kaldır: fiyat hangi para biriminde, ne kadar süre sabit, sonra nasıl güncelleniyor?
 2. Güvence ver ama yapamayacağın sözü verme. Maliyetin gerçekten kura bağlıysa bunu saklama; güncelleme kuralını baştan şeffaf yaz.
 3. Öngörülebilirlik seçenekleri sun: belirli bir süre sabit TL fiyat, yıllık peşin ödemeyle fiyatı kilitleme, güncellemenin yalnız yenileme döneminde ve önceden bildirilerek yapılması.
-4. **Teklifi veya sözleşmeyi döviz cinsinden ya da dövize endeksli yazma** önerisini kendiliğinden yapma. Türkiye'de yerleşik kişiler arasındaki sözleşmelerde bedelin döviz cinsinden veya dövize endeksli kararlaştırılması kısıtlı olabilir; durum teyit bekliyor (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Bu konuda mali müşavirine ve hukukçuna danış; hukuki tavsiye değildir.
+4. **Teklifi veya sözleşmeyi döviz cinsinden ya da dövize endeksli yazma** önerisini kendiliğinden yapma. Türkiye'de yerleşik kişiler (şirketler dâhil) arasındaki sözleşmelerde bedel, sayılı istisnalar dışında döviz cinsinden veya dövize endeksli kararlaştırılamaz; Türkiye'de üretilen yazılım ve SaaS TL bedelle satılır ve aykırılıkta iki tarafa da idari para cezası uygulanır (`pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10). Kısmen yurt dışında geliştirilen yazılım gibi sınır durumlar hâlâ açık (`references/teyit-gerekenler.md`, "Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"); mali müşavirine danış. Hukuki tavsiye değildir.
 
 **Konuşma metni:**
 > "Fiyatımız TL ve [tarih]'e kadar sabit. Sözleşme süresi boyunca fiyat değişmiyor; yenilemede güncelleme yapacaksak bunu [süre] önceden yazılı bildiriyoruz. Yıllık peşin öderseniz bir yıl boyunca fiyat sabit kalıyor. Bütçe planlamanız için bu yeterli mi?"

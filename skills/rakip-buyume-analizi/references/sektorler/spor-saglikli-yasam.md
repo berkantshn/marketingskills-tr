@@ -62,7 +62,7 @@ Onayla, kullanıcının gerçek kimliğiyle ve kullanıcının belirlediği bir 
 
 ## Kopyalamayı sınırlayan kurallar
 
-- **Üyelik, abonelik ve iptal:** Otomatik yenilenen üyeliklerde açık şartlar, onay ve kolay iptal gerekir; teklifi kopyala, zor iptal akışını değil: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Spor salonu üyelik sözleşmelerine özgü kuralları (süre, cayma, iptal) bir hukukçudan teyit et.
+- **Üyelik, abonelik ve iptal:** Otomatik yenilenen üyeliklerde açık şartlar, onay ve kolay iptal gerekir; teklifi kopyala, zor iptal akışını değil: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Spor salonu üyelik sözleşmelerine özgü kuralları (süre, cayma, iptal) bir hukukçudan teyit et. Markanın kendi sosyal medya hesabındaki fiyatlı paylaşım da reklamdır ve tüm vergiler dâhil toplam fiyatı göstermelidir; Reklam Kurulu bir spor salonu zincirinin "…'den başlayan fiyatlar" paylaşımlarını bu yüzden durdurdu (`references/reklam-ve-etkileyici.md` bölüm 5).
 - **Sağlık iddiaları:** Kilo verme ve sağlık sonucu iddiaları kanıt ister: `references/reklam-ve-etkileyici.md`. Orijinal pakete göre Meta ve TikTok reklam politikaları öncesi-sonrası görsellerini kısıtlar; güncel politika sayfasını kontrol et.
 - **Uygulamalarda sağlık verisi:** Sağlık verisi toplayan uygulamalar reklam pikselleriyle veri paylaşımında dikkatli olmalı; sağlık verisi KVKK'da özel nitelikli kişisel veri sayılabilir (`references/kvkk.md`).
 - **Franchise satışı:** Bkz. [franchise.md](franchise.md).

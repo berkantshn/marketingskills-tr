@@ -220,9 +220,9 @@ Kısa özet; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-
 
 - **Üstünlük ifadeleri** ("en iyi", "en ucuz", "Türkiye'nin 1 numarası") ancak belgelenebiliyorsa kullanılır.
 - **Karşılaştırmalı reklamda** rakibin adına, markasına ve logosuna yer verilmez; karşılaştırma belgelenebilir ve aynı ihtiyaca yönelik ürünler arasında olmalı.
-- **Müşteri yorumu ve sosyal kanıt** gerçek olmalı; ortaklık ve etkileyici reklamlarında paylaşımın reklam olduğu açıkça anlaşılmalı.
+- **Müşteri yorumu ve sosyal kanıt** gerçek olmalı; ortaklık ve etkileyici reklamlarında paylaşımda "Reklam" veya "Tanıtım" ibaresi bulunmalı ("#işbirliği" ve platform etiketi tek başına yetmez).
 - **İndirim ve "önceki fiyat"** gösterimi: `references/indirim-ve-fiyat.md`; **çekiliş ve kampanya**: `references/cekilis-ve-kampanya.md`.
-- **Sahte aciliyet ve yanıltıcı "bedava"** yazma.
+- **Sahte aciliyet ve yanıltıcı "bedava"** yazma. Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçen kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu; "14 gün ücretsiz dene" türü metinleri yalnız kart istemeyen veya süre sonunda kendiliğinden kapanan denemede kullan, aksi hâlde aboneliğin başladığını ve ücretin ne zaman başlayacağını açıkça yaz (`references/tuketici-ve-abonelik.md` bölüm 12).
 
 Platformların kendi reklam politikaları (Google Ads, Meta, LinkedIn, TikTok) bunlara ek olarak uygulanır.
 

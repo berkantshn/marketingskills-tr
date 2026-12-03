@@ -59,7 +59,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Düzenli güncelleme (tarih görünür)
 - Ortaklık (affiliate) komisyonuna göre kurulmamış sıralama
 
-**Türkiye notu:** Listede kendi ürünün varsa veya listelenen ürünlerden komisyon ya da ücret alıyorsan bunu açıkça belirt; reklam olduğu anlaşılmayan tanıtım örtülü reklam sayılabilir. Ürünleri sıralıyorsan sıralama ölçütlerini göster, ücret karşılığı öne çıkarılan sonucu "reklam" diye işaretle. Kurallar: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (örtülü reklam ve sıralama bölümleri). Hukuki tavsiye değildir. Fiyatları TL ve vergiler dâhil, tarihle yaz.
+**Türkiye notu:** Listede kendi ürünün varsa veya listelenen ürünlerden komisyon ya da ücret alıyorsan bunu açıkça belirt; reklam olduğu anlaşılmayan tanıtım örtülü reklamdır; ücretli, komisyonlu veya sponsorlu listelerde ve komisyonlu bağlantılarda örtülü reklam yasağı her durumda uygulanır. Ürünleri sıralıyorsan sıralama ölçütlerini göster, ücret karşılığı öne çıkarılan sonucu "reklam" diye işaretle. Kurallar: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` (örtülü reklam ve sıralama bölümleri). Hukuki tavsiye değildir. Fiyatları TL ve vergiler dâhil, tarihle yaz.
 
 **URL yapısı:** `/en-iyi/[kategori]/` veya `/[kategori]/en-iyileri/`
 
@@ -131,7 +131,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Kategori ve filtre
 - Neden işe yaradıklarının analizi
 
-**Türkiye notu:** Telif ve marka hakkının genel kuralları `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` dosyasında; başkalarının sitelerinden ve kampanyalarından alınan ekran görüntülerinin kullanım sınırı ise doğrulanmış değil (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
+**Türkiye notu:** Telif ve marka hakkının genel kuralları `pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` dosyasında; Kanundaki alıntı hallerinin hiçbiri reklam, satış sayfası veya tanıtım içeriğini saymaz; eser niteliği taşımayan içeriği teknik yolla çoğaltıp kullanmak da haksız rekabet sayılabilir (`references/telif-ve-marka.md` bölüm 6). Arayüz ekranlarının eser sayılıp sayılmadığı ve kısa, eleştirel kullanımların sınırı hâlâ açık (`references/teyit-gerekenler.md`, "Telif ve marka hakları (FSEK/SMK)"); örneklerin sahiplerini belirt, logoyu öne çıkarma ve sahibi kaldırılmasını isterse kaldır. Emin değilsen bir hukukçuya danış.
 
 **URL yapısı:** `/ornekler/[tur]/` veya `/[tur]-ornekleri/`
 
@@ -275,7 +275,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Kayıt başına ayrıntı (yalnız ad listesi değil)
 - Düzenli güncelleme
 
-**Türkiye notu:** Firma bilgilerini (adres, telefon, hizmetler) doğrulanmış ve tarihli tut; kapanmış firmaları kaldır. Ücretli öne çıkarma satıyorsan o kayıtları "reklam" diye işaretle ve sıralama ölçütünü göster (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Şahıs firmalarında ad ve iletişim bilgisi kişisel veri olabilir (`references/kvkk.md`). Hukuki tavsiye değildir.
+**Türkiye notu:** Firma bilgilerini (adres, telefon, hizmetler) doğrulanmış ve tarihli tut; kapanmış firmaları kaldır. Ücretli öne çıkarma satıyorsan o kayıtları "reklam" diye işaretle ve sıralama ölçütünü göster (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`). Şirket unvanı, adresi ve vergi numarası gibi tüzel kişi bilgisi kişisel veri sayılmaz; şahıs firmalarında ise sahibinin adı ve iletişim bilgisini kişisel veri say. Resmî bir listedeki bilgiyi aynı amaçla, değiştirmeden ve düzeltme-kaldırma imkânı tanıyarak yeniden yayımlayan bir sitede Kurul ihlal bulmadı; ticari dizinler ve zenginleştirilmiş profiller hâlâ açık (`references/kvkk.md` bölüm 12). Hukuki tavsiye değildir.
 
 **URL yapısı:** `/dizin/[kategori]/` veya `/[kategori]-dizini/`
 
@@ -299,7 +299,7 @@ Veri noktalarını karıştırıp eşleştirmenin ötesinde, programatik SEO'da 
 - Özgün yorum veya derleme
 - Vikipedi'nin tekrarı olmaması
 
-**Türkiye notu:** Gerçek kişiler hakkındaki profiller kişisel veri işler; kamuya açık bilgi olsa da hangi bilginin hangi amaçla yayımlanabileceği KVKK ve kişilik hakları açısından değerlendirilmelidir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md`; açık soru: `references/teyit-gerekenler.md`, "Gerçek kişiler hakkında veri yayımlamak"). Kurum profillerini tercih et, kişiler hakkında doğrulanmamış bilgi yazma. Hukuki tavsiye değildir.
+**Türkiye notu:** Gerçek kişiler hakkındaki profiller kişisel veri işler. Bir bilginin herkese açık olması (ticaret sicili dâhil) onu KVKK'dan muaf kılmaz; veri yalnız kişinin onu açtığı amaçla bağlantılı ve sınırlı kullanılabilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 12). Ticari amaçlı dizinlerin ve kaynakta olmayan bilgiyle zenginleştirilmiş profillerin dayanağı hâlâ açık (`references/teyit-gerekenler.md`, "Gerçek kişiler hakkında veri yayımlamak"); güvenli yol: yalnız kişinin kendi yayımladığı bilgiyi aynı amaçla kullanmak, kaynağı göstermek, kolay düzeltme ve kaldırma yolu sunmak. Kurum profillerini tercih et, kişiler hakkında doğrulanmamış bilgi yazma. Hukuki tavsiye değildir.
 
 **URL yapısı:** `/kisiler/[ad]/` veya `/sirketler/[ad]/`
 

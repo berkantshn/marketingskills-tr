@@ -321,7 +321,7 @@ Bu skill herkese açık veriyle çalışır ama bulgular sonra sayfaya, reklama 
 - **Kopyalanan çekiliş, e-posta ve SMS akışları:** Çekiliş izni `references/cekilis-ve-kampanya.md`, ticari ileti onayı `references/iys-ticari-ileti.md`.
 - **Kişisel veri ve yorumlar:** Yorum yazanların, çalışanların ve ekran görüntülerindeki kişilerin verisi için `references/kvkk.md`; rakibin müşteri yorumlarını kendi bulgun gibi yayımlama, tüketici yorumu kuralları için `references/reklam-ve-etkileyici.md`.
 - **Huni çözümlemede satın alma:** İade ve cayma hakkını plan parçası yapma; kurallar `references/tuketici-ve-abonelik.md`.
-- **Kullanım koşulları, haksız rekabet, görüşme kaydı:** Rakip ürününe rekabet amacıyla kaydolmanın, otomatik veri toplamanın ve görüşme kaydetmenin hukuki sınırları mevzuat skill'inde ayrıca ele alınmıyor. Temkinli yol: koşullar yasaklıyorsa yapma, karşı tarafın açık izni olmadan görüşme kaydetme, şüphede hukukçuya danış.
+- **Kullanım koşulları, haksız rekabet, görüşme kaydı:** Kayıtta kabul edilen kullanım koşulları, varlıkları açıkça bildirilip kabul edildiyse bağlayıcıdır; ihlali sözleşmeye aykırılıktır, başkasının iş ürününü teknik yolla çoğaltıp kullanmak haksız rekabet, bilişim sistemine hukuka aykırı girmek suç olabilir (`references/telif-ve-marka.md` bölüm 15). Herkese açık paylaşımları toplamak da kişisel veri işlemektir ve yalnız paylaşma amacıyla sınırlıdır (`references/kvkk.md` bölüm 12). Karşı tarafın rızası olmadan görüşme kaydetmek suç oluşturabilir (`references/kvkk.md` bölüm 15). Gerçek kimlikle yalnız herkese açık arayüzü görmek için kaydolmanın sınırı hâlâ açık. Temkinli yol: koşullar rakiplerin kaydını yasaklıyorsa kaydolma, karşı tarafın açık izni olmadan görüşme kaydetme, şüphede hukukçuya danış.
 
 ## Çıktı biçimi
 

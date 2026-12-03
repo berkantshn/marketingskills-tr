@@ -23,10 +23,10 @@ Mal veya hizmet tanıtan, satın almaya özendiren ya da markanın tanınırlı�
 
 - Ticari SMS, alıcının **önceden verdiği onayla** gönderilir ve onay **İYS'ye** (İleti Yönetim Sistemi) kaydedilir. İYS'de onayı görünmeyen bireysel alıcıya ticari SMS gönderilmez. İYS dışında alınan onay, mevzuattaki süre içinde İYS'ye işlenmezse geçersiz sayılır.
 - Onaylar kanal bazında tutulur: sesli arama, SMS, e-posta. E-posta onayı SMS göndermeye yetmez.
-- Alıcı **tacir veya esnafsa** önceden onay şartı yoktur, ama gönderimden önce İYS'de ret kaydı kontrol edilir. Sınır durumlar (şahıs işletmesi sahibinin kişisel numarası gibi) belirsizdir; belirsizse onay al.
+- Alıcı **tacir veya esnafsa** önceden onay şartı yoktur, ama gönderimden önce İYS'de ret kaydı kontrol edilir. Kamu kurumları, kamu yararına çalışan dernekler ve bazı vakıflar ticari işletme işletseler bile tacir sayılmaz; onlara onaysız gönderim yapma. Şahıs işletmesi sahibinin kişisel numarası, serbest meslek erbabı ve çalışana verilen şirket hattı gibi sınır durumlar hâlâ belirsizdir; belirsizse onay al (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 6).
 - Gönderim aracı bir toplu SMS sağlayıcısı üzerinden yapılıyorsa, sağlayıcı da gönderimden önce İYS'de onayı kontrol eder ve onaysız alıcıya göndermez. Sağlayıcı başkası adına onay toplayamaz.
 - **Onay, ticari SMS göndererek istenemez.** "Kampanyalarımızdan haberdar olmak için EVET yazın" türünden bir SMS'in kendisi yasaktır.
-- Ticari iletilerde **saat kısıtı** mevzuatta bulunamadı; gece gönderimden kaçınmak yine de iyi uygulamadır.
+- Ticari iletilerde İYS mevzuatında **saat kısıtı** yok; ama tüketiciye yönelik uygulamanın saldırgan sayılıp sayılmadığı değerlendirilirken zamanı ve ısrarı dikkate alınır. Gece gönderimden kaçınmak iyi uygulamadır (`references/iys-ticari-ileti.md` bölüm 12).
 - Telefon numarası **kişisel veridir**: aydınlatma metni, ticari ileti onayından ayrı tutulan KVKK açık rızası (gerekiyorsa) ve yurt dışı sunuculu araçlarda aktarım şartları için `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`.
 
 Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`, `references/kvkk.md`, `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
@@ -45,10 +45,11 @@ Bu çerçeve, orijinal paketteki ABD telefon pazarlaması yasasının, ABD opera
 | Ödeme, yenileme, fatura hatırlatma | Bilgilendirme | Yükseltme teklifi eklenince ticari |
 | Terk edilen sepet, göz atıp çıkma | Ticari | Alışverişe özendirir |
 | Hoş geldin kodu, kampanya, yeni ürün, bayram kutlaması | Ticari | Markayı öne çıkaran kutlama da ticaridir |
-| Yorum isteği | Belirsiz | Yorum karşılığı indirim varsa ticari; belirsizse onaylı listeye gönder |
+| Satın alma sonrası tek seferlik memnuniyet anketi | Bilgilendirme | İYS'nin aktardığı Bakanlık görüşüne dayanır; makul sürede, bir defa ve hiçbir ürün özendirilmeden. Ankete kupon eklenince ticari |
+| Yorum isteği, tekrarlayan NPS anketi | Belirsiz | Yorum karşılığı indirim varsa ticari; belirsizse onaylı listeye gönder |
 | Geri kazanım, yeniden sipariş hatırlatması | Ticari | |
 
-Belirsiz kaldığında güvenli yol, mesajı ticari sayıp yalnız onaylı alıcıya göndermektir. Sınır durumların listesi: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Ret eden müşteri bilgilendirme mesajlarını almaya devam eder.
+Doğrulama kodu alıcı ret etse bile gönderilmeye devam eder; ret yalnız tanıtım iletileri içindir. Bu ve anket satırı İYS açıklamalarına dayanır, bağlayıcı mevzuat değildir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5). Belirsiz kaldığında güvenli yol, mesajı ticari sayıp yalnız onaylı alıcıya göndermektir. Hâlâ açık sınır durumların listesi: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Ret eden müşteri bilgilendirme mesajlarını almaya devam eder.
 
 ---
 
@@ -139,7 +140,7 @@ Kayıtların ne kadar süre saklanacağı mevzuatta belirlenmiştir; süre için
 
 ## WhatsApp'ın belirsiz durumu
 
-İYS'nin kanalları sesli arama, SMS ve e-postadır. WhatsApp'tan gönderilen tanıtım mesajının hangi onayla değerlendirileceği resmî kaynakta netleşmedi. Güvenli yol: WhatsApp tanıtımı için ayrı ve açık izin almak, izin metninde işletmenin adını ve WhatsApp'ı anmak, ret yolunu her pazarlama şablonunda sunmak. Meta'nın kendi izin kuralları da ayrıca uygulanır. Ayrıntı: [whatsapp.md](whatsapp.md) ve `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+Mevzuat ticari iletinin gönderildiği araçları açık uçlu sayar; telefon numarasına WhatsApp'tan gönderilen tanıtımın önceden onay kuralı dışında kaldığını söyleyen resmî bir metin yok, yani onay gerektiği varsayılmalı. İYS'nin kanalları ise sesli arama, SMS ve e-postadır; WhatsApp onayının İYS'de hangi kanala yazılacağı ve İYS kontrolünün nasıl yapılacağı hâlâ netleşmedi. Güvenli yol: WhatsApp tanıtımı için ayrı ve açık izin almak, izin metninde işletmenin adını ve WhatsApp'ı anmak, izni ispatlanabilir saklamak, ret yolunu her pazarlama şablonunda sunmak. Meta'nın kendi izin kuralları da ayrıca uygulanır. Ayrıntı: [whatsapp.md](whatsapp.md) ve `pazarlama:pazarlama-mevzuati` (bkz. `references/iys-ticari-ileti.md` bölüm 3; açık kalan kısım `references/teyit-gerekenler.md`). Hukuki tavsiye değildir.
 
 ---
 

@@ -12,7 +12,7 @@ Kısa özet bilgi amaçlıdır, hukuki tavsiye değildir. Kaynak ve ayrıntı: `
 - **Alıcı tacir veya esnafsa önceden onay zorunlu değildir**, ama numara İYS'ye kaydedilir ve sesli arama kanalında ret olup olmadığı kontrol edilir. Ret etmiş birini, onayı olmadan yeniden arama.
 - **Görüşmenin başında kimliğini söyle.** Tacir arayan, ticaret unvanını söyler; aramanın niteliği (tanıtım) içerikten anlaşılmıyorsa başta belirtilir.
 - **"Aramayın" diyen kişiyi bir daha arama** ve reddi mevzuattaki süre içinde İYS'ye bildir. Ret gerekçe istemez ve bir kanaldaki ret o kanala ilişkin onayı geçersiz kılar; ama iyi uygulama, reddi bütün kanallarda (e-posta, LinkedIn) uygulamaktır.
-- **Kişinin cep numarası** çoğu zaman tacir istisnasının sınırında kalır; şirket santrali ve iş hattı daha az tartışmalıdır (`references/teyit-gerekenler.md`, "Tacir/esnaf istisnasının sınırları").
+- **Kişinin cep numarası** (şirketin çalışana verdiği hat dâhil) tacir istisnasının sınırında kalır; şirket santrali ve iş hattı daha az tartışmalıdır, ama santral aramasında alıcının kim sayılacağı ve İYS'ye hangi numaranın kaydedileceği de netleşmedi (İYS sabit numaralar için de izin tutar). Kamu kurumları, kamu yararına çalışan dernekler ve bazı vakıflar tacir sayılmaz (`references/iys-ticari-ileti.md` bölüm 6; `references/teyit-gerekenler.md`, "Tacir/esnaf istisnasının sınırları").
 - **Yapay zekâ sesiyle veya otomatik arama makinesiyle** gerçek kişi gibi konuşarak arama yapma; aranan kişi kiminle konuştuğunu bilmeli.
 - **Bireylere (tüketicilere) onaysız satış araması yapılmaz.** Bu dosya şirketlere yapılan aramalar içindir.
 
@@ -80,7 +80,7 @@ Doğrudan ve nazik ol: adın, şirketin, kime ulaşmak istediğin ve tek satırl
 
 ## Aramaları değerlendirmek
 
-Aramaları kaydetmek istiyorsan önce hukuki dayanağını netleştir: görüşme kaydının hangi hukuki sebebe dayanacağı, aydınlatmanın nasıl yapılacağı ve kaydı yazıya döken yurt dışındaki yapay zekâ araçlarına aktarım teyit bekliyor; karşı tarafın rızası olmadan yapılan kaydın ceza hukuku boyutu da incelenmedi (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"). Hukuki tavsiye değildir. O zamana kadar güvenli yol: görüşmenin başında kayıt yapıldığını söyleyip onay almak ya da kayıt yerine not tutmak.
+Aramaları kaydetmek istiyorsan bilinenler şunlar: karşı tarafın rızası olmadan aleni olmayan konuşmayı kaydetmek suçtur; "görüşmeleriniz kayıt altına alınmaktadır" anonsu tek başına aydınlatma sayılmaz, anons ya aydınlatmanın asgari unsurlarını içermeli ya da tam aydınlatma metnine yönlendirmeli; kaydı yazıya döken yapay zekâ aracı yurt dışındaysa yurt dışına aktarım kuralları uygulanır (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 15). Satış koçluğu gibi ispat amacı taşımayan kayıtların hukuki sebebi ve saklama süresi hâlâ açık (`references/teyit-gerekenler.md`, "Görüşme ve çağrı kayıtları"). Hukuki tavsiye değildir. Güvenli yol: görüşmenin başında kayıt yapıldığını söyleyip onay almak ve aydınlatma metnine yönlendirmek ya da kayıt yerine not tutmak.
 
 Her hafta birkaç aramayı (kayıt veya notlarla) gözden geçir:
 - Karşı tarafın konuşmaya başlaması ne kadar sürdü?

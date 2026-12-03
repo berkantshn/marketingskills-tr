@@ -217,7 +217,7 @@ Dikkat: Toptan veya bayi müşterilerinin fiyatı pazaryerindeki perakende fiyat
 ## Adım 8: Yorumlar, sorular ve müşteri verisi
 
 - Ürün puanı ve yorumlar satın alma kararında güçlüdür ve birçok pazaryerinde sıralamaya girer. En iyi yorum stratejisi doğru ürün, doğru açıklama ve sağlam paketlemedir.
-- Yorum karşılığı indirim, hediye veya para; sahte yorum; yalnız olumlu yorum isteme yasaktır. Pazaryeri kuralı (Amazon bunu hesap askıya alma nedeni sayar) ve Türk mevzuatı birlikte geçerlidir: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md`). Hukuki tavsiye değildir.
+- Sahte yorum, ürünü satın almamış kişiye yorum yaptırmak, teşviki olumlu yoruma veya yüksek puana bağlamak ve yalnız olumlu yorumları yayımlamak Türk mevzuatına aykırıdır; Reklam Kurulu olumlu yorum satan bir hizmeti durdurdu. Koşulsuz yorum teşvikini (yorum karşılığı indirim, hediye veya para) mevzuat açıkça ne yasaklıyor ne serbest bırakıyor, ama birçok pazaryeri kendi kuralında yasaklar (Amazon bunu hesap askıya alma nedeni sayar); pazaryerinde teşvik verme. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/reklam-ve-etkileyici.md` bölüm 11). Hukuki tavsiye değildir.
 - Olumsuz yoruma kısa, kibar, çözüm odaklı cevap ver.
 - Pazaryeri müşterisinin iletişim bilgilerini kendi kampanyaların için kullanma ve onu platform dışından arama: hem pazaryeri kuralını (Hepsiburada bunu cezalandırır) hem KVKK ve ticari ileti kurallarını ihlal eder. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/kvkk.md`, `references/iys-ticari-ileti.md`). Hukuki tavsiye değildir.
 - Yorumları ve soruları müşteri araştırması kaynağı olarak toplamak için `pazarlama:musteri-arastirmasi`.

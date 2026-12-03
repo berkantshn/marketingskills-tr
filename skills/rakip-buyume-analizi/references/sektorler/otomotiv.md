@@ -64,7 +64,7 @@ Bu rehberi bayiler ve bayi grupları, otomobil üreticileri ve distribütörler,
 - **Fiyat ve kampanya reklamı:** Reklamda gösterilen fiyat, indirim ve "kampanya" dili Türkiye'deki fiyat gösterimi ve indirim kurallarına tabidir: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`, `references/reklam-ve-etkileyici.md`.
 - **Taşıt kredisi ve taksit reklamı:** Faiz oranı, taksit tutarı veya "sıfır faiz" içeren reklamlar finansal ürün reklamıdır; Türkiye'de ayrı ve sıkı kurallara tabidir: kredi ve bağlı kredi reklamlarındaki zorunlu bilgiler için `pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 3; kopyalamadan önce bir hukukçuya danış. Finans tarafı için [finans.md](finans.md). Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Düzenlenmiş sektörlerde reklam".
 - **Marka ve ortak reklam kuralları:** Üretici veya distribütörün bayi reklamı için koyduğu kurallar, bayinin ne söyleyip gösterebileceğini sınırlar.
-- **İkinci el araç ticareti:** Türkiye'de ikinci el araç ticareti ayrı kurallara (yetki belgesi gibi) tabi olabilir; güncel durumu Ticaret Bakanlığı'ndan ve bir hukukçudan teyit et. Açık sorular: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`, "Diğer sektör soruları (düşük öncelik)".
+- **İkinci el araç ticareti:** Türkiye'de yetki belgesi olmadan ticari faaliyet kapsamında ikinci el motorlu kara taşıtı pazarlanamaz; ilanlarda yetki belgesi numarası ve belgedeki unvan gösterilir (`pazarlama:pazarlama-mevzuati` → `references/sektorel-kisitlar.md` bölüm 17). Belgesiz bir satıcının ilan modelini kopyalama.
 - Bunlar özettir, hukuki tavsiye değildir.
 
 ## Genellikle aktarılabilen taktikler

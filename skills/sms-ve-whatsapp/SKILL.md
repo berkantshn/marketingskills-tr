@@ -95,9 +95,9 @@ Türkiye'de her akışta ilk karar budur, çünkü kime gönderebileceğini beli
 
 **Mevzuat özeti (kısa):** Mal veya hizmet tanıtan, satın almaya özendiren ya da markanın tanınırlığını artırmayı amaçlayan SMS ticari elektronik iletidir; alıcının önceden verdiği ve İYS'ye (İleti Yönetim Sistemi) kaydedilmiş onayla gönderilir. Onaylar kanal bazında tutulur: E-posta onayı SMS'e yetmez. Sipariş, teslimat, üyelik, abonelik, tahsilat ve bilgi güncellemesiyle ilgili bildirimler bilgilendirme iletisidir ve onay gerektirmez; **ama içlerine indirim, kampanya veya başka bir ürünün tanıtımı girerse ticari iletiye dönüşürler.** Ticari SMS'te gönderenin kimliği (tacirde MERSİS numarası), bir iletişim bilgisi ve kolay, ücretsiz bir ret yolu bulunur; iletinin tanıtım olduğu içerikten anlaşılmıyorsa bu mesajın başında belirtilir. Ret talebi mevzuattaki süre içinde uygulanır ve İYS'ye bildirilir. Alıcı tacir veya esnafsa önceden onay şartı yoktur, ama gönderimden önce İYS'de ret kaydı kontrol edilir. Onayı olmayan birine "katılmak için EVET yaz" diye ticari SMS göndererek onay istenemez. Ayrıntı ve kaynak: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
 
-**WhatsApp:** İYS onayları sesli arama, SMS ve e-posta için tutulur; WhatsApp'tan gönderilen tanıtım mesajının hangi onayla değerlendirileceği resmî kaynakta netleşmedi. Güvenli yol: WhatsApp tanıtımı için ayrı ve açık izin almak (izin metninde işletmenin adı ve "WhatsApp" geçsin), her pazarlama şablonunda ret yolu sunmak. Meta'nın kendi izin kuralları da ayrıca uygulanır. Ayrıntı: [references/whatsapp.md](references/whatsapp.md) ve `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`. Hukuki tavsiye değildir.
+**WhatsApp:** Mevzuat ticari iletinin gönderildiği araçları açık uçlu sayar; telefon numarasına WhatsApp'tan gönderilen tanıtımın önceden onay kuralı dışında kaldığını söyleyen resmî bir metin yok, yani onay gerektiği varsayılmalı. İYS ise onayları yalnız sesli arama, SMS ve e-posta için tutar; WhatsApp onayının İYS'de hangi kanala yazılacağı hâlâ netleşmedi. Güvenli yol: WhatsApp tanıtımı için ayrı ve açık izin almak (izin metninde işletmenin adı ve "WhatsApp" geçsin), bunu ispatlanabilir saklamak, her pazarlama şablonunda ret yolu sunmak. Meta'nın kendi izin kuralları da ayrıca uygulanır. Ayrıntı: [references/whatsapp.md](references/whatsapp.md) ve `pazarlama:pazarlama-mevzuati` (bkz. `references/iys-ticari-ileti.md` bölüm 3; açık kalan kısım `references/teyit-gerekenler.md`). Hukuki tavsiye değildir.
 
-**KVKK:** Telefon numarası kişisel veridir. Formda aydınlatma metni bağlantısı bulunsun; ticari ileti onayı ile KVKK açık rızası ayrı kutularda dursun. Yurt dışı sunuculu SMS veya WhatsApp aracı kullanmak yurt dışına veri aktarımı anlamına gelebilir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
+**KVKK:** Telefon numarası kişisel veridir. Formda aydınlatma metni bağlantısı bulunsun; ticari ileti onayı ile KVKK açık rızası ayrı kutularda, ayrı metinlerle dursun ve hiçbiri hizmetin ön şartı yapılmasın. Numara listesini sunucusu yurt dışında olan bir SMS, WhatsApp veya CRM aracında tutmak kural olarak yurt dışına veri aktarımı sayılır; aktarım şartları (ör. standart sözleşme ve bildirimi) uygulanır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir.
 
 | Mesaj | Genellikle |
 |---|---|
@@ -107,9 +107,10 @@ Türkiye'de her akışta ilk karar budur, çünkü kime gönderebileceğini beli
 | Terk edilen sepet, göz atıp çıkma | Ticari |
 | Hoş geldin kodu, kampanya, yeni ürün, bayram kutlaması | Ticari |
 | Geri kazanım, yeniden sipariş, çapraz satış | Ticari |
-| Yorum isteği | Belirsiz; ödül varsa ticari |
+| Satın alma sonrası tek seferlik memnuniyet anketi | Bilgilendirme (ürün özendirilmedikçe) |
+| Yorum isteği, tekrarlayan NPS anketi | Belirsiz; ödül varsa ticari |
 
-Belirsiz kaldığında mesajı ticari say ve yalnız onaylı alıcıya gönder; sınır durumlar (yorum isteği, doğrulama kodu, ret numarası ve ret kelimesi, onay karşılığı indirim) teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Örnek onay metinleri, ret yönetimi ve kayıt tutma: [references/onay-ve-ret.md](references/onay-ve-ret.md).
+Doğrulama kodu (OTP) bilgilendirme iletisidir; alıcı ret etse bile gider, içine tanıtım konamaz. İYS'nin aktardığı Bakanlık görüşüne göre satın almadan sonra makul sürede, hiçbir ürün özendirilmeden bir defaya mahsus gönderilen memnuniyet anketi onaysız gidebilir. SMS'te anahtar kelime ve kısa numarayla ret öngörülen bir yöntemdir. Bunlar İYS açıklamalarına dayanır, bağlayıcı mevzuat değildir (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5 ve 8). Belirsiz kaldığında mesajı ticari say ve yalnız onaylı alıcıya gönder; hâlâ açık olan sınır durumlar (yorum isteği ve tekrarlayan anketler, İYS ret numarasının kendi iletişim bilgin yerine geçip geçmediği, onay karşılığı indirim) teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Örnek onay metinleri, ret yönetimi ve kayıt tutma: [references/onay-ve-ret.md](references/onay-ve-ret.md).
 
 ---
 
@@ -231,7 +232,7 @@ Türkiye'de birçok işletme siparişi, randevuyu ve desteği WhatsApp'tan yür�
 - **Şablon kategorileri:** Pazarlama, hizmet (utility) ve kimlik doğrulama. Sepet hatırlatması ve tanıtım içeren her şey pazarlamadır; hizmet şablonuna kampanya eklersen pazarlamaya döner.
 - **Mesaj başına ücret:** Ücret kategoriye ve alıcının ülkesine göre değişir; Türkiye ayrı bir pazardır. Pencere içindeki hizmet şablonları ve aylık ücretsiz hakkı aşan servis yanıtları da artık ücretli.
 - **Kalite ve limitler:** Engellemeler ve şikâyetler numaranın kalitesini düşürür; düşük kalite gönderimin sınırlanmasına yol açar. Pencere dışında ulaşabileceğin kişi sayısı kademelidir ve işletme doğrulamasıyla artar.
-- **İzin:** Meta izin ister; Türkiye'de İYS karşısındaki durum belirsiz olduğu için ayrı ve açık izin al (yukarıda).
+- **İzin:** Meta izin ister; Türk mevzuatında da WhatsApp tanıtımının önceden onay gerektirdiği varsayılmalı ve İYS'de hangi kanala yazılacağı netleşmediği için ayrı ve açık izin al (yukarıda).
 - **Satış kanalı:** Katalog, sanal POS ödeme bağlantısı, hizmet şablonuyla sipariş onayı; WhatsApp'tan yapılan satış da mesafeli satıştır (`pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`; hukuki tavsiye değildir).
 - **WhatsApp'a tıklatan reklamlar:** Instagram ve Facebook reklamından gelen sohbette ücretsiz bir giriş penceresi açılır; pazarlama iznini bu sohbet içinde ayrıca iste.
 
@@ -275,7 +276,7 @@ Yapay zekâ kokan kalıpların tam listesi için `pazarlama:metin-yazarligi`.
 
 ## Gönderim zamanı
 
-- Ticari ileti için mevzuatta saat kısıtı bulunamadı; ama gece gelen kampanya SMS'i şikâyet ve ret getirir. İyi uygulama olarak 09.00-21.00 arasında kal (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md`; hukuki tavsiye değildir).
+- İYS mevzuatında ticari ileti için gün veya saat kısıtı yok; ama tüketiciye yönelik bir uygulamanın "saldırgan" sayılıp sayılmadığı değerlendirilirken zamanı ve ısrarı dikkate alınır, gece gelen kampanya SMS'i de şikâyet ve ret getirir. İyi uygulama olarak 09.00-21.00 arasında kal (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 12; hukuki tavsiye değildir).
 - Ramazan'da iftar ve sahur saatlerinde alışkanlıklar değişir; o ay için ayrı test et.
 - Bayram tatilinde kargo ve destek saatlerini önceden bildir.
 - Büyük listeye gönderimi saatlere yay; aynı dakikada yüz binlerce SMS hem sağlayıcıda kuyruk hem sitede trafik sıçraması yaratır.
@@ -360,7 +361,7 @@ Kullanıcı bir SMS / WhatsApp planı istediğinde şunu ver:
 7. **Türkçe karakteri hesaba katmamak** — 140 karakterlik metin UCS-2 ile 3 parçaya çıkar, bütçe üçe katlanır.
 8. **Emoji ve şapkalı harf** — tek bir emoji bütün mesajı UCS-2'ye çevirir.
 9. **Başlığı son gün almak** — onay gelmeden kampanya takvimi kurmak.
-10. **WhatsApp'ta izinsiz pazarlama** — engellemeler kaliteyi düşürür, gönderim sınırlanır; mevzuat açısından da belirsiz alan.
+10. **WhatsApp'ta izinsiz pazarlama** — engellemeler kaliteyi düşürür, gönderim sınırlanır; mevzuat da onaysız tanıtımı serbest bırakmıyor.
 11. **Gece gönderim** — şikâyet ve ret getirir.
 12. **Dönüşümü ölçmemek** — atıf yoksa kanalın getirisini savunamazsın.
 13. **Toplu gönderimi zamana yaymamak** — sağlayıcı kuyruğu ve site trafiği sıçrar.

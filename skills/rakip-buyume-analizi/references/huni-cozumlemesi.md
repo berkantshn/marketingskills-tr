@@ -39,7 +39,7 @@ Her adımın ekran görüntüsünü al ve `buyume-analizleri/<rakip-kisa-ad>/hun
 
 Sonra yan yolları yürü:
 
-- **Terk edilen sepet:** sepete ekle, e-postayı veya telefonu gir, çık. Gelen e-postaları ve SMS'leri, zamanlamalarını ve indirimin her iletide büyüyüp büyümediğini kaydet. Terk edilen sepet hatırlatmasının ticari ileti sayılıp sayılmadığı mevzuat skill'inde teyit bekleyen bir soru; kendi akışını kurmadan önce `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
+- **Terk edilen sepet:** sepete ekle, e-postayı veya telefonu gir, çık. Gelen e-postaları ve SMS'leri, zamanlamalarını ve indirimin her iletide büyüyüp büyümediğini kaydet. Terk edilen sepet hatırlatması için resmî bir açıklama yok, ama henüz satın alma olmadığı ve amacı satışı tamamlatmak olduğu için tanıtım niteliği ağır basar; güvenli yol onu ticari ileti sayıp yalnız onaylı alıcıya göndermektir; kendi akışını kurmadan önce `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
 - **Terk edilen kayıt:** akış e-postayı erken topluyorsa testi veya kayıt formunu başlat, yarıda bırak.
 - **Açılır pencereler:** her birini neyin tetiklediği (süre, kaydırma, çıkış niyeti), teklif ve ikinci ziyarette değişip değişmediği (`pazarlama:acilir-pencereler`'e devret).
 - **Webinar hunileri:** kayıt sayfası, onay, hatırlatma dizisi, tekrar izleme sayfası, satış konuşmasının başladığı dakika, teklif ve son tarih.
@@ -54,7 +54,7 @@ Her geri sayım sayacını, "son N ürün" ve "kampanya bu gece bitiyor" mesajı
 - **`teardown.mjs experiments <alan-adı>`** istemci tarafı test araçlarını ve Optimizely ile GrowthBook için yapılandırmalarındaki okunabilir adları listeler. `fiyat_yillik_varsayilan_v3` veya `odeme_ek_corap` gibi adlar neyi test ettiklerine işaret eder; ama yapılandırmadaki bir ad durdurulmuş veya bitmiş olabilir. GrowthBook adresini (`apiHost`) hedef sayfadan aldığı için SKILL.md'deki **Güvenlik notu**'na uyarak çalıştır.
 - **Varyant kontrolü:** açılış sayfasını, fiyat sayfasını ve ödeme sayfasını üç-dört temiz oturumda aç ve karşılaştır. Farklı başlıklar, fiyatlar veya sepet ekleme teklifleri canlı bir test veya kişiselleştirme olabilir; Çıkarım diye etiketle. Her varyantın ekran görüntüsünü al.
 - **Dinamik metin:** bir reklam açılış sayfasında `?keyword=`, `?utm_term=` veya `?q=` değerini değiştir ve başlığın buna uyup uymadığına bak.
-- **Bölgesel fiyat:** tarayıcı aracı ülke vekil sunucusunu (proxy) destekliyorsa fiyatları ülkeye göre karşılaştır. Kişiselleştirilmiş fiyat görürsen not et; bunun gösterim kuralları `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` içinde.
+- **Bölgesel fiyat:** tarayıcı aracı ülke vekil sunucusunu (proxy) destekliyorsa fiyatları ülkeye göre karşılaştır. Kişiselleştirilmiş fiyat görürsen not et; kişisel veriye dayalı kişiselleştirilmiş fiyatta bu bilgi, güncel satış fiyatı ve kişiselleştirilmiş fiyat aynı alanda gösterilmeli; kişisel veri kullanmayan genel dinamik fiyat ise bu kuralın dışında kalır. Kurallar ve rastgele fiyat testlerinin açık kalan durumu: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 8.
 
 ## Ücretli aramalarını oku
 

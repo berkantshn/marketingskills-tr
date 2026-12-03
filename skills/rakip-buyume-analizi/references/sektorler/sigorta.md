@@ -66,7 +66,7 @@ Onayla, kullanıcının gerçek kimliğiyle:
 ## Kopyalamayı sınırlayan kurallar
 
 - **İzin ve aracılık:** Acentelik ve brokerlik izin ve kayıt şartına bağlıdır (yukarıdaki uyarı). Bir rakibin "sigorta satan" iş ortağı modelini kopyalamadan önce o ortakların hangi sıfatla satış yaptığını ve izin şartlarını bir hukukçuyla kontrol et.
-- **Hediye, indirim ve tavsiye ödülleri:** Poliçe karşılığı hediye, prim indirimi veya tavsiye ödülü kurgularının sigorta mevzuatındaki durumu mevzuat skill'inde işlenmiyor; başka sektörlerde işleyen bir ödül burada sorun yaratabilir. Hukukçu onayı olmadan kurma.
+- **Hediye, indirim ve tavsiye ödülleri:** Başka bir sözleşmeyle birlikte hediye edilen sigortanın primi tüketiciden tahsil edilemez ve satış sigortaya bağlanamaz (`references/sektorel-kisitlar.md` bölüm 4); acentenin poliçe karşılığı hediye, prim indirimi veya komisyon iadesi vermesini doğrudan düzenleyen bir hüküm ise bulunamadı; başka sektörlerde işleyen bir ödül burada sorun yaratabilir. Hukukçu onayı olmadan kurma.
 - **Bilgilendirme ve fiyat iddiaları:** "Yüzde X'e varan indirim", "en ucuz kasko" gibi iddialar kanıtlanabilir olmalı ve yanıltmamalıdır: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; karşılaştırmalı iddialar için aynı dosyanın karşılaştırmalı reklam bölümü.
 - **Kişisel veri:** Teklif formundaki kimlik, araç ve sağlık bilgileri kişisel veridir; sağlık bilgisi özel nitelikli veri sayılabilir. Bilgileri birden çok şirkete aktaran karşılaştırma modelini kopyalamadan önce `references/kvkk.md` (aktarım ve açık rıza) ve hukukçu.
 - **Arama ve SMS:** Tanıtım amaçlı arama, SMS ve e-posta önceden onay ve İYS kaydı ister; satın alınmış aday listesini değil, uyumlu onay akışını kopyala: `references/iys-ticari-ileti.md`.

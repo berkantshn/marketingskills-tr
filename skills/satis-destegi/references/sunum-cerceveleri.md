@@ -12,7 +12,7 @@ Hikâye anlatan ve satışı kapatmaya yardım eden satış sunumları için sla
 
 Amaç özellik göstermek değil. Amaç alıcının anlaşıldığını hissetmesi, sonra ona daha iyi bir yol göstermek.
 
-Müşteriye giden sunum reklam sayılabilir: her iddia doğru ve kanıtlanabilir olmalı, rakip adı, markası ve logosu yer almaz (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir). Ayrıntı `SKILL.md`'deki "Türkiye'de müşteriye giden materyal" bölümünde.
+Müşteriye giden sunumda her iddia doğru ve kanıtlanabilir olmalı. Tüketiciye giden veya herkese açık sunum reklam sayılır ve rakip adı, markası ve logosu yer almaz; yalnız bir işletmeye özel sunumda Türk Ticaret Kanunu uygulanır (yanıltıcı, gereksiz yere kötüleyici veya rakibin tanınmışlığından gereksiz yere yararlanan karşılaştırma yasak), güvenli yol yine rakip adı geçmeyen biçimdir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir). Ayrıntı `SKILL.md`'deki "Türkiye'de müşteriye giden materyal" bölümünde.
 
 ---
 

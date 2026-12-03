@@ -17,8 +17,8 @@ Büyük reklam platformlarında ayrıntılı hedefleme stratejileri. Hatırlatma
 
 Kısa özet, ayrıntı ve kaynak `pazarlama:pazarlama-mevzuati` içinde; hukuki tavsiye değildir:
 
-- **Müşteri listesi yüklemek** (e-posta, telefon) kişisel veri işlemek ve çoğu zaman yurt dışına aktarmaktır; aydınlatma metni, gerekiyorsa açık rıza ve yurt dışı aktarım şartları için `references/kvkk.md`.
-- **Hedefli reklamcılık:** davranış, konum veya demografiye dayalı kişiye özel reklamda, reklamın hangi ölçütlerle gösterildiğine dair bilgi verilmesi ve çocuklara profillemeye dayalı hedefli reklam yapılmaması gibi kurallar var; platform reklamlarında yükümlülüğün reklam verene nasıl uygulanacağı henüz net değil. `references/reklam-ve-etkileyici.md` ve `references/teyit-gerekenler.md`.
+- **Müşteri listesi yüklemek** (e-posta, telefon) kişisel veri işlemektir: platformun karma (hash) alması veriyi anonim yapmaz, liste kişisel veri olarak kalır; platform yurt dışındaysa yükleme yurt dışına aktarımdır. Yüklemenin hangi hukuki sebebe dayanacağı hâlâ açık; güvenli yol bu amaç için aydınlatma yapıp ayrı açık rıza almak ve rıza vermeyenleri listeden çıkarmaktır (`references/kvkk.md` bölüm 7 ve 14).
+- **Hedefli reklamcılık:** davranış, konum veya demografiye dayalı kişiye özel reklamda, reklamın hangi ölçütlerle gösterildiğine ve bunun nasıl değiştirileceğine dair bilgi verilmesi ve çocuklara profillemeye dayalı hedefli reklam yapılmaması gibi kurallar var. Meta ve Google gibi platformlar bu yükümlülüğün sayıldığı aktörler arasında değil; platformda hedefli reklam veren işletme bilgilendirmeden kendisinin sorumlu olduğunu varsaymalı. Platformun "Bu reklamı neden görüyorum?" aracının bunu karşılayıp karşılamadığı hâlâ açık; güvenli yol, reklamın yönlendirdiği sayfada veya gizlilik ve çerez metninde hedefleme ölçütlerini ve platformun reklam tercihleri sayfasının bağlantısını göstermek. `references/reklam-ve-etkileyici.md` bölüm 9 ve `references/teyit-gerekenler.md`.
 - **Piksel ve çerezle oluşturulan kitleler** çerez onayına bağlıdır; onay vermeyen ziyaretçi yeniden pazarlama listesine girmemeli. Teknik kurulum: `pazarlama:donusum-takibi`.
 
 ## Google Ads kitleleri

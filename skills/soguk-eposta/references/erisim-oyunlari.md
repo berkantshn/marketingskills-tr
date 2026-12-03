@@ -49,7 +49,7 @@ Bir şey istemeden önce işin belirli bir parçasını ver. Satılan şey gör�
 3. Kullanım durumlarına özel bir kaynakla **tek takip**.
 4. Yükseltirlerse, iki hafta sessiz kalırlarsa veya hayır derlerse **dur**.
 
-**Mevzuat notu:** Kullanıcı ürünü kullanıyor olsa da yükseltme veya ek ürün öneren e-posta ticari iletidir; ücretsiz plan veya deneme kullanıcısına giden iletilerin sınıflandırması netleşmedi (`references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"). Kayıt sırasında ticari ileti onayı aldıysan bu oyun en temiz hâliyle yürür; almadıysan kullanıcı şirket adına kaydolmuş bir tacir olsa bile İYS kaydı ve ret kontrolü gerekir. Kayıt formu ve onay kutusu: `pazarlama:kayit-akisi`.
+**Mevzuat notu:** Kullanıcı ürünü kullanıyor olsa da yükseltme veya ek ürün öneren e-posta ticari iletidir. Ücretsiz plan veya deneme kullanıcısına giden, yalnız kullandığı ürünün kurulumu ve kullanımıyla sınırlı iletiler onaysız gönderilmeye elverişli; ama bunu teyit eden bir Bakanlık açıklaması yok (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5; `references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"). Kayıt sırasında ticari ileti onayı aldıysan bu oyun en temiz hâliyle yürür; almadıysan kullanıcı şirket adına kaydolmuş bir tacir olsa bile İYS kaydı ve ret kontrolü gerekir. Kayıt formu ve onay kutusu: `pazarlama:kayit-akisi`.
 
 **Kurallar**
 

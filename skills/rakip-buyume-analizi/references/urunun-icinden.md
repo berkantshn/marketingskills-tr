@@ -27,7 +27,7 @@ Bunların her biri dışarıya dönük bir eylemdir. Ajan her kayıttan, demo ta
 - **Senin olmayanı çıkarma.** Başka müşterilerin verisini indirmek, güvenlik testi yapmak, uygulamanın içinden veri kazımak, giriş bilgisini paylaşmak yok.
 - **İstendiğinde dur.** Şirket durmanı isterse veya hesabı kapatırsa dur.
 
-Rakip ürününe rekabet amacıyla kaydolmanın ve otomatik veri toplamanın hukuki sınırları (kullanım koşulları, haksız rekabet) `pazarlama:pazarlama-mevzuati` skill'inde ayrıca ele alınmıyor. Şüphede hukukçuya danış; hukuki tavsiye değildir.
+Kayıtta açıkça bildirilip kabul edilen kullanım koşulları bağlayıcıdır; ihlali sözleşmeye aykırılıktır, başkasının iş ürününü teknik yolla çoğaltıp kullanmak haksız rekabet, bilişim sistemine hukuka aykırı girmek suç olabilir (`pazarlama:pazarlama-mevzuati` → `references/telif-ve-marka.md` bölüm 15). Gerçek kimlikle yalnız herkese açık arayüzü görmek için kaydolmanın sınırı hâlâ açık. Koşullar rakiplerin kaydını yasaklıyorsa kaydolma; şüphede hukukçuya danış; hukuki tavsiye değildir.
 
 ## Kurulum
 
@@ -96,7 +96,7 @@ Kullanıcı kendi adıyla bir demoyu onaylarsa:
 | Fiyat ve indirim | Gösterilen fiyat, dönem sonu teklifi |
 | Takip sıklığı | 1., 3. ve 7. günde e-posta ve bir LinkedIn bağlantı isteği |
 
-Görüşmeyi karşı tarafın açık izni olmadan asla kaydetme; not al. Görüşme kaydının hukuki sınırları mevzuat skill'inde ele alınmıyor; şüphede hukukçuya danış (hukuki tavsiye değildir). Bulguları kullanıcının kendi demosuna ve takibine çevirmek için `pazarlama:satis-destegi`.
+Görüşmeyi karşı tarafın açık izni olmadan asla kaydetme; not al. Rıza olmadan aleni olmayan konuşmayı kaydetmek suç oluşturabilir; kayıt yapılacaksa baştan söylenir ve aydınlatma metnine yönlendirilir (`pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 15; hukuki tavsiye değildir). Bulguları kullanıcının kendi demosuna ve takibine çevirmek için `pazarlama:satis-destegi`.
 
 ## Sohbet ve destek yoklaması
 
