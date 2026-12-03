@@ -1,5 +1,21 @@
 # PROGRESS
 
+### [2026-12-03 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:**
+  - Kullanıcı isteğiyle `pazarlama-mevzuati/references/teyit-gerekenler.md`'deki 80 maddenin tamamı resmî kaynaklardan araştırıldı (8 araştırma grubu, her referans dosyası tek sahipli işlendi). Sonuç: 17 çözüldü, 55 kısmen çözüldü, 8 açık (10, 13, 27, 39, 55, 68, 71, 75).
+  - Üç bağımsız doğrulama: 142 iddiadan 125 doğru, 16 kısmen, 1 yanlış; düzeltilmesi gerekenlerin hepsi düzeltildi.
+  - Bulunan eski hatalar düzeltildi: 6502 md. 48/5 iptal edilmedi (AYM K.2026/35 md. 47/A, K.2026/42 md. 48/6-d ve 6563 md. 9/1); 3568 md. 45'te mali müşavir reklam yasağı sürüyor; İYS onay kuralı "temin" ifadesiyle; ticari ileti kaydı saklama süresi (Yönetmelik 3 yıl / Kanun 10 yıl); alkol-tütün reklam gideri %50 kısıtı 1991'den beri sıfır.
+  - `pazarlama-mevzuati` sürümü 1.4.0. `.playwright-mcp/` .gitignore'a eklendi.
+  - Araştırma ham bulguları ve doğrulama raporları repo dışında: `C:\BERKANT\Claude Code\_arastirma-yedek\marketingskills-tr-2026-12-03\`.
+- **Son Commit:** 1114f47 Merge pull request #8 from berkantshn/docs/cold-email-risky-tactics-note
+- **Aktif Branch:** docs/mevzuat-teyit-arastirmasi
+- **Sıradaki İlk İş (Next Action):** PR'ı kullanıcıya göster, onayıyla merge et. Ardından diğer skill'lerde artık çözülmüş konular için "doğrulanmadı" diyen cümleleri tarama (ör. ücretsiz deneme, sosyal medya çekilişi, influencer etiketi) — ayrı bir iş.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Yargıtay içtihadı taranamadı (karar arama sistemine otomatik sorgu izinle engellendi); telif ve haksız rekabet sorularının bir kısmı bu yüzden açık.
+  - Yıllık tutarlar (KVKK, Reklam Kurulu, 6563 cezaları, çekiliş başvuru bedeli, küçük ödül sınırı, e-Fatura eşiği) 2026 içindir; 2027 tebliğleri yılbaşında kontrol edilmeli (yeniden değerleme oranı %27,83).
+  - ETBİS cezasında Bakanlık SSS ile Kanun tablosu çelişiyor; dosyada çelişki olarak yazılı.
+  - Public öncesi hukukçu ve mali müşavir incelemesi önerisi geçerliliğini koruyor.
+
 ### [2026-12-01 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:**
   - `v1.0.0` private olarak yayınlandı: 55 skill'in tamamı hazır (53 orijinal + 2 Türkiye'ye özel).
