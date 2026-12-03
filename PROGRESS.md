@@ -6,7 +6,7 @@
   - Üç bağımsız doğrulama: 142 iddiadan 125 doğru, 16 kısmen, 1 yanlış; düzeltilmesi gerekenlerin hepsi düzeltildi.
   - Bulunan eski hatalar düzeltildi: 6502 md. 48/5 iptal edilmedi (AYM K.2026/35 md. 47/A, K.2026/42 md. 48/6-d ve 6563 md. 9/1); 3568 md. 45'te mali müşavir reklam yasağı sürüyor; İYS onay kuralı "temin" ifadesiyle; ticari ileti kaydı saklama süresi (Yönetmelik 3 yıl / Kanun 10 yıl); alkol-tütün reklam gideri %50 kısıtı 1991'den beri sıfır.
   - `pazarlama-mevzuati` sürümü 1.4.0. `.playwright-mcp/` .gitignore'a eklendi.
-  - Araştırma ham bulguları ve doğrulama raporları repo dışında: `C:\BERKANT\Claude Code\_arastirma-yedek\marketingskills-tr-2026-12-03\`.
+  - Araştırma ham bulguları ve doğrulama raporları repo dışında, proje klasörünün yanındaki `_arastirma-yedek/marketingskills-tr-2026-12-03/` klasöründe.
 - **Son Commit:** 1114f47 Merge pull request #8 from berkantshn/docs/cold-email-risky-tactics-note
 - **Aktif Branch:** docs/mevzuat-teyit-arastirmasi
 - **Sıradaki İlk İş (Next Action):** PR'ı kullanıcıya göster, onayıyla merge et. Ardından diğer skill'lerde artık çözülmüş konular için "doğrulanmadı" diyen cümleleri tarama (ör. ücretsiz deneme, sosyal medya çekilişi, influencer etiketi) — ayrı bir iş.
