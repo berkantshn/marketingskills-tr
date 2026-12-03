@@ -2,7 +2,7 @@
 
 Kaynak *oynaklığı* (orijinal pakete göre Reddit'in bir gecede neredeyse silinmesi, Gemini'nin şirketlerin kendi sitelerini tercih etmesi) [ajan-hazirligi.md](ajan-hazirligi.md) dosyasında anlatılıyor. Bu dosya ikinci oynaklık eksenini anlatır: kaynak gösterilen *biçim*, yani yapay zekâ motorlarının hangi sayfa türlerini getirip kaynak gösterdiği ve Ağustos 2026'da yoğun istismar edilen biçimlerin geriletildiğine dair kanıt.
 
-Yapay zekâ görünürlüğü için karşılaştırma sayfası, liste veya "en iyi X" içeriği önermeden önce bunu oku. Orijinal paketin aktardığına göre tavsiye ChatGPT 5.6 ile belirgin biçimde değişti. Aşağıdaki veriler İngilizce sorgulara dayanır; Türkçe sorgularda aynı kaymanın olup olmadığını kendi izleme verinle kontrol et.
+Yapay zekâ görünürlüğü için karşılaştırma sayfası, liste veya "en iyi X" içeriği önermeden önce bunu oku. Orijinal paketin aktardığına göre tavsiye ChatGPT 5.6 ile belirgin biçimde değişti. Aşağıdaki veriler İngilizce sorgulara dayanır; Türkçe sorgularda aynı kaymanın olup olmadığını kendi izleme verinle kontrol et. Türkiye'deki kitle için bu biçimler kendi sitende rakip adı geçmeden kurulur (anonim karşılaştırma, kategori seçim rehberi): [turkiye-karsilastirma-stratejisi.md](turkiye-karsilastirma-stratejisi.md).
 
 ## ChatGPT 5.6 biçim kayması (Ağustos 2026)
 
@@ -54,7 +54,7 @@ Yorum (Lily Ray'in; dağıtım verisiyle de uyumlu): Bunlar şirketlerin önceki
 
 4. **Yukarıdaki her rakamı tarihli bir fotoğraf say.** Kaynak oynaklığındaki ilke burada da geçerli: bunlar hareket eden bir sistemin Ağustos 2026 ölçümleri. Bütçe bağlamadan önce kendi izleme verinle doğrula.
 
-**Türkiye için not:** Türkçe "en iyi X" sorularında çoğu zaman haber sitelerinin, teknoloji bloglarının ve pazaryerlerinin listeleri çıkar. Bu sayfaların Türkçe cevaplarda hâlâ kaynak gösterilip gösterilmediğini kendi istem testinde izle; İngilizce veriden Türkçe için sonuç çıkarma. E-ticarette karşılığı, ürün ve kategori sayfalarının (fiyat, stok, kargo, iade bilgisiyle) "resmî kaynak" olarak güçlendirilmesidir.
+**Türkiye için not:** Türkçe "en iyi X" sorularında çoğu zaman haber sitelerinin, teknoloji bloglarının ve pazaryerlerinin listeleri çıkar. Bu sayfaların Türkçe cevaplarda hâlâ kaynak gösterilip gösterilmediğini kendi istem testinde izle; İngilizce veriden Türkçe için sonuç çıkarma. Bu listeler bağımsız yayıncılarındır; onlarda kazanılmış yer almak serbesttir, ücretli veya komisyonlu yerleşim "Reklam" ibaresi ister. Kendi sitendeki karşılığın rakip adı geçmeyen kategori rehberi ve birincil bilgi sayfalarıdır; yukarıdaki "resmî" ve birincil kaynak kayması tam bu yolu destekler. E-ticarette karşılığı, ürün ve kategori sayfalarının (fiyat, stok, kargo, iade bilgisiyle) "resmî kaynak" olarak güçlendirilmesidir.
 
 ## LinkedIn bir kaynak yüzeyi olarak
 

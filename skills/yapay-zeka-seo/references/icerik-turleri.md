@@ -12,7 +12,7 @@ Genel strateji için [SKILL.md](../SKILL.md).
 
 **Optimize et:**
 - İlk paragrafta net ürün tanımı (ne yapar, kimin için)
-- Özellik karşılaştırma tabloları (yalnız rakiplere değil, kategoriye göre)
+- Özellik karşılaştırma tabloları (rakip markalarına göre değil, kategoriye ve seçenek türlerine göre; Türkiye'deki kitleye yönelik sayfada rakip adı geçmez)
 - Belirli ölçüler ("saniyede 10.000 işlem", "çok hızlı" değil)
 - Sayılarla müşteri sayısı veya sosyal kanıt (kanıtlanabilir olmalı)
 - Fiyat şeffaflığı: görünür fiyatı TL ve KDV dâhil mi hariç mi açıkça yaz; ajanların sayfayı çizmeden okuyabilmesi için bir `/pricing.md` dosyası ekle (SKILL.md'deki makinece okunabilir dosyalar bölümü)
@@ -69,15 +69,19 @@ Tüm fiyatlar TL ve KDV dâhildir. Son güncelleme: [AAAA-AA-GG]
 
 ## Karşılaştırma ve alternatif sayfaları
 
-**Hedef:** "[X] mi [Y] mi?" ve "[X] alternatifleri" sorularında kaynak gösterilmek.
+**Hedef:** "[X] mi [Y] mi?", "[X] alternatifleri" ve "en iyi [kategori]" sorularında kaynak gösterilmek.
+
+**Türkiye'deki kitle için önce bunu oku:** Kendi sitende ürününü öne çıkaran "en iyi X" listesi, "Biz vs X" veya "X alternatifi" sayfası ticari reklamdır; karşılaştırmalı reklamda rakibin adı, markası, logosu, ticaret unvanı ve diğer ayırt edici unsurları yer almaz. Bu sorulara rakip adı geçmeyen sayfalarla karşılık ver: seçenek türlerini anlatan anonim karşılaştırma, "[kategori] seçerken N ölçüt" rehberi, türe göre geçiş rehberi. Takas: bu sayfalar "X alternatifi" sorgusunda doğrudan eşleşmez, kategori ve sorun sorgularını yakalar. Strateji, anonim tablo örneği ve rehber iskeleti: [turkiye-karsilastirma-stratejisi.md](turkiye-karsilastirma-stratejisi.md).
 
 **Optimize et:**
-- Yalnız metin değil, yapılandırılmış karşılaştırma tabloları
-- Adil ve dengeli anlatım (orijinal pakete göre yapay zekâ açıkça taraflı karşılaştırmaları geri plana atıyor)
-- Puan veya değerlendirmeli belirli ölçütler
-- Güncel fiyat ve özellik bilgisi (tarihiyle)
-- Rakip hakkındaki her bilgi doğru ve kanıtlanabilir olmalı. **Türkiye notu:** Türkiye'deki kitleye yönelik kendi sitende ürününü öne çıkaran bir "en iyi X" listesi, "Biz vs X" veya "X alternatifi" sayfası ticari reklam sayılır ve karşılaştırmalı reklamda rakibin adı, markası, logosu ve diğer ayırt edici unsurları yer almaz; ticari bağı gizleyip tarafsız inceleme gibi sunmak da örtülü reklamdır. Ürünü bir markanın "muadili" diye sunmak da taklit yasağına takılma riski taşır; "X ile uyumludur" gibi kullanım amacını belirten ifade daha güvenlidir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir)
-- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari`; ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
+- Yalnız metin değil, yapılandırılmış karşılaştırma tabloları; Türkiye'deki kitlede sütunlar rakip markaları değil seçenek türleri ("masaüstü programlar", "bulut tabanlı abonelikler")
+- Adil ve dengeli anlatım (orijinal pakete göre yapay zekâ açıkça taraflı karşılaştırmaları geri plana atıyor); rakip ve türler, söylenen doğru olsa bile kötülenmez
+- Puan veya değerlendirmeli belirli ölçütler; sıralama veya puan veriyorsan ölçütü sayfada açıkla
+- Güncel fiyat ve özellik bilgisi (tarihiyle; fiyat TL ve vergiler dâhil)
+- Kendi ürününün kimin için uygun olmadığını dürüstçe yaz
+- Her bilgi doğru, doğrulanabilir ve tipik olmalı; ölçülebilir üstünlük iddiası bağımsız kuruluş belgesi ister. Ürünü bir markanın "muadili" diye sunma; uyumluluk gerekiyorsa "X ile uyumludur" gibi kullanım amacını belirten ifade daha güvenlidir. Ticari bağı gizleyip tarafsız inceleme gibi sunmak örtülü reklamdır (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3, 4 ve 10; hukuki tavsiye değildir)
+- Rakip adlı biçimler ("X alternatifi", "Biz vs X", "X vs Y") yalnız yurt dışı pazara yazılan sayfalar için; o ülkenin kuralları geçerlidir, yayından önce o ülkenin hukukunu bilen bir hukukçuya göster, rakip logosunu hiçbir sayfada kullanma
+- Bu sayfaları kurmak için `pazarlama:karsilastirma-sayfalari` (Türkiye'deki kitle için Biçim 0); ChatGPT'de bu biçimin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md)
 
 ---
 

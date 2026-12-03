@@ -82,7 +82,24 @@ Aboneliği uygulamanın içinden değil, satın aldığın uygulama mağazasın�
 **Kısacası:** [Farklı ihtiyaçlara göre 1-2 cümlelik öneri]
 ```
 
-Rakip markalarla karşılaştırma yapıyorsan bilgiler doğru, güncel ve kanıtlanabilir olmalı. Türkiye'deki kitleye yönelik kendi sitende ürününü öne çıkaran karşılaştırma ticari reklam sayılır ve tabloda rakibin adı, markası ve logosu yer almaz; rakip sütunlarını kategori veya "diğer çözümler" düzeyinde kur (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir).
+**Türkiye'deki kitle için:** Kendi sitende ürününü öne çıkaran karşılaştırma ticari reklamdır; tabloda rakibin adı, markası, logosu, ticaret unvanı ve diğer ayırt edici unsurları yer almaz. Sütunları rakip markalarına değil **seçenek türlerine** göre kur ("masaüstü programlar", "bulut tabanlı abonelikler"); "Seçenek A/B" yalnız okur rakibi tanıyamıyorsa. Yalnız isim ve logoyu gizlemek yetmez: tanınabilir bir tarif, renk veya benzersiz bir fiyat da rakibi ele verir. Özellikler aynı ihtiyaca yönelik, doğrulanabilir ve tipik olmalı; fiyat TL ve vergiler dâhil, tarihli; ölçülebilir üstünlük iddiası bağımsız kuruluş belgesi ister; rakip kötülenmez (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 4; hukuki tavsiye değildir). Ayrıntılı örnek: [turkiye-karsilastirma-stratejisi.md](turkiye-karsilastirma-stratejisi.md).
+
+**Örnek (kurgusal; değerler gerçek bilgi değildir):**
+```markdown
+## Kendi e-ticaret siten mi, pazaryeri mağazası mı?
+
+| Ölçüt | Pazaryeri mağazası | Hazır e-ticaret altyapısıyla kendi siten |
+|---|---|---|
+| Başlangıç maliyeti | Düşük; mağaza açılışı çoğunlukla ücretsiz | Aylık altyapı ücreti, alan adı, tasarım |
+| Satış başına maliyet | Kategoriye göre komisyon | Ödeme kuruluşu komisyonu |
+| Müşteri verisi ve yeniden pazarlama | Sınırlı | Sende |
+| Trafik | Pazaryerinin kendi trafiği | Kendin getirirsin (SEO, reklam) |
+| Kimin için | Yeni başlayan, hızlı satış isteyen satıcı | Markasını ve müşteri ilişkisini kurmak isteyen satıcı |
+
+**Kısacası:** İlk satışları hızla görmek için pazaryeri, marka ve müşteri verisi için kendi site; çoğu satıcı ikisini birlikte yürütür.
+```
+
+Rakip adlı tablo ("[Marka] vs [Rakip]") yalnız yurt dışı kitleye yazılan sayfalar için düşünülür; o ülkenin kuralları geçerlidir ve hukukçu onayı gerekir.
 
 ### Artı/eksi bloğu
 
@@ -134,6 +151,8 @@ Birçok sık sorusu olan konu sayfaları için.
 "En iyi [X]", "[sayı] [X] önerisi", "[X] için [sayı] yol" soruları için.
 
 **Kendini öven listeler için uyarı:** Kendi "en iyi [kategori]" rehberinde kendini birinci sıraya koymak, sayfanın kaynak gösterilmesini markanın tavsiye edilmesinden çok daha güvenilir biçimde sağlar; yeni markalarda yapay zekâ cevapları rehberdeki rakip adlarını alıp onları önerebilir. Bunları ölçekli üretmeden önce [kaynak-ve-tavsiye.md](kaynak-ve-tavsiye.md) dosyasını oku. ChatGPT'de liste biçiminin gerilemesi için [bicim-oynakligi.md](bicim-oynakligi.md).
+
+**Türkiye'deki kitle için:** Kendi sitende kendi ürününü içeren bir "en iyi X" listesi ticari reklamdır ve rakip adı geçemez. Liste öğeleri markalar değil, **seçim ölçütleri, yöntemler veya seçenek türleri** olur ("Ön muhasebe programı seçerken 8 ölçüt", "Kargo maliyetini düşürmenin 5 yolu"). E-ticaret satıcısının kendi sattığı farklı markaların ürünlerini karşılaştırması ayrı bir durumdur: `pazarlama:karsilastirma-sayfalari` (kitleye göre notlar). Sıralama veya puan veriyorsan ölçütü sayfada açıkla; ücretli yerleşim varsa "Reklam" ibaresi gerekir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve 10; hukuki tavsiye değildir). Listeyi kategori seçim rehberine dönüştürme tablosu: [turkiye-karsilastirma-stratejisi.md](turkiye-karsilastirma-stratejisi.md).
 
 ```markdown
 ## [Amaç] için [sayı] [öğe] önerisi
