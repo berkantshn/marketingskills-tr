@@ -23,7 +23,7 @@ Belirli bir süre tam (veya tama yakın) erişim: **3, 7, 14 veya 30 gün**.
 
 **Türkiye'de kartlı denemede dikkat edilecekler:**
 - Web'den kart alıyorsan kart saklama ve tekrarlayan tahsilat için ödeme altyapısının (iyzico, PayTR, Param gibi) abonelik veya kart saklama ürününü kullan. 3D Secure doğrulaması (bankanın SMS şifresi) kayda bir adım ekler; bu adımdaki terki ayrıca ölç.
-- Kart bilgisi isteyen ve sonunda ücretli plana dönüşen bir denemede bu koşul "ücretsiz" kelimesinin hemen yanında açıkça yazılır. Otomatik yenileme ve iptal yolunun nasıl gösterileceği de kurallara bağlıdır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` ve `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir.
+- Kart bilgisi alıp süre sonunda kendiliğinden ücretli aboneliğe geçiren bir kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu: "deneme" sözü, ödeme bilgisi vermeden kullanma ve sürenin kendiliğinden bitmesi beklentisi doğurur. Bu kurguyu "deneme" sözü kullanmadan, aboneliğin baştan başladığını, ücretsiz dönemin bitişini, sonrasında çekilecek tutarı ve iptal yolunu açıkça yazarak sun; plan seçimini önceden işaretli getirme. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 12 ve `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
 - Mobil uygulamada deneme ve abonelik mağazanın faturalandırmasıyla yürür; ekrandaki zorunlu bilgiler için `pazarlama:odeme-duvari`.
 
 ### 3. Ücretli deneme

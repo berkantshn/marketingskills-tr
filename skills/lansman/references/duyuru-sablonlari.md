@@ -104,7 +104,7 @@ Davet [tarih] tarihine kadar geçerli.
 [Ürün]
 ```
 
-"Erişimin açıldı" daveti kullanıcının istediği şeyin teslimidir; içine indirim, fiyat veya başka ürün tanıtımı eklersen ileti ticari iletiye döner. Hangi durumda bilgilendirme sayılacağı her zaman net değildir: güvenli yol, tanıtım içeren her iletiyi yalnız onaylılara göndermek. Davet süresi gerçek olmalı; süre bitince davet gerçekten kapanmıyorsa tarih yazma (sahte aciliyet: `references/reklam-ve-etkileyici.md`).
+"Erişimin açıldı" davetini yalnız erişim bilgisiyle sınırla; içine indirim, fiyat veya başka ürün tanıtımı eklersen ileti ticari iletiye döner. Henüz temin edilmiş bir hizmet olmadığı için bu davetin onaysız bilgilendirme iletisi sayılıp sayılmadığı açık soru (`pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` → "Mesaj türü sınır durumları"); güvenli yol, bekleme listesi formunda ayrı, işaretsiz ticari ileti onay kutusu kullanmak ve tanıtım içeren her iletiyi yalnız onaylılara göndermek. Davet süresi gerçek olmalı; süre bitince davet gerçekten kapanmıyorsa tarih yazma (sahte aciliyet: `references/reklam-ve-etkileyici.md`).
 
 ## 5. Bekleme listesi formu metni
 
@@ -140,7 +140,7 @@ Lansman fiyatı 15 Nisan 23.59'a kadar geçerli; sonra liste fiyatına döner.
 [Ürüne bak]
 ```
 
-Stok ve tarih gerçek olmalı. Ürün daha önce hiç satılmadıysa üstü çizili "eski fiyat" gösterme; indirim duyurusunun zorunlu bilgileri için `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md`. Fiyatlar KDV dâhil. Etkileyiciyle ortak duyuruda reklam etiketi: `pazarlama:etkileyici-pazarlama`.
+Stok ve tarih gerçek olmalı. Ürün daha önce hiç satılmadıysa üstü çizili "eski fiyat" veya tavsiye fiyatı gösterme; lansman fiyatı ve indirim duyurusunun zorunlu bilgileri için `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 9. Fiyatlar KDV dâhil. Etkileyiciyle ortak duyuruda reklam etiketi: `pazarlama:etkileyici-pazarlama`.
 
 ## 8. LinkedIn duyurusu (kurucu ağzından, "siz" veya kişisel dil)
 

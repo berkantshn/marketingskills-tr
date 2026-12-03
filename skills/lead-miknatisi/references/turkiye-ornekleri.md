@@ -50,7 +50,7 @@ Uygulamada e-posta toplamak çoğu zaman ikinci plandadır; asıl hedef indirme,
 | Aylık bütçe tablosu şablonu | Kişisel finans (finans düzenlenmiş bir alandır; yatırım tavsiyesi verme) |
 | Bebek uyku ve beslenme takip kâğıdı | Ebeveyn uygulamaları |
 
-Uygulama içi bildirimle yapılan tanıtımın hangi onaya tabi olduğu teyit bekliyor (`references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`, uygulama içi ilk kullanım için `pazarlama:ilk-kullanim`.
+İYS'nin açıklamasına göre yalnız push gönderilen alıcıların bugünkü uygulamada İYS'ye bildirilmesi gerekmiyor; ama push ile yapılan tanıtımın önceden onay isteyip istemediği resmî olarak açıklanmadı (`pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 3; `references/teyit-gerekenler.md`, "Mesaj türü sınır durumları"). Güvenli yol: tanıtım bildirimleri için uygulamada ayrı, işaretsiz bir tercih. Uygulama mağazası tarafı için `pazarlama:uygulama-magazasi`, uygulama içi ilk kullanım için `pazarlama:ilk-kullanim`.
 
 ### Yerel hizmet işletmeleri
 
@@ -145,7 +145,7 @@ Ticari ileti onayı metni neyin, hangi kanaldan gönderileceğini açık söylem
 - SMS: "Kampanyalardan SMS ile haberdar olmak istiyorum."
 - B2B: "[Ürün] ile ilgili yenilikler ve etkinlik davetleri için e-posta almak istiyorum."
 
-Kaçın: "Kampanya e-postalarını ve aydınlatma metnini kabul ediyorum" (iki ayrı şeyi tek kutuda birleştirir), önceden işaretli kutu, ve onay vermeden düğmenin çalışmaması (teyit bekleyen konu, bkz. SKILL.md). Onay metninin hukuki uygunluğunu hukukçuna kontrol ettir; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/kvkk.md`. Hukuki tavsiye değildir.
+Kaçın: "Kampanya e-postalarını ve aydınlatma metnini kabul ediyorum" (iki ayrı şeyi tek kutuda birleştirir), önceden işaretli kutu, ve onay vermeden düğmenin çalışmaması (ücretsiz içeriği onaya bağlamak kurala aykırı düşme riski taşır, bkz. SKILL.md). Onay metninin hukuki uygunluğunu hukukçuna kontrol ettir; ayrıntı `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` ve `references/kvkk.md`. Hukuki tavsiye değildir.
 
 ### Örnek teşekkür sayfası
 
@@ -161,7 +161,7 @@ Bir arkadaşının işine yarar mı? [WhatsApp'ta paylaş]
 
 ### Örnek teslim e-postası
 
-Teslim e-postası istenen içerikle sınırlı kalsın; içine indirim kodu veya ürün tanıtımı koyma (teslim iletisinin türü teyit bekliyor, bkz. SKILL.md).
+Teslim e-postası istenen içerikle sınırlı kalsın; içine indirim kodu veya ürün tanıtımı koyma (teslim iletisi bilgilendirme kapsamına girmeye elverişli ama içine tanıtım eklenemez, bkz. SKILL.md).
 
 ```
 Konu: Beden rehberin burada

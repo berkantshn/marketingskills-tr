@@ -42,7 +42,7 @@ Paketleri giriş fiyatının katı olarak tasarladıysan (bkz. `paket-yapisi.md`
 ### Mevcut aboneler
 
 - Eski fiyatı kalıcı olarak koruma; enflasyonda bu her ay büyüyen bir sübvansiyondur. Bir geçiş süresi tanı.
-- Fiyatı değişen abonenin mevcut dönemi, bildirimin biçimi ve zamanı ile yıllık planın yenilenmesinde onay gereksinimi için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` (fiyat değişikliği bildirimi ve aylık yenilenen planlar teyit bekliyor: `references/teyit-gerekenler.md`).
+- Fiyatı değişen abonenin mevcut dönemi, bildirimin biçimi ve zamanı ile yıllık planın yenilenmesinde onay gereksinimi için `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 7 ve 14. Fiyat değişikliğinde mevzuat asgari bir bildirim süresi koymuyor; güvenli yol makul süre önce e-postayla bildirmek ve kabul etmeyene cezasız, kolay iptal sunmak. Aylık yenilenen planın "belirli süreli" mi "belirsiz süreli" mi sayılacağı hâlâ teyit bekliyor (`references/teyit-gerekenler.md`, "Aylık otomatik yenilenen abonelikler").
 - **Uygulama mağazası abonelikleri**: App Store ve Google Play'in abonelik fiyat artışları için kendi bildirim ve onay akışları vardır; bazı artışlarda abonenin artışı onaylaması gerekir, onaylamayanın aboneliği yenilenmez. Kuralları mağazanın güncel geliştirici belgesinden kontrol et ve churn tahminine onaylamayacak aboneleri de kat.
 
 ---
@@ -148,7 +148,7 @@ Varsayımsal örnek: Yılın ortasında %20 güncelleme yapacaksan aylık müşt
 Diğer seçenekler:
 - **Yıllık plan + taksit**: Müşteri yıllık fiyatı taksitle öder, sen tutarı (altyapına göre) peşin veya parça parça alırsın.
 - **Yalnız aylık plan**: Enflasyon yüksekken bazı işletmeler yıllık planı kaldırır; bu durumda churn'ü azaltan başka araçlar gerekir.
-- **Yıllık planın yenilenmesi**: Sessiz yenileme risklidir, yenilemeden önce açık onay al: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`.
+- **Yıllık planın yenilenmesi**: Belirli süreli aboneliğin kendiliğinden aynı süre uzaması yasaktır; süre bitmeden tüketicinin talebi veya onayı gerekir, onaysız sunulan hizmet için bedel istenemez. Yenilemeden önce açık onay al: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md` bölüm 7.
 
 ---
 
@@ -175,4 +175,4 @@ Yurt dışına satış yapıyorsan:
 - **Tahsilat**: Yurt dışı tahsilatta Stripe, Paddle gibi servisler kullanılır; Türkiye'deki satışlar için iyzico, PayTR gibi yerel altyapılarla karşılaştır. Yurt dışından gelen ödemelerin vergi ve döviz tarafını mali müşavirle netleştir.
 - **Fiyat arbitrajı**: Türkiye fiyatı çok düşükse yurt dışındaki kullanıcıların Türkiye fiyatından almaya çalışması (ör. mağaza ülkesini değiştirerek) bir risk olarak hesaba katılır.
 
-Türkiye'deki müşterilere döviz cinsinden veya dövize endeksli fiyat sunmayı düşünüyorsan uygunluğunu önce mali müşavir veya hukukçuyla teyit et; bu konu doğrulanmadı ve teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/teyit-gerekenler.md` ("Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Tüketiciye gösterilen fiyatın TL olması için bkz. `references/reklam-ve-etkileyici.md`.
+Türkiye'de geliştirilen yazılım veya SaaS, Türkiye'de yerleşik müşteriye (tüketici veya şirket) döviz cinsinden veya dövize endeksli bedelle satılamaz; bedel TL olur. Döviz cinsinden sözleşme yurt dışında yerleşik müşteriyle ve yurt dışında üretilen yazılım gibi dar istisnalarda mümkündür. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 10; kısmen yurt dışında geliştirilen yazılım ve mağaza satışları hâlâ teyit bekliyor (`references/teyit-gerekenler.md`, "Döviz cinsinden veya dövize endeksli fiyat ve sözleşme"). Mali müşavire danış; hukuki tavsiye değildir. Tüketiciye gösterilen fiyatın TL olması için bkz. `references/reklam-ve-etkileyici.md`.

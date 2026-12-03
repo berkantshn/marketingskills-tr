@@ -152,7 +152,7 @@ Aşağıdaki karşılaştırma orijinal paketin değerlendirmesidir; fiyat, ücr
 
 ### Türkiye'den kullanırken
 
-- **Veri nerede tutuluyor?** Bulut CMS'ler verileri çoğu zaman yurt dışındaki sunucularda tutar; sağlayıcının veri konumu belgesine bak. İçerikte kişisel veri (müşteri yorumları, yazar bilgisi, form gönderimleri) varsa bu yurt dışına aktarım sayılabilir: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md`. Hukuki tavsiye değildir. Kendi sunucunda çalışan bir CMS bu soruyu basitleştirebilir ama tek başına çözmez.
+- **Veri nerede tutuluyor?** Bulut CMS'ler verileri çoğu zaman yurt dışındaki sunucularda tutar; sağlayıcının veri konumu belgesine bak. İçerikte kişisel veri (müşteri yorumları, yazar bilgisi, form gönderimleri) varsa bunu yurt dışındaki bulutta tutmak, Kurum'un rehberine göre yurt dışına aktarım sayılır ve aktarım kuralları uygulanır: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 7. Hukuki tavsiye değildir. Kendi sunucunda çalışan bir CMS bu soruyu basitleştirebilir ama tek başına çözmez.
 - **Ödeme ve fiyat:** Yabancı platformlar genellikle döviz üzerinden faturalar; kur değişimi bütçeyi etkiler. Açık kaynak ve kendi sunucunda çalışan seçenekleri toplam maliyetle (sunucu, bakım, geliştirici zamanı) karşılaştır.
 - **Türkçe arayüz ve editör:** Editörlerin Türkçe karakterleri sorunsuz yazıp arayabildiğini, yerel saatle zamanlama yapabildiğini dene; panel dilinin Türkçe olup olmadığını platformun güncel belgesinden kontrol et.
 

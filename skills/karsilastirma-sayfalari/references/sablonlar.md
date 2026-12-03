@@ -215,7 +215,7 @@ Rakipten geçenlere odaklan:
 
 Türkiye notları:
 
-- Ad, ünvan, şirket ve fotoğrafla verilen alıntı kişisel veridir. Kullanım için aydınlatma yap ve ayrı, ispatlanabilir izin al; hukuki sebep teyit bekliyor: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
+- Ad, ünvan, şirket ve fotoğrafla verilen alıntı kişisel veridir. Kullanım için aydınlatma yap ve ayrı, ispatlanabilir açık rıza al; müşteri verisini habersiz reklamda kullanmak Kurul kararlarında cezalandırıldı ve bu kullanım için meşru menfaati yeterli bulan karar yok: `pazarlama:pazarlama-mevzuati` → `references/kvkk.md` bölüm 3 ve `references/teyit-gerekenler.md` (hukuki tavsiye değildir).
 - Yorumlar satın alması doğrulanmış müşterilerden gelmeli ve kaynaktaki genel tabloyu yansıtmalı (`references/reklam-ve-etkileyici.md`, tüketici yorumları bölümü).
 - Sonuç rakamları ("%40 daha az zaman") müşterinin kendi verisine dayanmalı; müşteriden onaylı yazılı bir kaynak sakla.
 - İzin yoksa alıntıyı rol ve sektörle anonimleştir ("İzmir'de üç şubeli bir kuaför salonu"), ama sonucu yine uydurma.

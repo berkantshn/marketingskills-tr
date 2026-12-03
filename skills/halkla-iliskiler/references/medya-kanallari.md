@@ -70,7 +70,7 @@ Yerel bir açı varsa (merkezin, fabrikan, yerel istihdam, yerel müşteriler, b
 
 ### Haber görünümlü ücretli içerik
 
-Birçok haber sitesi "tanıtım yazısı", "sponsorlu haber", "PR haberi" veya "basın bülteni yayını" adıyla ücretli içerik satar. Bunu kazanılmış medya sayma ve ölçümde ayrı tut. Ücret ödenen içeriğin reklam olduğu okura açıkça gösterilmeli ve editoryal içerikten ayrılmalıdır; etiketsiz haber görünümü örtülü reklam riskidir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir). Bağlantı riskleri ve güvenli biçim: `pazarlama:baglanti-kazanma` → `references/turkiye-baglanti-kaynaklari.md`.
+Birçok haber sitesi "tanıtım yazısı", "sponsorlu haber", "PR haberi" veya "basın bülteni yayını" adıyla ücretli içerik satar. Bunu kazanılmış medya sayma ve ölçümde ayrı tut. Ücret ödenen içeriğin reklam olduğu okura açıkça gösterilmeli ve editoryal içerikten ayrılmalıdır; etiketsiz haber görünümü örtülü reklamdır; güvenli yol başlığın üstünde ve yazının başında "Reklam" ibaresi (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3; hukuki tavsiye değildir). Bağlantı riskleri ve güvenli biçim: `pazarlama:baglanti-kazanma` → `references/turkiye-baglanti-kaynaklari.md`.
 
 ---
 

@@ -53,9 +53,9 @@ Sıkı tut: kayıttan önce göz gezdirilecek bir not, rapor değil.
 
 **Türkiye notları:**
 - Rakam söylerken doğruluğundan emin ol; kayıttaki iddia, bölüm sponsorlu veya tanıtım amaçlıysa reklam kurallarına da girebilir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`; hukuki tavsiye değildir).
-- Konukluk için programa ücret ödeniyorsa veya program bölümü sponsorluk karşılığı yapıyorsa dinleyiciye bunun gösterilmesi gerekir; podcast sahiplerine açıklama yükümlülüğünün nasıl uygulandığı net değildir (`references/teyit-gerekenler.md` → "Reklam açıklama yükümlülüğünün sınırları").
+- Konukluk için programa ücret ödeniyorsa veya program bölümü sponsorluk karşılığı yapıyorsa bu reklamdır ve dinleyiciye açıkça söylenir; yalnız sesli yayında açıklama yayının başında ve reklamdan önce yapılır (`references/reklam-ve-etkileyici.md` bölüm 3 ve 7). Hangi podcast sahiplerinin etkileyici biçim kurallarına tabi olduğu gibi kalan noktalar: `references/teyit-gerekenler.md` → "Reklam açıklama yükümlülüğünün sınırları".
 - Müşteri, rakip veya eski çalışan hakkında konuşurken ad verme ve doğrulanmamış iddiada bulunma; kayıt kalıcıdır.
-- Bölümü kendi kanallarında yeniden yayımlamak (kesitler, videolar) için programın iznini al; konukların ve programın hakları için `references/telif-ve-marka.md` ve `references/teyit-gerekenler.md` → telif ve marka hakları.
+- Bölümü kendi kanallarında yeniden yayımlamak (kesitler, videolar) için programın iznini al; yalnız canlı yayın için verilen izin kesit, reklam veya ücretli içerik kullanımını kendiliğinden kapsamaz. Konukların ve programın hakları için `references/telif-ve-marka.md` bölüm 13 ve `references/teyit-gerekenler.md` → telif ve marka hakları.
 
 ## Önerilecek takip işleri (kendiliğinden çalıştırma)
 

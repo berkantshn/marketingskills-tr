@@ -52,7 +52,7 @@ Formda ticari ileti onayı ayrı ve isteğe bağlı alındığında (bkz. SKILL.
 - **İndirme / form dönüşümü:** Formu dolduran / sayfayı ziyaret eden
 - **Onay oranı:** Ticari ileti onayı veren / formu dolduran
 
-Bu oran için yayımlanmış güvenilir bir Türkiye kıyası bulunamadı; kendi verinle başla. Onay oranı düşükse önce onay metnini (ne gönderileceğini ve ne sıklıkta gönderileceğini açıkça yazmak) ve teşekkür sayfasındaki ikinci teklifi test et. Kutuyu önceden işaretlemek mevzuata aykırıdır; indirmeyi onaya bağlamanın yeri ise teyit bekliyor. İkisine de oranı yükseltmenin yolu olarak başvurma.
+Bu oran için yayımlanmış güvenilir bir Türkiye kıyası bulunamadı; kendi verinle başla. Onay oranı düşükse önce onay metnini (ne gönderileceğini ve ne sıklıkta gönderileceğini açıkça yazmak) ve teşekkür sayfasındaki ikinci teklifi test et. Kutuyu önceden işaretlemek mevzuata aykırıdır; indirmeyi onaya bağlamak da kurala aykırı düşme riski taşır (bkz. SKILL.md). İkisine de oranı yükseltmenin yolu olarak başvurma.
 
 ---
 

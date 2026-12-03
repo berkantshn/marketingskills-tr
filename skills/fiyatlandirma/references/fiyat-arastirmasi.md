@@ -43,7 +43,7 @@ Hitabı bağlam dosyasındaki **Marka sesi** → **Hitap** kararına göre ayarl
 **Kabul edilebilir fiyat aralığı:** PMC'den PME'ye
 **Test edilecek aday fiyatlar:** OPP ve IDP bir kısa liste oluşturmaya yardım eder; ekonomik açıdan en iyi bölgeyi belirlemez.
 
-Dört soru satın alma olasılığını değil, fiyat algısını ölçer. Talep tahmini yapmadan önce ek satın alma niyeti araştırması (varsayımları belirtilmiş Newton-Miller-Smith uzantısı gibi), bir seçim çalışması veya gerçek fiyat testleri kullan. Gelir, marj ve elde tutmayı karşılaştır; daha yüksek kabul edilebilir fiyat, talebin değişmeyeceğini garanti etmez. Bkz. [Sawtooth'un yöntem ve sınırları açıklaması](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter) (İngilizce).
+Dört soru satın alma olasılığını değil, fiyat algısını ölçer. Talep tahmini yapmadan önce ek satın alma niyeti araştırması (varsayımları belirtilmiş Newton-Miller-Smith uzantısı gibi), bir seçim çalışması veya gerçek fiyat testleri kullan (Türkiye'de ziyaretçiyi çerez, konum veya üyelik geçmişi gibi kişisel verilere göre farklı fiyata atayan test kişiselleştirilmiş fiyat kuralına girer ve gösterilen fiyat gerçekten uygulanmalıdır; tamamen rastgele atamanın durumu açık soru: `pazarlama:pazarlama-mevzuati` → `references/indirim-ve-fiyat.md` bölüm 8; hukuki tavsiye değildir). Gelir, marj ve elde tutmayı karşılaştır; daha yüksek kabul edilebilir fiyat, talebin değişmeyeceğini garanti etmez. Bkz. [Sawtooth'un yöntem ve sınırları açıklaması](https://sawtoothsoftware.com/resources/blog/posts/van-westendorp-pricing-sensitivity-meter) (İngilizce).
 
 ### Anket ipuçları
 - Güvenilir veri için 100-300 katılımcı gerekir

@@ -143,7 +143,7 @@ Türkiye'de telefonla kayıt, özellikle mobil uygulamalarda, yemek ve market si
 
 **SMS sağlayıcısı ve maliyet:** Türkiye'de doğrulama SMS'i için Netgsm, İleti Merkezi, Verimor, Mutlucell gibi yerel sağlayıcılar kullanılır (liste: `tools/TURKIYE.md`, "SMS ve WhatsApp" bölümü). Gönderici adı (başlık) onayını ve fiyatlandırmayı sağlayıcıdan teyit et. Her SMS para demektir: kötü niyetli toplu kod istekleri (SMS pompalama) faturayı şişirebilir. Numara, cihaz ve IP başına gönderim sınırı koy ve olağandışı artışı izle.
 
-**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`; doğrulama kodu SMS'i mevzuatta ayrıca sayılmadığından teyit bekleyen sınır durumlar arasında: `references/teyit-gerekenler.md` ("Mesaj türü sınır durumları"). Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp`.
+**Doğrulama SMS'i ve ticari ileti:** Doğrulama kodu SMS'i genel olarak bilgilendirme iletisidir. İçine kampanya, indirim kodu veya tanıtım eklersen ticari iletiye dönüşür ve önceden onay ile İYS kontrolü gerekir. Kod mesajını yalnız kod ve gerekli bilgiyle sınırlı tut. İYS'nin açıklamasına göre ret veren kişiye de tek seferlik doğrulama kodları gitmeye devam eder; ret yalnız tanıtım iletileri içindir (bu bir İYS açıklamasıdır, bağlayıcı mevzuat değildir). Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md` bölüm 5. Hukuki tavsiye değildir. Kampanya SMS'i ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp`.
 
 ### e-Devlet ile giriş
 
@@ -198,7 +198,7 @@ Kart istemek, kayda sürtünme ekler ve denemeye kimin girdiğini değiştirir. 
 - Kart adımını kayıt formuna gömme; önce hesap oluşsun, kart sonraki ve açıkça adlandırılmış adım olsun. Kartta takılan kullanıcı en azından hesabıyla geri dönebilir.
 - 3D Secure doğrulaması (bankanın SMS şifresi) bir adım daha ekler; bu adımdaki terki ayrıca ölç.
 - Kart saklama ve tekrarlayan tahsilat için ödeme altyapısının (iyzico, PayTR, Param gibi) abonelik veya kart saklama ürününü kullan.
-- Deneme bitince ücretli plana geçileceğini, fiyatı ve iptal yolunu kart alanının hemen yanında yaz. "Ücretsiz" kelimesinin yanında kart koşulu saklanmasın.
+- Kart alıp süre sonunda kendiliğinden ücretli plana geçiren bir kurguya "ücretsiz deneme" demek Reklam Kurulu kararlarında yanıltıcı bulundu. "Deneme" sözü yerine aboneliğin baştan başladığını söyleyen dil kullan ("İlk 14 gün ücretsiz, sonra aylık [fiyat] TL, istediğin an iptal"); fiyatı, ücretli dönemin başlangıcını ve iptal yolunu kart alanının hemen yanında yaz, plan seçimini önceden işaretli getirme (`references/tuketici-ve-abonelik.md` bölüm 12).
 
 Kartlı denemede otomatik yenileme, yenileme öncesi onay ve iptalin kayıt kadar kolay olması kurallara bağlıdır. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/tuketici-ve-abonelik.md`. Hukuki tavsiye değildir. Mobil uygulamada mağaza üzerinden başlayan denemeler ve abonelik ekranı için `pazarlama:odeme-duvari`.
 
@@ -237,7 +237,7 @@ Kartlı denemede otomatik yenileme, yenileme öncesi onay ve iptalin kayıt kada
 
 ### Form düzeyinde
 - "Kart bilgisi gerekmez" (doğruysa)
-- "Ücretsiz plan" veya "14 gün ücretsiz deneme" (kart koşulu varsa yanında)
+- "Ücretsiz plan" veya "14 gün ücretsiz deneme" (yalnız kartsız denemede; kartla otomatik ücretli plana geçiyorsa "İlk 14 gün ücretsiz, sonra aylık [fiyat] TL")
 - Gizlilik notu: "E-posta adresini kimseyle paylaşmayız"
 - Gerekiyorsa güvenlik rozeti
 - Forma yakın bir müşteri yorumu veya kullanıcı sayısı; uygulamada mağaza puanı. Yorum ve sayıların gerçek olması gerekir (`pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`).
@@ -397,7 +397,7 @@ Pazaryerlerinde kayıtlı hesabıyla tek tıkla alışverişe alışmış kullan
 
 **Başlık ve düğme**
 - Formun üstündeki başlık
-- Düğme metni: "Hesap oluştur", "Ücretsiz denemeyi başlat", "Hemen başla"
+- Düğme metni: "Hesap oluştur", "Ücretsiz denemeyi başlat" (kartsız denemede), "Hemen başla"
 - Düğmede deneme süresini belirtmek
 - Form başlığında değer önerisinin vurgusu
 

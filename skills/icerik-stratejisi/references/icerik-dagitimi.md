@@ -31,7 +31,7 @@ Stratejik hamle: ödünç ve kiralık erişimle tanımadığın insanları sahip
 Türkiye notları:
 - **Pazaryeri mağazası kiralıktır.** Trendyol, Hepsiburada veya Amazon.com.tr'deki takipçi ve yorumlar mağazaya aittir; kuralları platform belirler. Pazaryerinden gelen müşteriyi kendi kanalına taşımak platform kurallarıyla sınırlı olabilir; güncel satıcı sözleşmesini kontrol et (`pazarlama:pazaryeri-listeleme`).
 - **E-posta, SMS ve WhatsApp listesi ancak onayla sahip olunan varlıktır.** Ticari ileti göndermek için önceden onay ve İYS kaydı gerekir; onaysız liste bir risktir. Ayrıntı: `pazarlama:pazarlama-mevzuati` → `references/iys-ticari-ileti.md`. Hukuki tavsiye değildir.
-- **Etkileyici ve sponsorlu konuk içerik** ödünç erişimdir; reklam olduğu açıkça belirtilmelidir: `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md`. Hukuki tavsiye değildir.
+- **Etkileyici ve sponsorlu konuk içerik** ödünç erişimdir; reklam olduğu açıkça belirtilmelidir (etkileyici paylaşımında "Reklam" veya "Tanıtım" ibaresi; "#işbirliği" veya platform etiketi tek başına yetmez): `pazarlama:pazarlama-mevzuati` → `references/reklam-ve-etkileyici.md` bölüm 3 ve 7. Hukuki tavsiye değildir.
 - **Karanlık sosyal (dark social):** Türkiye'de içerik çoğu zaman WhatsApp gruplarında ve DM'de paylaşılır; analitikte "doğrudan" trafik olarak görünür. Paylaşılan bağlantılara UTM parametresi ekle ve "Bizi nereden duydunuz?" sorusuyla destekle (`pazarlama:analitik`).
 
 ## Sahiplik paradoksu
