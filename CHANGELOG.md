@@ -5,6 +5,7 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 ## [Unreleased]
 
 ### Eklenenler
+- Mali müşavire götürülecek 8 soruluk liste (`docs/mali-musavir-sorulari.md`): pazaryeri kesintisi, e-Fatura eşikleri, yurt dışı reklam faturaları, influencer ve tavsiye ödülü ödemeleri, çekiliş ikramiyesi, reklam giderleri.
 - Tetiklenme testi: 80 cümlede Claude'un doğru skill'i açıp açmadığını ölçen betik ve cümle listesi; ilk sonuç 80'de 75.
 - Yıllık tutarların otomatik güncellenmesi: her ayın 1'inde eskiyen tutar varsa GitHub Actions'ta Claude resmî kaynaklardan yeni tutarları araştırır, ikinci bir Claude çağrısı doğrular ve onayınız için bir PR açılır (kendiliğinden merge edilmez).
 - Yıllık tutar işareti: her yıl yeniden belirlenen 31 tutar satırı `<!-- yillik: 2026 -->` ile işaretlendi; yıl değişince doğrulayıcı bunları ve bir yıldan eski doğrulama tarihlerini uyarı olarak listeler.
