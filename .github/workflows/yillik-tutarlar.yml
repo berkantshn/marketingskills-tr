@@ -123,6 +123,7 @@ jobs:
         run: |
           # -p modunda listede olmayan ve onay gerektiren her çağrı reddedilir. Okuma yalnız
           # çalışma klasöründe onaysızdır; .git/ ve sistem dosyaları ayrıca yasaklanır.
+          # Dikkat: Read(~/**) yazılamaz; runner'da repo ~/work/ altında olduğundan bütün repoyu kilitler.
           # Edit kuralları Write aracını da kapsar. Web: yalnız resmî (gov.tr) siteler.
           web="WebFetch(domain:*.gov.tr)"
           for a in resmigazete.gov.tr mevzuat.gov.tr kvkk.gov.tr ticaret.gov.tr \
@@ -133,7 +134,7 @@ jobs:
           {
             echo "ARASTIRMA_IZIN=$ortak"
             echo "DOGRULAMA_IZIN=$ortak"
-            echo "YASAK=Bash,Agent,NotebookEdit,Read(./.git/**),Read(//proc/**),Read(//etc/**),Read(~/**),Read(./.github/**)"
+            echo "YASAK=Bash,Agent,NotebookEdit,Read(./.git/**),Read(//proc/**),Read(//etc/**),Read(./.github/**),Read(~/.ssh/**),Read(~/.config/**),Read(~/.claude/**),Read(~/.npm/**),Read(~/.gitconfig)"
             echo 'CLAUDE_AYAR={"permissions":{"blockReadsOutsideWorkingDirectories":true}}'
           } >> "$GITHUB_ENV"
 
@@ -180,20 +181,30 @@ jobs:
             exit 1
           fi
 
+      - name: Kapsam kontrolü
+        if: steps.kapi.outputs.devam == 'evet'
+        run: |
+          disari=$(git status --porcelain --untracked-files=all | cut -c4- | grep -v '^skills/pazarlama-mevzuati/' || true)
+          if [ -n "$disari" ]; then
+            {
+              echo "Yıllık tutar güncellemesi izin verilen klasörün dışına dokundu ($AY)"
+              echo
+              echo "Claude \`skills/pazarlama-mevzuati/\` dışında şu dosyaları değiştirdi; PR açılmadı:"
+              echo '```'; echo "$disari"; echo '```'
+              echo "Ayrıntı: $CALISMA_ADRESI"
+            } > sonuc/sorun.md
+            exit 1
+          fi
+
       - name: Sonucu paketle
         if: steps.kapi.outputs.devam == 'evet'
         run: |
-          # Yalnız mevzuat klasöründeki değişen dosyalar ve rapor ikinci işe geçer;
-          # başka her şey (ör. .git/, iş akışları) burada kalır ve "yayinla" işinde yok sayılır.
+          # Yalnız mevzuat klasöründeki değişen dosyalar ve rapor ikinci işe geçer.
           git diff --name-only -- skills/pazarlama-mevzuati/ | while IFS= read -r f; do
             mkdir -p "sonuc/$(dirname "$f")"
             cp "$f" "sonuc/$f"
           done
           cp guncelleme-raporu.md sonuc/
-          disari=$(git status --porcelain --untracked-files=all | cut -c4- | grep -v '^skills/pazarlama-mevzuati/' || true)
-          if [ -n "$disari" ]; then
-            { echo; echo "Not: Claude izin verilen klasör dışında da değişiklik yaptı; bunlar alınmadı:"; echo '```'; echo "$disari"; echo '```'; } >> sonuc/guncelleme-raporu.md
-          fi
 
       - name: Sonucu yükle
         if: always()
@@ -268,6 +279,22 @@ jobs:
             exit 1
           fi
           test -f sonuc/guncelleme-raporu.md && cp sonuc/guncelleme-raporu.md . || true
+
+      - name: Yalnız işaretli satırlar mı değişti
+        run: |
+          # Claude'un çıktısını mekanik olarak sınırlar: yalnız eski ve yeni hâlinde yıllık işareti
+          # olan satırlar değişebilir, satır sayısı aynı kalmalıdır.
+          degisen=$(git diff --name-only -- skills/)
+          if [ -n "$degisen" ] && ! python scripts/degisiklik_kontrol.py $degisen > kontrol.txt; then
+            {
+              echo "Yıllık tutar güncellemesi işaretsiz satırları değiştirdi ($AY)"
+              echo
+              echo "Yalnız yıllık işaretli satırlar değişebilir; PR açılmadı:"
+              echo '```'; cat kontrol.txt; echo '```'
+              echo "Ayrıntı: $CALISMA_ADRESI"
+            } > sorun.md
+            exit 1
+          fi
 
       - name: Doğrulayıcı ve testler
         run: |
