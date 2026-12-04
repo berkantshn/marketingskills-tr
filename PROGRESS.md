@@ -1,5 +1,19 @@
 # PROGRESS
 
+### [2026-12-04 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:**
+  - PR #9 (80 maddelik mevzuat araştırması) kullanıcı onayıyla merge edildi. Kullanıcı kararı: repo **private** kalır; ad ve bilgisayar adının görünmesi sorun değil.
+  - PR #10: README "Mevzuat uyarısı"na açık kalan hukuki sorular eklendi; PROGRESS.md'deki yerel klasör yolu (dogrula.py kişisel desen uyarısı) kaldırıldı.
+  - PR #11: diğer 54 skill'deki mevzuat notları araştırmayla eşitlendi (203 dosya); çözülen konulardaki "doğrulanmadı" cümleleri sayısız özet + referans bölümüne yönlendirmeyle değişti, çelişen öneriler düzeltildi (önceden seçili plan, kartlı denemeye "ücretsiz deneme", "en çok davet eden kazanır", sağlık hizmeti reklam metni, ödeme sayfasında kanal başına onay kutusu).
+  - PR #12: `yapay-zeka-seo` 1.1.0 — kullanıcı kararıyla karşılaştırma stratejisi Türkiye'ye göre yeniden yazıldı (rakip adı/logosu olmadan anonim karşılaştırma, kategori rehberleri, kazanılmış üçüncü taraf varlığı; iç izlemede rakip adı serbest); yeni `references/turkiye-karsilastirma-stratejisi.md`.
+- **Son Commit:** 7334bcc Merge pull request #12 from berkantshn/docs/yapay-zeka-seo-turkey-strategy
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** Yılbaşında 2027 tutarlarını güncelle (KVKK, Reklam Kurulu ve 6563 cezaları, çekiliş başvuru bedeli, küçük ödül sınırı, TCMB temerrüt faizi; yeniden değerleme oranı %27,83). Aylık güncellik kontrolünün 1 Ocak issue'sunu takip et.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - `yapay-zeka-seo`'da hukukçuya bırakılan iki nokta: geçiş rehberinde rakip ürünün adını anmak (dürüst kullanım mı, karşılaştırma mı) ve az oyunculu pazarda fiyatın rakibi tanıtması.
+  - Yargıtay içtihadı hâlâ taranmadı; 8 teyit maddesi açık (10, 13, 27, 39, 55, 68, 71, 75).
+  - Repo public yapılmadan önce hukukçu ve mali müşavir incelemesi önerisi geçerli.
+
 ### [2026-12-03 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:**
   - Kullanıcı isteğiyle `pazarlama-mevzuati/references/teyit-gerekenler.md`'deki 80 maddenin tamamı resmî kaynaklardan araştırıldı (8 araştırma grubu, her referans dosyası tek sahipli işlendi). Sonuç: 17 çözüldü, 55 kısmen çözüldü, 8 açık (10, 13, 27, 39, 55, 68, 71, 75).
