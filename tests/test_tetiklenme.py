@@ -60,6 +60,28 @@ class DegerlendirmeTest(unittest.TestCase):
         self.assertIn("reklam-yonetimi → reklam-kreatifi: 2", metin)
 
 
+class SurecAgaciTest(unittest.TestCase):
+    """Windows'ta claude.cmd durdurulunca içteki node süreci kalıyordu; ağacın tamamı durmalı."""
+
+    def test_alt_surecler_de_durdurulur(self):
+        import subprocess
+        import time
+        cocuk = "import time; time.sleep(60)"
+        ebeveyn = ("import subprocess, sys, time; "
+                   f"c = subprocess.Popen([sys.executable, '-c', {cocuk!r}]); "
+                   "print(c.pid, flush=True); time.sleep(60)")
+        surec = subprocess.Popen([sys.executable, "-c", ebeveyn], stdout=subprocess.PIPE, text=True,
+                                 **tt.surec_secenekleri())
+        cocuk_pid = int(surec.stdout.readline())
+        tt.agaci_durdur(surec)
+        self.assertIsNotNone(surec.poll())
+        for _ in range(50):
+            if not tt.surec_calisiyor(cocuk_pid):
+                break
+            time.sleep(0.1)
+        self.assertFalse(tt.surec_calisiyor(cocuk_pid), "alt süreç hâlâ çalışıyor")
+
+
 class EvalListesiTest(unittest.TestCase):
     def test_eval_listesi_tum_skilleri_kapsar(self):
         liste = json.loads((KOK / "evals" / "tetiklenme.json").read_text(encoding="utf-8"))

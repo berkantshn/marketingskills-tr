@@ -14,7 +14,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -76,32 +78,65 @@ def _claude_yolu() -> str:
     return yol
 
 
-def calistir(cumle: str, repo: Path, model: Optional[str], zaman_asimi: int) -> Optional[str]:
-    """Cümleyi Claude'a sorar; ilk `pazarlama:` Skill çağrısını görünce süreci durdurur."""
+def surec_secenekleri() -> dict:
+    """Alt süreçlerin birlikte durdurulabilmesi için Popen seçenekleri."""
+    if os.name == "nt":
+        return {"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP}
+    return {"start_new_session": True}
+
+
+def agaci_durdur(surec: subprocess.Popen) -> None:
+    """Süreci ve bütün alt süreçlerini durdurur. Windows'ta claude.cmd'yi durdurmak
+    içteki node sürecini durdurmaz; bu yüzden ağaç bütün olarak sonlandırılır."""
+    if os.name == "nt":
+        subprocess.run(["taskkill", "/T", "/F", "/PID", str(surec.pid)],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    else:
+        try:
+            os.killpg(surec.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
+    try:
+        surec.wait(10)
+    except subprocess.TimeoutExpired:
+        surec.kill()
+        surec.wait(10)
+
+
+def surec_calisiyor(pid: int) -> bool:
+    if os.name == "nt":
+        cikti = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"],
+                               capture_output=True, text=True, errors="replace").stdout
+        return str(pid) in cikti.split()
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
+
+
+def calistir(cumle: str, repo: Path, model: Optional[str], zaman_asimi: int,
+             bos_klasor: Path) -> Optional[str]:
+    """Cümleyi Claude'a sorar; ilk `pazarlama:` Skill çağrısını görünce süreç ağacını durdurur.
+    `bos_klasor` kullanıcının hiçbir projesini içermeyen boş bir çalışma klasörüdür."""
     komut = [_claude_yolu(), "-p", cumle, "--setting-sources", "project",
              "--plugin-dir", str(repo), "--allowedTools", "Skill", "--max-turns", "3",
              "--output-format", "stream-json", "--verbose", "--no-session-persistence"]
     if model:
         komut += ["--model", model]
-    with tempfile.TemporaryDirectory() as bos:
-        surec = subprocess.Popen(komut, cwd=bos, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
-                                 text=True, encoding="utf-8", errors="replace")
-        # zaman aşımında süreç öldürülür; stdout kapanınca okuma döngüsü biter
-        zamanlayici = threading.Timer(zaman_asimi, surec.kill)
-        zamanlayici.start()
-        try:
-            # ilk eşleşmede ilk_pazarlama_skill döner ve okuma orada kesilir
-            acilan = ilk_pazarlama_skill(surec.stdout)
-        finally:
-            zamanlayici.cancel()
-            if surec.poll() is None:
-                surec.terminate()
-                try:
-                    surec.wait(5)
-                except subprocess.TimeoutExpired:
-                    surec.kill()
-                    surec.wait(5)
-    return acilan
+    surec = subprocess.Popen(komut, cwd=bos_klasor, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                             text=True, encoding="utf-8", errors="replace", **surec_secenekleri())
+    # zaman aşımında ağaç durdurulur; stdout kapanınca okuma döngüsü biter
+    zamanlayici = threading.Timer(zaman_asimi, agaci_durdur, args=(surec,))
+    zamanlayici.start()
+    try:
+        # ilk eşleşmede ilk_pazarlama_skill döner ve okuma orada kesilir
+        return ilk_pazarlama_skill(surec.stdout)
+    finally:
+        zamanlayici.cancel()
+        agaci_durdur(surec)
 
 
 def main(argv=None) -> int:
@@ -123,9 +158,11 @@ def main(argv=None) -> int:
         liste = [o for o in liste if args.sadece in o["beklenen"]]
     _claude_yolu()
 
+    bos_klasor = Path(tempfile.mkdtemp(prefix="tetiklenme-"))
+
     def tek(oge):
         try:
-            acilan = calistir(oge["cumle"], KOK, args.model, args.zaman_asimi)
+            acilan = calistir(oge["cumle"], KOK, args.model, args.zaman_asimi, bos_klasor)
         except OSError as e:
             print(f"HATA: {oge['cumle'][:50]}...: {e}", file=sys.stderr)
             acilan = None
@@ -134,8 +171,11 @@ def main(argv=None) -> int:
         print(("✓ " if sonuc["gecti"] else "✗ ") + oge["cumle"][:70], flush=True)
         return sonuc
 
-    with ThreadPoolExecutor(max(1, args.paralel)) as ex:
-        sonuclar = list(ex.map(tek, liste))
+    try:
+        with ThreadPoolExecutor(max(1, args.paralel)) as ex:
+            sonuclar = list(ex.map(tek, liste))
+    finally:
+        shutil.rmtree(bos_klasor, ignore_errors=True)
     print()
     print(ozet(sonuclar))
     if args.json:
