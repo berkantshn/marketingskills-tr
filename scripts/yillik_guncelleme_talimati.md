@@ -8,7 +8,7 @@ Bu talimatı `.github/workflows/yillik-tutarlar.yml` iş akışı Claude Code'a 
 
 ## Kurallar
 
-1. **Yalnız resmî kaynak.** Tutarı ancak tutarı belirleyen veya ilan eden kurumun kendi yayınında görürsen yaz: Resmî Gazete (resmigazete.gov.tr), mevzuat.gov.tr, KVKK (kvkk.gov.tr), Ticaret Bakanlığı (ticaret.gov.tr), Milli Piyango İdaresi ve Çekiliş Evi (millipiyangoidaresi.gov.tr, cekilisevi.gov.tr), Gelir İdaresi (gib.gov.tr), TCMB (tcmb.gov.tr). Haber siteleri, bloglar ve hukuk bürosu yazıları yalnız resmî kaynağı bulmana yardım eder; tek başlarına kaynak değildir.
+1. **Yalnız resmî kaynak.** Tutarı ancak tutarı belirleyen veya ilan eden kurumun kendi yayınında görürsen yaz: Resmî Gazete (resmigazete.gov.tr), mevzuat.gov.tr, KVKK (kvkk.gov.tr), Ticaret Bakanlığı (ticaret.gov.tr), Milli Piyango İdaresi ve Çekiliş Evi (millipiyangoidaresi.gov.tr, cekilisevi.gov.tr), Gelir İdaresi (gib.gov.tr), TCMB (tcmb.gov.tr). Arama sonuçlarındaki haber siteleri ve bloglar yalnız resmî kaynağı bulmana yardım eder; tek başlarına kaynak değildir. Sayfa açma (WebFetch) yalnız `.gov.tr` sitelerine izinlidir; başka bir siteyi açmaya çalışma.
 2. **Hesaplama yapma.** Yeniden değerleme oranıyla tutarı kendin hesaplama; yuvarlama kuralları kuruma göre değişir. Resmî kaynakta yazılı tutarı bulamazsan satıra dokunma, raporda "bulunamadı" de (hesapladığın tahmini değeri rapora "tahmin, resmî değil" diye yazabilirsin).
 3. **Yalnız yürürlükteki yıl.** Yazdığın tutar hedef yılda yürürlükte olmalı. Gelecek yıla ait tutarı yazma.
 4. **Ne değişir:** İşaretli satırdaki tutar(lar), aynı satırdaki yıl ifadeleri ("2026 için" → "2027 için", "2026 sınırları" → "2027 sınırları") ve işaretin yılı (`<!-- yillik: 2026 -->` → `<!-- yillik: 2027 -->`). Satırın geri kalanı aynen kalır.
