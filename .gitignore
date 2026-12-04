@@ -13,3 +13,15 @@ yerel/
 
 # Tarayıcı aracının geçici dosyaları
 .playwright-mcp/
+
+# yillik-tutarlar iş akışının geçici dosyaları (repo kökünde oluşur, commit edilmez)
+/eskiyenler.json
+/arastirma.json
+/dogrulama.json
+/istem.md
+/dogrulama-istem.md
+/guncelleme-raporu.md
+/degisiklik.diff
+/sorun.md
+/govde.md
+/pr-govde.md
