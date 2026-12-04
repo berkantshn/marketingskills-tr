@@ -397,7 +397,8 @@ def yillik_isaret_tara(metin: str, dosya: str, bugun: date) -> list:
     bozuk yazım hata."""
     bulgular = []
     for no, satir in enumerate(metin.splitlines(), start=1):
-        for aday in YILLIK_ADAY_REGEX.finditer(satir):
+        # satır içi koddaki işaret belgelerdeki örnektir, gerçek işaret değil
+        for aday in YILLIK_ADAY_REGEX.finditer(SATIR_ICI_KOD_REGEX.sub("", satir)):
             m = YILLIK_ISARET_REGEX.fullmatch(aday.group(0))
             if m is None:
                 bulgular.append(_hata(dosya, no, f"bozuk yıllık işaret: {aday.group(0)} "
@@ -444,7 +445,7 @@ def eskiyen_yillik_tutarlar(kok: Path, bugun: date) -> list:
         except (OSError, UnicodeDecodeError):
             continue
         for no, satir in enumerate(satirlar, start=1):
-            for m in YILLIK_ISARET_REGEX.finditer(satir):
+            for m in YILLIK_ISARET_REGEX.finditer(SATIR_ICI_KOD_REGEX.sub("", satir)):
                 if int(m.group(1)) < bugun.year:
                     sonuc.append({"dosya": yol.relative_to(kok).as_posix(), "satir": no,
                                   "yil": int(m.group(1)), "metin": satir.rstrip()})

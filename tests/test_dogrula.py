@@ -471,6 +471,11 @@ class TarihKurallariTest(unittest.TestCase):
             b = self.tara(metin)
             self.assertEqual([x.seviye for x in b], ["hata"], metin)
 
+    def test_satir_ici_koddaki_ornek_yok_sayilir(self):
+        self.assertEqual(self.tara("Biçim: `<!-- yillik: YYYY -->` ve `<!-- yillik: 2025 -->`."), [])
+        liste_metni = "Örnek `<!-- yillik: 2025 -->`"
+        self.assertEqual(self.tara(liste_metni + " gerçek <!-- yillik: 2026 -->")[0].seviye, "uyari")
+
     def test_gelecek_yil_uyari(self):
         b = self.tara("Bedel <!-- yillik: 2028 -->")
         self.assertEqual([x.seviye for x in b], ["uyari"])
