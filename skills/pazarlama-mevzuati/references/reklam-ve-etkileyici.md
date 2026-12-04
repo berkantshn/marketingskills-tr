@@ -235,20 +235,20 @@ Reklam Kurulu, inceleme sonucunda durdurma, aynı yöntemle düzeltme, idari par
 - Kaynak: 6502 sayılı Kanun md. 63/1.
 - Doğrulama: 2026-11-30
 
-**2026 idari para cezası tutarları.** Reklam Kurulu bu yaptırımları birlikte veya ayrı ayrı verebilir. Tutarı belirlerken aykırılığın haksızlık içeriğini, elde edilen menfaati veya neden olunan zararı, kusuru ve ekonomik durumu dikkate alır. 1/1/2026-31/12/2026 arasında uygulanacak sınırlar:
+**2026 idari para cezası tutarları.** Reklam Kurulu bu yaptırımları birlikte veya ayrı ayrı verebilir. Tutarı belirlerken aykırılığın haksızlık içeriğini, elde edilen menfaati veya neden olunan zararı, kusuru ve ekonomik durumu dikkate alır. 1/1/2026-31/12/2026 arasında uygulanacak sınırlar: <!-- yillik: 2026 -->
 
 | Aykırılık (6502 md. 77) | Alt sınır | Üst sınır |
 |---|---|---|
-| Reklam, internet veya uydu TV aracılığıyla (77/12-e) | 1.083.706 TL | 10.837.065 TL |
-| Reklam, kısa mesajla (77/12-f) | 505.729 TL | 5.057.297 TL |
-| Reklam, diğer mecralarda (77/12-g) | 108.370 TL | 1.083.706 TL |
-| Reklam, yerel TV (77/12-a) | 198.679 TL | 1.986.795 TL |
-| Reklam, ülke geneli TV (77/12-b) | 3.991.652 TL | 39.916.524 TL |
-| Reklam, yerel veya uydu radyo (77/12-ç) | 108.370 TL | 1.083.706 TL |
-| Reklam, ülke geneli radyo (77/12-d) | 1.083.706 TL | 10.837.065 TL |
-| Reklam, süreli yayınlarda (77/12-c; yerel TV ve ülke geneli TV sınırlarının yarısı) | 99.339 TL / 1.995.826 TL | 993.397 TL / 19.958.262 TL |
-| Haksız ticari uygulama (77/13) | 108.370 TL | 1.083.706 TL |
-| Haksız ticari uygulama, ülke genelinde (77/13) | 1.083.706 TL | 10.837.065 TL |
+| Reklam, internet veya uydu TV aracılığıyla (77/12-e) | 1.083.706 TL | 10.837.065 TL <!-- yillik: 2026 --> |
+| Reklam, kısa mesajla (77/12-f) | 505.729 TL | 5.057.297 TL <!-- yillik: 2026 --> |
+| Reklam, diğer mecralarda (77/12-g) | 108.370 TL | 1.083.706 TL <!-- yillik: 2026 --> |
+| Reklam, yerel TV (77/12-a) | 198.679 TL | 1.986.795 TL <!-- yillik: 2026 --> |
+| Reklam, ülke geneli TV (77/12-b) | 3.991.652 TL | 39.916.524 TL <!-- yillik: 2026 --> |
+| Reklam, yerel veya uydu radyo (77/12-ç) | 108.370 TL | 1.083.706 TL <!-- yillik: 2026 --> |
+| Reklam, ülke geneli radyo (77/12-d) | 1.083.706 TL | 10.837.065 TL <!-- yillik: 2026 --> |
+| Reklam, süreli yayınlarda (77/12-c; yerel TV ve ülke geneli TV sınırlarının yarısı) | 99.339 TL / 1.995.826 TL | 993.397 TL / 19.958.262 TL <!-- yillik: 2026 --> |
+| Haksız ticari uygulama (77/13) | 108.370 TL | 1.083.706 TL <!-- yillik: 2026 --> |
+| Haksız ticari uygulama, ülke genelinde (77/13) | 1.083.706 TL | 10.837.065 TL <!-- yillik: 2026 --> |
 
 İnternetteki aykırılıkta Kurul içeriğin çıkarılması için bildirimde bulunabilir; bildirime rağmen yirmi dört saat içinde içerik çıkarılmazsa erişimin engellenmesine karar verebilir. Uygulamada internet reklamlarında alt sınırın verildiği kararlar vardır (ör. bölüm 7'deki Dosya 2026/1607: 1.083.706 TL).
 

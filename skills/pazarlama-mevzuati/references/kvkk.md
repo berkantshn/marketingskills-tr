@@ -170,15 +170,15 @@ Aydınlatma yükümlülüğünü, veri güvenliği yükümlülüklerini, Kurul k
 - Kaynak: 6698 sayılı Kanun md. 18/1-3.
 - Doğrulama: 2026-11-30
 
-**2026 yılı tutarları.** Kanundaki tutarlar her takvim yılı başında yeniden değerleme oranında artırılır. Kurum'un tablosuna göre 2026'da uygulanan aralıklar:
+**2026 yılı tutarları.** Kanundaki tutarlar her takvim yılı başında yeniden değerleme oranında artırılır. Kurum'un tablosuna göre 2026'da uygulanan aralıklar: <!-- yillik: 2026 -->
 
-| Aykırılık | Kanun maddesi | 2026 tutarı |
+| Aykırılık | Kanun maddesi | 2026 tutarı <!-- yillik: 2026 --> |
 |---|---|---|
-| Aydınlatma yükümlülüğünü yerine getirmeme | md. 18/1-a | 85.437 TL – 1.709.200 TL |
-| Veri güvenliği yükümlülüklerini yerine getirmeme | md. 18/1-b | 256.357 TL – 17.092.242 TL |
-| Kurul kararlarını yerine getirmeme | md. 18/1-c | 427.263 TL – 17.092.242 TL |
-| VERBİS kayıt ve bildirim yükümlülüğüne aykırılık | md. 18/1-ç | 341.809 TL – 17.092.242 TL |
-| Standart sözleşmeyi Kurum'a bildirmeme (md. 9/5) | md. 18/1-d | 90.308 TL – 1.806.177 TL |
+| Aydınlatma yükümlülüğünü yerine getirmeme | md. 18/1-a | 85.437 TL – 1.709.200 TL <!-- yillik: 2026 --> |
+| Veri güvenliği yükümlülüklerini yerine getirmeme | md. 18/1-b | 256.357 TL – 17.092.242 TL <!-- yillik: 2026 --> |
+| Kurul kararlarını yerine getirmeme | md. 18/1-c | 427.263 TL – 17.092.242 TL <!-- yillik: 2026 --> |
+| VERBİS kayıt ve bildirim yükümlülüğüne aykırılık | md. 18/1-ç | 341.809 TL – 17.092.242 TL <!-- yillik: 2026 --> |
+| Standart sözleşmeyi Kurum'a bildirmeme (md. 9/5) | md. 18/1-d | 90.308 TL – 1.806.177 TL <!-- yillik: 2026 --> |
 
 İlk dört ceza veri sorumlusuna, standart sözleşme bildirimine ilişkin ceza veri sorumlusuna veya veri işleyene uygulanır. Kurul karar özetlerinde görülen tutarlar kararın verildiği yılın tutarlarıdır. Tutarlar her yıl değiştiği için **her yılbaşında Kurum'un güncel tablosu kontrol edilmeli**; bu tablo 2026 yılına göredir.
 

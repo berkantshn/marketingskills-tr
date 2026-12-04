@@ -5,6 +5,7 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 ## [Unreleased]
 
 ### Eklenenler
+- Yıllık tutar işareti: her yıl yeniden belirlenen 31 tutar satırı `<!-- yillik: 2026 -->` ile işaretlendi; yıl değişince doğrulayıcı bunları ve bir yıldan eski doğrulama tarihlerini uyarı olarak listeler.
 - Aylık güncellik kontrolü: her ayın 1'inde GitHub Actions orijinal paketi kontrol eder, değişen skill varsa issue açar.
 - `rakip-buyume-analizi`'ndeki `teardown.mjs` güvenlik riskleri orijinal pakete bildirildi.
 - `soguk-eposta`'ya bilgi notu: orijinal pakette önerilen ama bu uyarlamada önerilmeyen üç taktiğin ne olduğu ve Türkiye'de neden riskli olduğu.
