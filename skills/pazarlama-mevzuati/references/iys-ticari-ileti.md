@@ -185,7 +185,7 @@ Gönderim bir aracı hizmet sağlayıcı (toplu SMS firması gibi) üzerinden ya
 
 ## 11. Yaptırım
 
-Onaysız ileti gönderimi (Kanun md. 6/1) ve içeriğin onaya uygun olmaması (md. 7/1) için idari para cezası öngörülür; 2026 yılı için alt ve üst sınır **2.859 - 14.309 TL**'dir. Bir defada birden fazla kişiye onaysız ileti gönderilirse bu ceza **on katına kadar** artırılır. Ret yolunun sunulmaması veya ret talebinin uygulanmaması (md. 8/2-3) için 2026 sınırları **5.723 - 42.930 TL**'dir. Tutarlar her yıl güncellenir; 2026 tutarları Kanun metninin sonundaki tabloda yer alır (Ticaret Bakanlığı Tebliği, RG 25/12/2025-33118).
+Onaysız ileti gönderimi (Kanun md. 6/1) ve içeriğin onaya uygun olmaması (md. 7/1) için idari para cezası öngörülür; 2026 yılı için alt ve üst sınır **2.859 - 14.309 TL**'dir. Bir defada birden fazla kişiye onaysız ileti gönderilirse bu ceza **on katına kadar** artırılır. Ret yolunun sunulmaması veya ret talebinin uygulanmaması (md. 8/2-3) için 2026 sınırları **5.723 - 42.930 TL**'dir. Tutarlar her yıl güncellenir; 2026 tutarları Kanun metninin sonundaki tabloda yer alır (Ticaret Bakanlığı Tebliği, RG 25/12/2025-33118). <!-- yillik: 2026 -->
 
 - Kaynak: 6563 sayılı Kanun md. 12/1-a, 12/1-c ve 12/2; Kanun metni sonundaki "2026 yılında uygulanacak olan idari para cezalarına ilişkin tablo".
 - Doğrulama: 2026-12-03

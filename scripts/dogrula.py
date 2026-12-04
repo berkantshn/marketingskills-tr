@@ -4,8 +4,9 @@
 Skill klasörlerini, esleme.json tutarlılığını, ABD kalıntılarını ve kişisel bilgi
 sızıntısını denetler. Yalnız standart kütüphane kullanır (Python 3.9+).
 
-Kullanım: python scripts/dogrula.py [--sessiz-uyari] [--kok <klasör>]
-Hata varsa çıkış kodu 1, yoksa 0.
+Kullanım: python scripts/dogrula.py [--sessiz-uyari] [--kok <klasör>] [--bugun YYYY-MM-DD]
+                                   [--eskiyenler-json]
+Hata varsa çıkış kodu 1, yoksa 0. Eskiyen yıllık tutar ve eski doğrulama tarihi yalnız uyarıdır.
 """
 from __future__ import annotations
 
@@ -16,6 +17,7 @@ import re
 import subprocess
 import sys
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path, PurePosixPath, PureWindowsPath
 from typing import Optional
 
@@ -57,6 +59,15 @@ YEREL_YOL_REGEX = re.compile(
     r"|/home/(?!(?:you|user|kullanici|ornek)\b)[a-z]"
     r"|/Users/(?!(?:you|user|kullanici|ornek)\b)[A-Za-z]"
     r"|AppData[\\/])")
+
+# Her yıl yeniden belirlenen tutarın satırına konan işaret: <!-- yillik: 2026 -->
+YILLIK_ISARET_REGEX = re.compile(r"<!--\s*yillik:\s*(\d{4})\s*-->")
+# İşarete benzeyen ama tam biçime uymayan yazımlar (yilik:, yıllık:, YILLIK:, iki nokta yok,
+# yillik: 26 ...) hata sayılır;
+# yoksa hiç eskimeyen bir tutar sessizce kalır.
+YILLIK_ADAY_REGEX = re.compile(r"<!--\s*y[iıIİ]l+[iıIİ]?k?\w*\s*:?[^>]*-->", re.IGNORECASE)
+DOGRULAMA_REGEX = re.compile(r"Doğrulama:\s*(\d{4}-\d{2}-\d{2})")
+ESKI_DOGRULAMA_GUN = 365
 
 DESEN_DOSYASI = Path("yerel") / "kisisel-desenler.txt"
 ATLANAN_KLASORLER = {".git", "yerel", ".superpowers"}
@@ -382,6 +393,67 @@ def kisisel_bilgi_tara(metin: str, dosya: str, desenler: list) -> list:
     return bulgular
 
 
+def yillik_isaret_tara(metin: str, dosya: str, bugun: date) -> list:
+    """`<!-- yillik: YYYY -->` işaretlerini denetler: geçmiş yıl ve gelecek yıl uyarı,
+    bozuk yazım hata."""
+    bulgular = []
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        # satır içi koddaki işaret belgelerdeki örnektir, gerçek işaret değil
+        for aday in YILLIK_ADAY_REGEX.finditer(SATIR_ICI_KOD_REGEX.sub("", satir)):
+            m = YILLIK_ISARET_REGEX.fullmatch(aday.group(0))
+            if m is None:
+                bulgular.append(_hata(dosya, no, f"bozuk yıllık işaret: {aday.group(0)} "
+                                                 "(biçim: <!-- yillik: YYYY -->)"))
+                continue
+            yil = int(m.group(1))
+            if yil < bugun.year:
+                bulgular.append(Bulgu("uyari", dosya, no,
+                                      f"yıllık tutar {yil} için; {bugun.year} tutarıyla güncellenmeli"))
+            elif yil > bugun.year:
+                bulgular.append(Bulgu("uyari", dosya, no,
+                                      f"yıllık tutar {yil} için; bu yıl henüz yürürlükte değil"))
+    return bulgular
+
+
+def eski_dogrulama_tara(metin: str, dosya: str, bugun: date) -> list:
+    """`Doğrulama: YYYY-MM-DD` tarihi 365 günden eskiyse veya geçersizse uyarır."""
+    bulgular = []
+    for no, satir in enumerate(metin.splitlines(), start=1):
+        for m in DOGRULAMA_REGEX.finditer(satir):
+            try:
+                tarih = date.fromisoformat(m.group(1))
+            except ValueError:
+                bulgular.append(Bulgu("uyari", dosya, no, f"geçersiz doğrulama tarihi: {m.group(1)}"))
+                continue
+            if (bugun - tarih).days > ESKI_DOGRULAMA_GUN:
+                bulgular.append(Bulgu("uyari", dosya, no,
+                                      f"doğrulama tarihi {m.group(1)} bir yıldan eski; yeniden kontrol et"))
+    return bulgular
+
+
+def _skill_md_dosyalari(kok: Path) -> list:
+    return [y for y in _dosyalari_listele(kok)
+            if y.suffix == ".md" and y.relative_to(kok).as_posix().startswith("skills/")]
+
+
+def eskiyen_yillik_tutarlar(kok: Path, bugun: date) -> list:
+    """Yılı geçmiş işaretli satırlar: [{"dosya", "satir", "yil", "metin"}]."""
+    kok = Path(kok)
+    sonuc = []
+    for yol in _skill_md_dosyalari(kok):
+        try:
+            satirlar = _metin_oku(yol).splitlines()
+        except (OSError, UnicodeDecodeError):
+            continue
+        for no, satir in enumerate(satirlar, start=1):
+            for m in YILLIK_ISARET_REGEX.finditer(SATIR_ICI_KOD_REGEX.sub("", satir)):
+                if int(m.group(1)) < bugun.year:
+                    sonuc.append({"dosya": yol.relative_to(kok).as_posix(), "satir": no,
+                                  "yil": int(m.group(1)), "metin": satir.rstrip()})
+                    break
+    return sonuc
+
+
 def _dosyalari_listele(kok: Path) -> list:
     """git ls-files -co --exclude-standard; git yoksa/başarısızsa ağaç yürüyüşü."""
     try:
@@ -413,9 +485,10 @@ def _desenleri_oku(kok: Path) -> list:
     return [s.strip() for s in satirlar if s.strip() and not s.lstrip().startswith("#")]
 
 
-def repo_denetle(kok: Path) -> list:
-    """Tüm depoyu denetler."""
+def repo_denetle(kok: Path, bugun: Optional[date] = None) -> list:
+    """Tüm depoyu denetler. `bugun` tarih kuralları içindir (varsayılan: bugünün tarihi)."""
     kok = Path(kok)
+    bugun = bugun or date.today()
     bulgular: list = []
     esleme_yolu = kok / "esleme.json"
     try:
@@ -461,6 +534,8 @@ def repo_denetle(kok: Path) -> list:
             bulgular += abd_kalinti_tara(metin, goreli)
             bulgular += yerel_baglanti_tara(metin, yol, goreli, skills_klasoru)
             bulgular += bayat_not_tara(metin, goreli, durumlar, upstream_esleme)
+            bulgular += yillik_isaret_tara(metin, goreli, bugun)
+            bulgular += eski_dogrulama_tara(metin, goreli, bugun)
         bulgular += kisisel_bilgi_tara(metin, goreli, desenler)
     return bulgular
 
@@ -474,10 +549,19 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="marketingskills-tr depo doğrulayıcısı")
     ap.add_argument("--sessiz-uyari", action="store_true", help="uyarıları gizle")
     ap.add_argument("--kok", default=None, help="depo kökü (varsayılan: scriptin üst klasörü)")
+    ap.add_argument("--bugun", type=date.fromisoformat, default=None,
+                    help="tarih kuralları için bugün (YYYY-MM-DD; varsayılan: bugünün tarihi)")
+    ap.add_argument("--eskiyenler-json", action="store_true",
+                    help="yalnız yılı geçmiş yıllık tutarları JSON olarak yaz")
     args = ap.parse_args(argv)
     kok = Path(args.kok) if args.kok else Path(__file__).resolve().parents[1]
+    bugun = args.bugun or date.today()
 
-    bulgular = repo_denetle(kok)
+    if args.eskiyenler_json:
+        print(json.dumps(eskiyen_yillik_tutarlar(kok, bugun), ensure_ascii=False, indent=2))
+        return 0
+
+    bulgular = repo_denetle(kok, bugun)
     hatalar = 0
     for b in bulgular:
         if b.seviye == "uyari" and args.sessiz_uyari:

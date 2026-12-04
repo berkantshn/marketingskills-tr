@@ -105,6 +105,6 @@ Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-m
 
 ## Güncelleme
 
-Mevzuat değiştiğinde ilgili referans dosyasındaki maddeyi düzelt, `Doğrulama:` tarihini güncelle ve `metadata.version`'ı artır. Doğrulanan bir `teyit-gerekenler.md` maddesini ilgili dosyaya taşı.
+Mevzuat değiştiğinde ilgili referans dosyasındaki maddeyi düzelt, `Doğrulama:` tarihini güncelle ve `metadata.version`'ı artır. Doğrulanan bir `teyit-gerekenler.md` maddesini ilgili dosyaya taşı. Her yıl yeniden belirlenen bir tutarın (idari para cezası, başvuru bedeli, parasal sınır, faiz oranı) satırının sonuna `<!-- yillik: YYYY -->` koy; tablo satırında işaret son hücrenin içine yazılır. Yıl değişince doğrulayıcı bu satırları uyarı olarak listeler.
 
 > Türkiye'ye özel skill. marketingskills-tr. Made By FALCREB
