@@ -440,3 +440,77 @@ class BayatNotTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TarihKurallariTest(unittest.TestCase):
+    """Yıllık tutar işareti (<!-- yillik: YYYY -->) ve eski 'Doğrulama:' tarihleri."""
+    BUGUN = __import__("datetime").date(2027, 1, 15)
+
+    def tara(self, metin):
+        return dogrula.yillik_isaret_tara(metin, "skills/x/SKILL.md", self.BUGUN)
+
+    def dtara(self, metin):
+        return dogrula.eski_dogrulama_tara(metin, "skills/x/SKILL.md", self.BUGUN)
+
+    def test_eskiyen_isaret_uyari(self):
+        b = self.tara("Bedel 15.309,60 TL. <!-- yillik: 2026 -->")
+        self.assertEqual(len(b), 1)
+        self.assertEqual(b[0].seviye, "uyari")
+        self.assertEqual(b[0].satir, 1)
+        self.assertIn("2026", b[0].mesaj)
+
+    def test_guncel_isaret_bulgusuz(self):
+        self.assertEqual(self.tara("Bedel X TL. <!-- yillik: 2027 -->"), [])
+
+    def test_bosluksuz_isaret_gecerli(self):
+        b = self.tara("Bedel X TL. <!--yillik:2026-->")
+        self.assertEqual([x.seviye for x in b], ["uyari"])
+
+    def test_bozuk_isaret_hata(self):
+        for metin in ("Bedel <!-- yillik: 26 -->", "Bedel <!-- yilik: 2026 -->"):
+            b = self.tara(metin)
+            self.assertEqual([x.seviye for x in b], ["hata"], metin)
+
+    def test_gelecek_yil_uyari(self):
+        b = self.tara("Bedel <!-- yillik: 2028 -->")
+        self.assertEqual([x.seviye for x in b], ["uyari"])
+        self.assertIn("henüz yürürlükte değil", b[0].mesaj)
+
+    def test_eski_dogrulama_uyari(self):
+        self.assertEqual([x.seviye for x in self.dtara("- Doğrulama: 2026-01-14")], ["uyari"])
+        self.assertEqual(self.dtara("- Doğrulama: 2026-01-15"), [])
+
+    def test_gecersiz_dogrulama_tarihi_uyari(self):
+        self.assertEqual([x.seviye for x in self.dtara("Doğrulama: 2026-13-40")], ["uyari"])
+
+    def _repo(self, kok):
+        govde = ("Bedel A TL. <!-- yillik: 2026 -->\n"
+                 "Bedel B TL. <!-- yillik: 2027 -->")
+        (kok / "esleme.json").write_text(json.dumps({"kaynak_repo": "x/y", "skills": [KAYIT]}),
+                                         encoding="utf-8")
+        skill_yaz(kok / "skills", metin=skill_metni(govde=govde))
+
+    def test_eskiyenler_json(self):
+        with tempfile.TemporaryDirectory() as t:
+            kok = Path(t)
+            self._repo(kok)
+            liste = dogrula.eskiyen_yillik_tutarlar(kok, self.BUGUN)
+        self.assertEqual(liste, [{"dosya": "skills/fiyatlandirma/SKILL.md", "satir": 10,
+                                  "yil": 2026, "metin": "Bedel A TL. <!-- yillik: 2026 -->"}])
+
+    def test_main_eskiyenler_json_cikis_sifir(self):
+        import io
+        with tempfile.TemporaryDirectory() as t:
+            kok = Path(t)
+            self._repo(kok)
+            with mock.patch("sys.stdout", new_callable=io.StringIO) as cikti:
+                kod = dogrula.main(["--kok", str(kok), "--bugun", "2027-01-15",
+                                    "--eskiyenler-json"])
+        self.assertEqual(kod, 0)
+        self.assertEqual(len(json.loads(cikti.getvalue())), 1)
+
+    def test_main_eskiyen_tutar_cikis_kodunu_bozmaz(self):
+        with tempfile.TemporaryDirectory() as t:
+            kok = Path(t)
+            self._repo(kok)
+            self.assertEqual(dogrula.main(["--kok", str(kok), "--bugun", "2027-01-15"]), 0)
