@@ -62,9 +62,10 @@ YEREL_YOL_REGEX = re.compile(
 
 # Her yıl yeniden belirlenen tutarın satırına konan işaret: <!-- yillik: 2026 -->
 YILLIK_ISARET_REGEX = re.compile(r"<!--\s*yillik:\s*(\d{4})\s*-->")
-# İşarete benzeyen ama tam biçime uymayan yazımlar (yilik:, yillik: 26 ...) hata sayılır;
+# İşarete benzeyen ama tam biçime uymayan yazımlar (yilik:, yıllık:, YILLIK:, iki nokta yok,
+# yillik: 26 ...) hata sayılır;
 # yoksa hiç eskimeyen bir tutar sessizce kalır.
-YILLIK_ADAY_REGEX = re.compile(r"<!--\s*yill?i[a-z]*\s*:[^>]*-->")
+YILLIK_ADAY_REGEX = re.compile(r"<!--\s*y[iıIİ]l+[iıIİ]?k?\w*\s*:?[^>]*-->", re.IGNORECASE)
 DOGRULAMA_REGEX = re.compile(r"Doğrulama:\s*(\d{4}-\d{2}-\d{2})")
 ESKI_DOGRULAMA_GUN = 365
 

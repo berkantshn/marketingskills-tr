@@ -467,7 +467,10 @@ class TarihKurallariTest(unittest.TestCase):
         self.assertEqual([x.seviye for x in b], ["uyari"])
 
     def test_bozuk_isaret_hata(self):
-        for metin in ("Bedel <!-- yillik: 26 -->", "Bedel <!-- yilik: 2026 -->"):
+        for metin in ("Bedel <!-- yillik: 26 -->", "Bedel <!-- yilik: 2026 -->",
+                      "Bedel <!-- yıllık: 2025 -->", "Bedel <!-- yillık: 2025 -->",
+                      "Bedel <!-- Yillik: 2025 -->", "Bedel <!-- YILLIK: 2025 -->",
+                      "Bedel <!-- yillik 2025 -->"):
             b = self.tara(metin)
             self.assertEqual([x.seviye for x in b], ["hata"], metin)
 
