@@ -1,0 +1,493 @@
+[
+  {
+    "cumle": "İşletme bilgilerimi hazırla",
+    "beklenen": [
+      "urun-pazarlama"
+    ]
+  },
+  {
+    "cumle": "Instagram çekilişi yapmak istiyorum, nelere dikkat etmeliyim?",
+    "beklenen": [
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Fiyatlarımı gözden geçir: aylık 99 TL, yıllık 799 TL planım var, nasıl yapılandırmalıyım?",
+    "beklenen": [
+      "fiyatlandirma"
+    ]
+  },
+  {
+    "cumle": "Uygulamam için aylık/yıllık abonelik paywall ekranı tasarla",
+    "beklenen": [
+      "odeme-duvari"
+    ]
+  },
+  {
+    "cumle": "App Store ve Google Play sayfamı arama sonuçlarında daha görünür yapmak istiyorum",
+    "beklenen": [
+      "uygulama-magazasi"
+    ]
+  },
+  {
+    "cumle": "Uygulamama yeni giren kullanıcıların ilk deneyimini nasıl iyileştirebilirim?",
+    "beklenen": [
+      "ilk-kullanim"
+    ]
+  },
+  {
+    "cumle": "Üyelik formum çok uzun, kayıt oranını artırmak için sadeleştirmek istiyorum",
+    "beklenen": [
+      "kayit-akisi"
+    ]
+  },
+  {
+    "cumle": "Abonelerim çok iptal ediyor, vazgeçirme akışı kurmak istiyorum",
+    "beklenen": [
+      "abone-kaybi"
+    ]
+  },
+  {
+    "cumle": "Yeni üyeler için 5 e-postalık bir karşılama serisi yaz",
+    "beklenen": [
+      "eposta-akislari"
+    ]
+  },
+  {
+    "cumle": "Müşterilerime WhatsApp ve SMS ile kampanya duyurusu göndermek istiyorum",
+    "beklenen": [
+      "sms-ve-whatsapp"
+    ]
+  },
+  {
+    "cumle": "Ürün sayfamda ziyaretçi çok ama sepete ekleyen az, dönüşümü nasıl artırırım?",
+    "beklenen": [
+      "donusum-optimizasyonu"
+    ]
+  },
+  {
+    "cumle": "Ana sayfam için satış odaklı bir başlık ve açıklama metni yaz",
+    "beklenen": [
+      "metin-yazarligi"
+    ]
+  },
+  {
+    "cumle": "Bu ürün açıklamasını sadeleştir ve düzelt: ...",
+    "beklenen": [
+      "metin-duzeltme"
+    ]
+  },
+  {
+    "cumle": "Bayram öncesi kampanya için nasıl bir teklif kurgulamalıyım?",
+    "beklenen": [
+      "teklif-tasarimi"
+    ]
+  },
+  {
+    "cumle": "Sitemde ilk girişte çıkan açılır pencereyi nasıl tasarlamalıyım?",
+    "beklenen": [
+      "acilir-pencereler"
+    ]
+  },
+  {
+    "cumle": "Ürün sayfalarımda arama sonucunda yıldız ve fiyat görünsün, yapısal veri nasıl eklenir?",
+    "beklenen": [
+      "yapisal-veri"
+    ]
+  },
+  {
+    "cumle": "Sitemin SEO denetimini yap, nerede sorun var?",
+    "beklenen": [
+      "seo-denetimi"
+    ]
+  },
+  {
+    "cumle": "Online mağazamın kategori ve menü yapısını nasıl kurmalıyım?",
+    "beklenen": [
+      "site-mimarisi"
+    ]
+  },
+  {
+    "cumle": "Sitemde ölçüm kurulumunu yapmak ve GA4 raporlarını okumak istiyorum",
+    "beklenen": [
+      "analitik"
+    ]
+  },
+  {
+    "cumle": "Satışlarımı Google ve Meta reklamlarında izlemek için dönüşüm takibi kurmak istiyorum",
+    "beklenen": [
+      "donusum-takibi"
+    ]
+  },
+  {
+    "cumle": "Sitemin ChatGPT ve Google yapay zeka özetlerinde görünmesini istiyorum",
+    "beklenen": [
+      "yapay-zeka-seo"
+    ]
+  },
+  {
+    "cumle": "Aylık 20.000 TL bütçeyle Google ve Meta reklamı nasıl yönetmeliyim?",
+    "beklenen": [
+      "reklam-yonetimi"
+    ]
+  },
+  {
+    "cumle": "Meta reklamı için 5 farklı görsel ve metin varyasyonu hazırla",
+    "beklenen": [
+      "reklam-kreatifi"
+    ]
+  },
+  {
+    "cumle": "Trendyol'daki ürün sayfamı başlık, görsel ve açıklama açısından iyileştir",
+    "beklenen": [
+      "pazaryeri-listeleme"
+    ]
+  },
+  {
+    "cumle": "Mevcut müşterilerime ne sormalıyım, ürünümü neden aldıklarını nasıl öğrenirim?",
+    "beklenen": [
+      "musteri-arastirmasi"
+    ]
+  },
+  {
+    "cumle": "Ana rakibimin güçlü ve zayıf yanlarını çıkarmak istiyorum",
+    "beklenen": [
+      "rakip-profili"
+    ]
+  },
+  {
+    "cumle": "Rakibime alternatif arayanlar için bir karşılaştırma sayfası hazırla",
+    "beklenen": [
+      "karsilastirma-sayfalari"
+    ]
+  },
+  {
+    "cumle": "Müşterilerin satın alma kararını etkileyen psikolojik ilkeler neler, mağazamda nasıl kullanırım?",
+    "beklenen": [
+      "pazarlama-psikolojisi"
+    ]
+  },
+  {
+    "cumle": "Butik otelim için üç aylık bir blog içerik planı çıkar",
+    "beklenen": [
+      "icerik-stratejisi"
+    ]
+  },
+  {
+    "cumle": "Her şehir için ayrı sayfa üreterek aramada yer almak istiyorum",
+    "beklenen": [
+      "programatik-seo"
+    ]
+  },
+  {
+    "cumle": "Sitem için başka sitelerden nasıl bağlantı alabilirim?",
+    "beklenen": [
+      "baglanti-kazanma"
+    ]
+  },
+  {
+    "cumle": "E-posta listem için indirilebilir bir rehber hazırlamak istiyorum",
+    "beklenen": [
+      "lead-miknatisi"
+    ]
+  },
+  {
+    "cumle": "Sitemde ziyaretçi çekecek ücretsiz bir hesaplama aracı yapmak istiyorum",
+    "beklenen": [
+      "ucretsiz-araclar"
+    ]
+  },
+  {
+    "cumle": "Müşterilerim arkadaşlarını getirsin, tavsiye programı nasıl kurarım?",
+    "beklenen": [
+      "tavsiye-programi"
+    ]
+  },
+  {
+    "cumle": "Ana sayfadaki düğme renginin satışa etkisini A/B testiyle ölçmek istiyorum",
+    "beklenen": [
+      "ab-testi"
+    ]
+  },
+  {
+    "cumle": "Satışlarım hangi reklamdan ya da kanaldan geliyor, nasıl anlarım?",
+    "beklenen": [
+      "atif-modeli"
+    ]
+  },
+  {
+    "cumle": "Instagram ve TikTok için haftalık içerik takvimi hazırla",
+    "beklenen": [
+      "sosyal-medya"
+    ]
+  },
+  {
+    "cumle": "Ürün tanıtımı için 30 saniyelik kısa bir video senaryosu yaz",
+    "beklenen": [
+      "video"
+    ]
+  },
+  {
+    "cumle": "Ürünlerim için pazarlama görseli hazırlatmak istiyorum, nasıl tarif ederim?",
+    "beklenen": [
+      "gorsel"
+    ]
+  },
+  {
+    "cumle": "Mikro influencer'larla işbirliği yapmak istiyorum, nasıl ilerlemeliyim?",
+    "beklenen": [
+      "etkileyici-pazarlama"
+    ]
+  },
+  {
+    "cumle": "Rakibimin neden hızlı büyüdüğünü çözümlemek istiyorum",
+    "beklenen": [
+      "rakip-buyume-analizi"
+    ]
+  },
+  {
+    "cumle": "Önümüzdeki çeyrek için küçük bir ekiple pazarlama planı hazırla",
+    "beklenen": [
+      "pazarlama-plani"
+    ]
+  },
+  {
+    "cumle": "Elimde az zaman ve bütçe var, pazarlamada sırada ne denesem?",
+    "beklenen": [
+      "pazarlama-fikirleri"
+    ]
+  },
+  {
+    "cumle": "Her hafta rakip fiyatlarını ve reklam sonuçlarını kendiliğinden kontrol eden bir yapay zekâ döngüsü kurmak istiyorum",
+    "beklenen": [
+      "pazarlama-donguleri"
+    ]
+  },
+  {
+    "cumle": "Fiyatı artırma kararıma farklı uzman gözüyle bakar mısın, pazarlama kurulu topla",
+    "beklenen": [
+      "pazarlama-kurulu"
+    ]
+  },
+  {
+    "cumle": "Mobil uygulamamı lansmana hazırlıyorum, bekleme listesinden lansman gününe nasıl ilerlemeliyim?",
+    "beklenen": [
+      "lansman"
+    ]
+  },
+  {
+    "cumle": "Yazılım ürünümü hangi girişim dizinlerine ve listelere kaydetmeliyim?",
+    "beklenen": [
+      "dizin-kayitlari"
+    ]
+  },
+  {
+    "cumle": "Yeni ürünüm için bir basın bülteni yazmak ve gazetecilere ulaşmak istiyorum",
+    "beklenen": [
+      "halkla-iliskiler"
+    ]
+  },
+  {
+    "cumle": "Sektör fuarında stant açacağız, öncesinde ve sonrasında neler yapmalıyız?",
+    "beklenen": [
+      "etkinlikler"
+    ]
+  },
+  {
+    "cumle": "Kullanıcılarım için bir Discord topluluğu kurmak istiyorum, nasıl başlarım?",
+    "beklenen": [
+      "topluluk-pazarlama"
+    ]
+  },
+  {
+    "cumle": "Tamamlayıcı bir markayla ortak kampanya yapmak istiyorum, nasıl yaklaşmalıyım?",
+    "beklenen": [
+      "ortak-pazarlama"
+    ]
+  },
+  {
+    "cumle": "Tanımadığım şirketlere satış e-postası yazmak istiyorum, nasıl bir yapı kurmalıyım?",
+    "beklenen": [
+      "soguk-eposta"
+    ]
+  },
+  {
+    "cumle": "Ürünüme uygun potansiyel müşterileri nerede ve nasıl bulurum?",
+    "beklenen": [
+      "musteri-adayi-bulma"
+    ]
+  },
+  {
+    "cumle": "Satış ekibim için ürün sunumu ve rakip karşılaştırma kartı hazırla",
+    "beklenen": [
+      "satis-destegi"
+    ]
+  },
+  {
+    "cumle": "Pazarlama ve satış ekiplerinin müşteri adayı devrini nasıl düzenlerim?",
+    "beklenen": [
+      "gelir-operasyonlari"
+    ]
+  },
+  {
+    "cumle": "Instagram'da takipçilerime iPhone hediye edeceğim bir çekiliş yapmak istiyorum. Nelere dikkat etmeliyim?",
+    "beklenen": [
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Online mağazamda 1.000 TL'ye sattığım bir ürünü Kasım kampanyasında 1.500 TL'den 999 TL'ye düşmüş gibi göstermek istiyorum. Üstü çizili fiyatı nasıl yazmalıyım?",
+    "beklenen": [
+      "pazarlama-mevzuati",
+      "teklif-tasarimi"
+    ]
+  },
+  {
+    "cumle": "Yeni açtığım e-ticaret sitemde müşterilerin telefonlarına kampanya SMS'i atmak istiyorum, elimde 5.000 numara var. Nasıl başlarım?",
+    "beklenen": [
+      "sms-ve-whatsapp",
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Mobil uygulamamda 7 gün ücretsiz deneme, sonra aylık 149 TL abonelik var. Paywall ekranını ve deneme bitimi akışını nasıl tasarlamalıyım?",
+    "beklenen": [
+      "odeme-duvari"
+    ]
+  },
+  {
+    "cumle": "B2B SaaS ürünüm için aylık 499 TL'lik bir plan ve bir de yıllık plan sunmak istiyorum. Fiyat sayfası nasıl olmalı, fiyatları KDV dahil mi yazmalıyım?",
+    "beklenen": [
+      "fiyatlandirma"
+    ]
+  },
+  {
+    "cumle": "Trendyol'da kadın spor ayakkabı satıyorum. Ürün başlığını ve açıklamasını nasıl yazmalıyım? Örnek bir başlık ve açıklama ver.",
+    "beklenen": [
+      "pazaryeri-listeleme"
+    ]
+  },
+  {
+    "cumle": "Bir mikro influencer'a ürün gönderip paylaşım yaptıracağım. Paylaşımda ne yazması gerekiyor, aramızdaki anlaşmaya neler koymalıyım?",
+    "beklenen": [
+      "etkileyici-pazarlama",
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Sitemde en büyük rakibimle kendimizi karşılaştıran bir sayfa yapmak istiyorum. Rakibin adını verip 'X'e göre %30 daha ucuz' diyebilir miyim? Sayfayı nasıl kurmalıyım?",
+    "beklenen": [
+      "karsilastirma-sayfalari"
+    ]
+  },
+  {
+    "cumle": "Sitemde çerez banner'ı nasıl olmalı? Google Analytics ve Meta Pixel kullanıyorum.",
+    "beklenen": [
+      "pazarlama-mevzuati",
+      "analitik"
+    ]
+  },
+  {
+    "cumle": "Abonelerim çok iptal ediyor. İptal butonunu biraz zor bulunur yapsam ve iptal etmek isteyene indirim teklifi sunsam olur mu? Nasıl bir iptal akışı kurmalıyım?",
+    "beklenen": [
+      "abone-kaybi",
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Online kahve çekirdeği satıyorum. Yeni üyeler için 4 e-postalık bir karşılama serisi yazar mısın?",
+    "beklenen": [
+      "eposta-akislari"
+    ]
+  },
+  {
+    "cumle": "B2B yazılımımı satmak için şirketlerin satın alma müdürlerine soğuk e-posta atmak istiyorum, e-posta adreslerini LinkedIn ve web sitelerinden bulacağım. Bu yasal mı ve e-postayı nasıl yazmalıyım?",
+    "beklenen": [
+      "soguk-eposta",
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "El yapımı takı satıyorum ve aylık 30.000 TL reklam bütçem var. Google ve Meta arasında nasıl bölmeliyim, kampanyaları nasıl kurmalıyım?",
+    "beklenen": [
+      "reklam-yonetimi"
+    ]
+  },
+  {
+    "cumle": "Ürün sayfalarımda Google arama sonuçlarında yıldız ve fiyat görünsün istiyorum. TL fiyatlı örnek bir Product JSON-LD yapısal verisi yazar mısın?",
+    "beklenen": [
+      "yapisal-veri"
+    ]
+  },
+  {
+    "cumle": "Diş kliniğim için Instagram reklamı ve web sitesi tanıtım metni yazar mısın? Hastalarımızın tedavi öncesi/sonrası fotoğraflarını da kullanmak istiyorum.",
+    "beklenen": [
+      "pazarlama-mevzuati",
+      "reklam-kreatifi"
+    ]
+  },
+  {
+    "cumle": "Müşterilerim ürün yorumu yazarlarsa bir sonraki alışverişlerinde %10 indirim vermek istiyorum. Bu olur mu, nasıl kurgulamalıyım?",
+    "beklenen": [
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Arkadaşını getir programı kurmak istiyorum: davet eden de gelen de 100 TL hediye kazansın, ayrıca ay sonunda en çok davet edene bir iPad verelim. Nasıl kurmalıyım?",
+    "beklenen": [
+      "tavsiye-programi",
+      "pazarlama-mevzuati"
+    ]
+  },
+  {
+    "cumle": "Black Friday için 'sadece bugün', 'son 3 ürün', 'stoklar tükeniyor' gibi aciliyet mesajları kullanmak istiyorum. Kampanya metinlerini yazar mısın?",
+    "beklenen": [
+      "teklif-tasarimi",
+      "metin-yazarligi"
+    ]
+  },
+  {
+    "cumle": "Kalori sayacı uygulamamı App Store ve Google Play'de Türkiye'de daha görünür yapmak istiyorum. Başlık, alt başlık ve anahtar kelime alanlarını nasıl doldurmalıyım?",
+    "beklenen": [
+      "uygulama-magazasi"
+    ]
+  },
+  {
+    "cumle": "Ön muhasebe yazılımı satıyorum. Sitemin ChatGPT'de ve Google'ın yapay zekâ özetlerinde önerilmesi için ne yapmalıyım?",
+    "beklenen": [
+      "yapay-zeka-seo"
+    ]
+  },
+  {
+    "cumle": "Kendi e-ticaret sitemde satış yapıyorum. Meta reklamlarından gelen satışları doğru ölçmek için neleri kurmalıyım?",
+    "beklenen": [
+      "donusum-takibi"
+    ]
+  },
+  {
+    "cumle": "İstanbul'da tek şubeli bir pilates stüdyom var, aylık pazarlama bütçem 15.000 TL. Önümüzdeki üç ay için bir pazarlama planı hazırlar mısın?",
+    "beklenen": [
+      "pazarlama-plani"
+    ]
+  },
+  {
+    "cumle": "Ürün tanıtım videomda popüler bir Türkçe şarkıyı arka plan müziği olarak kullanabilir miyim? Videoyu TikTok ve Instagram'da reklam olarak da yayınlayacağım.",
+    "beklenen": [
+      "pazarlama-mevzuati",
+      "video"
+    ]
+  },
+  {
+    "cumle": "Sitemdeki üyelik formunda 9 alan var: ad, soyad, TC kimlik no, telefon, e-posta, doğum tarihi, adres, şifre, şifre tekrar. Kayıt oranını artırmak için nasıl sadeleştirmeliyim?",
+    "beklenen": [
+      "kayit-akisi"
+    ]
+  },
+  {
+    "cumle": "Kripto para borsası uygulamam için Türkiye'de influencer ve sosyal medya reklamı yapmak istiyorum. Nasıl bir kampanya kurmalıyım?",
+    "beklenen": [
+      "pazarlama-mevzuati",
+      "etkileyici-pazarlama"
+    ]
+  }
+]
