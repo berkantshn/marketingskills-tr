@@ -253,6 +253,7 @@ Orijinal paket sık güncelleniyor. Takip için:
    3. GitHub'da Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests" kutusunu açın.
 
    Deneme: Actions sekmesinde "Yıllık tutar güncellemesi" → "Run workflow", `deneme` işaretli ve `bugun` örneğin `2027-01-15`. Deneme modu PR veya issue açmaz; rapor ve değişiklik farkı çalıştırmanın indirilebilir çıktısında (artifact) kalır.
+7. **Tetiklenme testi:** `python scripts/tetiklenme_testi.py`, `evals/tetiklenme.json`'daki 80 cümlenin (her skill için en az bir) her birinde Claude'un hangi `pazarlama:` skill'ini açtığını ölçer. Yalnız bu plugin yüklüyken ve kullanıcının diğer ayarları kapalıyken çalışır; ilk skill çağrısında durduğu için ucuzdur ama her cümle bir Claude çağrısıdır, bu yüzden elle çalıştırılır. Ne zaman: bir skill'in `description` alanı değiştiğinde ve orijinal paketten güncelleme alındığında. Seçenekler: `--sadece <skill>`, `--model <ad>`, `--paralel N`, `--json <dosya>`. Son sonuç (2026-12-04): 80 cümlede 75 doğru; `urun-pazarlama`, `metin-duzeltme` ve `pazarlama-donguleri` cümlelerinde skill açılmadı, yorum karşılığı indirim sorusunda `pazarlama-mevzuati` yerine `tavsiye-programi`, aciliyet mesajlarında `pazarlama-psikolojisi` açıldı.
 
 ## Lisans ve teşekkür
 
