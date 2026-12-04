@@ -1,0 +1,401 @@
+# Made By FALCREB
+# Her ayın 1'inde, yılı geçmiş yıllık tutar işareti (<!-- yillik: YYYY -->) var mı bakar.
+# Varsa Claude Code resmî kaynaklardan yeni tutarları araştırır, ikinci bir Claude çağrısı
+# bunları bağımsız doğrular; testler ve secret taraması geçerse bir PR açılır.
+# PR hiçbir zaman kendiliğinden merge edilmez. Kurulum ve deneme: README "Bakım" bölümü.
+#
+# Güvenlik: Claude internet sayfası okuduğu için iki ayrı iş (job) var.
+# - "arastir": yalnız okuma yetkisi; repo kimlik bilgisi saklanmaz; Claude yalnız
+#   skills/pazarlama-mevzuati/ altını düzenleyebilir ve yalnız resmî sitelere bağlanır.
+# - "yayinla": Claude çalışmaz; temiz bir kopyaya yalnız izin verilen, zaten var olan .md
+#   dosyalarını alır, test/tarama yapar, commit ve PR açar.
+name: Yıllık tutar güncellemesi
+
+on:
+  schedule:
+    - cron: '30 6 1 * *'   # her ayın 1'i, 06:30 UTC (aylık güncellik kontrolünden 30 dk sonra)
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: 'Deneme modu: PR veya issue açmaz, sonucu indirilebilir dosya olarak bırakır'
+        type: boolean
+        default: false
+      bugun:
+        description: 'Yalnız deneme modunda: bugün sayılacak tarih (YYYY-MM-DD)'
+        type: string
+        default: ''
+
+permissions: {}
+
+concurrency:
+  group: yillik-tutarlar
+  cancel-in-progress: false
+
+env:
+  DENEME: ${{ inputs.deneme == true && 'evet' || 'hayir' }}
+  CALISMA_ADRESI: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+jobs:
+  arastir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      devam: ${{ steps.kapi.outputs.devam }}
+      bugun: ${{ steps.tarih.outputs.bugun }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Tarihi belirle
+        id: tarih
+        env:
+          GIRDI_BUGUN: ${{ inputs.bugun }}
+        run: |
+          if [ -n "$GIRDI_BUGUN" ] && [ "$DENEME" != "evet" ]; then
+            echo "'bugun' girdisi yalnız deneme modunda kullanılabilir."
+            exit 1
+          fi
+          BUGUN="${GIRDI_BUGUN:-$(date -u +%F)}"
+          python -c "import datetime, sys; datetime.date.fromisoformat(sys.argv[1])" "$BUGUN"
+          echo "bugun=$BUGUN" >> "$GITHUB_OUTPUT"
+          { echo "BUGUN=$BUGUN"; echo "HEDEF_YIL=${BUGUN:0:4}"; echo "AY=${BUGUN:0:7}"; } >> "$GITHUB_ENV"
+          echo "Bugün: $BUGUN, deneme: $DENEME"
+
+      - name: Eskiyen tutarları bul
+        id: eskiyen
+        run: |
+          mkdir -p sonuc
+          python scripts/dogrula.py --bugun "$BUGUN" --eskiyenler-json > eskiyenler.json
+          cp eskiyenler.json sonuc/
+          sayi=$(jq length eskiyenler.json)
+          echo "sayi=$sayi" >> "$GITHUB_OUTPUT"
+          echo "Yılı geçmiş işaretli satır: $sayi"
+
+      - name: Açık güncelleme PR'ı var mı
+        id: kapi
+        if: steps.eskiyen.outputs.sayi != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          acik=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json headRefName \
+            --jq '[.[] | select(.headRefName | startswith("chore/yillik-tutarlar-"))] | length')
+          if [ "$acik" != "0" ]; then
+            echo "Açık bir yıllık güncelleme PR'ı var; önce o merge edilmeli. Yeni araştırma yapılmadı."
+            echo "devam=hayir" >> "$GITHUB_OUTPUT"
+          else
+            echo "devam=evet" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Token kontrolü
+        if: steps.kapi.outputs.devam == 'evet'
+        env:
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            {
+              echo "Yıllık tutarlar eskidi; otomatik güncelleme için token kurulmamış ($AY)"
+              echo
+              echo "Yılı geçmiş $(jq length eskiyenler.json) işaretli tutar satırı var, ama \`CLAUDE_CODE_OAUTH_TOKEN\` secret'ı tanımlı olmadığı için araştırma yapılamadı."
+              echo "Kurulum: README \"Bakım\" bölümü. Token'ın süresi dolduysa yenisini alıp aynı adla kaydedin."
+            } > sonuc/sorun.md
+            exit 1
+          fi
+
+      - uses: actions/setup-node@v7
+        if: steps.kapi.outputs.devam == 'evet'
+        with:
+          node-version: 'lts/*'
+
+      - name: Claude Code'u kur
+        if: steps.kapi.outputs.devam == 'evet'
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Claude araç izinlerini hazırla
+        if: steps.kapi.outputs.devam == 'evet'
+        run: |
+          # -p modunda listede olmayan ve onay gerektiren her çağrı reddedilir. Okuma yalnız
+          # çalışma klasöründe onaysızdır; .git/ ve sistem dosyaları ayrıca yasaklanır.
+          # Dikkat: Read(~/**) yazılamaz; runner'da repo ~/work/ altında olduğundan bütün repoyu kilitler.
+          # Edit kuralları Write aracını da kapsar. Web: yalnız resmî (gov.tr) siteler.
+          web="WebFetch(domain:*.gov.tr)"
+          for a in resmigazete.gov.tr mevzuat.gov.tr kvkk.gov.tr ticaret.gov.tr \
+                   millipiyangoidaresi.gov.tr mpi.gov.tr cekilisevi.gov.tr gib.gov.tr tcmb.gov.tr; do
+            web="$web,WebFetch(domain:$a)"
+          done
+          ortak="Glob,Grep,WebSearch,$web,Edit(./skills/pazarlama-mevzuati/**),Edit(./guncelleme-raporu.md)"
+          {
+            echo "ARASTIRMA_IZIN=$ortak"
+            echo "DOGRULAMA_IZIN=$ortak"
+            echo "YASAK=Bash,Agent,NotebookEdit,Read(./.git/**),Read(//proc/**),Read(//etc/**),Read(./.github/**),Read(~/.ssh/**),Read(~/.config/**),Read(~/.claude/**),Read(~/.npm/**),Read(~/.gitconfig)"
+            echo 'CLAUDE_AYAR={"permissions":{"blockReadsOutsideWorkingDirectories":true}}'
+          } >> "$GITHUB_ENV"
+
+      - name: Araştır ve güncelle (Claude)
+        if: steps.kapi.outputs.devam == 'evet'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          { echo "Hedef yıl: $HEDEF_YIL"; echo "Bugün: $BUGUN"; echo; cat scripts/yillik_guncelleme_talimati.md; } > istem.md
+          if ! claude -p "$(cat istem.md)" --allowedTools "$ARASTIRMA_IZIN" --disallowedTools "$YASAK" \
+              --permission-mode dontAsk --settings "$CLAUDE_AYAR" \
+              --max-turns 80 --output-format json > arastirma.json \
+             || ! jq -e '.is_error == false' arastirma.json > /dev/null; then
+            printf '%s\n\n%s\n' "Yıllık tutar araştırması çalışmadı, elle bakılmalı ($AY)" \
+              "Claude Code araştırma adımı hata verdi. Ayrıntı: $CALISMA_ADRESI" > sonuc/sorun.md
+            exit 1
+          fi
+          if [ ! -f guncelleme-raporu.md ]; then
+            printf '%s\n\n%s\n' "Yıllık tutar araştırması rapor üretmedi, elle bakılmalı ($AY)" \
+              "Ayrıntı: $CALISMA_ADRESI" > sonuc/sorun.md
+            exit 1
+          fi
+
+      - name: Bağımsız doğrulama (Claude)
+        if: steps.kapi.outputs.devam == 'evet'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if git diff --quiet -- skills/; then
+            echo "Araştırma hiçbir tutarı değiştirmedi; doğrulama atlandı."
+            exit 0
+          fi
+          {
+            echo "Hedef yıl: $HEDEF_YIL"; echo "Bugün: $BUGUN"; echo
+            cat scripts/yillik_dogrulama_talimati.md
+            echo; echo '## Fark'; echo '```diff'; git diff -- skills/; echo '```'
+          } > dogrulama-istem.md
+          if ! claude -p "$(cat dogrulama-istem.md)" --allowedTools "$DOGRULAMA_IZIN" --disallowedTools "$YASAK,Write" \
+              --permission-mode dontAsk --settings "$CLAUDE_AYAR" \
+              --max-turns 60 --output-format json > dogrulama.json \
+             || ! jq -e '.is_error == false' dogrulama.json > /dev/null; then
+            printf '%s\n\n%s\n' "Yıllık tutar doğrulaması çalışmadı, elle bakılmalı ($AY)" \
+              "Araştırma sonucu doğrulanamadığı için PR açılmadı. Ayrıntı: $CALISMA_ADRESI" > sonuc/sorun.md
+            exit 1
+          fi
+
+      - name: Kapsam kontrolü
+        if: steps.kapi.outputs.devam == 'evet'
+        run: |
+          disari=$(git status --porcelain --untracked-files=all | cut -c4- | grep -v '^skills/pazarlama-mevzuati/' || true)
+          if [ -n "$disari" ]; then
+            {
+              echo "Yıllık tutar güncellemesi izin verilen klasörün dışına dokundu ($AY)"
+              echo
+              echo "Claude \`skills/pazarlama-mevzuati/\` dışında şu dosyaları değiştirdi; PR açılmadı:"
+              echo '```'; echo "$disari"; echo '```'
+              echo "Ayrıntı: $CALISMA_ADRESI"
+            } > sonuc/sorun.md
+            exit 1
+          fi
+
+      - name: Sonucu paketle
+        if: steps.kapi.outputs.devam == 'evet'
+        run: |
+          # Yalnız mevzuat klasöründeki değişen dosyalar ve rapor ikinci işe geçer.
+          git diff --name-only -- skills/pazarlama-mevzuati/ | while IFS= read -r f; do
+            mkdir -p "sonuc/$(dirname "$f")"
+            cp "$f" "sonuc/$f"
+          done
+          cp guncelleme-raporu.md sonuc/
+
+      - name: Sonucu yükle
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: arastirma-sonucu
+          path: sonuc/
+          if-no-files-found: ignore
+          retention-days: 30
+
+  yayinla:
+    needs: arastir
+    if: always() && (needs.arastir.result == 'failure' || needs.arastir.outputs.devam == 'evet')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BUGUN: ${{ needs.arastir.outputs.bugun }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Araştırma sonucunu indir
+        uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: arastirma-sonucu
+          path: sonuc
+
+      - name: Tarih değişkenleri
+        run: |
+          B="${BUGUN:-$(date -u +%F)}"
+          { echo "HEDEF_YIL=${B:0:4}"; echo "AY=${B:0:7}"; } >> "$GITHUB_ENV"
+
+      - name: Araştırma işi başarısızsa dur
+        if: needs.arastir.result == 'failure'
+        run: |
+          if [ -f sonuc/sorun.md ]; then cp sonuc/sorun.md sorun.md; fi
+          exit 1
+
+      - name: İzin verilen dosyaları al
+        run: |
+          # Yalnız skills/pazarlama-mevzuati/ altında, repoda zaten var olan .md dosyaları kopyalanır.
+          izinsiz=""
+          while IFS= read -r -d '' f; do
+            r="${f#./}"
+            case "$r" in
+              guncelleme-raporu.md|eskiyenler.json|sorun.md) continue ;;
+            esac
+            if [[ "$r" == skills/pazarlama-mevzuati/*.md && "$r" != *..* ]] \
+               && git ls-files --error-unmatch -- "$r" > /dev/null 2>&1 && [ ! -L "sonuc/$r" ]; then
+              cp "sonuc/$r" "$r"
+            else
+              izinsiz="$izinsiz$r"$'\n'
+            fi
+          done < <(cd sonuc && find . \( -type f -o -type l \) -print0)
+          if [ -n "$izinsiz" ]; then
+            {
+              echo "Yıllık tutar güncellemesi izin verilmeyen dosya içeriyor ($AY)"
+              echo
+              echo "Araştırma sonucunda izin verilen klasör dışında dosyalar vardı; PR açılmadı:"
+              echo '```'; printf '%s' "$izinsiz"; echo '```'
+              echo "Ayrıntı: $CALISMA_ADRESI"
+            } > sorun.md
+            exit 1
+          fi
+          test -f sonuc/guncelleme-raporu.md && cp sonuc/guncelleme-raporu.md . || true
+
+      - name: Yalnız işaretli satırlar mı değişti
+        run: |
+          # Claude'un çıktısını mekanik olarak sınırlar: yalnız eski ve yeni hâlinde yıllık işareti
+          # olan satırlar değişebilir, satır sayısı aynı kalmalıdır.
+          degisen=$(git diff --name-only -- skills/)
+          if [ -n "$degisen" ] && ! python scripts/degisiklik_kontrol.py $degisen > kontrol.txt; then
+            {
+              echo "Yıllık tutar güncellemesi işaretsiz satırları değiştirdi ($AY)"
+              echo
+              echo "Yalnız yıllık işaretli satırlar değişebilir; PR açılmadı:"
+              echo '```'; cat kontrol.txt; echo '```'
+              echo "Ayrıntı: $CALISMA_ADRESI"
+            } > sorun.md
+            exit 1
+          fi
+
+      - name: Doğrulayıcı ve testler
+        run: |
+          if ! python scripts/dogrula.py --sessiz-uyari || ! python -m unittest discover -s tests; then
+            printf '%s\n\n%s\n' "Yıllık tutar güncellemesi testlerden geçmedi ($AY)" \
+              "Doğrulayıcı veya testler hata verdi; PR açılmadı. Ayrıntı: $CALISMA_ADRESI" > sorun.md
+            exit 1
+          fi
+
+      - name: Değişiklik var mı
+        id: degisiklik
+        run: |
+          if git diff --quiet -- skills/; then
+            echo "var=hayir" >> "$GITHUB_OUTPUT"
+          else
+            echo "var=evet" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Değişiklik yoksa bilgi issue'su aç
+        if: steps.degisiklik.outputs.var == 'hayir' && env.DENEME != 'evet'
+        run: |
+          baslik="Yıllık tutarlar resmî kaynakta bulunamadı ($AY)"
+          acik=$(gh issue list --state open --search "\"$baslik\" in:title" --json number --jq 'length')
+          if [ "$acik" = "0" ]; then
+            { echo "Bu ay hiçbir tutar güncellenemedi; iş akışı gelecek ay yeniden deneyecek."; echo
+              cat guncelleme-raporu.md 2>/dev/null || echo "(rapor yok)"; } > govde.md
+            gh issue create --title "$baslik" --body-file govde.md
+          fi
+
+      - name: Sürümü artır ve CHANGELOG'a ekle
+        if: steps.degisiklik.outputs.var == 'evet'
+        run: |
+          python scripts/surum_artir.py --skill skills/pazarlama-mevzuati/SKILL.md \
+            --changelog CHANGELOG.md --bolum Değiştirilenler \
+            --madde "\`pazarlama-mevzuati\`: $HEDEF_YIL yıllık tutarları resmî kaynaklardan güncellendi (otomatik araştırma ve bağımsız doğrulama)."
+
+      - name: Secret taraması (gitleaks)
+        if: steps.degisiklik.outputs.var == 'evet'
+        run: |
+          V=8.30.1
+          (
+            cd "$RUNNER_TEMP"
+            curl -sSfLO "https://github.com/gitleaks/gitleaks/releases/download/v$V/gitleaks_${V}_linux_x64.tar.gz"
+            curl -sSfLO "https://github.com/gitleaks/gitleaks/releases/download/v$V/gitleaks_${V}_checksums.txt"
+            grep " gitleaks_${V}_linux_x64.tar.gz\$" "gitleaks_${V}_checksums.txt" | sha256sum -c -
+            tar -xzf "gitleaks_${V}_linux_x64.tar.gz" gitleaks
+          )
+          git add skills/pazarlama-mevzuati CHANGELOG.md
+          if ! "$RUNNER_TEMP/gitleaks" git --pre-commit --staged --redact --no-banner .; then
+            printf '%s\n\n%s\n' "Yıllık tutar güncellemesinde olası secret bulundu ($AY)" \
+              "gitleaks değişikliklerde secret'a benzeyen bir değer buldu (değer gizlendi); PR açılmadı. Ayrıntı: $CALISMA_ADRESI" > sorun.md
+            exit 1
+          fi
+
+      - name: Commit, push ve PR
+        if: steps.degisiklik.outputs.var == 'evet' && env.DENEME != 'evet'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          dal="chore/yillik-tutarlar-$AY"
+          baslik="docs(pazarlama-mevzuati): update $HEDEF_YIL annual amounts"
+          git switch -c "$dal"
+          git commit -m "$baslik"
+          git push origin "$dal"
+          {
+            echo "Aylık iş akışı yılı geçmiş yıllık tutarları resmî kaynaklardan araştırdı; ikinci bir Claude çağrısı her yeni tutarı kaynağında bağımsız olarak kontrol etti."
+            echo
+            echo "**Bu PR kendiliğinden merge edilmez.** Merge etmeden önce aşağıdaki tabloda kaynak adreslerine göz atın. \"bulunamadı\" veya \"doğrulanamadı\" satırları değişmedi; iş akışı gelecek ay yeniden dener (bu PR açık kaldıkça yeni araştırma yapılmaz)."
+            echo
+            cat guncelleme-raporu.md
+          } > pr-govde.md
+          gh pr create --base main --head "$dal" --title "$baslik" --body-file pr-govde.md
+
+      - name: Deneme çıktısını hazırla
+        if: always() && env.DENEME == 'evet'
+        run: git diff HEAD > degisiklik.diff || true
+
+      - name: Deneme çıktısını yükle
+        if: always() && env.DENEME == 'evet'
+        uses: actions/upload-artifact@v7
+        with:
+          name: yillik-tutarlar-deneme
+          path: |
+            guncelleme-raporu.md
+            degisiklik.diff
+            sorun.md
+            sonuc/eskiyenler.json
+          if-no-files-found: ignore
+
+      - name: Sorun varsa issue aç
+        if: failure() && env.DENEME != 'evet'
+        run: |
+          if [ ! -f sorun.md ]; then
+            printf '%s\n\n%s\n' "Yıllık tutar iş akışı beklenmedik biçimde başarısız oldu ($(date -u +%Y-%m))" \
+              "Ayrıntı: $CALISMA_ADRESI" > sorun.md
+          fi
+          baslik=$(head -n 1 sorun.md)
+          tail -n +3 sorun.md > govde.md
+          acik=$(gh issue list --state open --search "\"$baslik\" in:title" --json number --jq 'length')
+          if [ "$acik" = "0" ]; then
+            gh issue create --title "$baslik" --body-file govde.md
+          else
+            echo "Aynı başlıkta açık issue var; yenisi açılmadı."
+          fi
