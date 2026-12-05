@@ -51,7 +51,7 @@ jobs:
               cat rapor.txt
               echo '```'
               echo
-              echo "Yapılacaklar: README'deki \"Bakım\" bölümündeki yeniden uyarlama adımları."
+              echo "Yapılacaklar: docs/BAKIM.md dosyasındaki yeniden uyarlama adımları."
             } > govde.md
             gh issue create --title "$baslik" --body-file govde.md
           else

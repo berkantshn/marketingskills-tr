@@ -2,7 +2,7 @@
 # Her ayın 1'inde, yılı geçmiş yıllık tutar işareti (<!-- yillik: YYYY -->) var mı bakar.
 # Varsa Claude Code resmî kaynaklardan yeni tutarları araştırır, ikinci bir Claude çağrısı
 # bunları bağımsız doğrular; testler ve secret taraması geçerse bir PR açılır.
-# PR hiçbir zaman kendiliğinden merge edilmez. Kurulum ve deneme: README "Bakım" bölümü.
+# PR hiçbir zaman kendiliğinden merge edilmez. Kurulum ve deneme: docs/BAKIM.md.
 #
 # Güvenlik: Claude internet sayfası okuduğu için iki ayrı iş (job) var.
 # - "arastir": yalnız okuma yetkisi; repo kimlik bilgisi saklanmaz; Claude yalnız
@@ -104,7 +104,7 @@ jobs:
               echo "Yıllık tutarlar eskidi; otomatik güncelleme için token kurulmamış ($AY)"
               echo
               echo "Yılı geçmiş $(jq length eskiyenler.json) işaretli tutar satırı var, ama \`CLAUDE_CODE_OAUTH_TOKEN\` secret'ı tanımlı olmadığı için araştırma yapılamadı."
-              echo "Kurulum: README \"Bakım\" bölümü. Token'ın süresi dolduysa yenisini alıp aynı adla kaydedin."
+              echo "Kurulum: docs/BAKIM.md. Token'ın süresi dolduysa yenisini alıp aynı adla kaydedin."
             } > sonuc/sorun.md
             exit 1
           fi
