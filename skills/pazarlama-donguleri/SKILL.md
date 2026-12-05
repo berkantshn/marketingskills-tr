@@ -1,8 +1,8 @@
 ---
 name: pazarlama-donguleri
-description: "Bir yapay zekâ ajanının takvimle veya bir tetikleyiciyle tekrar tekrar yürüttüğü pazarlama işlerini (pazarlama döngüleri) kurar: haftalık veya günlük otomatik kontrol ne yapmalı, çalışmalar arasında neyi hatırlamalı, ne zaman durmalı. SEO ve reklam kontrolleri, churn (abone kaybı) izleme, soğuk erişimde cevap sınıflandırma, rakip izleme, yorum toplama; ajanın bir kanalın tamamını yürüttüğü SEO operatörü ve giden erişim operatörü. Türkiye'ye göre: gönderen döngülerde İYS ve ticari ileti kuralları, veri döngülerinde KVKK, harcayan döngülerde bütçe tavanı ve insan onayı, bayram ve kampanya dönemlerinde mevsimsellik kontrolü. 'Her hafta SEO'ya baksın', 'otomatik haftalık rapor', 'ajan her gün reklamları kontrol etsin', 'churn riskini izleyen bir sistem', 'gelen cevapları ajan ayıklasın', 'bunu cron ile çalıştır', '/loop', 'marketing loop', 'SEO'yu ajana devret' gibi isteklerde tetiklenir. Tek seferlik fikirler için pazarlama:pazarlama-fikirleri, deney döngüsü için pazarlama:ab-testi."
+description: "Her hafta veya her gün kendiliğinden çalışan pazarlama kontrolleri (yapay zekâ döngüsü) tasarlar; zamanlamadan önce bunu aç. 'Rakip fiyatlarını her hafta izlesin', 'reklamları her gün kontrol etsin', 'otomatik haftalık rapor'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: marketing-loops
   upstream_version: 1.9.1
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

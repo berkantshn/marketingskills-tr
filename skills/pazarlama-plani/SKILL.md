@@ -1,6 +1,6 @@
 ---
 name: pazarlama-plani
-description: "Bir müşteri, danışmanlık verilen şirket veya kendi ürünün için kapsamlı pazarlama ya da pazara çıkış (GTM) planı hazırlar; sabit ekip ve bütçeyle birden çok işin sırasını ve önceliğini belirler. Plan AARRR'ye (edinme, aktivasyon, elde tutma, tavsiye, gelir) göre kurulur: kanallar, bütçe, ekip, hedefler, pazar büyüklüğü (TAM/SAM/SOM), 90 günlük yol haritası, 12 aylık görünüm, ölçüm ve açık kararlar. Türkiye'ye göre: TL bütçe gelire oranla, pazaryeri, WhatsApp, Instagram, Google ve yerel kanal karışımı, bayram ve Efsane Cuma takvimi, KVKK ve İYS hazırlığı ön koşul. KOBİ, e-ticaret satıcısı, SaaS/abonelik, mobil uygulama ve ajans/danışman için. 'Pazarlama planı hazırla', 'yıllık pazarlama planı', 'büyüme planı', 'GTM planı', 'pazarlama bütçemi nasıl dağıtayım', 'önce hangi işe başlayalım', '90 günlük yol haritası', 'AARRR', 'marketing plan', 'go-to-market' gibi isteklerde tetiklenir. Önce konumlandırma gerekiyorsa pazarlama:urun-pazarlama, yalnız fikir isteniyorsa pazarlama:pazarlama-fikirleri."
+description: "Pazarlama planı hazırlama: küçük işletmeye kısa uygulama planı (bütçe dağılımı, haftalık işler), şirketlere kapsamlı plan; TL bütçe, kanal karışımı. 'Üç aylık pazarlama planı hazırla', 'bütçemi nasıl dağıtayım'."
 metadata:
   version: 1.1.0
   upstream_skill: marketing-plan

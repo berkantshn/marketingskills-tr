@@ -1,6 +1,6 @@
 ---
 name: etkinlikler
-description: "Etkinlik pazarlaması: webinar, konferans, fuar ve stant, buluşma (meetup), atölye, iş yemeği, sanal zirve düzenlemek, sponsor olmak, stant açmak, konuşmacı olmak veya yalnız katılmak; katılım (show-up) oranı, hatırlatma akışı, etkinlik sonrası takip ve satış hattına (pipeline) dönüşüm; bir etkinliğin veya standın parasına değip değmediği (nitelikli görüşme başına maliyet, TL hesabı). Türkiye için: sektör fuarları ve TOBB fuar takvimi, kayıt formunda KVKK aydınlatması ve ayrı İYS onayı, yaka kartı tarama ve organizatörün paylaştığı katılımcı listesinde KVKK, etkinlikte fotoğraf ve video, stantta çekiliş izni, Türkçe webinar davet ve hatırlatma şablonları (sen/siz). 'Webinar düzenlemek istiyorum', 'fuara katılmaya değer mi', 'stant maliyeti', 'kimse webinara gelmiyor', 'fuar sonrası takip', 'konferansta konuşmacı olmak', 'event marketing' gibi isteklerde tetiklenir. Lansman için pazarlama:lansman, ortak webinar için pazarlama:ortak-pazarlama, etkinlik e-postaları için pazarlama:eposta-akislari."
+description: "Etkinlik pazarlaması: webinar, fuar ve stant, buluşma; katılım, hatırlatma, sonrasında takip ve maliyet hesabı; KVKK ve İYS. 'Webinar düzenlemek istiyorum', 'fuara katılmaya değer mi', 'fuar sonrası takip'."
 metadata:
   version: 1.0.2
   upstream_skill: events

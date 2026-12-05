@@ -1,6 +1,6 @@
 ---
 name: fiyatlandirma
-description: "Fiyat ve paket stratejisi: ne kadar fiyat konacağı, paket (tier) yapısı, değer ölçütü (value metric), kullanıcı başı mı kullanım bazlı mı, freemium mu ücretsiz deneme mi, ödeme isteği (willingness to pay) araştırması, fiyat sayfası incelemesi. Türkiye'ye göre: TL ve enflasyonda düzenli fiyat güncellemesi ve bunun müşteriye duyurulması, KDV dâhil gösterim, taksit ve havale indirimi, yıllık plan indirimi, mağaza ve pazaryeri komisyonu sonrası net gelir, yurt dışına satanlar için bölgesel fiyat. 'Ne kadar fiyat koymalıyım', 'zam yapmalı mıyım', 'fiyatları enflasyona göre nasıl güncellerim', 'eski müşterilere zammı nasıl duyururum', 'paketlerimi nasıl ayırayım', 'yıllık planda ne kadar indirim', 'KDV dâhil mi yazayım', 'uygulama abonelik fiyatı', 'pricing', 'pricing page', 'freemium', 'free trial', 'value metric' gibi isteklerde tetiklenir. Uygulama içi yükseltme ekranı için pazarlama:odeme-duvari, hizmet, kurs ve yüksek tutarlı B2B teklifleri için pazarlama:teklif-tasarimi."
+description: "Fiyat ve paket stratejisi: ne kadar fiyat, paketler, yıllık plan indirimi, enflasyonda zam, KDV dâhil gösterim, taksit. 'Ne kadar fiyat koymalıyım', 'fiyat sayfası nasıl olmalı', 'zammı nasıl duyururum'."
 metadata:
   version: 1.0.3
   upstream_skill: pricing

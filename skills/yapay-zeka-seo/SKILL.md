@@ -1,6 +1,6 @@
 ---
 name: yapay-zeka-seo
-description: "Yapay zekâ cevaplarında kaynak gösterilmek ve tavsiye edilmek: ChatGPT, Perplexity, Google AI Overviews ve AI Mode, Gemini, Copilot, Claude. AEO (yanıt motoru optimizasyonu), GEO (üretken motor optimizasyonu), yapay zekâ görünürlüğü, LLM SEO, llms.txt, /pricing.md, robots.txt'te GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended ayarı, sorgu dağıtımı (query fan-out), yapay zekânın markan hakkında yanlış bilgi vermesi, yapay zekâdan gelen trafiği ölçme. Türkiye'ye göre: Türkçe içerik açığı, Türkçe soru kalıpları ve karaktersiz yazım, Ekşi Sözlük, Şikayetvar ve pazaryeri yorumları gibi yerel kaynaklar, rakip adı geçmeyen karşılaştırma ve kategori rehberi, tr/en çok dilli siteler. 'ChatGPT bizi önermiyor', 'yapay zekâ rakibimizi gösteriyor', 'AI Overviews'ta nasıl çıkarız', 'llms.txt gerekli mi', 'GPTBot'u engelleyelim mi', 'ChatGPT fiyatımızı yanlış söylüyor', 'yapay zekâ trafiği ölçme' gibi isteklerde tetiklenir. Klasik SEO için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
+description: "ChatGPT, Google yapay zekâ özetleri ve Perplexity'de önerilmek (AEO/GEO): kaynak olma, llms.txt, bot ayarları, yanlış bilgiyi düzeltme, ölçüm. 'Sitemin ChatGPT'de önerilmesini istiyorum', 'AI Overviews'ta nasıl çıkarız'."
 metadata:
   version: 1.1.1
   upstream_skill: ai-seo

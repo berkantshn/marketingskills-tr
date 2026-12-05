@@ -77,7 +77,15 @@ Doğrulayıcı (`scripts/dogrula.py`): her `SKILL.md` bu bloğu birebir içermel
 
 - `urun-pazarlama`, `metin-duzeltme`, `pazarlama-donguleri` açıklamalarına (description) kullanıcıların doğal cümleleri eklenir: "işletme bilgilerimi hazırla / işletmemi tanıt", "bu metni düzelt / sadeleştir / kısalt", "her hafta kendiliğinden kontrol eden yapay zekâ / otomatik takip".
 - `pazarlama-mevzuati` açıklamasına "yorum karşılığı indirim veya hediye olur mu" örneği eklenir.
-- Açıklamalar 1024 karakter sınırında kalır (doğrulayıcı kontrol eder).
+- Açıklamalar 250 karakter sınırında kalır (doğrulayıcı kontrol eder; bkz. §4.4a).
+
+### 4.4a Kapsam genişlemesi: skill listesi bütçesi (kullanıcı onayı 2026-12-05)
+
+Uygulama sırasında bulundu: Claude Code skill listesini modelin bağlam penceresinin %1'i kadar bir karakter bütçesiyle gösterir; bütçe aşılınca en az kullanılan skill'lerin açıklamaları düşürülür, yalnız adları kalır (code.claude.com/docs/en/skills, "Skill descriptions are cut short"). 1 milyonluk bağlamla çalışan oturumda bile 55 skill'in 33'ü açıklamasız göründü; `urun-pazarlama` ve `pazarlama-donguleri` bu yüzden hiç açılmadı. Küçük bağlamlı modellerde ve başka plugin'lerle birlikte durum kötüleşir.
+
+- **55 açıklama kısaltılır:** her biri en çok 250 karakter (doğrulayıcı sınırı; 1024 sınırının yerini alır). Biçim: ne işe yaradığı + insanların gerçekte kurduğu 2-3 kısa ifade; en önemli kullanım başta.
+- **Kurulumda bütçe:** `install.py`, kurduğu projenin `.claude/settings.json` dosyasına `skillListingBudgetFraction: 0.03` yazar (yalnız o proje; kullanıcının daha yüksek bir değeri varsa düşürmez).
+- **Ölçüm:** tetiklenme testi varsayılan modelde ve daha küçük bağlamlı bir modelde; açıklamasız görünen skill sayısı yeniden sayılır (hedef 0).
 
 ### 4.5 Ölçüm
 

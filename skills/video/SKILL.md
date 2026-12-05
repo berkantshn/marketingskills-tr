@@ -1,6 +1,6 @@
 ---
 name: video
-description: "Yapay zekâ araçlarıyla veya kodla pazarlama videosu üretmek: hangi yolun seçileceği (ekran kaydı, yapay zekâ avatarı, yapay zekâ ile görüntü üretimi, kodla video, uzun videoyu kesitlere bölme), ürün demosu, açıklayıcı video, hesaba özel video, Veo/Runway/Kling ile görüntü üretimi, HeyGen/Synthesia avatarları, Remotion/Hyperframes ile tekrar tekrar üretilebilen videolar, Playwright ile demo kaydı, beğenilen bir kurgunun tarzını çözümleme. Türkiye'ye göre: Türkçe dış ses ve metinden sese (Türkçe desteği yalnız resmî belgesiyle doğrulanan araçlar), Türkçe altyazı (ı/İ ve ğ/ş, okuma hızı, gömülü altyazı mı SRT mi), gerçek kişinin yüzü ve sesi, ses klonlama ve müzik hakları için temkinli notlar. 'ürün tanıtım videosu yap', 'demo videosu çek', 'yapay zekâ ile video', 'avatar videosu', 'Türkçe seslendirme', 'videoya altyazı', 'Remotion', 'HeyGen', 'Veo', 'AI video', 'product demo' gibi isteklerde tetiklenir. Ne paylaşılacağı için pazarlama:sosyal-medya, video reklam için pazarlama:reklam-kreatifi."
+description: "Pazarlama videosu üretme: ürün demosu, kısa video senaryosu, yapay zekâ ile video ve avatar, Türkçe seslendirme ve altyazı, müzik hakları. 'Ürün tanıtım videosu senaryosu yaz', 'yapay zekâ ile video', 'videoya Türkçe altyazı'."
 metadata:
   version: 1.0.3
   upstream_skill: video

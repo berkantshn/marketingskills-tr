@@ -1,6 +1,6 @@
 ---
 name: sosyal-medya
-description: "Organik sosyal medya içeriği: Instagram, TikTok, YouTube, LinkedIn, X ve Facebook'ta ne paylaşılacağı, hangi biçimin (Reels, carousel, Shorts, dizi) ve hangi hesabın (marka mı, kurucu mu) seçileceği; gönderi, X dizisi (thread), carousel, kısa video senaryosu, içerik takvimi, uzun içeriği parçalayıp yeniden kullanma, commit geçmişinden geliştirme paylaşımı. Türkiye'ye göre: Instagram ve WhatsApp ağırlığı, WhatsApp Kanalları ve Durum, sen/siz hitabıyla Türkçe kanca ve şablonlar, bayram ve kampanya dönemleri, resmî sayfalara dayanan karakter, hashtag ve süre sınırları, iş birliği paylaşımında 'Reklam' etiketi, Instagram çekilişleri. 'Instagram'da ne paylaşalım', 'LinkedIn gönderisi yaz', 'Reels senaryosu', 'TikTok hesabı nasıl büyür', 'carousel hazırla', 'sosyal medya takvimi çıkar', 'podcast'i kısa videolara böl', 'social media', 'content calendar' gibi isteklerde tetiklenir. 'X değil, Y' gibi yapay zekâ kokusu yok. İçerik planı için pazarlama:icerik-stratejisi, ücretli reklam için pazarlama:reklam-kreatifi."
+description: "Organik sosyal medya: Instagram, TikTok, LinkedIn, YouTube'da ne paylaşılacağı, Reels ve carousel, içerik takvimi, Türkçe kanca. 'Instagram ve TikTok için haftalık içerik takvimi', 'Reels senaryosu', 'LinkedIn gönderisi yaz'."
 metadata:
   version: 1.0.2
   upstream_skill: social

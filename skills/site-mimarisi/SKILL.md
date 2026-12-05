@@ -1,6 +1,6 @@
 ---
 name: site-mimarisi
-description: "Site mimarisi: web sitesini sıfırdan planlamak veya yeniden düzenlemek; hangi sayfalar gerekli, bir sayfa nereye konmalı, sayfa hiyerarşisi, menü (üst menü, mega menü, alt bilgi), içerik haritası (breadcrumb), URL yapısı, iç bağlantı (iç linkleme), site altyapısı veya site kurucu seçimi ve altyapı taşıma (migration). Türkiye'ye göre: e-ticarette kategori ve URL yapısı, ikas, Ticimax, IdeaSoft, T-Soft ve Shopify'da URL ve 301 yönlendirme, Türkçe menü adları ve slug'lar, il/ilçe sayfaları, KVKK aydınlatma metni, çerez politikası, mesafeli satış sözleşmesi, ön bilgilendirme formu, iade ve iletişim sayfalarının yeri. 'Sitemde hangi sayfalar olmalı', 'menüyü nasıl düzenleyeyim', 'kategori yapısı nasıl olmalı', 'URL yapısı', 'site haritası çiz', 'Ticimax'ten ikas'a geçiyoruz', 'siteye blog eklemek istiyorum', 'hangi site kurucuyu seçeyim', 'taşırken trafik kaybetmeyelim' gibi isteklerde tetiklenir. XML site haritası ve SEO denetimi için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
+description: "Site mimarisi: hangi sayfalar gerekli, menü, kategori ve URL yapısı, iç bağlantı, altyapı taşıma; zorunlu yasal sayfalar. 'Online mağazamın kategori ve menü yapısı', 'sitemde hangi sayfalar olmalı', 'ikas'a geçiyoruz'."
 metadata:
   version: 1.0.2
   upstream_skill: site-architecture

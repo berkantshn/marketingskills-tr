@@ -1,6 +1,6 @@
 ---
 name: pazarlama-fikirleri
-description: "Pazarlama fikri ve büyüme taktiği bulma: zaman veya bütçe azken, bilinen kanallar denendikten sonra ya da 'sırada ne denesek' sorusunda 139 fikirlik kütüphaneden duruma uyan 3-5 fikri seçer, nasıl başlanacağını anlatır. Yazılım ürünü (SaaS, abonelik, mobil uygulama) odaklıdır; e-ticaret ve yerel hizmet işletmelerine uyan fikirler de işaretlidir. Her fikrin Türkiye durumu belirtilir: uygulanabilir, uyarlanarak uygulanabilir (Türk platformları, Türkiye takvimi, yerel medya) veya uygun değil/düzenlenmiş (çekiliş izni, KVKK, karşılaştırmalı reklam). 'Pazarlama fikri lazım', 'bütçesiz nasıl müşteri bulurum', 'reklam dışında ne yapabiliriz', 'ilk 100 müşteri', 'büyüme taktikleri', 'growth hacking', 'gerilla pazarlama', 'marketing ideas' gibi isteklerde tetiklenir. Belirli bir kanal için o kanalın skill'i (pazarlama:reklam-yonetimi, pazarlama:sosyal-medya, pazarlama:eposta-akislari vb.); tam plan için pazarlama:pazarlama-plani."
+description: "Duruma uyan pazarlama fikri ve büyüme taktiği seçme (139 fikirlik kütüphane), Türkiye'de uygulanabilirliğiyle. 'Az bütçeyle sırada ne denesem', 'pazarlama fikri lazım', 'ilk 100 müşteri', 'reklam dışında ne yapabiliriz'."
 metadata:
   version: 1.0.2
   upstream_skill: marketing-ideas

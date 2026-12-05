@@ -1,6 +1,6 @@
 ---
 name: uygulama-magazasi
-description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): uygulama adı, alt başlık, anahtar kelime alanı, kısa ve uzun açıklama, ekran görüntüleri, önizleme videosu, puan ve yorumlar. Mağaza sayfasını denetler, 100 üzerinden puanlar, rakiplerle karşılaştırır ve öncelikli eylem planı çıkarır. Türkiye'ye göre: Türkçe anahtar kelime araştırması (öğrenci/ogrenci gibi Türkçe karaktersiz yazımlar, ekler), Türkiye mağaza vitrini ve Türkçe yerelleştirme, Türkçe yorumlara cevap, Huawei AppGallery notu. 'Uygulamam mağazada çıkmıyor', 'neden kimse indirmiyor', 'uygulamanın adına ne yazayım', 'anahtar kelime alanını doldur', 'ekran görüntülerini nasıl sıralayayım', 'rakip uygulamayla karşılaştır', 'kötü yorumlara nasıl cevap vereyim', 'ASO', 'App Store optimization', 'app store listing', 'keywords field', 'Google Play store listing' gibi isteklerde tetiklenir. Uygulama içi abonelik ekranı için pazarlama:odeme-duvari, fiyat için pazarlama:fiyatlandirma."
+description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): ad, alt başlık, anahtar kelime alanı, açıklama, ekran görüntüleri, yorumlar; Türkçe anahtar kelime. 'Uygulamam mağazada çıkmıyor', 'anahtar kelime alanını doldur'."
 metadata:
   version: 1.0.3
   upstream_skill: aso

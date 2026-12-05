@@ -1,6 +1,6 @@
 ---
 name: kayit-akisi
-description: "Kayıt (signup), üyelik ve deneme başlatma akışlarını iyileştirir: formda hangi alan ve adımların kalkacağı, deneme için kart istenip istenmeyeceği, Google / Apple ile giriş ve kurumsal SSO, hesap oluşmadan önceki terk. Türkiye'ye göre: telefonla kayıt ve SMS doğrulama kodu (+90 numara biçimi, Türk SMS sağlayıcıları), e-Devlet ile giriş beklentisinin olmadığı notu, T.C. kimlik numarası istememe, kayıt formunda KVKK aydınlatması ile açık rızanın ve ticari ileti onayının ayrı kutularda tutulması, sen/siz hitabıyla Türkçe form ve hata metinleri. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'üyelik sayfası', 'telefonla kayıt ekleyelim mi', 'SMS doğrulama ekranı', 'deneme için kart isteyelim mi', 'Google ile giriş', 'formda çok alan var', 'signup', 'registration', 'sign up flow', 'trial signup', 'SSO', 'social login', 'signup drop-off' gibi isteklerde tetiklenir. Kayıttan sonrası için pazarlama:ilk-kullanim, hesap açmayan potansiyel müşteri formları için pazarlama:donusum-optimizasyonu."
+description: "Kayıt ve üyelik formu iyileştirme: gereksiz alanlar, telefon ve SMS doğrulama, Google/Apple ile giriş, KVKK ve İYS onay kutuları. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'formda çok alan var'."
 metadata:
   version: 1.0.4
   upstream_skill: signup

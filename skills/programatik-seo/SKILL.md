@@ -1,6 +1,6 @@
 ---
 name: programatik-seo
-description: "Programatik SEO: şablon ve veriyle çok sayıda SEO sayfası üretmek ya da bir sayfa setinin sıralama alıp almayacağını, ince (thin) içerik sayılıp sayılmayacağını değerlendirmek; il/ilçe sayfaları, 'X için Y' (sektöre veya kitleye özel) sayfalar, entegrasyon, karşılaştırma, dizin, şablon, sözlük ve dönüştürücü sayfaları. Türkiye'ye göre: 81 il ve ilçe sayfalarında kapı sayfası riski, şablon başlıklarda Türkçe ekler ve kesme işareti ('İstanbul'da', 'İzmir'de', 'Muş'ta'), Türkçe slug, ince ve yinelenen içerik, Google'ın ölçekli içerik kötüye kullanımı politikası. 'Her il için sayfa açalım', 'ilçe sayfaları üret', 'şehir şehir landing page', 'her sektör için ayrı sayfa', 'entegrasyon sayfaları', 'yüzlerce sayfayı otomatik üret', 'bu sayfalar ince içerik sayılır mı', 'programmatic SEO', 'pSEO' gibi isteklerde tetiklenir. SEO denetimi için pazarlama:seo-denetimi, içerik planı için pazarlama:icerik-stratejisi, rakip adı geçen sayfalar için pazarlama:karsilastirma-sayfalari."
+description: "Şablon ve veriyle çok sayıda SEO sayfası (il/ilçe, sektör, entegrasyon sayfaları); ince içerik ve Türkçe ek sorunları. 'Her şehir için ayrı sayfa açalım', 'yüzlerce sayfayı otomatik üret', 'bu sayfalar ince içerik mi'."
 metadata:
   version: 1.0.3
   upstream_skill: programmatic-seo

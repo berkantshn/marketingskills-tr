@@ -1,6 +1,6 @@
 ---
 name: ucretsiz-araclar
-description: "Pazarlama aracı olarak ücretsiz araç planlama ve kurma (engineering as marketing): hesaplayıcı, puanlayıcı ve denetleyici, üretici (generator), test aracı, şablon kütüphanesi, etkileşimli test; aday (lead), organik trafik ve bağlantı için. Bir araç fikrinin yapmaya değip değmediği, hangisinin seçileceği, MVP kapsamı, kapı (gating) kararı, puan kartı. Türkiye'ye göre: KDV, taksit ve vade farkı, kargo desi, brüt-net maaş, kira artışı, döviz ve enflasyon etkisi, pazaryeri marj hesaplayıcıları, e-fatura kontrol listesi; vergi oranı, asgari ücret gibi resmî rakamları koda gömmeden kaynaklı ve tarihli parametre dosyasından okuma, 'son güncelleme' ve 'bilgilendirme amaçlıdır' notu, KVKK. 'Sitemize hesaplama aracı koyalım', 'KDV hesaplayıcı yapalım', 'ücretsiz araçla müşteri çekmek', 'bu araç fikri değer mi', 'maaş hesaplama sayfası', 'free tool', 'calculator', 'grader' gibi isteklerde tetiklenir. İndirilebilir içerik için pazarlama:lead-miknatisi, bağlantı için pazarlama:baglanti-kazanma."
+description: "Pazarlama aracı olarak ücretsiz araç: hesaplayıcı, test, şablon kütüphanesi; fikir seçimi, kapsam, ölçüm; resmî rakamları kaynaklı tutma. 'Sitemde ücretsiz hesaplama aracı yapalım', 'KDV hesaplayıcı', 'bu araç fikri değer mi'."
 metadata:
   version: 1.0.2
   upstream_skill: free-tools

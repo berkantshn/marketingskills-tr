@@ -1,6 +1,6 @@
 ---
 name: eposta-akislari
-description: "Otomatik e-posta akışları: hoş geldin, ilk kullanım (onboarding), besleme (nurture), yeniden etkileşim ve geri kazanım (win-back); ne zaman ne gönderilir, konu satırı ve önizleme metni, akış işe yarıyor mu. Türkiye'ye göre: her akışın bilgilendirme mi ticari elektronik ileti mi olduğu, ticari iletide İYS onayı ve kolay ret, sen/siz hitabıyla yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok, sahte 'Ynt:' yok), bayram, Efsane Cuma, 11.11 ve yılbaşı akışları, SPF/DKIM/DMARC ve Gmail/Yahoo toplu gönderici kuralları. 'Hoş geldin e-postası yaz', 'kayıt olanlara hangi e-postaları gönderelim', 'e-posta dizisi kur', 'sepeti terk edene e-posta', 'e-postalarımız açılmıyor', 'bülten', 'email sequence', 'drip campaign', 'nurture', 'lifecycle email', 'win-back email' gibi isteklerde tetiklenir. Soğuk e-posta için pazarlama:soguk-eposta, uygulama içi ilk kullanım için pazarlama:ilk-kullanim, SMS için pazarlama:sms-ve-whatsapp."
+description: "Otomatik e-posta akışları: hoş geldin, karşılama serisi, sepet hatırlatma, geri kazanım; İYS onayı ve bilgilendirme ayrımı. 'Hoş geldin e-postası yaz', 'yeni üyelere e-posta serisi', 'e-postalarımız açılmıyor'."
 metadata:
   version: 1.0.3
   upstream_skill: emails

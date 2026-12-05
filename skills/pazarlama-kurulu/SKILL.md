@@ -1,6 +1,6 @@
 ---
 name: pazarlama-kurulu
-description: "Bir pazarlama kararına birkaç uzman gözüyle bakmak veya ünlü bir pazarlamacının bu konuda ne diyeceğini görmek isteyen kullanıcı için simüle bir danışma kurulu toplar: Seth Godin, David Ogilvy, April Dunford, Byron Sharp, Alex Hormozi, Rory Sutherland ve diğerleri. Her görüş kişinin yayımlanmış çerçevelerine dayanır; kurul nerede ayrıştığını gösterir ve bir öneriyle biter. Çıktı simülasyondur, kişilerin gerçek tavsiyesi değildir. Türkiye notları (taksit, WhatsApp ile satış, pazaryerleri, enflasyon ve fiyat algısı) danışman görüşünden ayrı verilir. 'Ogilvy bu başlığa ne derdi', 'Seth Godin olsa ne yapardı', 'Hormozi'ye göre teklifim nasıl', 'bu karara farklı açılardan bak', 'pazarlama danışma kurulu', 'uzmanlar ne der', 'marketing council', 'advisory board' gibi isteklerde tetiklenir. Uygulamayı ilgili skill'e devreder: konumlandırma için pazarlama:urun-pazarlama, metin için pazarlama:metin-yazarligi, teklif için pazarlama:teklif-tasarimi."
+description: "Bir pazarlama kararına uzman gözüyle bakmak için simüle danışma kurulu (Ogilvy, Godin, Hormozi vb.); görüş ayrılıkları ve öneri. 'Bu karara farklı açılardan bak', 'pazarlama kurulu topla', 'Ogilvy bu başlığa ne derdi'."
 metadata:
   version: 1.0.2
   upstream_skill: marketing-council

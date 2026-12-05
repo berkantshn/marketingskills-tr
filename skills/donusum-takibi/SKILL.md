@@ -1,6 +1,6 @@
 ---
 name: donusum-takibi
-description: "Dönüşüm takibini kurma, denetleme veya düzeltme: Google Ads, Meta, GA4, LinkedIn, TikTok ve Microsoft'a dönüşüm gönderimi; GTM, pikseller, Conversions API (CAPI), Gelişmiş Dönüşümler (Enhanced Conversions), çevrimdışı dönüşüm aktarımı, sunucu tarafı GTM. 'Google Ads dönüşüm göstermiyor', 'Meta satın almayı iki kez sayıyor', 'GA4 ile Google Ads tutmuyor', 'form gönderimini reklam dönüşümü yap', 'CAPI kur', 'sunucu tarafına geçelim mi', 'dönüşümler eksik veya çift' gibi isteklerde tetiklenir. Türkiye'ye göre: satın alma yalnız PayTR veya iyzico ödeme bildirimi geldikten sonra sayılır, 3D Secure dönüşü ve teşekkür sayfası tuzakları, transaction_id ve event_id ile çift sayımı önleme, KVKK çerez onayı ve Consent Mode, TRY. Onaylanmış başarıda tetikle, düğme tıklamasında değil; test dönüşümünün ulaştığını doğrula; değiştirmeden önce teşhis et. Ölçüm planı ve olay adları için pazarlama:analitik, atıf için pazarlama:atif-modeli, teklif ve kampanyalar için pazarlama:reklam-yonetimi."
+description: "Reklam dönüşüm takibi: Google Ads, Meta piksel ve CAPI, GA4, GTM; PayTR/iyzico ve 3D Secure dönüşü, çift sayım. 'Meta reklamından gelen satışları ölç', 'Google Ads dönüşüm göstermiyor', 'CAPI kur'."
 metadata:
   version: 1.0.2
   upstream_skill: conversion-tracking

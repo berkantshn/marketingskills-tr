@@ -1,6 +1,6 @@
 ---
 name: gelir-operasyonlari
-description: "Gelir operasyonları (RevOps) tasarımı: lead yaşam döngüsü aşamaları, MQL ve SQL tanımı, lead puanlama (lead scoring), lead yönlendirme (routing), pazarlamadan satışa devir ve SLA, satış hattı (pipeline) aşamaları, CRM otomasyonu, teklif onayı (deal desk), veri temizliği ve gelir panosu. Bir lead ne zaman satışa hazır, satış ve pazarlama lead kalitesinde neden anlaşamıyor, formdan gelen lead kime ve ne kadar hızlı gitmeli. Türkiye için: CRM'de İYS onay ve ret alanları, WhatsApp ve telefonla gelen satışların satış hattında izlenmesi, lead puanlama ve zenginleştirmede KVKK (veri en aza indirme, saklama), 'Kazanıldı' aşamasında e-Fatura/e-Arşiv ve muhasebeye devir. 'Lead'ler satışa nasıl geçmeli', 'MQL tanımı yap', 'lead puanlama modeli kur', 'satış ekibi lead'leri beğenmiyor', 'CRM aşamaları', 'HubSpot iş akışı', 'pipeline temizliği', 'revops' gibi isteklerde tetiklenir. Soğuk e-posta için pazarlama:soguk-eposta, besleme akışları için pazarlama:eposta-akislari, aday listesi için pazarlama:musteri-adayi-bulma."
+description: "Gelir operasyonları (RevOps): lead aşamaları, MQL/SQL, lead puanlama, satışa devir, CRM ve satış hattı; İYS ve KVKK alanları. 'Lead'ler satışa nasıl geçmeli', 'lead puanlama kur', 'CRM aşamaları'."
 metadata:
   version: 1.0.2
   upstream_skill: revops

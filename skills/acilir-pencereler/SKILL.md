@@ -1,6 +1,6 @@
 ---
 name: acilir-pencereler
-description: "Açılır pencere (popup, pop-up), modal, yandan kayan panel (slide-in), sabit bant (sticky bar) ve duyuru bandı (banner) kurma ve iyileştirme; bir pencerenin işe yarayıp yaramayacağı, ziyaretçiyi rahatsız edip etmeyeceği ve ne zaman çıkacağı. Çıkış niyeti (exit intent), e-posta ve SMS toplama, ilk sipariş indirimi, ücretsiz kargo ve kampanya bandı, kaydırma ve süre tetikleyicileri, sıklık sınırı, mobil pencereler. Türkiye'ye göre: KVKK çerez bandıyla çakışma, aydınlatma metni, İYS için ayrı ve işaretsiz ticari ileti onayı, sahte aciliyet ve çark/çekiliş pencereleri, Google'ın araya giren pencere yönergesi. 'Sitemize pop-up koyalım mı', 'pop-up ne zaman çıksın', 'çıkış pop-up'ı', 'bülten pop-up'ı', 'e-posta toplayan pencere', 'indirim kodu pop-up'ı', 'ücretsiz kargo bandı', 'pop-up müşteriyi kaçırır mı', 'popup SEO'ya zarar verir mi', 'çarkıfelek pop-up' gibi isteklerde tetiklenir. Pencere dışındaki form ve sayfalar için pazarlama:donusum-optimizasyonu."
+description: "Açılır pencere (popup), kayan panel ve kampanya bandı: ne zaman çıksın, e-posta/SMS toplama, KVKK çerez bandı ve İYS onayıyla uyum. 'Sitemize pop-up koyalım mı', 'çıkış pop-up'ı', 'indirim kodu penceresi'."
 metadata:
   version: 1.0.2
   upstream_skill: popups

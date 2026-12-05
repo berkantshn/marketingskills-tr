@@ -1,6 +1,6 @@
 ---
 name: odeme-duvari
-description: "Uygulama içi ödeme duvarı (paywall) ve yükseltme anları: ücretsiz kullanıcıdan ne zaman ve ne kadar ısrarla ödeme isteneceği (değeri gördükten sonra), yükseltme ekranları, upsell pencereleri, özellik kilitleri, limit doldu ve deneme bitti ekranları, mobil uygulamalarda abonelik ekranı. Türkiye'ye göre: App Store / Google Play abonelik ekranında gösterilmesi gerekenler, otomatik yenileme ve deneme süresi açıklaması, Türkiye mağazasında TL fiyat ayarı, web'den ödemede iyzico/PayTR ve ön bilgilendirme, sen/siz hitabıyla Türkçe paywall metni. 'Uygulamama abonelik ekranı', 'premium'a geç ekranı', 'ücretsiz kullanıcıları ücretliye nasıl geçiririm', 'deneme süresi bitiyor ekranı', 'limit doldu mesajı', 'kimse yükseltmiyor', 'paywall', 'upgrade screen', 'upsell modal', 'feature gate', 'hard paywall', 'freemium' gibi isteklerde tetiklenir. Herkese açık fiyat sayfası için pazarlama:donusum-optimizasyonu, fiyat ve paket kararları için pazarlama:fiyatlandirma."
+description: "Uygulama içi ödeme duvarı (paywall) ve yükseltme ekranları: abonelik ekranı, deneme bitişi, limit doldu; App Store/Play kuralları, TL fiyat. 'Abonelik paywall ekranı tasarla', 'deneme bitiyor ekranı', 'kimse yükseltmiyor'."
 metadata:
   version: 1.0.3
   upstream_skill: paywalls

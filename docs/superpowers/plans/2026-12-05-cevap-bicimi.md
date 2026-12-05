@@ -78,6 +78,16 @@
 - [ ] **Step 3: Tetiklenme (yalnız bu skill'ler):** `python scripts/tetiklenme_testi.py --sadece <skill>` her biri için → ilgili cümleler geçer.
 - [ ] **Step 4: Commit** — `fix(skills): add natural trigger phrases to four skill descriptions`.
 
+### Task 4a: Skill listesi bütçesi (spec §4.4a)
+
+**Files:** `scripts/dogrula.py` (açıklama sınırı 250), `tests/test_dogrula.py`; `install.py` (`ayarlara_skill_butcesi_yaz(ayar_dosyasi: Path, oran: float = 0.03) -> str`, "eklendi"/"zaten-var", bozuk JSON → ValueError, daha yüksek değeri düşürmez; `main` autoUpdate'ten sonra çağırır), `tests/test_install.py`; 55 `skills/*/SKILL.md` description + yama sürümü; README kurulum notu.
+
+- [ ] **Step 1: Testler:** `test_aciklama_251_karakter_hata` (250 geçer, 251 hata); `test_butce_eklenir`, `test_butce_yuksek_deger_korunur`, `test_butce_dusuk_deger_yukseltilir`, `test_butce_bozuk_json_dokunulmaz`, `test_butce_diger_ayarlar_korunur`.
+- [ ] **Step 2: Kalmalı**, **Step 3: Uygula**, **Step 4: Geçmeli** (`python -m unittest discover -s tests`).
+- [ ] **Step 5:** 55 açıklamayı yeniden yaz (≤250, en önemli kullanım başta, 2-3 doğal Türkçe ifade); `python scripts/dogrula.py` → 0.
+- [ ] **Step 6:** Açıklamasız skill sayımı (Claude'a listeyi sor) → 0; tetiklenme testi varsayılan modelde ≥78/80 ve `--model sonnet` ile çalıştırılır.
+- [ ] **Step 7: Commit** — `fix(skills): shorten descriptions to fit the skill listing budget` ve `feat(install): raise skill listing budget in the target project`.
+
 ### Task 5: Ölçüm ve belgeleme
 
 **Files:** Modify `README.md` (Bakım madde 7 sonuç cümlesi; yeni "Karşılaştırma" özeti), `CHANGELOG.md`

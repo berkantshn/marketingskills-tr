@@ -1,6 +1,6 @@
 ---
 name: atif-modeli
-description: "Hangi pazarlama çalışmasının satış ve gelir getirdiğini bulma (attribution): atıf modelleri, kendini fazla sahiplenen reklam platformları, MMM, artımsallık (incrementality) ve kontrol grubu testleri, beyana dayalı atıf, hangi rakama güvenileceği. 'Bu kanal gerçekten işe yarıyor mu', 'Meta 40 diyor GA4 60 diyor hangisi doğru', 'reklamı kapatsam satış düşer mi', 'podcast veya etkileyiciye nasıl kredi veririm', 'satışların çoğu doğrudan görünüyor' gibi isteklerde tetiklenir. Türkiye'ye göre: WhatsApp, telefon, fiziksel mağaza ve pazaryeri (Trendyol, Hepsiburada) satışlarına kupon, kaynak kodu ve 'bizi nereden duydunuz' ile kredi verme, karanlık sosyal (WhatsApp paylaşımları), KVKK çerez onayının veri kaybı ve Consent Mode modellemesi, KOBİ bütçesiyle MMM ve bölge testinin sınırları, enflasyonlu ciro. İzleme ve UTM için pazarlama:analitik, piksel, CAPI ve çevrimdışı aktarım için pazarlama:donusum-takibi, deneyler için pazarlama:ab-testi."
+description: "Satışın hangi kanaldan geldiğini bulma (atıf): platformlar neden çelişiyor, artımsallık testi, WhatsApp ve mağaza satışına kredi verme. 'Bu kanal gerçekten işe yarıyor mu', 'Meta ile GA4 tutmuyor', 'satışlar nereden geliyor'."
 metadata:
   version: 1.0.2
   upstream_skill: attribution

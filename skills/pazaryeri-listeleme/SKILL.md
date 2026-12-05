@@ -1,6 +1,6 @@
 ---
 name: pazaryeri-listeleme
-description: "Türkiye pazaryerlerinde satış için ürün kartı ve kârlılık skill'i: Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti ve Pazarama'da ürün başlığı, kategori ve özellik alanları, barkod (GTIN/EAN), görsel kuralları; komisyon, kargo, hizmet bedeli, iade payı, kampanya indirimi ve reklam dâhil marj hesabı ve taban fiyat; Buybox (öne çıkan teklif), mağaza puanı ve iade oranı, kampanyaya katılma kararı, mevcut ürün kartı denetimi. Oran uydurmaz, satıcı panelinden aldırır. 'Trendyol'a ürün yükleyelim', 'Hepsiburada başlığı yaz', 'bu ürün pazaryerinde kâr eder mi', 'komisyon ve kargodan sonra ne kalıyor', 'Buybox'ı kaybettik', 'mağaza puanımız düştü', 'kampanyaya girmeli miyim', 'Amazon TR listing', 'marketplace listing', 'pazaryeri kartımı denetle' gibi isteklerde kullan. Ürün sayfası metni için pazarlama:metin-yazarligi, fiyat stratejisi için pazarlama:fiyatlandirma."
+description: "Trendyol, Hepsiburada, n11, Amazon TR ürün kartı: başlık, özellik alanları, barkod, görsel; komisyon ve kargo sonrası kâr, Buybox. 'Trendyol ürün sayfamı iyileştir', 'pazaryerinde kâr eder mi', 'Buybox'ı kaybettik'."
 metadata:
   version: 1.0.2
   upstream_skill: null

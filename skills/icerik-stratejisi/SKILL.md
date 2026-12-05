@@ -1,6 +1,6 @@
 ---
 name: icerik-stratejisi
-description: "İçerik planlama: hangi konunun veya içeriğin önce üretileceği, ne hakkında yazılacağı, konu kümeleri (topic cluster), içerik sütunları, yayın takvimi (editorial calendar) ve müşteriye ve aramaya bağlı yol haritası; blog yazılarının neden müşteri getirmediği. Türkiye'ye göre: Türkçe arama niyeti ve soru kalıpları ('nedir', 'nasıl yapılır', 'X mi Y mi', 'fiyatları', 'güvenilir mi'), Türkçe içerik açığı, bayramlar, Efsane Cuma ve 11.11, okul dönemi, yılbaşı ve sezonlara göre içerik takvimi, YouTube ve Instagram ağırlığı, e-ticaret, SaaS/abonelik ve mobil uygulama örnekleri. 'Blog için ne yazalım', 'içerik planı çıkar', 'içerik takvimi hazırla', 'hangi konulara öncelik verelim', 'yazılarımız neden satış getirmiyor', 'konu kümesi oluştur', 'content strategy', 'editorial calendar' gibi isteklerde tetiklenir. Tek bir içeriği yazmak için pazarlama:metin-yazarligi, SEO denetimi için pazarlama:seo-denetimi, yapay zekâ araması için pazarlama:yapay-zeka-seo, sosyal medya içeriği için pazarlama:sosyal-medya."
+description: "İçerik planı: hangi konular, konu kümeleri, yayın takvimi; Türkçe arama niyeti, bayram ve kampanya dönemleri. 'Blog için içerik planı çıkar', 'içerik takvimi hazırla', 'yazılarımız neden müşteri getirmiyor'."
 metadata:
   version: 1.0.2
   upstream_skill: content-strategy

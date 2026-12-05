@@ -1,6 +1,6 @@
 ---
 name: rakip-profili
-description: "Rakipleri araştırıp tarihli rakip profili dosyalarına dönüştürme; bir rakibin ne kadar fiyat istediği, ne vaat ettiği, ne yaptığı ve onun hakkındaki bir yargının adil olup olmadığı: konumlandırma, fiyat, özellikler, yorumlar, SEO; gözlenen olgu ile yorum ayrı tutulur. Türkiye'ye göre: Ticaret Sicili Gazetesi ve ticaret unvanı, KAP (halka açık şirketler), pazaryeri mağaza sayfaları, Şikayetvar, uygulama mağazası ve Google Haritalar yorumları, iş ilanları, Wayback Machine; TL fiyat, KDV, taksit ve kampanya dönemleri. 'Rakiplerimi analiz et', 'rakip analizi yap', 'şu rakip ne kadar fiyat istiyor', 'rakibin fiyatı değişmiş mi', 'rakip Trendyol mağazasını incele', 'rakip SEO'su nasıl', 'rakip profili çıkar', 'bu rakip hakkında söylediğimiz doğru mu', 'competitor analysis', 'competitor profile' gibi isteklerde tetiklenir. Karşılaştırma sayfaları için pazarlama:karsilastirma-sayfalari, rakibin nasıl büyüdüğü için pazarlama:rakip-buyume-analizi, yorumların derin analizi için pazarlama:musteri-arastirmasi."
+description: "Rakip profili çıkarma: fiyat, vaat, özellikler, yorumlar, SEO; Ticaret Sicili, Şikayetvar, pazaryeri mağazası. 'Ana rakibimin güçlü ve zayıf yanlarını çıkar', 'rakip analizi yap', 'rakip ne kadar fiyat istiyor'."
 metadata:
   version: 1.0.1
   upstream_skill: competitor-profiling

@@ -69,10 +69,11 @@ class SkillDenetleTest(unittest.TestCase):
         b = dogrula.skill_denetle(k, None, ADLAR)
         self.assertTrue(seviyeler(b, "hata"))
 
-    def test_aciklama_1025_karakter_hata(self):
-        k = skill_yaz(self.kok, aciklama="a" * 1025)
+    def test_aciklama_251_karakter_hata(self):
+        # Claude Code skill listesi bütçesi aşılınca açıklamalar düşer; kısa tutulmalı.
+        k = skill_yaz(self.kok, aciklama="a" * 251)
         self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
-        k = skill_yaz(self.kok, aciklama="a" * 1024)
+        k = skill_yaz(self.kok, aciklama="a" * 250)
         self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
 
     def test_500_satir_hata(self):

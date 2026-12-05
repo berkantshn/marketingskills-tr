@@ -1,6 +1,6 @@
 ---
 name: reklam-yonetimi
-description: "Google Ads, Meta (Facebook ve Instagram), LinkedIn ve TikTok'ta ücretli reklamı planlama, yürütme ve düzeltme; ayrıca reklam üzerine karar soruları: reklama değer mi, hangi kanal ve bütçe dağılımı, EBM/CPA neden yükseldi, kampanya kapatılsın mı korunsun mu. ROAS, Performance Max (PMax), Google Alışveriş ve Merchant Center, Meta Andromeda, WhatsApp'a tıklatan reklamlar, hesap denetimi, haftalık kontrol. 'Reklama ne kadar bütçe ayırayım', 'küçük bütçeyle Google Ads', 'Meta reklamlarım pahalandı', 'bu kampanyayı kapatayım mı', 'Instagram reklamı mı Google mı', 'PMax açalım mı' gibi isteklerde tetiklenir. Türkiye'ye göre: TL bütçe ve enflasyon, küçük bütçe stratejisi, reklam faturasına eklenen KDV ve ek ücretler, Reklam Kurulu ve rakip markası kuralları. Sonunda olguları, hipotezleri ve eksik veriyi ayır; olmayan girdiyi EKSİK diye yaz, tahmin etme. Reklam metni için pazarlama:reklam-kreatifi, piksel ve CAPI için pazarlama:donusum-takibi, açılış sayfası için pazarlama:donusum-optimizasyonu."
+description: "Ücretli reklam yönetimi: Google Ads, Meta, TikTok bütçe dağılımı, kampanya kurma, EBM/ROAS, kapatma kararı; TL bütçe ve KDV. 'Aylık 20.000 TL reklam bütçesini nasıl bölmeliyim', 'Meta reklamlarım pahalandı'."
 metadata:
   version: 1.0.2
   upstream_skill: ads

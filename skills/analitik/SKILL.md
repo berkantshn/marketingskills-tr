@@ -1,6 +1,6 @@
 ---
 name: analitik
-description: "Analitik kurulumu ve denetimi: ne ölçülmeli, olaylar nasıl adlandırılmalı, ölçüm planı (tracking plan), GA4, Google Tag Manager (GTM), Mixpanel, PostHog, Amplitude, Yandex Metrica, UTM parametreleri, bir metrik veya oran doğru mu hesaplanmış. Türkiye'ye göre: KVKK çerez onayı ve Google Consent Mode (onay modu v2), taksit seçimi, kapıda ödeme ve havale/EFT için e-ticaret olayları, TRY para birimi, UTM'de Türkçe karakter ve İ/ı sorunu, 3D Secure dönüşünde ödeme sayfasının kaynak olarak görünmesi. 'GA4 kur', 'neyi ölçmeliyim', 'olay adları nasıl olmalı', 'UTM linki hazırla', 'GA4'te satın almalar eksik', 'trafik Unassigned görünüyor', 'çerez onayı ile GA4 nasıl çalışır', 'dönüşüm oranım doğru mu hesaplandı' gibi isteklerde tetiklenir. Oranlar aynı kapanmış dönemi böler; tüm dönemin harcaması yarım dönemin sonucuna bölünmez. Reklam platformlarına dönüşüm aktarımı için pazarlama:donusum-takibi, atıf ve çelişen rakamlar için pazarlama:atif-modeli, testler için pazarlama:ab-testi."
+description: "Analitik kurulumu ve denetimi: GA4, GTM, olay adları, UTM, KVKK çerez onayı ve Consent Mode, e-ticaret olayları. 'GA4 kur', 'neyi ölçmeliyim', 'UTM linki hazırla', 'çerez banner'ı ile GA4', 'satın almalar eksik görünüyor'."
 metadata:
   version: 1.0.2
   upstream_skill: analytics

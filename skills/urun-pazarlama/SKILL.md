@@ -1,8 +1,8 @@
 ---
 name: urun-pazarlama
-description: "İşletmenin pazarlama bağlam dosyasını (.agents/urun-pazarlama.md) oluşturur ve günceller: ürün, hedef müşteri (ICP), konumlandırma, rakipler, müşteri dili, marka sesi ve sen/siz hitabı, satış kanalları (site, pazaryeri, uygulama mağazası, WhatsApp, fiziksel mağaza), ödeme ve fatura, İYS ve KVKK hazırlığı, ücretli reklam hedefleri ve öğrenilenler. Yeni bir projede diğer pazarlama skill'lerinden önce, hedef kitle veya konumlandırma değiştiğinde ve bir test ya da kampanyadan ders çıktığında kullan. 'Bağlam dosyası oluştur', 'işletmemi tanıt', 'müşterim kim', 'konumlandırmam yeterince net mi', 'marka sesimizi belirleyelim', 'sen mi siz mi diyelim', 'rakiplerimizi kaydet', 'bu dersi bağlama ekle', 'product marketing context', 'ICP', 'positioning', 'brand voice' gibi isteklerde tetiklenir."
+description: "İşletme bilgilerini (pazarlama bağlam dosyası) hazırlar ve günceller: ürün, hedef müşteri, konumlandırma, rakipler, marka sesi, satış kanalları. 'İşletme bilgilerimi hazırla', 'işletmemi tanıt', 'müşterim kim', 'marka sesimizi belirleyelim'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: product-marketing
   upstream_version: 2.2.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64

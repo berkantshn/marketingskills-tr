@@ -1,6 +1,6 @@
 ---
 name: rakip-buyume-analizi
-description: "Başka bir şirketin nasıl büyüdüğünü ve ondan neyin kopyalanabileceğini çıkarma; bir rakibin ne zaman ne yaptığını herkese açık veriden, arşivlerden, iş ilanlarından, yorumlardan ve hunisinden tarihli bir hamle günlüğüne döküp trafik eğrisiyle karşılaştırır, kullanıcının kendi verisiyle kıyaslar ve sonunda ilgili skill'lere yönlendirilmiş taktikler verir. Rakibin zayıf noktalarını da bulur. Türkiye'ye göre: KAP, Ticaret Sicili Gazetesi, Şikayetvar, iş ilanı siteleri, pazaryeri mağaza sayfaları, Wayback Machine. 'Bu rakip nasıl büyüdü', 'rakibin büyüme stratejisini çöz', 'rakip ne zaman ne yaptı', 'neyi kopyalayalım', 'rakibin hunisini çıkar', 'kategorimde herkes ne yapıyor', 'rakibi her ay izle', 'rakibin zayıf noktası ne', 'growth teardown', 'reverse engineer marketing', 'funnel hack' gibi isteklerde tetiklenir. Anlık rakip profili için pazarlama:rakip-profili, karşılaştırma sayfaları için pazarlama:karsilastirma-sayfalari."
+description: "Bir rakibin nasıl hızlı büyüdüğünü çözümleme: herkese açık veriden tarihli hamle günlüğü, huni, zayıf noktalar, kopyalanacaklar. 'Rakibim neden hızlı büyüyor', 'rakibin büyüme stratejisini çöz', 'rakibi her ay izle'."
 metadata:
   version: 1.0.4
   upstream_skill: reverse-engineer-marketing

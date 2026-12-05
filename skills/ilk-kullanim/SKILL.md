@@ -1,6 +1,6 @@
 ---
 name: ilk-kullanim
-description: "Yeni kullanıcının ilk kullanım deneyimi (onboarding) ve aktivasyon: kayıttan sonraki ilk oturumda ne olmalı, aha anı (ürünün işe yaradığının hissedildiği an) nasıl bulunur ve öne çekilir, değere ulaşma süresi, kurulum kontrol listesi, boş ekranlar, ürün turu, bildirim izninin ne zaman isteneceği, takılıp kalan kullanıcıyı geri kazanma. Türkiye'ye göre: hoş geldin formunda KVKK aydınlatması ile açık rızanın ayrı tutulması, ilk kullanım e-postasında bilgilendirme ve ticari ileti ayrımı, sen/siz hitabıyla Türkçe boş ekran, kontrol listesi ve hata metinleri. 'Kullanıcılar kayıt olup bir daha girmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük', 'kurulum adımlarını sadeleştir', 'boş ekran metni yaz', 'onboarding', 'activation', 'aha moment', 'time to value', 'empty state', 'onboarding checklist', 'product tour' gibi isteklerde tetiklenir. Kayıt formunun kendisi için pazarlama:kayit-akisi, ilk kullanım e-postaları için pazarlama:eposta-akislari."
+description: "Yeni kullanıcının ilk deneyimi (onboarding) ve aktivasyon: ilk oturum, kurulum listesi, boş ekranlar, bildirim izni. 'Kullanıcılar kayıt olup geri gelmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük'."
 metadata:
   version: 1.0.3
   upstream_skill: onboarding

@@ -72,7 +72,7 @@
     ]
   },
   {
-    "cumle": "Bu ürün açıklamasını sadeleştir ve düzelt: ...",
+    "cumle": "Bu ürün açıklamasını sadeleştir ve düzelt: \"Ürünümüz sadece şık değil, aynı zamanda son derece dayanıklı olup, günlük kullanımınızda size eşsiz bir konfor sunmakta ve her ortamda kendinizi özel hissetmenizi sağlamaktadır.\"",
     "beklenen": [
       "metin-duzeltme"
     ]

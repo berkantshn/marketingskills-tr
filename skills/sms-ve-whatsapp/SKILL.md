@@ -1,6 +1,6 @@
 ---
 name: sms-ve-whatsapp
-description: "SMS, MMS ve WhatsApp pazarlaması: terk edilen sepet, sipariş sonrası, geri kazanım (win-back) ve kampanya mesajları, WhatsApp şablonları ve 24 saatlik pencere, SMS mi e-posta mı, bu mesajı göndermek serbest mi. Türkiye'ye göre: ticari SMS'te İYS onayı, ret yolu ve MERSİS'li alt bilgi, bilgilendirme ile ticari ileti ayrımı, başlık (gönderici adı) onayı, Türkçe karakterin SMS'i pahalılaştırması (UCS-2, parça sayısı), Netgsm, İleti Merkezi, Verimor, Mutlucell gibi sağlayıcılar, WhatsApp'ın İYS karşısındaki belirsiz durumu, WhatsApp'tan satış ve WhatsApp'a tıklatan reklamlar. 'Kampanya SMS'i yaz', 'sepeti terk edene SMS', 'toplu SMS atmak istiyorum', 'SMS başlığı nasıl alınır', 'WhatsApp'tan kampanya gönderebilir miyim', 'WhatsApp Business API', 'WhatsApp şablonu reddedildi', 'İYS onayı olmadan SMS', 'SMS marketing', 'text message marketing', 'WhatsApp marketing' gibi isteklerde tetiklenir. E-posta için pazarlama:eposta-akislari, telefonla kayıt ve doğrulama kodu ekranı için pazarlama:kayit-akisi."
+description: "SMS ve WhatsApp pazarlaması: kampanya ve sepet mesajları, WhatsApp şablonları; İYS onayı, ret yolu, SMS başlığı, Türkçe karakter maliyeti. 'Müşterilere kampanya SMS'i atmak istiyorum', 'WhatsApp'tan kampanya gönderebilir miyim'."
 metadata:
   version: 1.0.3
   upstream_skill: sms

@@ -1,6 +1,6 @@
 ---
 name: musteri-arastirmasi
-description: "Müşteri araştırması yapma veya sonuçlarını sentezleme; müşteri alıntılarının, yorumların ve geri bildirimin gerçekte ne anlama geldiği, neyin güvenle söylenebileceği ve sırada ne sorulacağı: müşteri görüşmesi, anket, müşterinin sesi (VOC), persona, yapılacak iş (JTBD), PMF anketi, Şikayetvar, pazaryeri ve uygulama mağazası yorumları, Ekşi Sözlük, forumlar ve Reddit kazısı. Türkiye'ye göre: görüşme kaydı ve ankette KVKK aydınlatma ve rıza, Türkçe görüşme soruları, teşvik ve çekiliş sınırı, site kullanım koşullarına uyarak yorum toplama. 'Müşterilerim ne düşünüyor', 'müşteri görüşmesi soruları hazırla', 'anket hazırla', 'yorumları analiz et', 'Şikayetvar'da bizim hakkımızda ne diyorlar', 'persona oluştur', 'neden satın almıyorlar', 'müşteri dilini çıkar', 'voice of customer', 'customer interview', 'JTBD' gibi isteklerde tetiklenir. Araştırmadan metin için pazarlama:metin-yazarligi, sayfada uygulamak için pazarlama:donusum-optimizasyonu, sonuçları işletme bağlamına yazmak için pazarlama:urun-pazarlama."
+description: "Müşteri araştırması: görüşme ve anket soruları, yorum analizi (Şikayetvar, pazaryeri), persona, müşteri dili; KVKK. 'Müşterilerim neden aldı', 'müşteri görüşmesi soruları hazırla', 'yorumları analiz et'."
 metadata:
   version: 1.0.2
   upstream_skill: customer-research

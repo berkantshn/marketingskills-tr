@@ -1,6 +1,6 @@
 ---
 name: metin-yazarligi
-description: "Sayfa metnini yazma veya baştan yazma: ana sayfa, açılış sayfası (landing page), fiyat, özellik, ürün ve hakkımızda sayfası; hangi başlık, vaat ve mesajla açılacağına karar verme. Önce girdiyi teşhis eder (boş istek, sesi olan taslak, nokta düzeltme) ve yalnız gerekeni değiştirir. İddialar kanıtlanabilir olmalı; yazılmayan iddia için hangi kanıtın gerektiği söylenir. Türkiye'ye göre: sen/siz hitabı, Türkçe başlık ve değer önerisi örnekleri, 'en iyi', 'en ucuz', 'ücretsiz', indirim ve karşılaştırma iddialarında reklam mevzuatı, yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok). 'Ana sayfa metni yaz', 'şu başlığı düzelt', 'değer önerimiz ne olmalı', 'sayfamın metni çok yapay', 'buton metni öner', 'landing page metni', 'copywriting', 'headline', 'hero', 'CTA' gibi isteklerde tetiklenir. Düzeltme için pazarlama:metin-duzeltme, e-postalar için pazarlama:eposta-akislari, teklifin kendisi için pazarlama:teklif-tasarimi, sayfa yapısı için pazarlama:donusum-optimizasyonu."
+description: "Sayfa metni yazma: ana sayfa, açılış, ürün ve fiyat sayfası başlığı ve metni, buton; iddialarda reklam mevzuatı, sen/siz. 'Ana sayfam için satış odaklı metin yaz', 'başlık öner', 'sayfamın metni çok yapay'."
 metadata:
   version: 1.0.2
   upstream_skill: copywriting

@@ -1,6 +1,6 @@
 ---
 name: musteri-adayi-bulma
-description: "Giden satış (outbound) için müşteri adayı bulma ve nitelendirme (prospecting, lead listesi): ideal müşteri profilinden doğrulanmış, puanlanmış aday listesi; önce kimi hedeflemeli, hangi satın alma sinyaline öncelik vermeli, sorunu yaşayan alıcılar nerede. Zenginleştirme (enrichment), e-posta doğrulama, hesap araştırması; B2B, SaaS, yerel işletme ve ilk müşterileri talep sinyalleriyle bulma dalları. Türkiye için: Ticaret Sicili Gazetesi, KAP, oda ve dernek listeleri, fuar katılımcıları, Google Haritalar; KVKK (ölçülülük, aydınlatma, kaynak kaydı), kazıma ve e-posta tahmininde temkin, tacir/esnaf dayanağı. LinkedIn kazınmaz: kitle Sales Navigator'da tanımlanır, kişiler lisanslı veriden alınır. 'Müşteri listesi çıkar', 'lead listesi', 'hedef firma bul', 'B2B müşteri nasıl bulunur', 'kime satmalıyım', 'prospect list' gibi isteklerde tetiklenir. Erişim metni için pazarlama:soguk-eposta, rakip araştırması için pazarlama:rakip-profili."
+description: "Giden satış için müşteri adayı bulma ve liste çıkarma: hedef firma, satın alma sinyali, doğrulama; KVKK ve kaynak kaydı. 'Potansiyel müşterileri nerede bulurum', 'B2B müşteri listesi çıkar', 'kime satmalıyım'."
 metadata:
   version: 1.0.2
   upstream_skill: prospecting

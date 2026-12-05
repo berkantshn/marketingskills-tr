@@ -22,6 +22,9 @@ from pathlib import Path, PurePosixPath, PureWindowsPath
 from typing import Optional
 
 AD_REGEX = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+# Claude Code skill listesini bağlam penceresinin %1'i kadar bir bütçeyle gösterir; aşılınca
+# açıklamalar düşer. 55 skill'in hepsi görünsün diye açıklamalar kısa tutulur.
+ACIKLAMA_SINIRI = 250
 SURUM_REGEX = re.compile(r"^\d+\.\d+\.\d+$")
 YONLENDIRME_REGEX = re.compile(r"pazarlama:([a-z0-9-]+)")
 ATIF_ONEKLERI = ("> Uyarlandığı orijinal:", "> Türkiye'ye özel skill.")
@@ -175,9 +178,9 @@ def skill_denetle(klasor: Path, esleme_kaydi, gecerli_adlar) -> list:
 
     # description
     aciklama = fm.get("description")
-    if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= 1024):
+    if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= ACIKLAMA_SINIRI):
         uzunluk = len(aciklama) if isinstance(aciklama, str) else 0
-        bulgular.append(_hata(dosya, 1, f"description 1-1024 karakter olmalı (şu an {uzunluk})"))
+        bulgular.append(_hata(dosya, 1, f"description 1-{ACIKLAMA_SINIRI} karakter olmalı (şu an {uzunluk}; Claude Code skill listesi bütçesi)"))
 
     # ortak cevap biçimi bloğu
     if CEVAP_BICIMI_BLOGU not in metin:
