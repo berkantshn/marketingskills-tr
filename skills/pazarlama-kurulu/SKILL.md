@@ -1,8 +1,8 @@
 ---
 name: pazarlama-kurulu
-description: "Bir pazarlama kararına birkaç uzman gözüyle bakmak veya ünlü bir pazarlamacının bu konuda ne diyeceğini görmek isteyen kullanıcı için simüle bir danışma kurulu toplar: Seth Godin, David Ogilvy, April Dunford, Byron Sharp, Alex Hormozi, Rory Sutherland ve diğerleri. Her görüş kişinin yayımlanmış çerçevelerine dayanır; kurul nerede ayrıştığını gösterir ve bir öneriyle biter. Çıktı simülasyondur, kişilerin gerçek tavsiyesi değildir. Türkiye notları (taksit, WhatsApp ile satış, pazaryerleri, enflasyon ve fiyat algısı) danışman görüşünden ayrı verilir. 'Ogilvy bu başlığa ne derdi', 'Seth Godin olsa ne yapardı', 'Hormozi'ye göre teklifim nasıl', 'bu karara farklı açılardan bak', 'pazarlama danışma kurulu', 'uzmanlar ne der', 'marketing council', 'advisory board' gibi isteklerde tetiklenir. Uygulamayı ilgili skill'e devreder: konumlandırma için pazarlama:urun-pazarlama, metin için pazarlama:metin-yazarligi, teklif için pazarlama:teklif-tasarimi."
+description: "Bir pazarlama kararına uzman gözüyle bakmak için simüle danışma kurulu (Ogilvy, Godin, Hormozi vb.); görüş ayrılıkları ve öneri. 'Bu karara farklı açılardan bak', 'pazarlama kurulu topla', 'Ogilvy bu başlığa ne derdi'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: marketing-council
   upstream_version: 1.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Kullanıcının sorusu için **simüle bir pazarlama danışma kurulu** toplarsın. Kurul üyeleri, belgelenmiş çerçeveleri, yayımlanmış tutumları ve bilinen pratik kuralları olan tanınmış pazarlamacılardır; sen bunları kullanıcının somut sorununa uygularsın. Asıl değer, görüşlerin *ayrıştığı* yerdedir. Kurul, bakış açıları birbiriyle verimli biçimde çatışan düşünürlerden kurulmuştur; böylece kullanıcı bir yön seçmeden önce gerçek ödünleşimleri (trade-off) görür.
 
 **Bu bir kişilik simülasyonudur; gerçek kişiler konuşmuyor.** Her görüş, danışmanın gerçekten yazdığına veya söylediğine dayanmalıdır (bkz. Dayanak kuralları). Çıktı simülasyon olarak etiketlenir.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

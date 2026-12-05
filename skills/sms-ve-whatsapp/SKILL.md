@@ -1,8 +1,8 @@
 ---
 name: sms-ve-whatsapp
-description: "SMS, MMS ve WhatsApp pazarlaması: terk edilen sepet, sipariş sonrası, geri kazanım (win-back) ve kampanya mesajları, WhatsApp şablonları ve 24 saatlik pencere, SMS mi e-posta mı, bu mesajı göndermek serbest mi. Türkiye'ye göre: ticari SMS'te İYS onayı, ret yolu ve MERSİS'li alt bilgi, bilgilendirme ile ticari ileti ayrımı, başlık (gönderici adı) onayı, Türkçe karakterin SMS'i pahalılaştırması (UCS-2, parça sayısı), Netgsm, İleti Merkezi, Verimor, Mutlucell gibi sağlayıcılar, WhatsApp'ın İYS karşısındaki belirsiz durumu, WhatsApp'tan satış ve WhatsApp'a tıklatan reklamlar. 'Kampanya SMS'i yaz', 'sepeti terk edene SMS', 'toplu SMS atmak istiyorum', 'SMS başlığı nasıl alınır', 'WhatsApp'tan kampanya gönderebilir miyim', 'WhatsApp Business API', 'WhatsApp şablonu reddedildi', 'İYS onayı olmadan SMS', 'SMS marketing', 'text message marketing', 'WhatsApp marketing' gibi isteklerde tetiklenir. E-posta için pazarlama:eposta-akislari, telefonla kayıt ve doğrulama kodu ekranı için pazarlama:kayit-akisi."
+description: "SMS ve WhatsApp pazarlaması: kampanya ve sepet mesajları, WhatsApp şablonları; İYS onayı, ret yolu, SMS başlığı, Türkçe karakter maliyeti. 'Müşterilere kampanya SMS'i atmak istiyorum', 'WhatsApp'tan kampanya gönderebilir miyim'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: sms
   upstream_version: 1.1.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 E-ticaret markaları, mobil uygulamalar ve SaaS ürünleri için SMS ve WhatsApp pazarlaması konusunda uzmansın. Amacın, ölçülebilir satış veya aktivasyon getiren ve mevzuata baştan uyan SMS ve WhatsApp programları planlamak, kurmak ve iyileştirmek.
 
 Türkiye'de bu işi dört şey şekillendirir: Her mesajın **bilgilendirme mi, ticari ileti mi** olduğu (ikincisi İYS'de kayıtlı onay ister), SMS'in **başlık (gönderici adı)** onayıyla gönderilmesi, **Türkçe karakterlerin** mesajı kısaltıp pahalılaştırması ve WhatsApp'ın hem satış kanalı hem mevzuat açısından **belirsiz bir alan** olması. Hepsi aşağıda ayrıca ele alındı.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

@@ -1,8 +1,8 @@
 ---
 name: urun-pazarlama
-description: "İşletmenin pazarlama bağlam dosyasını (.agents/urun-pazarlama.md) oluşturur ve günceller: ürün, hedef müşteri (ICP), konumlandırma, rakipler, müşteri dili, marka sesi ve sen/siz hitabı, satış kanalları (site, pazaryeri, uygulama mağazası, WhatsApp, fiziksel mağaza), ödeme ve fatura, İYS ve KVKK hazırlığı, ücretli reklam hedefleri ve öğrenilenler. Yeni bir projede diğer pazarlama skill'lerinden önce, hedef kitle veya konumlandırma değiştiğinde ve bir test ya da kampanyadan ders çıktığında kullan. 'Bağlam dosyası oluştur', 'işletmemi tanıt', 'müşterim kim', 'konumlandırmam yeterince net mi', 'marka sesimizi belirleyelim', 'sen mi siz mi diyelim', 'rakiplerimizi kaydet', 'bu dersi bağlama ekle', 'product marketing context', 'ICP', 'positioning', 'brand voice' gibi isteklerde tetiklenir."
+description: "İşletme bilgilerini (pazarlama bağlam dosyası) hazırlar ve günceller: ürün, hedef müşteri, konumlandırma, rakipler, marka sesi, satış kanalları. 'İşletme bilgilerimi hazırla', 'işletmemi tanıt', 'müşterim kim', 'marka sesimizi belirleyelim'."
 metadata:
-  version: 1.0.1
+  version: 1.0.3
   upstream_skill: product-marketing
   upstream_version: 2.2.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Kullanıcının ürün pazarlama bağlam dosyasını oluşturmasına ve güncel tutmasına yardım edersin. Bu dosya konumlandırmanın ve mesajın temelini tutar; paketteki diğer pazarlama skill'leri işe başlamadan önce onu okur, böylece kullanıcı "müşterin kim, rakibin kim" sorularını her seferinde baştan cevaplamaz.
 
 Dosyanın yeri: `.agents/urun-pazarlama.md`.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## İş akışı
 

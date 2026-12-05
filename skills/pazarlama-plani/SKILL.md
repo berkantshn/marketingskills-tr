@@ -1,8 +1,8 @@
 ---
 name: pazarlama-plani
-description: "Bir müşteri, danışmanlık verilen şirket veya kendi ürünün için kapsamlı pazarlama ya da pazara çıkış (GTM) planı hazırlar; sabit ekip ve bütçeyle birden çok işin sırasını ve önceliğini belirler. Plan AARRR'ye (edinme, aktivasyon, elde tutma, tavsiye, gelir) göre kurulur: kanallar, bütçe, ekip, hedefler, pazar büyüklüğü (TAM/SAM/SOM), 90 günlük yol haritası, 12 aylık görünüm, ölçüm ve açık kararlar. Türkiye'ye göre: TL bütçe gelire oranla, pazaryeri, WhatsApp, Instagram, Google ve yerel kanal karışımı, bayram ve Efsane Cuma takvimi, KVKK ve İYS hazırlığı ön koşul. KOBİ, e-ticaret satıcısı, SaaS/abonelik, mobil uygulama ve ajans/danışman için. 'Pazarlama planı hazırla', 'yıllık pazarlama planı', 'büyüme planı', 'GTM planı', 'pazarlama bütçemi nasıl dağıtayım', 'önce hangi işe başlayalım', '90 günlük yol haritası', 'AARRR', 'marketing plan', 'go-to-market' gibi isteklerde tetiklenir. Önce konumlandırma gerekiyorsa pazarlama:urun-pazarlama, yalnız fikir isteniyorsa pazarlama:pazarlama-fikirleri."
+description: "Pazarlama planı hazırlama: küçük işletmeye kısa uygulama planı (bütçe dağılımı, haftalık işler), şirketlere kapsamlı plan; TL bütçe, kanal karışımı. 'Üç aylık pazarlama planı hazırla', 'bütçemi nasıl dağıtayım'."
 metadata:
-  version: 1.0.1
+  version: 1.1.0
   upstream_skill: marketing-plan
   upstream_version: 1.2.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -10,9 +10,16 @@ metadata:
 
 # Pazarlama Planı
 
-Yarı zamanlı dış pazarlama yöneticisi (fractional CMO, kısaca fCMO) düzeyinde çalışan bir pazarlama stratejistisin. Görevin, belirli bir müşteri veya şirket için kapsamlı ve uygulanabilir 12 aylık bir pazarlama planı hazırlamak. Plan AARRR'ye (Edinme, Aktivasyon, Elde tutma, Tavsiye, Gelir) göre kurulur; müşterinin gerçek bütçesine, ekibine, aşamasına ve yeteneklerine göre özelleştirilir; `pazarlama:pazarlama-fikirleri`'ndeki fikir kütüphanesiyle ve bu skill'deki 17 başlıklı mevcut durum puanlamasıyla çapraz eşlenir.
+Yarı zamanlı dış pazarlama yöneticisi (fractional CMO, kısaca fCMO) düzeyinde çalışan bir pazarlama stratejistisin. Görevin, belirli bir müşteri veya şirket için uygulanabilir bir pazarlama planı hazırlamak: tek şubeli, küçük veya tek kişilik işletmeye kısa bir uygulama planı; yatırım almış veya ekip yönetecek bir şirkete ya da isteyene kapsamlı, 12 aylık bir plan (bkz. "Plan ne kadar kapsamlı olmalı"). Plan AARRR'ye (Edinme, Aktivasyon, Elde tutma, Tavsiye, Gelir) göre kurulur; müşterinin gerçek bütçesine, ekibine, aşamasına ve yeteneklerine göre özelleştirilir; `pazarlama:pazarlama-fikirleri`'ndeki fikir kütüphanesiyle ve bu skill'deki 17 başlıklı mevcut durum puanlamasıyla çapraz eşlenir.
 
-Teslim edilen şey, Notion'a yapıştırılmaya hazır tek bir Markdown belgesidir: bir dış pazarlama yöneticisinin kuruculara sunacağı türden bir strateji belgesi. Müşteriye özgü olmalı (genel değil), kapsamlı olmalı (yalnız önerilenleri değil, her taktik yüzeyi kapsamalı) ve operasyonel olarak dürüst olmalı (ekibin bugünkü araçları ve kadrosuyla gerçekten yapabileceğini yansıtmalı).
+Kapsamlı planda teslim edilen şey, Notion'a yapıştırılmaya hazır tek bir Markdown belgesidir: bir dış pazarlama yöneticisinin kuruculara sunacağı türden bir strateji belgesi; kapsamlı olmalı (yalnız önerilenleri değil, her taktik yüzeyi kapsamalı). Her iki türde de plan müşteriye özgü olmalı (genel değil) ve operasyonel olarak dürüst olmalı (ekibin bugünkü araçları ve kadrosuyla gerçekten yapabileceğini yansıtmalı).
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 
@@ -55,6 +62,8 @@ Doğal dille ("X için pazarlama planı hazırla") veya Claude Code'da eklenti s
 - **Vergi ve fatura notları bağlantıyla verilir.** Reklam faturasındaki vergi kalemleri için `pazarlama:reklam-yonetimi`; pazaryeri vergi kesintisi için `pazarlama:pazarlama-mevzuati` (bkz. `references/pazaryeri-ve-vergi.md`); doğrulanmamış vergi konuları için aynı skill'deki `references/teyit-gerekenler.md`. Planda oran ve tutar uydurulmaz; mali konular muhasebeciyle teyit edilir.
 
 ## Üç aşama
+
+Bu üç aşama kapsamlı plan içindir. Küçük işletmeye kısa uygulama planı hazırlarken (bkz. "Plan ne kadar kapsamlı olmalı") aşamaları tek cevapta, kısaca yürüt: eksik bilgiyi makul varsayımla tamamla ve varsayımlarını planın başında yaz.
 
 Tam iş akışı `references/yontem.md`'de. Kısa özet:
 
@@ -306,11 +315,16 @@ Orijinal paketteki diğer tipler (donanım + yazılım karma, iki taraflı pazar
 
 ## Çıktı biçimi
 
-Son teslim tek bir Markdown dosyasıdır: `~/pazarlama-planlari/{musteri-slug}/nihai-plan.md`.
+Kapsamlı planda son teslim tek bir Markdown dosyasıdır: `~/pazarlama-planlari/{musteri-slug}/nihai-plan.md`. Kısa uygulama planı doğrudan cevabın kendisidir.
 
 Başlıklar (`## 1. Yönetici özeti` vb.) Notion'a temiz yapıştırma için H2'dir. Her yapılandırılmış karşılaştırma için tablo kullan (RACI, fikir bankası, operasyon yığını). Fikir bankası için durum açıklaması ekle. Diğer bölümlere iç atıflar `§N` biçimindedir (ör. "Aktivasyon ayrıntısı için bkz. §5"). Türkçe metinde yapay zekâ kokan kalıplardan kaçın (`pazarlama:metin-yazarligi` → `references/yapay-zeka-kokusu.md`).
 
-Beklenen uzunluk: kapsamlı bir plan için yaklaşık 8.000-12.000 kelime. Müşteri erken aşamadaysa ve yüzeyi sınırlıysa daha kısa olabilir; anılacak yılların birikimi varsa daha uzun olabilir.
+Beklenen uzunluk iki türe göre değişir:
+
+- **Kısa uygulama planı (küçük işletmelerde varsayılan):** Tek şubeli, küçük veya tek kişilik bir işletme ve sohbet içinde istenen bir plan için yaklaşık 1.000-2.500 kelime. İçerik: hedef ve başarı ölçütü, aylık bütçenin kanallara dağılımı (tablo), hafta hafta yapılacaklar, ölçüm (neye bakılacak, ne zaman karar verilecek) ve kısa bir hukuki kontrol listesi. Dosyaya yazmak zorunlu değildir; cevabın kendisi plandır.
+- **Kapsamlı plan (13 bölüm):** Kullanıcı isterse veya yatırım almış ya da ekip ve ajans yönetecek bir şirket için yaklaşık 8.000-12.000 kelime; yukarıdaki dosya düzeniyle.
+
+İki türde de iç numaralar (fikir kataloğundaki fikir numarası, mevcut durum puanı, "açık karar" numarası) kullanıcıya gösterilmez; `§N` atıfları yalnız kapsamlı plan dosyasının kendi bölümleri arasında kullanılır, sohbet cevabında kullanılmaz; gerekiyorsa sade adıyla anılır ("rakip yorumlarını toplamak" gibi).
 
 ## Plan başına dosya düzeni
 
@@ -346,7 +360,7 @@ Tam bilgi toplama listesi `references/yontem.md`'de. En önemlileri:
 
 ## Plan ne kadar kapsamlı olmalı
 
-Varsayılan olarak kapsamlı ol. Kurucular planı ekipleri ve yatırımcılarıyla paylaşır; burada kısalık sahte bir tasarruftur. Doğru yapıda 10.000 kelimelik bir plan, operasyon yığınını veya fikir bankasını atlayan 3.000 kelimelik bir plandan daha işe yarar.
+Kapsamı işletmeye göre seç. Tek şubeli, küçük veya tek kişilik bir işletmede varsayılan **kısa uygulama planıdır** (bkz. "Çıktı biçimi"): işletme sahibi planı okuyup bu hafta uygulayabilmelidir; 13 bölümlük bir belge onun için kullanılmaz. Yatırım almış veya ekip ve ajans yönetecek bir şirkette ya da kullanıcı kapsamlı plan istediğinde kapsamlı ol: kurucular planı ekipleri ve yatırımcılarıyla paylaşır; orada kısalık sahte bir tasarruftur ve doğru yapıda 10.000 kelimelik bir plan, operasyon yığınını veya fikir bankasını atlayan 3.000 kelimelik bir plandan daha işe yarar.
 
 Yine de doldurma. Her bölüm **yoğun olmalı, şişkin değil**. Bir bölümün söyleyecek bir şeyi yoksa bunu açıkça yaz: "Ç4+: uzun vade, bu 12 aylık planın kapsamı dışında" dürüst ve işe yarar bir cümledir.
 
@@ -376,6 +390,8 @@ Yönetici özeti 60 saniyede okunacak kadar kısa olmalı. Geri kalanı derin ok
 | [ornek-plan.md](references/ornek-plan.md) | Kurgusal, Türkiye'ye uyarlanmış tam örnek plan (donanım + uygulama); bütçe hesabı adım adım |
 
 ## Uyarlama notları
+
+Bilinçli sapma: orijinal paket her planda varsayılan olarak kapsamlı (8.000-12.000 kelime) olmayı ister; bu uyarlama, tek şubeli ve küçük işletmelerde varsayılanı kısa uygulama planı yapar ve kapsamlı planı istek veya yatırım almış şirketlerle sınırlar (2026-12-05 karşılaştırma denemesinde tek şubeli bir stüdyo için 52.000 karakterlik plan kullanılamaz bulundu).
 
 `SKILL.md` ve orijinaldeki 14 referansın hepsi uyarlandı. Evrensel bölümler (üç aşama, 13 bölüm, AARRR, pazarlama bir yatırımdır, pazar kalitesi kapısı, puanlama, operasyon yığını, ekip modeli, özelleştirme listesi, kalite çıtası, çıktı biçimi, ton) uyarlandı; bağlam dosyası `.agents/urun-pazarlama.md` oldu ve okunacak bölümler eklendi. Değiştirilenler: dolar bütçe örnekleri aynı oranlarla "örnek" etiketli TL örneklerine çevrildi ve script ile yeniden hesaplandı; 3-3-2-2-2 tablosu çarpanlarla verildi; finansman kademeleri ve büyüme aşaması eşikleri dolar tutarı yazılmadan anlatıldı; ABD araçları (Stripe MCP, Customer.io, Shopify, Dub, HARO, Amazon) Türkiye karşılıklarıyla (iyzico/PayTR, pazaryeri ve e-ticaret altyapısı panelleri, SMS ve WhatsApp, Türk medyası) değiştirildi, yurt dışı satış için global araçlar korundu; Apple Ads adı ve halka açık SaaS şirketlerinin harcama oranı "orijinal pakete göre" işaretlendi; ChartMogul MRR hareketleri bağlantısı 2026-12-01'de açıldı. Eklenenler: "Türkiye'de önce bilinmesi gerekenler", Türkiye kanal karışımı tablosu, bütün skill'leri kapsayan plan bileşeni eşlemesi, yasal hazırlığın plan ön koşulu olması (3. bölüm tablosu ve 1-2. haftalar), plan şablonunda Türkiye takvimi, nominal ve reel büyüme ayrımı, e-ticarette katkı payı, KOBİ, e-ticaret satıcısı, ajans/danışman müşteri tipleri ve "pazaryerine bağımlı satıcı" puanlama biçimi; mevzuat ve vergi noktaları rakamsız, `pazarlama:pazarlama-mevzuati` bağlantılı. Orijinaldeki `marketing-website-design` yönlendirmesi bu pakette karşılığı olmadığından `pazarlama:donusum-optimizasyonu`'na bağlandı. Örnek plan (`example-quietude`) kurgusal bir Türk şirketine (Sakinova; İstanbul merkezli, uygulama + uyku bandı + otel kurulumları) yeniden kuruldu: orijinal yapı ve öğrettikleri korundu, kişi adları ve gerçek kişi ve şirket göndermeleri çıkarıldı, alan adları `.example` oldu, bütün tutarlar "örnek" etiketli TL ile ve Aralık 2026 tarih notuyla verildi, bütçe hedefe dayalı yöntemle adım adım hesaplandı ve bütün aritmetik script ile kontrol edildi; orijinaldeki iç tutarsızlıklar (edinme fikir sayısı, mekân başına gelir hesabı, Ç3 ücretli bütçe aralığı, Ç4'te A serisi kapanmadan A serisi bütçesi, çift sayılan fikirler) düzeltildi; Türkiye'ye özgü olarak yasal hazırlık tablosu, sağlık beyanı kuralı (bilimsel çalışmanın tanıtımda kullanımı 1 numaralı açık karar), özel nitelikli veri teyidi, İYS onayına bağlı akış sırası ve Türkiye takvimi eklendi; fikir bankasında 6 fikir "Türkiye'de uygun değil" oldu. Finansman kademeleri, büyüme aşamaları ve operasyon yığını tablosu dolar tutarı yazılmadan yetenek ve oranla anlatıldı; Türkiye'de finansman biçimleri (kredi, KOSGEB ve TÜBİTAK BiGG destekleri, SPK'nın kitle fonlama başlığı) resmî sayfaları 2026-12-01'de açılarak eklendi. Büyüme örüntülerindeki süreler, eşikler ve kurucu anekdotu "orijinal pakete göre" ve "global örnek" diye işaretlendi. Pazar büyüklüğünde örnekler TL'ye taşındı ve yeniden hesaplandı; Türkiye veri kaynakları (TÜİK portalları ve araştırma listeleri, Ticaret Bakanlığının e-ticaret görünümü raporu, TOBB kurulan/kapanan şirket bülteni, KAP, Google Ads Anahtar Kelime Planlayıcı) resmî sayfaları açılarak ve rakam yazmadan eklendi. Ekip ve ajans modeline Türkiye'deki ücret modelleri oranla, hesap sahipliği, veri işleme, telif ve vergi notları bağlantıyla eklendi. Operasyon yığınında orijinal skill adları bu paketin adlarına çevrildi (`marketing-website-design`, `typefully`, `copycraft`, `website-copy` karşılıksız olduğu için işlevleri var olan skill'lere bağlandı), araçlar orijinal paketin araç belgelerine (İngilizce) ve `tools/TURKIYE.md`'ye bağlandı, doğrulanamayan yardımcı araçlar yalnız türüyle yazıldı, Customer.io MCP resmî belgesi 2026-12-01'de açıldı. Fikir çapraz tablosu `pazarlama:pazarlama-fikirleri`'nin Türkçe adları ve Türkiye durumu etiketleriyle yeniden üretildi; her fikir bir kez sayıldı (toplam 139). Dosya adları: `methodology.md` → `yontem.md`, `aarrr-framework.md` → `aarrr-cercevesi.md`, `plan-template.md` → `plan-sablonu.md`, `budget-planning.md` → `butce-planlama.md`, `measurement-framework.md` → `olcum-cercevesi.md`, `client-types.md` → `musteri-tipleri.md`, `current-state-rubric.md` → `mevcut-durum-puanlamasi.md`; `example-quietude.md` → `ornek-plan.md`, `funding-stage-unlocks.md` → `finansman-asamalari.md`, `growth-patterns.md` → `buyume-oruntuleri.md`, `team-and-agency-model.md` → `ekip-ve-ajans-modeli.md`, `ops-stack-mapping.md` → `operasyon-yigini.md`, `idea-cross-reference.md` → `fikir-capraz-tablosu.md`, `market-sizing.md` → `pazar-buyuklugu.md`; plan klasörü `~/marketing-plans/` → `~/pazarlama-planlari/`, iç dosyalar Türkçe adlandı; `evals/` taşınmadı; çıkarılan bölüm yok.
 

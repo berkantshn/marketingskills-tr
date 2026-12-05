@@ -1,8 +1,8 @@
 ---
 name: donusum-takibi
-description: "Dönüşüm takibini kurma, denetleme veya düzeltme: Google Ads, Meta, GA4, LinkedIn, TikTok ve Microsoft'a dönüşüm gönderimi; GTM, pikseller, Conversions API (CAPI), Gelişmiş Dönüşümler (Enhanced Conversions), çevrimdışı dönüşüm aktarımı, sunucu tarafı GTM. 'Google Ads dönüşüm göstermiyor', 'Meta satın almayı iki kez sayıyor', 'GA4 ile Google Ads tutmuyor', 'form gönderimini reklam dönüşümü yap', 'CAPI kur', 'sunucu tarafına geçelim mi', 'dönüşümler eksik veya çift' gibi isteklerde tetiklenir. Türkiye'ye göre: satın alma yalnız PayTR veya iyzico ödeme bildirimi geldikten sonra sayılır, 3D Secure dönüşü ve teşekkür sayfası tuzakları, transaction_id ve event_id ile çift sayımı önleme, KVKK çerez onayı ve Consent Mode, TRY. Onaylanmış başarıda tetikle, düğme tıklamasında değil; test dönüşümünün ulaştığını doğrula; değiştirmeden önce teşhis et. Ölçüm planı ve olay adları için pazarlama:analitik, atıf için pazarlama:atif-modeli, teklif ve kampanyalar için pazarlama:reklam-yonetimi."
+description: "Reklam dönüşüm takibi: Google Ads, Meta piksel ve CAPI, GA4, GTM; PayTR/iyzico ve 3D Secure dönüşü, çift sayım. 'Meta reklamından gelen satışları ölç', 'Google Ads dönüşüm göstermiyor', 'CAPI kur'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: conversion-tracking
   upstream_version: 1.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -15,6 +15,13 @@ metadata:
 Burada her şeyin üstünde duran bir kural var. Güvenle bir test dönüşümü tetiklenebiliyorsa, birinin gerçekten ulaştığı gösterilmeden iş bitmiş sayılmaz. Tetiklenemiyorsa neyin doğrulanmadığını açıkça söyle; her şeyin çalıştığını ima etme.
 
 Bu skill dönüşümün bir hedefe (reklam platformu veya GA4) ulaşmasını ve ulaştığının kanıtlanmasını kapsar. Ölçüm planı, olay adlandırma, UTM'ler, GA4 mülk kurulumu ve genel GTM ustalığı `pazarlama:analitik` skill'indedir; bu skill onları tekrarlamaz ve olay adlarında onunla tutarlı kalır.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

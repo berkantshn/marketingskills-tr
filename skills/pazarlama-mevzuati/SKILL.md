@@ -1,8 +1,8 @@
 ---
 name: pazarlama-mevzuati
-description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi), pazaryeri vergi kesintisi, telif ve marka (FSEK, SMK), düzenlenmiş sektör reklamları (bahis, kripto, finans, sağlık, alkol, avukat). 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı', 'bu müziği kullanabilir miyim', 'kripto reklamı yapılır mı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
+description: "Türkiye'de pazarlama hukuku: KVKK ve çerez, İYS/ticari ileti, tüketici ve abonelik, Reklam Kurulu, indirim, çekiliş izni, telif, sektör reklamları. 'Bu yasal mı', 'çekiliş için izin lazım mı', 'yorum yazana indirim verebilir miyim'."
 metadata:
-  version: 1.4.0
+  version: 1.5.3
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -14,11 +14,18 @@ Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandı
 
 > Bu bilgiler hukuki tavsiye değildir; uygulamadan önce bir hukukçuya veya mali müşavire danış.
 
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
+
 ## Uyulması zorunlu kurallar
 
 1. **Uydurma.** Kanun adı, madde numarası, süre, oran veya ceza tutarı yalnız `references/` dosyalarında kaynağı ve doğrulama tarihiyle yazılı olduğu kadar söylenir. Orada olmayan bir şeyi hafızadan "kesin" diye verme.
 2. **Emin değilsen söyle.** Soru referanslarda yoksa veya `references/teyit-gerekenler.md` içinde ise, kullanıcıya açıkça "bu konu doğrulanmadı / yoruma açık" de; nereden teyit edileceğini (resmî adres, hukukçu, mali müşavir) yaz. Güvenli yol varsa (ör. "onay al", "izin başvurusu yap") onu öner.
-3. **Her mevzuat cümlesine kaynak ekle.** Biçim: kısa özet + `Kaynak: <kanun/yönetmelik adı, madde>` + `Doğrulama: <tarih>`. Tarihi referans dosyasındaki "Doğrulama" satırından al, kendin tarih üretme.
+3. **Kaynaksız mevzuat bilgisi verme; kaynakları sonda topla.** Her mevzuat bilgisinin kaynağını (kanun veya yönetmelik adı, madde) referans dosyasındaki `Kaynak:` satırından al ve cevabın sonundaki **Kaynaklar** listesine yaz; paragrafların altına tek tek `Kaynak:` ve `Doğrulama:` satırı koyma. Doğrulama tarihini listenin altında tek satırda ver ("Bilgiler <en eski> - <en yeni> tarihleri arasında resmî metinden kontrol edildi."); tarihi referans dosyasındaki "Doğrulama" satırlarından al, kendin tarih üretme. Kullanıcı madde madde ayrıntılı bir hukuki not isterse her maddenin altına kaynak yazabilirsin.
 4. **Hukuki tavsiye notu.** Cevabın sonunda, yukarıdaki notu bir kez tekrarla.
 5. **Tarih kontrolü.** Doğrulama tarihi bugünden altı aydan eskiyse, kullanıcıya mevzuatın değişmiş olabileceğini ve resmî metne (mevzuat.gov.tr) bakması gerektiğini hatırlat. Türk mevzuatı sık değişir; ör. indirim öncesi fiyat dönemi 2025-2026'da 30 günden 10 güne indi.
 6. **Yabancı kuralları Türkiye'ye taşıma.** Orijinal İngilizce paketteki ABD kuralları (CAN-SPAM, TCPA, FTC, CCPA) Türkiye'de geçerli değildir; karşılıkları aşağıdaki tablodadır. <!-- abd-bilincli -->
@@ -74,10 +81,12 @@ Ayrıntı ve kaynak her zaman ilgili referans dosyasındadır; cevap verirken or
 Bir mevzuat sorusuna cevap verirken:
 
 1. **Kısa cevap** (1-2 cümle): yapılabilir / koşullu / yapılamaz / doğrulanmadı.
-2. **Koşullar ve ayrıntı**: madde madde, her maddenin altında `Kaynak:` ve `Doğrulama:` satırı.
-3. **Güvenli uygulama önerisi**: ne yapılırsa risk azalır (ör. onay kutusu, izin başvurusu, etiket).
-4. **Teyit edilecekler**: `references/teyit-gerekenler.md` içindeki ilgili maddeler ve kime sorulacağı.
-5. Hukuki tavsiye notu.
+2. **Ne yapmalı**: kullanıcının işini bitiren somut adımlar, metin veya kurgu (ör. onay kutusu metni, başvuru takvimi, reklam etiketi). Soru hukukun yanında uygulama da istiyorsa (çerez bandı kodu, kampanya metni, ölçüm kurulumu) yalnız hukukta kalma: ilgili skill'i de (ör. `analitik`, `donusum-takibi`, `metin-yazarligi`, `reklam-kreatifi`) açıp uygulanabilir çıktıyı ver.
+   "X'i kullanabilir miyim / yapabilir miyim" sorusunun cevabı "hayır" veya "koşullu" ise somut, yasal alternatifleri adlarıyla ve nasıl kullanılacaklarıyla ver (ör. müzikte platformların ticari müzik kütüphaneleri, lisanslı müzik servisleri, hak sahibinden veya meslek birliğinden izin, sipariş beste); referans dosyasında geçenleri kullan.
+3. **Koşullar**: yalnız soruyla ilgili olanlar, kısa maddeler hâlinde.
+4. **Netleşmeyen noktalar**: `references/teyit-gerekenler.md`'de açık duran konular varsa kullanıcıya dosya veya madde numarası vermeden, sade bir cümleyle ve kime sorulacağıyla söyle.
+5. **Kaynaklar**: kanun veya yönetmelik adı ve madde, tek liste; altında tek satır doğrulama tarihi aralığı.
+6. Hukuki tavsiye notu.
 
 ## Diğer skill'ler bu skill'e nasıl bağlanır
 
@@ -91,7 +100,7 @@ Madde numarası, süre, tutar veya doğrulama tarihi diğer skill'lere yazılmaz
 
 > İndirim reklamındaki "önceki fiyat", mevzuatta belirlenen dönem içinde aynı kanalda uygulanan en düşük fiyata göre belirlenir. Ayrıntı: `pazarlama:pazarlama-mevzuati` (bkz. `references/indirim-ve-fiyat.md`). Hukuki tavsiye değildir.
 
-Kullanıcıya cevap verirken Claude, kaynağı (kanun veya yönetmelik adı, madde) ve doğrulama tarihini ilgili referans dosyasındaki `Kaynak:` ve `Doğrulama:` satırlarından alıp aktarır; bunları kendisi üretmez.
+Kullanıcıya cevap verirken Claude, kaynağı (kanun veya yönetmelik adı, madde) ve doğrulama tarihini ilgili referans dosyasındaki `Kaynak:` ve `Doğrulama:` satırlarından alıp cevabın sonundaki Kaynaklar listesinde aktarır; bunları kendisi üretmez.
 
 Kullanıcının projesinde `.agents/urun-pazarlama.md` (yoksa `.agents/product-marketing.md`) varsa önce onu oku: işletmenin e-ticaret, abonelik/SaaS veya mobil uygulama olması hangi referansın öne çıkacağını belirler. Pazaryeri ürün kartı ve marj hesabı için `pazarlama:pazaryeri-listeleme`, SMS ve WhatsApp akışları için `pazarlama:sms-ve-whatsapp` kullanılır.
 

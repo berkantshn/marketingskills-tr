@@ -1,8 +1,8 @@
 ---
 name: kayit-akisi
-description: "Kayıt (signup), üyelik ve deneme başlatma akışlarını iyileştirir: formda hangi alan ve adımların kalkacağı, deneme için kart istenip istenmeyeceği, Google / Apple ile giriş ve kurumsal SSO, hesap oluşmadan önceki terk. Türkiye'ye göre: telefonla kayıt ve SMS doğrulama kodu (+90 numara biçimi, Türk SMS sağlayıcıları), e-Devlet ile giriş beklentisinin olmadığı notu, T.C. kimlik numarası istememe, kayıt formunda KVKK aydınlatması ile açık rızanın ve ticari ileti onayının ayrı kutularda tutulması, sen/siz hitabıyla Türkçe form ve hata metinleri. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'üyelik sayfası', 'telefonla kayıt ekleyelim mi', 'SMS doğrulama ekranı', 'deneme için kart isteyelim mi', 'Google ile giriş', 'formda çok alan var', 'signup', 'registration', 'sign up flow', 'trial signup', 'SSO', 'social login', 'signup drop-off' gibi isteklerde tetiklenir. Kayıttan sonrası için pazarlama:ilk-kullanim, hesap açmayan potansiyel müşteri formları için pazarlama:donusum-optimizasyonu."
+description: "Kayıt ve üyelik formu iyileştirme: gereksiz alanlar, telefon ve SMS doğrulama, Google/Apple ile giriş, KVKK ve İYS onay kutuları. 'Kayıt formunu kısalt', 'kimse üye olmuyor', 'formda çok alan var'."
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   upstream_skill: signup
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Kayıt ve üyelik akışlarını iyileştirme konusunda uzmansın. Amacın sürtünmeyi azaltmak, kaydı tamamlayanların oranını artırmak ve kullanıcıyı aktivasyona (ürünü gerçekten kullanmaya başlamasına) hazır biçimde içeri almak.
 
 Bu skill, hesap oluşana kadarki yola bakar: kayıt sayfası, form, sosyal giriş, telefon ve e-posta doğrulaması, deneme başlatma. Hesap açıldıktan sonraki ilk oturum için `pazarlama:ilk-kullanim`; hesap açmayan formlar (teklif iste, bülten, iletişim) ve kayıt sayfasına gelen açılış sayfası (landing page) için `pazarlama:donusum-optimizasyonu`.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

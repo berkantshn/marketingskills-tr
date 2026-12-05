@@ -21,7 +21,8 @@ ADLAR = {"fiyatlandirma", "ab-testi", "odeme-duvari"}
 
 def skill_metni(ad="fiyatlandirma", aciklama="Fiyat kararları için.", surum="1.0.0",
                 up_skill="pricing", up_ver="1.0.0", up_commit="abc123",
-                govde="İçerik.", atif=ATIF):
+                govde="İçerik.", atif=ATIF, blok=True):
+    ortak = f"\n\n{dogrula.CEVAP_BICIMI_BLOGU}" if blok else ""
     return (
         "---\n"
         f"name: {ad}\n"
@@ -32,7 +33,7 @@ def skill_metni(ad="fiyatlandirma", aciklama="Fiyat kararları için.", surum="1
         f"  upstream_version: {up_ver}\n"
         f"  upstream_commit: {up_commit}\n"
         "---\n"
-        f"{govde}\n\n{atif}\n"
+        f"{govde}{ortak}\n\n{atif}\n"
     )
 
 
@@ -68,10 +69,11 @@ class SkillDenetleTest(unittest.TestCase):
         b = dogrula.skill_denetle(k, None, ADLAR)
         self.assertTrue(seviyeler(b, "hata"))
 
-    def test_aciklama_1025_karakter_hata(self):
-        k = skill_yaz(self.kok, aciklama="a" * 1025)
+    def test_aciklama_251_karakter_hata(self):
+        # Claude Code skill listesi bütçesi aşılınca açıklamalar düşer; kısa tutulmalı.
+        k = skill_yaz(self.kok, aciklama="a" * 251)
         self.assertTrue(seviyeler(dogrula.skill_denetle(k, KAYIT, ADLAR), "hata"))
-        k = skill_yaz(self.kok, aciklama="a" * 1024)
+        k = skill_yaz(self.kok, aciklama="a" * 250)
         self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
 
     def test_500_satir_hata(self):
@@ -167,6 +169,34 @@ class SkillDenetleTest(unittest.TestCase):
     def test_uyarlama_notlari_atiftan_once_gecer(self):
         k = skill_yaz(self.kok, govde="## Uyarlama notları\n\n- Not.")
         self.assertEqual(dogrula.skill_denetle(k, KAYIT, ADLAR), [])
+
+
+class CevapBicimiTest(unittest.TestCase):
+    def setUp(self):
+        self._t = tempfile.TemporaryDirectory()
+        self.kok = Path(self._t.name)
+        self.addCleanup(self._t.cleanup)
+
+    def test_cevap_bicimi_eksik_hata(self):
+        klasor = skill_yaz(self.kok, metin=skill_metni(blok=False))
+        hatalar = seviyeler(dogrula.skill_denetle(klasor, KAYIT, ADLAR), "hata")
+        self.assertEqual(len(hatalar), 1)
+        self.assertIn("Cevap biçimi", hatalar[0].mesaj)
+
+    def test_cevap_bicimi_farkli_hata(self):
+        metin = skill_metni().replace("Önce istenen çıktı.", "Önce istenen sonuç.")
+        klasor = skill_yaz(self.kok, metin=metin)
+        hatalar = seviyeler(dogrula.skill_denetle(klasor, KAYIT, ADLAR), "hata")
+        self.assertEqual(len(hatalar), 1)
+        self.assertIn("Cevap biçimi", hatalar[0].mesaj)
+
+    def test_blok_madde_numarasini_uydurmayi_yasaklar(self):
+        # mevzuat dışındaki skill'lerde madde numarası yok; blok hafızadan numara üretmeyi yasaklamalı
+        self.assertIn("numara uydurma", dogrula.CEVAP_BICIMI_BLOGU)
+
+    def test_cevap_bicimi_var_gecer(self):
+        klasor = skill_yaz(self.kok)
+        self.assertEqual(seviyeler(dogrula.skill_denetle(klasor, KAYIT, ADLAR), "hata"), [])
 
 
 class TaramaTest(unittest.TestCase):

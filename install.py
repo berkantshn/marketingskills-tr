@@ -153,6 +153,36 @@ def proje_dogrula(yol: Path, ev: Path, kendi: Path | None = None) -> str | None:
     return None
 
 
+def _ayar_oku(ayar_dosyasi: Path) -> dict:
+    """Ayar dosyasını okur; yoksa boş sözlük. Bozuk JSON ise ValueError (dosyaya dokunmaz)."""
+    if not ayar_dosyasi.exists():
+        return {}
+    try:
+        veri = json.loads(ayar_dosyasi.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, UnicodeDecodeError) as hata:
+        raise ValueError(f"{ayar_dosyasi} geçerli JSON değil: {hata}") from hata
+    if not isinstance(veri, dict):
+        raise ValueError(f"{ayar_dosyasi} beklenen biçimde değil (nesne değil)")
+    return veri
+
+
+def ayarlara_skill_butcesi_yaz(ayar_dosyasi: Path, oran: float = 0.03) -> str:
+    """Projenin ayar dosyasına skill listesi bütçesini (skillListingBudgetFraction) yazar.
+
+    Claude Code skill listesini bağlam penceresinin %1'i kadar bir bütçeyle gösterir; 55
+    skill'lik bu pakette bütçe aşılınca bazı skill'ler açıklamasız kalır ve açılmaz. Daha
+    yüksek bir değer zaten varsa dokunmaz. Dönüş: "eklendi" / "zaten-var".
+    """
+    veri = _ayar_oku(ayar_dosyasi)
+    mevcut = veri.get("skillListingBudgetFraction")
+    if isinstance(mevcut, (int, float)) and mevcut >= oran:
+        return "zaten-var"
+    veri["skillListingBudgetFraction"] = oran
+    ayar_dosyasi.parent.mkdir(parents=True, exist_ok=True)
+    ayar_dosyasi.write_text(json.dumps(veri, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return "eklendi"
+
+
 def ayarlara_guncelleme_yaz(ayar_dosyasi: Path) -> str:
     """Projenin ayar dosyasına katalog kaydını autoUpdate: true ile yazar.
 
@@ -160,15 +190,7 @@ def ayarlara_guncelleme_yaz(ayar_dosyasi: Path) -> str:
     ValueError atar ve dosyaya dokunmaz. Kayıt zaten varsa (örn. claude yazmışsa)
     kaynak bilgisi korunur, yalnız autoUpdate açılır.
     """
-    if ayar_dosyasi.exists():
-        try:
-            veri = json.loads(ayar_dosyasi.read_text(encoding="utf-8"))
-        except (json.JSONDecodeError, UnicodeDecodeError) as hata:
-            raise ValueError(f"{ayar_dosyasi} geçerli JSON değil: {hata}") from hata
-        if not isinstance(veri, dict):
-            raise ValueError(f"{ayar_dosyasi} beklenen biçimde değil (nesne değil)")
-    else:
-        veri = {}
+    veri = _ayar_oku(ayar_dosyasi)
     kayitlar = veri.get("extraKnownMarketplaces")
     if kayitlar is None:
         kayitlar = veri["extraKnownMarketplaces"] = {}
@@ -344,6 +366,13 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     print("Otomatik güncelleme ayarı eklendi." if durum == "eklendi"
           else "Otomatik güncelleme ayarı zaten var.")
+    try:
+        butce = ayarlara_skill_butcesi_yaz(proje / ".claude" / "settings.json")
+    except ValueError as hata:
+        print(f"HATA: skill listesi bütçesi yazılamadı, dosyaya dokunulmadı: {hata}")
+        return 1
+    print("Skill listesi bütçesi bu proje için yükseltildi (skillListingBudgetFraction)."
+          if butce == "eklendi" else "Skill listesi bütçesi zaten yeterli.")
 
     # Yedek yol (spec 5b): Claude Code'un belgesi autoUpdate'i yalnız yönetilen ayar ve
     # /plugin ekranındaki kullanıcı anahtarı olarak tanımlıyor; proje dosyasındaki değerin

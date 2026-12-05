@@ -22,6 +22,9 @@ from pathlib import Path, PurePosixPath, PureWindowsPath
 from typing import Optional
 
 AD_REGEX = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+# Claude Code skill listesini bağlam penceresinin %1'i kadar bir bütçeyle gösterir; aşılınca
+# açıklamalar düşer. 55 skill'in hepsi görünsün diye açıklamalar kısa tutulur.
+ACIKLAMA_SINIRI = 250
 SURUM_REGEX = re.compile(r"^\d+\.\d+\.\d+$")
 YONLENDIRME_REGEX = re.compile(r"pazarlama:([a-z0-9-]+)")
 ATIF_ONEKLERI = ("> Uyarlandığı orijinal:", "> Türkiye'ye özel skill.")
@@ -68,6 +71,16 @@ YILLIK_ISARET_REGEX = re.compile(r"<!--\s*yillik:\s*(\d{4})\s*-->")
 YILLIK_ADAY_REGEX = re.compile(r"<!--\s*y[iıIİ]l+[iıIİ]?k?\w*\s*:?[^>]*-->", re.IGNORECASE)
 DOGRULAMA_REGEX = re.compile(r"Doğrulama:\s*(\d{4}-\d{2}-\d{2})")
 ESKI_DOGRULAMA_GUN = 365
+
+# Bütün skill'lerde birebir bulunması gereken cevap biçimi bloğu (eklemek ve güncellemek için:
+# python scripts/cevap_bicimi_ekle.py). Metni değiştirirsen betiği yeniden çalıştır.
+CEVAP_BICIMI_BASLIGI = "## Cevap biçimi (bütün skill'lerde ortak)"
+CEVAP_BICIMI_BLOGU = CEVAP_BICIMI_BASLIGI + """
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de."""
 
 DESEN_DOSYASI = Path("yerel") / "kisisel-desenler.txt"
 ATLANAN_KLASORLER = {".git", "yerel", ".superpowers"}
@@ -165,9 +178,14 @@ def skill_denetle(klasor: Path, esleme_kaydi, gecerli_adlar) -> list:
 
     # description
     aciklama = fm.get("description")
-    if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= 1024):
+    if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= ACIKLAMA_SINIRI):
         uzunluk = len(aciklama) if isinstance(aciklama, str) else 0
-        bulgular.append(_hata(dosya, 1, f"description 1-1024 karakter olmalı (şu an {uzunluk})"))
+        bulgular.append(_hata(dosya, 1, f"description 1-{ACIKLAMA_SINIRI} karakter olmalı (şu an {uzunluk}; Claude Code skill listesi bütçesi)"))
+
+    # ortak cevap biçimi bloğu
+    if CEVAP_BICIMI_BLOGU not in metin:
+        bulgular.append(_hata(dosya, None, "ortak 'Cevap biçimi' bloğu eksik veya farklı "
+                                          "(düzeltmek için: python scripts/cevap_bicimi_ekle.py)"))
 
     # satır sayısı
     satir_sayisi = len(metin.splitlines())

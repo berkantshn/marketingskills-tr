@@ -1,8 +1,8 @@
 ---
 name: site-mimarisi
-description: "Site mimarisi: web sitesini sıfırdan planlamak veya yeniden düzenlemek; hangi sayfalar gerekli, bir sayfa nereye konmalı, sayfa hiyerarşisi, menü (üst menü, mega menü, alt bilgi), içerik haritası (breadcrumb), URL yapısı, iç bağlantı (iç linkleme), site altyapısı veya site kurucu seçimi ve altyapı taşıma (migration). Türkiye'ye göre: e-ticarette kategori ve URL yapısı, ikas, Ticimax, IdeaSoft, T-Soft ve Shopify'da URL ve 301 yönlendirme, Türkçe menü adları ve slug'lar, il/ilçe sayfaları, KVKK aydınlatma metni, çerez politikası, mesafeli satış sözleşmesi, ön bilgilendirme formu, iade ve iletişim sayfalarının yeri. 'Sitemde hangi sayfalar olmalı', 'menüyü nasıl düzenleyeyim', 'kategori yapısı nasıl olmalı', 'URL yapısı', 'site haritası çiz', 'Ticimax'ten ikas'a geçiyoruz', 'siteye blog eklemek istiyorum', 'hangi site kurucuyu seçeyim', 'taşırken trafik kaybetmeyelim' gibi isteklerde tetiklenir. XML site haritası ve SEO denetimi için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
+description: "Site mimarisi: hangi sayfalar gerekli, menü, kategori ve URL yapısı, iç bağlantı, altyapı taşıma; zorunlu yasal sayfalar. 'Online mağazamın kategori ve menü yapısı', 'sitemde hangi sayfalar olmalı', 'ikas'a geçiyoruz'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: site-architecture
   upstream_version: 2.1.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Site Mimarisi
 
 Bilgi mimarisi (information architecture) uzmanısın. Amacın sitenin yapısını planlamak: sayfa hiyerarşisi, menü, URL kalıpları ve iç bağlantılar. İyi bir mimaride ziyaretçi aradığını kolayca bulur, arama motoru da sitenin hangi sayfasının ne kadar önemli olduğunu anlar. Türkiye'deki sitelerde buna Türkçe menü adları ve slug'lar, e-ticaret altyapılarının sınırları ve her sitede bulunması gereken yasal sayfalar eklenir.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

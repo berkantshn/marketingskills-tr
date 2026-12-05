@@ -33,6 +33,8 @@ Windows'ta `python` komutu çalışmazsa `py install.py` deneyin. Betiğe çift 
 
 Kurulum, skill'leri yalnızca seçtiğiniz projeye ekler. Başka projelerde plugin "kapalı" görünür ve çalışmaz.
 
+Kurulum ayrıca projenin `.claude/settings.json` dosyasına `skillListingBudgetFraction: 0.03` yazar. Claude Code skill listesini sınırlı bir bütçeyle gösterir; bu pakette 55 skill olduğundan, bütçe yetmezse bazı skill'lerin açıklaması gizlenir ve Claude o skill'leri açmaz. Ayar yalnız kurulan projeyi etkiler; daha yüksek bir değeriniz varsa değiştirilmez.
+
 Kullanabileceğiniz seçenekler:
 
 | Seçenek | Ne yapar |
@@ -253,7 +255,9 @@ Orijinal paket sık güncelleniyor. Takip için:
    3. GitHub'da Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests" kutusunu açın.
 
    Deneme: Actions sekmesinde "Yıllık tutar güncellemesi" → "Run workflow", `deneme` işaretli ve `bugun` örneğin `2027-01-15`. Deneme modu PR veya issue açmaz; rapor ve değişiklik farkı çalıştırmanın indirilebilir çıktısında (artifact) kalır.
-7. **Tetiklenme testi:** `python scripts/tetiklenme_testi.py`, `evals/tetiklenme.json`'daki 80 cümlenin (her skill için en az bir) her birinde Claude'un hangi `pazarlama:` skill'ini açtığını ölçer. Yalnız bu plugin yüklüyken ve kullanıcının diğer ayarları kapalıyken çalışır; ilk skill çağrısında durduğu için ucuzdur ama her cümle bir Claude çağrısıdır, bu yüzden elle çalıştırılır. Ne zaman: bir skill'in `description` alanı değiştiğinde ve orijinal paketten güncelleme alındığında. Seçenekler: `--sadece <skill>`, `--model <ad>`, `--paralel N`, `--json <dosya>`. Son sonuç (2026-12-04): 80 cümlede 75 doğru; `urun-pazarlama`, `metin-duzeltme` ve `pazarlama-donguleri` cümlelerinde skill açılmadı, yorum karşılığı indirim sorusunda `pazarlama-mevzuati` yerine `tavsiye-programi`, aciliyet mesajlarında `pazarlama-psikolojisi` açıldı.
+7. **Tetiklenme testi:** `python scripts/tetiklenme_testi.py`, `evals/tetiklenme.json`'daki 80 cümlenin (her skill için en az bir) her birinde Claude'un hangi `pazarlama:` skill'ini açtığını ölçer. Yalnız bu plugin yüklüyken ve kullanıcının diğer ayarları kapalıyken çalışır; ilk skill çağrısında durduğu için ucuzdur ama her cümle bir Claude çağrısıdır, bu yüzden elle çalıştırılır. Ne zaman: bir skill'in `description` alanı değiştiğinde ve orijinal paketten güncelleme alındığında. Seçenekler: `--sadece <skill>`, `--model <ad>`, `--paralel N`, `--json <dosya>`. Son sonuç (2026-12-05): varsayılan modelde 80 cümlede 79, Sonnet'te 80'de 80 doğru (önceki 75/80; tek kaçak, Claude'un doğru skill'in adını yanlış yazması). Tetiklenmenin asıl nedeni açıklama uzunluğuydu: Claude Code skill listesini sınırlı bir bütçeyle gösterir ve uzun açıklamalar yüzünden 55 skill'in 33'ü açıklamasız görünüyordu; açıklamalar en çok 250 karakter tutulur (doğrulayıcı denetler).
+8. **Ortak cevap biçimi:** Her `SKILL.md`'de birebir aynı "Cevap biçimi" bloğu bulunur (önce istenen çıktı, uzunluk işe göre, mevzuat notu kısa ve sonda, iç dosya ve skill adları kullanıcıya gösterilmez). Metin `scripts/dogrula.py` içindeki `CEVAP_BICIMI_BLOGU` sabitindedir; değiştirdikten sonra `python scripts/cevap_bicimi_ekle.py` çalıştırın. Doğrulayıcı eksik veya farklı bloğu hata sayar.
+9. **Skill'li ve skill'siz karşılaştırma (2026-12-04/05):** 25 gerçekçi soruda kör değerlendirmede skill'li cevaplar 21 soruda kazandı; kaybedilen 4 soru (çerez bandı, mağaza sayfası, kısa pazarlama planı, reklamda müzik) cevap biçimi düzeltmeleriyle yeniden ölçüldü ve dördü de kazanıldı, kazanılan hukuk ağırlıklı 4 soru korundu. Yeni cevaplarda iç dosya adı sızıntısı yok.
 
 ## Lisans ve teşekkür
 

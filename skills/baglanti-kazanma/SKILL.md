@@ -1,8 +1,8 @@
 ---
 name: baglanti-kazanma
-description: "Bağlantı kazanma (link building): sıralamayı ve yapay zekâ cevaplarında kaynak gösterilmeyi artıran geri bağlantılar (backlink) ve anılmalar, bir taktiğin güvenli olup olmadığı, ücretli yerleşim satın almak. Bağlantı açığı (link gap), bağlantısız anılmaları geri kazanma, kırık bağlantılar, konuk yazı (guest post), 'en iyi X' listeleri. Ücretli bağlantıda Google'ın kuralını ve riski bir kez söyler, kararı kullanıcıya bırakır. Türkiye'ye göre: Türk haber siteleri ve sektör yayınları, oda ve dernekler, üniversite ve belediyelerle etik iş birlikleri, yerel rehberler, haber sitelerinde tanıtım yazısı ve sponsorlu içerik, Türkçe erişim e-postaları. 'Backlink nasıl alırım', 'sitemize link lazım', 'tanıtım yazısı almalı mıyım', 'haber sitesinden link satın almak', 'bu backlink paketi güvenli mi', 'rakiplere link veren siteler', 'link building' gibi isteklerde tetiklenir. Denetim için pazarlama:seo-denetimi, yapay zekâ kaynakları için pazarlama:yapay-zeka-seo, basın için pazarlama:halkla-iliskiler."
+description: "Bağlantı kazanma (backlink): Türk haber siteleri, sektör yayınları ve iş birlikleriyle güvenli bağlantı, ücretli bağlantı riski. 'Backlink nasıl alırım', 'tanıtım yazısı almalı mıyım', 'bu link paketi güvenli mi'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: link-building
   upstream_version: 1.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -18,6 +18,13 @@ Her yerleşim iki sonuca göre değerlendirilir:
 - **Yapay zekâ kaynakları:** Bu sayfa, yapay zekâ motorlarının kategorideki sorulara cevap verirken kaynak gösterdiği bir sayfa mı? Oradaki bir anılma bağlantısız da işe yarar, çünkü kısa listeler üçüncü taraf sayfaların söylediklerinden kurulur.
 
 Türkiye'de işin yerel bir boyutu var: Türkçe haber siteleri ve sektör yayınları, oda ve dernekler, üniversite ve belediyelerle kurulan gerçek ilişkiler ve haber sitelerinde yaygın olarak satılan "tanıtım yazısı" pazarı. Sonuncusu hem Google'ın bağlantı kuralına hem örtülü reklam kuralına dokunur.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

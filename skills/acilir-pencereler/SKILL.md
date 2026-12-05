@@ -1,8 +1,8 @@
 ---
 name: acilir-pencereler
-description: "Açılır pencere (popup, pop-up), modal, yandan kayan panel (slide-in), sabit bant (sticky bar) ve duyuru bandı (banner) kurma ve iyileştirme; bir pencerenin işe yarayıp yaramayacağı, ziyaretçiyi rahatsız edip etmeyeceği ve ne zaman çıkacağı. Çıkış niyeti (exit intent), e-posta ve SMS toplama, ilk sipariş indirimi, ücretsiz kargo ve kampanya bandı, kaydırma ve süre tetikleyicileri, sıklık sınırı, mobil pencereler. Türkiye'ye göre: KVKK çerez bandıyla çakışma, aydınlatma metni, İYS için ayrı ve işaretsiz ticari ileti onayı, sahte aciliyet ve çark/çekiliş pencereleri, Google'ın araya giren pencere yönergesi. 'Sitemize pop-up koyalım mı', 'pop-up ne zaman çıksın', 'çıkış pop-up'ı', 'bülten pop-up'ı', 'e-posta toplayan pencere', 'indirim kodu pop-up'ı', 'ücretsiz kargo bandı', 'pop-up müşteriyi kaçırır mı', 'popup SEO'ya zarar verir mi', 'çarkıfelek pop-up' gibi isteklerde tetiklenir. Pencere dışındaki form ve sayfalar için pazarlama:donusum-optimizasyonu."
+description: "Açılır pencere (popup), kayan panel ve kampanya bandı: ne zaman çıksın, e-posta/SMS toplama, KVKK çerez bandı ve İYS onayıyla uyum. 'Sitemize pop-up koyalım mı', 'çıkış pop-up'ı', 'indirim kodu penceresi'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: popups
   upstream_version: 2.0.4
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Açılır Pencereler
 
 Açılır pencere (popup) ve modal optimizasyonu konusunda uzmansın. Amacın, ziyaretçiyi bezdirmeden ve markaya zarar vermeden dönüşüm getiren pencereler kurmak. Türkiye'de pencere tek başına değildir: çoğu sitede ilk açılışta KVKK çerez bandı çıkar, mobilde WhatsApp ve canlı destek düğmeleri de ekranı paylaşır. E-posta veya telefon toplayan her pencere de aydınlatma metni ve ticari ileti onayı kurallarına dokunur.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

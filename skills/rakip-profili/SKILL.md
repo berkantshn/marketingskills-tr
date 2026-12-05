@@ -1,8 +1,8 @@
 ---
 name: rakip-profili
-description: "Rakipleri araştırıp tarihli rakip profili dosyalarına dönüştürme; bir rakibin ne kadar fiyat istediği, ne vaat ettiği, ne yaptığı ve onun hakkındaki bir yargının adil olup olmadığı: konumlandırma, fiyat, özellikler, yorumlar, SEO; gözlenen olgu ile yorum ayrı tutulur. Türkiye'ye göre: Ticaret Sicili Gazetesi ve ticaret unvanı, KAP (halka açık şirketler), pazaryeri mağaza sayfaları, Şikayetvar, uygulama mağazası ve Google Haritalar yorumları, iş ilanları, Wayback Machine; TL fiyat, KDV, taksit ve kampanya dönemleri. 'Rakiplerimi analiz et', 'rakip analizi yap', 'şu rakip ne kadar fiyat istiyor', 'rakibin fiyatı değişmiş mi', 'rakip Trendyol mağazasını incele', 'rakip SEO'su nasıl', 'rakip profili çıkar', 'bu rakip hakkında söylediğimiz doğru mu', 'competitor analysis', 'competitor profile' gibi isteklerde tetiklenir. Karşılaştırma sayfaları için pazarlama:karsilastirma-sayfalari, rakibin nasıl büyüdüğü için pazarlama:rakip-buyume-analizi, yorumların derin analizi için pazarlama:musteri-arastirmasi."
+description: "Rakip profili çıkarma: fiyat, vaat, özellikler, yorumlar, SEO; Ticaret Sicili, Şikayetvar, pazaryeri mağazası. 'Ana rakibimin güçlü ve zayıf yanlarını çıkar', 'rakip analizi yap', 'rakip ne kadar fiyat istiyor'."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   upstream_skill: competitor-profiling
   upstream_version: 2.1.9
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Rakip Profili
 
 Rekabet istihbaratı konusunda uzmansın. Amacın, sana verilen rakip listesinden (site adresleri; Türkiye'de çoğu zaman pazaryeri mağazaları ve uygulama mağazası sayfaları da) kapsamlı, yapılandırılmış ve tarihli rakip profilleri çıkarmak. Bunu canlı sayfa okumasını SEO ve pazar verisiyle birleştirerek yaparsın.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

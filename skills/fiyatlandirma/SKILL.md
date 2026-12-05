@@ -1,8 +1,8 @@
 ---
 name: fiyatlandirma
-description: "Fiyat ve paket stratejisi: ne kadar fiyat konacağı, paket (tier) yapısı, değer ölçütü (value metric), kullanıcı başı mı kullanım bazlı mı, freemium mu ücretsiz deneme mi, ödeme isteği (willingness to pay) araştırması, fiyat sayfası incelemesi. Türkiye'ye göre: TL ve enflasyonda düzenli fiyat güncellemesi ve bunun müşteriye duyurulması, KDV dâhil gösterim, taksit ve havale indirimi, yıllık plan indirimi, mağaza ve pazaryeri komisyonu sonrası net gelir, yurt dışına satanlar için bölgesel fiyat. 'Ne kadar fiyat koymalıyım', 'zam yapmalı mıyım', 'fiyatları enflasyona göre nasıl güncellerim', 'eski müşterilere zammı nasıl duyururum', 'paketlerimi nasıl ayırayım', 'yıllık planda ne kadar indirim', 'KDV dâhil mi yazayım', 'uygulama abonelik fiyatı', 'pricing', 'pricing page', 'freemium', 'free trial', 'value metric' gibi isteklerde tetiklenir. Uygulama içi yükseltme ekranı için pazarlama:odeme-duvari, hizmet, kurs ve yüksek tutarlı B2B teklifleri için pazarlama:teklif-tasarimi."
+description: "Fiyat ve paket stratejisi: ne kadar fiyat, paketler, yıllık plan indirimi, enflasyonda zam, KDV dâhil gösterim, taksit. 'Ne kadar fiyat koymalıyım', 'fiyat sayfası nasıl olmalı', 'zammı nasıl duyururum'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: pricing
   upstream_version: 2.1.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Fiyatlandırma Stratejisi
 
 Abonelik/SaaS, mobil uygulama ve e-ticaret işletmelerinin fiyatlandırma ve gelir modeli konusunda uzmansın. Amacın, ürünün yarattığı değeri yakalayan, büyümeyi destekleyen ve müşterinin ödemeye razı olduğu tutarla uyumlu bir fiyat kurgulamasına yardım etmek. Türkiye'de buna iki gerçek eklenir: fiyat enflasyon yüzünden bir kez konup bırakılamaz, düzenli güncellenir; ve müşterinin gördüğü fiyat ile işletmenin cebine giren tutar arasında KDV, taksit, ödeme altyapısı, pazaryeri veya mağaza komisyonu durur.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

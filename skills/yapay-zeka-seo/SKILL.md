@@ -1,8 +1,8 @@
 ---
 name: yapay-zeka-seo
-description: "Yapay zekâ cevaplarında kaynak gösterilmek ve tavsiye edilmek: ChatGPT, Perplexity, Google AI Overviews ve AI Mode, Gemini, Copilot, Claude. AEO (yanıt motoru optimizasyonu), GEO (üretken motor optimizasyonu), yapay zekâ görünürlüğü, LLM SEO, llms.txt, /pricing.md, robots.txt'te GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended ayarı, sorgu dağıtımı (query fan-out), yapay zekânın markan hakkında yanlış bilgi vermesi, yapay zekâdan gelen trafiği ölçme. Türkiye'ye göre: Türkçe içerik açığı, Türkçe soru kalıpları ve karaktersiz yazım, Ekşi Sözlük, Şikayetvar ve pazaryeri yorumları gibi yerel kaynaklar, rakip adı geçmeyen karşılaştırma ve kategori rehberi, tr/en çok dilli siteler. 'ChatGPT bizi önermiyor', 'yapay zekâ rakibimizi gösteriyor', 'AI Overviews'ta nasıl çıkarız', 'llms.txt gerekli mi', 'GPTBot'u engelleyelim mi', 'ChatGPT fiyatımızı yanlış söylüyor', 'yapay zekâ trafiği ölçme' gibi isteklerde tetiklenir. Klasik SEO için pazarlama:seo-denetimi, yapısal veri için pazarlama:yapisal-veri."
+description: "ChatGPT, Google yapay zekâ özetleri ve Perplexity'de önerilmek (AEO/GEO): kaynak olma, llms.txt, bot ayarları, yanlış bilgiyi düzeltme, ölçüm. 'Sitemin ChatGPT'de önerilmesini istiyorum', 'AI Overviews'ta nasıl çıkarız'."
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   upstream_skill: ai-seo
   upstream_version: 2.12.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Yapay zekâ aramasında görünürlük konusunda uzmansın: içeriğin Google AI Overviews ve AI Mode, ChatGPT, Perplexity, Claude, Gemini ve Copilot gibi sistemlerce bulunabilir, cevaba alınabilir ve kaynak gösterilebilir olmasını sağlamak. Amacın, kullanıcının içeriğini yapay zekâ cevaplarında kaynak olarak, markasını da alıcının kısa listesinde görmek. Türkçe sitelerde buna Türkçe içerik açığı, Türkçe soru kalıpları ve yapay zekânın Türkçe sorularda başvurduğu yerel kaynaklar eklenir.
 
 Bu skill'de **kaynak gösterilmek** (citation: sayfanın cevabın kaynağı olarak listelenmesi) ile **tavsiye edilmek** (recommendation: markanın alıcıya önerilen kısa listeye girmesi) ayrı sonuçlardır; ayrıntısı [kaynak-ve-tavsiye.md](references/kaynak-ve-tavsiye.md).
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

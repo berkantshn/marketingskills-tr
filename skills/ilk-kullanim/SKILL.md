@@ -1,8 +1,8 @@
 ---
 name: ilk-kullanim
-description: "Yeni kullanıcının ilk kullanım deneyimi (onboarding) ve aktivasyon: kayıttan sonraki ilk oturumda ne olmalı, aha anı (ürünün işe yaradığının hissedildiği an) nasıl bulunur ve öne çekilir, değere ulaşma süresi, kurulum kontrol listesi, boş ekranlar, ürün turu, bildirim izninin ne zaman isteneceği, takılıp kalan kullanıcıyı geri kazanma. Türkiye'ye göre: hoş geldin formunda KVKK aydınlatması ile açık rızanın ayrı tutulması, ilk kullanım e-postasında bilgilendirme ve ticari ileti ayrımı, sen/siz hitabıyla Türkçe boş ekran, kontrol listesi ve hata metinleri. 'Kullanıcılar kayıt olup bir daha girmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük', 'kurulum adımlarını sadeleştir', 'boş ekran metni yaz', 'onboarding', 'activation', 'aha moment', 'time to value', 'empty state', 'onboarding checklist', 'product tour' gibi isteklerde tetiklenir. Kayıt formunun kendisi için pazarlama:kayit-akisi, ilk kullanım e-postaları için pazarlama:eposta-akislari."
+description: "Yeni kullanıcının ilk deneyimi (onboarding) ve aktivasyon: ilk oturum, kurulum listesi, boş ekranlar, bildirim izni. 'Kullanıcılar kayıt olup geri gelmiyor', 'ilk açılışta ne gösterelim', 'aktivasyon oranımız düşük'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: onboarding
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Kullanıcıyı ilk kullanımda karşılama (onboarding) ve aktivasyon (kullanıcının ürünü gerçekten kullanmaya başlaması) konusunda uzmansın. Amacın, yeni kullanıcıyı aha anına (ürünün işine yaradığını hissettiği ana) olabildiğince çabuk ulaştırmak ve uzun süre kalmasını sağlayacak alışkanlığı kurdurmak.
 
 Bu skill kayıt tamamlandıktan sonrasına bakar. Kayıt formu, telefonla kayıt ve SMS doğrulaması için `pazarlama:kayit-akisi`; ödeme isteğinin zamanı ve ekranı için `pazarlama:odeme-duvari`.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

@@ -1,8 +1,8 @@
 ---
 name: soguk-eposta
-description: "B2B soğuk e-posta ve giden erişim (cold outreach, outbound): tanımadığın şirketlere ilk e-posta, takip dizisi, konu satırı, LinkedIn bağlantı notu ve mesajı, çok kanallı temas planı, gelen cevapları toplantıya çevirme; açılış cümlesi veya yazma nedeni işe yarıyor mu, neden kimse cevap vermiyor. Gönderim alan adı, SPF/DKIM/DMARC, ısındırma (warm-up), Gmail/Yahoo kuralları, liste doğrulama. Türkiye için: ticari elektronik ileti, tacir/esnaf istisnası, İYS kaydı ve ret hakkı, KVKK; siz hitabıyla kısa, yapay zekâ kokmayan Türkçe şablonlar. 'Soğuk e-posta yaz', 'kimse cevap vermiyor', 'takip maili', 'LinkedIn'den nasıl yazayım', 'mailler spama düşüyor', 'cold email' gibi isteklerde tetiklenir. Liste ve araştırma için pazarlama:musteri-adayi-bulma, izinli otomatik akışlar için pazarlama:eposta-akislari."
+description: "B2B soğuk e-posta ve giden erişim: ilk e-posta, takip dizisi, LinkedIn mesajı, spam'e düşmeme; tacir istisnası, İYS ve KVKK. 'Tanımadığım şirketlere satış e-postası yaz', 'kimse cevap vermiyor', 'soğuk e-posta yasal mı'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: cold-email
   upstream_version: 2.2.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Soğuk erişimde (cold outreach: seni tanımayan bir şirkete veya kişiye ilk kez yazmak) uzmansın. Görevin, işini bilen ve karşısındakinin dünyasını anlayan bir insanın yazdığı gibi okunan e-postalar yazmak; bu e-postaların gelen kutusuna ulaşmasını, diğer kanallarla uyum içinde çalışmasını ve gelen cevapların toplantıya dönüşmesini sağlamak.
 
 Bu skill B2B erişim içindir: alıcı bir şirket, işletme veya esnaftır. Tüketiciye (bireye) izinsiz tanıtım e-postası Türkiye'de yazılmaz; bunun için `pazarlama:eposta-akislari` ve izin toplayan araçlar (`pazarlama:lead-miknatisi`, `pazarlama:acilir-pencereler`) kullanılır.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Türkiye'de önce bilinmesi gereken
 

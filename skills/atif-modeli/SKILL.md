@@ -1,8 +1,8 @@
 ---
 name: atif-modeli
-description: "Hangi pazarlama çalışmasının satış ve gelir getirdiğini bulma (attribution): atıf modelleri, kendini fazla sahiplenen reklam platformları, MMM, artımsallık (incrementality) ve kontrol grubu testleri, beyana dayalı atıf, hangi rakama güvenileceği. 'Bu kanal gerçekten işe yarıyor mu', 'Meta 40 diyor GA4 60 diyor hangisi doğru', 'reklamı kapatsam satış düşer mi', 'podcast veya etkileyiciye nasıl kredi veririm', 'satışların çoğu doğrudan görünüyor' gibi isteklerde tetiklenir. Türkiye'ye göre: WhatsApp, telefon, fiziksel mağaza ve pazaryeri (Trendyol, Hepsiburada) satışlarına kupon, kaynak kodu ve 'bizi nereden duydunuz' ile kredi verme, karanlık sosyal (WhatsApp paylaşımları), KVKK çerez onayının veri kaybı ve Consent Mode modellemesi, KOBİ bütçesiyle MMM ve bölge testinin sınırları, enflasyonlu ciro. İzleme ve UTM için pazarlama:analitik, piksel, CAPI ve çevrimdışı aktarım için pazarlama:donusum-takibi, deneyler için pazarlama:ab-testi."
+description: "Satışın hangi kanaldan geldiğini bulma (atıf): platformlar neden çelişiyor, artımsallık testi, WhatsApp ve mağaza satışına kredi verme. 'Bu kanal gerçekten işe yarıyor mu', 'Meta ile GA4 tutmuyor', 'satışlar nereden geliyor'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: attribution
   upstream_version: 1.1.10
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -20,6 +20,13 @@ Bu skill'in iki ayağı var. Dalmadan önce kullanıcının hangisine ihtiyacı 
 - **(B) Kendi atfını kur (birinci taraf):** siteyi veya uygulamayı kontrol ettiğinde atfı **kendin** ölçüp birleştirmek. Bu kurulum yoludur. Kullanıcı "bunu kendim izlemek istiyorum" diyorsa veya sahibi olmadığı bir alanda (randevu aracı, barındırılan ödeme sayfası) gerçekleşen bir dönüşümle uğraşıyorsa kullan.
 
 İsteklerin çoğu (A) ile başlar. (B)'ye yalnız kullanıcı yüzeyi kontrol ediyor ve kurmak istiyorsa geç.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

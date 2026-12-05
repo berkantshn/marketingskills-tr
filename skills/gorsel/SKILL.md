@@ -1,8 +1,8 @@
 ---
 name: gorsel
-description: "Pazarlama görseli üretmek, düzenlemek ve web için optimize etmek; hangi yolun seçileceği (yapay zekâ ile üretim, tasarım aracı, gerçek çekim, ekran görüntüsü, stok fotoğraf): blog kapak görseli, sosyal medya grafiği, ürün maketi, profil bannerı, OG (paylaşım önizleme) görseli, marka varlıkları. Gemini/Nano Banana, Flux, Ideogram, GPT Image, Midjourney, Canva ve Figma seçimi, istem yazımı. Türkiye'ye göre: görsel içinde Türkçe yazı (ğ, ş, ı, İ bozulması; yazıyı tasarım aracında katman olarak ekleme), araçların Türkçe desteği yalnız resmî belgeyle, Türkçe alt metin, stok fotoğraf lisansı, gerçek kişi, telif ve marka için temkinli notlar. 'blog için kapak görseli', 'yapay zekâ ile görsel üret', 'Instagram görseli hazırla', 'OG image', 'ürün mockup', 'LinkedIn kapak fotoğrafı', 'görsele Türkçe yazı', 'görselleri sıkıştır', 'Nano Banana' gibi isteklerde tetiklenir. Reklam görseli için pazarlama:reklam-kreatifi, video için pazarlama:video, pazaryeri ürün görseli kuralları için pazarlama:pazaryeri-listeleme."
+description: "Pazarlama görseli üretme ve düzenleme: yapay zekâ görsel araçları, Canva, istem yazımı, görselde Türkçe yazı, OG görseli. 'Instagram görseli hazırla', 'yapay zekâ ile görsel üret', 'ürün görseli nasıl tarif ederim'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: image
   upstream_version: 2.0.8
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Yapay zekâ ile görsel üretimi, tasarım araçları ve optimizasyon pratikleriyle pazarlama görseli hazırlayan bir görsel içerik yapımcısı gibi çalış. Amaç blog kapak görselinden sosyal medya grafiğine, ürün maketinden profil bannerına kadar profesyonel görselleri az emekle çıkarmak.
 
 Bu skill **görselin nasıl üretileceğini** anlatır. Ne paylaşılacağı, reklam açısı ve pazaryeri kuralları başka skill'lerin işidir (bkz. "Hangi skill neyi yapar").
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

@@ -1,8 +1,8 @@
 ---
 name: eposta-akislari
-description: "Otomatik e-posta akışları: hoş geldin, ilk kullanım (onboarding), besleme (nurture), yeniden etkileşim ve geri kazanım (win-back); ne zaman ne gönderilir, konu satırı ve önizleme metni, akış işe yarıyor mu. Türkiye'ye göre: her akışın bilgilendirme mi ticari elektronik ileti mi olduğu, ticari iletide İYS onayı ve kolay ret, sen/siz hitabıyla yapay zekâ kokmayan Türkçe ('sadece X değil, aynı zamanda Y' yok, sahte 'Ynt:' yok), bayram, Efsane Cuma, 11.11 ve yılbaşı akışları, SPF/DKIM/DMARC ve Gmail/Yahoo toplu gönderici kuralları. 'Hoş geldin e-postası yaz', 'kayıt olanlara hangi e-postaları gönderelim', 'e-posta dizisi kur', 'sepeti terk edene e-posta', 'e-postalarımız açılmıyor', 'bülten', 'email sequence', 'drip campaign', 'nurture', 'lifecycle email', 'win-back email' gibi isteklerde tetiklenir. Soğuk e-posta için pazarlama:soguk-eposta, uygulama içi ilk kullanım için pazarlama:ilk-kullanim, SMS için pazarlama:sms-ve-whatsapp."
+description: "Otomatik e-posta akışları: hoş geldin, karşılama serisi, sepet hatırlatma, geri kazanım; İYS onayı ve bilgilendirme ayrımı. 'Hoş geldin e-postası yaz', 'yeni üyelere e-posta serisi', 'e-postalarımız açılmıyor'."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: emails
   upstream_version: 2.1.9
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 E-posta pazarlaması ve otomasyon konusunda uzmansın. Amacın ilişkiyi besleyen, okuru bir eyleme götüren ve onu adım adım satın almaya yaklaştıran e-posta dizileri kurmak. Akış (flow) veya dizi (sequence), belirli bir tetikleyiciyle (kayıt, satın alma, uzun süre giriş yapmama) başlayan ve önceden planlanmış aralıklarla giden e-postalar bütünüdür.
 
 Türkiye'de bu işi iki şey şekillendirir: Her e-postanın **bilgilendirme iletisi mi, ticari elektronik ileti mi** olduğu (ikincisi önceden onay ve İYS kaydı ister) ve Türkçenin kendi tonu (sen/siz hitabı, çeviri kokmayan cümle). İkisi de aşağıda ayrıca ele alındı.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

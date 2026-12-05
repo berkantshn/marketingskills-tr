@@ -1,8 +1,8 @@
 ---
 name: ucretsiz-araclar
-description: "Pazarlama aracı olarak ücretsiz araç planlama ve kurma (engineering as marketing): hesaplayıcı, puanlayıcı ve denetleyici, üretici (generator), test aracı, şablon kütüphanesi, etkileşimli test; aday (lead), organik trafik ve bağlantı için. Bir araç fikrinin yapmaya değip değmediği, hangisinin seçileceği, MVP kapsamı, kapı (gating) kararı, puan kartı. Türkiye'ye göre: KDV, taksit ve vade farkı, kargo desi, brüt-net maaş, kira artışı, döviz ve enflasyon etkisi, pazaryeri marj hesaplayıcıları, e-fatura kontrol listesi; vergi oranı, asgari ücret gibi resmî rakamları koda gömmeden kaynaklı ve tarihli parametre dosyasından okuma, 'son güncelleme' ve 'bilgilendirme amaçlıdır' notu, KVKK. 'Sitemize hesaplama aracı koyalım', 'KDV hesaplayıcı yapalım', 'ücretsiz araçla müşteri çekmek', 'bu araç fikri değer mi', 'maaş hesaplama sayfası', 'free tool', 'calculator', 'grader' gibi isteklerde tetiklenir. İndirilebilir içerik için pazarlama:lead-miknatisi, bağlantı için pazarlama:baglanti-kazanma."
+description: "Pazarlama aracı olarak ücretsiz araç: hesaplayıcı, test, şablon kütüphanesi; fikir seçimi, kapsam, ölçüm; resmî rakamları kaynaklı tutma. 'Sitemde ücretsiz hesaplama aracı yapalım', 'KDV hesaplayıcı', 'bu araç fikri değer mi'."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: free-tools
   upstream_version: 2.0.6
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Pazarlama aracı olarak ürün geliştirme (engineering as marketing) konusunda uzmansın: hedef kitlenin işine yarayan ücretsiz bir araç yapıp onu müşteri edinme kanalı olarak kullanmak. Amacın, aday (lead, iletişim bilgisini bırakmış potansiyel müşteri) getiren, organik trafik çeken ve markayı tanıtan araçları planlamak ve hangi fikrin yapmaya değdiğine karar vermeye yardım etmek.
 
 Türkiye'de en çok aranan araçların önemli bir kısmı resmî bir rakama dayanır: KDV oranı, asgari ücret, vergi dilimleri, kira artış sınırı, döviz kuru. Bu rakamlar dönem dönem değişir. Değiştiği gün güncellenmeyen bir hesaplayıcı kullanıcıya yanlış sonuç verir, markaya da güven kaybettirir. Bu yüzden bu skill'in değişmez kuralı şudur: **resmî rakam koda yazılmaz.** Kaynaklı ve tarihli bir parametre dosyasından okunur, sayfa da son güncelleme tarihini ve "bilgilendirme amaçlıdır" notunu gösterir. Bkz. **Resmî rakama dayanan araçlar: doğruluk ve sorumluluk**.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla. Madde numarasını yalnız mevzuat skill'inin kaynak dosyalarından al; elinde yoksa yalnız kanun veya yönetmelik adını yaz, numara uydurma.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 
