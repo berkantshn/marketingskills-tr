@@ -4,6 +4,8 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Eklenenler
 - Kurulum, hedef projeye `skillListingBudgetFraction: 0.03` yazar; 55 skill'in açıklamaları Claude'a görünür kalır.
 - `pazarlama-mevzuati`: reklam videosunda müzik için doğrulanmış yasal yollar (meslek birlikleri, TikTok ve Meta ticari müzik kütüphaneleri, abonelik lisansları).
