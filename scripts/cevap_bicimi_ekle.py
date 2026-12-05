@@ -40,7 +40,9 @@ def blok_yerlestir(metin: str) -> str:
     # varsa eski bloğu (başlıktan bir sonraki "## " başlığına kadar) çıkar
     if CEVAP_BICIMI_BASLIGI in satirlar:
         bas = satirlar.index(CEVAP_BICIMI_BASLIGI)
-        son = next((i for i in range(bas + 1, len(satirlar)) if satirlar[i].startswith("## ")),
+        # blok bir sonraki "## " başlığında veya (başlık yoksa) atıf satırında biter
+        son = next((i for i in range(bas + 1, len(satirlar))
+                    if satirlar[i].startswith("## ") or satirlar[i].startswith(ATIF_ONEKLERI)),
                    len(satirlar))
         satirlar = satirlar[:bas] + satirlar[son:]
         while bas < len(satirlar) and bas > 0 and satirlar[bas - 1] == "" and satirlar[bas] == "":

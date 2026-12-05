@@ -38,6 +38,8 @@ class BlokYerlestirTest(unittest.TestCase):
         sonuc = ce.blok_yerlestir(metin)
         self.assertIn(BLOK, sonuc)
         self.assertTrue(sonuc.rstrip("\n").endswith("> Türkiye'ye özel skill. Made By FALCREB"))
+        # ikinci çalıştırma atıf satırını silmemeli ve hiçbir şeyi değiştirmemeli
+        self.assertEqual(ce.blok_yerlestir(sonuc), sonuc)
 
     def test_kod_blogundaki_baslik_sayilmaz(self):
         metin = ON + "```\n## kod içi\n```\n\n## Gerçek\n\nMetin.\n" + ATIF
