@@ -190,6 +190,10 @@ class CevapBicimiTest(unittest.TestCase):
         self.assertEqual(len(hatalar), 1)
         self.assertIn("Cevap biçimi", hatalar[0].mesaj)
 
+    def test_blok_madde_numarasini_uydurmayi_yasaklar(self):
+        # mevzuat dışındaki skill'lerde madde numarası yok; blok hafızadan numara üretmeyi yasaklamalı
+        self.assertIn("numara uydurma", dogrula.CEVAP_BICIMI_BLOGU)
+
     def test_cevap_bicimi_var_gecer(self):
         klasor = skill_yaz(self.kok)
         self.assertEqual(seviyeler(dogrula.skill_denetle(klasor, KAYIT, ADLAR), "hata"), [])
