@@ -5,6 +5,9 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 ## [Unreleased]
 
 ### Eklenenler
+- Kurulum, hedef projeye `skillListingBudgetFraction: 0.03` yazar; 55 skill'in açıklamaları Claude'a görünür kalır.
+- `pazarlama-mevzuati`: reklam videosunda müzik için doğrulanmış yasal yollar (meslek birlikleri, TikTok ve Meta ticari müzik kütüphaneleri, abonelik lisansları).
+- Bütün skill'lere ortak "Cevap biçimi" kuralı: önce istenen çıktı (metin, kod, plan), uzunluk işe göre, mevzuat notu kısa ve kaynaklar sonda, iç dosya ve skill adları kullanıcıya gösterilmez; doğrulayıcı denetler.
 - Mali müşavire götürülecek 8 soruluk liste (`docs/mali-musavir-sorulari.md`): pazaryeri kesintisi, e-Fatura eşikleri, yurt dışı reklam faturaları, influencer ve tavsiye ödülü ödemeleri, çekiliş ikramiyesi, reklam giderleri.
 - Tetiklenme testi: 80 cümlede Claude'un doğru skill'i açıp açmadığını ölçen betik ve cümle listesi; ilk sonuç 80'de 75.
 - Yıllık tutarların otomatik güncellenmesi: her ayın 1'inde eskiyen tutar varsa GitHub Actions'ta Claude resmî kaynaklardan yeni tutarları araştırır, ikinci bir Claude çağrısı doğrular ve onayınız için bir PR açılır (kendiliğinden merge edilmez).
@@ -15,6 +18,9 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 - `pazarlama-mevzuati`: teyit listesindeki 80 madde resmî kaynaklardan araştırıldı; 17'si çözüldü, 55'i kısmen çözüldü, 8'i açık kaldı. Bulgular (2026 ceza tutarları, Kurul ve Reklam Kurulu kararları, çekiliş bedelleri, e-Fatura eşikleri, kenevir ve elektronik sigara kuralları vb.) referans dosyalarına kaynak ve tarihiyle eklendi.
 
 ### Değiştirilenler
+- `pazarlama-mevzuati` kaynakları cevabın sonunda tek listede verir; uygulama da isteyen sorularda ilgili skill'i açar; "kullanabilir miyim" sorularında somut yasal alternatifler sunar. `uygulama-magazasi` alan doldurma isteğinde tam, yapıştırılabilir metin verir.
+- `pazarlama-plani`: küçük işletmede varsayılan, kısa uygulama planı (bütçe tablosu, haftalık işler); kapsamlı plan istenirse veya yatırım almış şirket için.
+- 55 skill açıklaması en çok 250 karaktere indirildi: uzun açıklamalar Claude Code'un skill listesi bütçesini aştığı için 33 skill açıklamasız görünüyordu. Tetiklenme testi 75/80'den 79-80/80'e çıktı.
 - Diğer 54 skill'deki mevzuat notları araştırmayla eşitlendi: artık çözülmüş konulardaki "doğrulanmadı" cümleleri kısa özet ve referans bölümüne yönlendirmeyle değiştirildi; yeni bulgularla çelişen öneriler (önceden seçili plan, kartlı denemeye "ücretsiz deneme" demek, "en çok davet eden kazanır" yarışması, sağlık hizmeti reklam metni vb.) düzeltildi.
 - `yapay-zeka-seo` (1.1.0): karşılaştırma ve liste stratejisi Türkiye'ye göre yeniden yazıldı; rakip adı ve logosu geçmeyen anonim karşılaştırma, kategori seçim rehberleri ve bağımsız kaynaklarda kazanılmış yer esas alındı (yeni `references/turkiye-karsilastirma-stratejisi.md`).
 
