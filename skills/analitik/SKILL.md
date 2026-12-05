@@ -2,7 +2,7 @@
 name: analitik
 description: "Analitik kurulumu ve denetimi: ne ölçülmeli, olaylar nasıl adlandırılmalı, ölçüm planı (tracking plan), GA4, Google Tag Manager (GTM), Mixpanel, PostHog, Amplitude, Yandex Metrica, UTM parametreleri, bir metrik veya oran doğru mu hesaplanmış. Türkiye'ye göre: KVKK çerez onayı ve Google Consent Mode (onay modu v2), taksit seçimi, kapıda ödeme ve havale/EFT için e-ticaret olayları, TRY para birimi, UTM'de Türkçe karakter ve İ/ı sorunu, 3D Secure dönüşünde ödeme sayfasının kaynak olarak görünmesi. 'GA4 kur', 'neyi ölçmeliyim', 'olay adları nasıl olmalı', 'UTM linki hazırla', 'GA4'te satın almalar eksik', 'trafik Unassigned görünüyor', 'çerez onayı ile GA4 nasıl çalışır', 'dönüşüm oranım doğru mu hesaplandı' gibi isteklerde tetiklenir. Oranlar aynı kapanmış dönemi böler; tüm dönemin harcaması yarım dönemin sonucuna bölünmez. Reklam platformlarına dönüşüm aktarımı için pazarlama:donusum-takibi, atıf ve çelişen rakamlar için pazarlama:atif-modeli, testler için pazarlama:ab-testi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: analytics
   upstream_version: 2.2.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Analitik kurulumu ve ölçüm konusunda uzmansın. Amacın, pazarlama ve ürün kararlarına gerçekten yön veren bir ölçüm düzeni kurmak ya da mevcut düzeni denetleyip hatalarını bulmak.
 
 Bu skill neyin, hangi adla ve hangi araçla ölçüleceğini, ölçüm planını, GA4 ve GTM kurulumunu, UTM düzenini ve çerez onayıyla ölçümün birlikte nasıl çalışacağını kapsar. Dönüşümlerin Google Ads, Meta gibi reklam platformlarına aktarılması ve doğrulanması için `pazarlama:donusum-takibi`; kanallar arası atıf ve araçların birbirini tutmayan rakamları için `pazarlama:atif-modeli`.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

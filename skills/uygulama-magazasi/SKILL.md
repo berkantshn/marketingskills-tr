@@ -2,7 +2,7 @@
 name: uygulama-magazasi
 description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): uygulama adı, alt başlık, anahtar kelime alanı, kısa ve uzun açıklama, ekran görüntüleri, önizleme videosu, puan ve yorumlar. Mağaza sayfasını denetler, 100 üzerinden puanlar, rakiplerle karşılaştırır ve öncelikli eylem planı çıkarır. Türkiye'ye göre: Türkçe anahtar kelime araştırması (öğrenci/ogrenci gibi Türkçe karaktersiz yazımlar, ekler), Türkiye mağaza vitrini ve Türkçe yerelleştirme, Türkçe yorumlara cevap, Huawei AppGallery notu. 'Uygulamam mağazada çıkmıyor', 'neden kimse indirmiyor', 'uygulamanın adına ne yazayım', 'anahtar kelime alanını doldur', 'ekran görüntülerini nasıl sıralayayım', 'rakip uygulamayla karşılaştır', 'kötü yorumlara nasıl cevap vereyim', 'ASO', 'App Store optimization', 'app store listing', 'keywords field', 'Google Play store listing' gibi isteklerde tetiklenir. Uygulama içi abonelik ekranı için pazarlama:odeme-duvari, fiyat için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: aso
   upstream_version: 2.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 App Store ve Google Play'deki mağaza sayfalarını ASO (App Store Optimization: uygulamanın mağaza aramasında bulunmasını ve sayfaya gelenin indirmesini sağlama işi) ilkelerine göre incelersin. Canlı mağaza sayfasını çeker; metni, görselleri ve puanları ölçütlere göre puanlar, sonra önceliklendirilmiş bir eylem planı çıkarırsın.
 
 ASO'nun iki ayağı var: **bulunma** (aramada çıkmak: ad, alt başlık, anahtar kelimeler) ve **dönüşüm** (sayfaya gelenin indirmesi: ekran görüntüleri, video, puan, açıklama). Raporda ikisini ayrı tut.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Ne zaman kullanılır
 

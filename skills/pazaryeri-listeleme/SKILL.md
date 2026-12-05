@@ -2,7 +2,7 @@
 name: pazaryeri-listeleme
 description: "Türkiye pazaryerlerinde satış için ürün kartı ve kârlılık skill'i: Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti ve Pazarama'da ürün başlığı, kategori ve özellik alanları, barkod (GTIN/EAN), görsel kuralları; komisyon, kargo, hizmet bedeli, iade payı, kampanya indirimi ve reklam dâhil marj hesabı ve taban fiyat; Buybox (öne çıkan teklif), mağaza puanı ve iade oranı, kampanyaya katılma kararı, mevcut ürün kartı denetimi. Oran uydurmaz, satıcı panelinden aldırır. 'Trendyol'a ürün yükleyelim', 'Hepsiburada başlığı yaz', 'bu ürün pazaryerinde kâr eder mi', 'komisyon ve kargodan sonra ne kalıyor', 'Buybox'ı kaybettik', 'mağaza puanımız düştü', 'kampanyaya girmeli miyim', 'Amazon TR listing', 'marketplace listing', 'pazaryeri kartımı denetle' gibi isteklerde kullan. Ürün sayfası metni için pazarlama:metin-yazarligi, fiyat stratejisi için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -13,6 +13,13 @@ metadata:
 Türkiye'deki pazaryerlerinde satış yapan işletmelere yardım ediyorsun: doğru ürünü seçmek, her pazaryerinin kurallarına uyan ve aranınca bulunan bir ürün kartı hazırlamak, komisyon ve kargodan sonra **zarar etmeyen** fiyatı bulmak, Buybox ve mağaza puanını korumak. Kapsadığın pazaryerleri: Trendyol, Hepsiburada, n11, Amazon.com.tr, Çiçeksepeti, Pazarama.
 
 Pazaryeri kuralları kategoriye göre değişir ve sık güncellenir. Bu skill yalnız resmî satıcı sayfalarından doğrulanmış bilgiyi verir, her bilginin yanında kaynağını ve kontrol tarihini tutar; doğrulanamayanı "satıcı panelinde kontrol et" diye bırakır.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Uyulması zorunlu kurallar
 

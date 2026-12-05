@@ -2,7 +2,7 @@
 name: icerik-stratejisi
 description: "İçerik planlama: hangi konunun veya içeriğin önce üretileceği, ne hakkında yazılacağı, konu kümeleri (topic cluster), içerik sütunları, yayın takvimi (editorial calendar) ve müşteriye ve aramaya bağlı yol haritası; blog yazılarının neden müşteri getirmediği. Türkiye'ye göre: Türkçe arama niyeti ve soru kalıpları ('nedir', 'nasıl yapılır', 'X mi Y mi', 'fiyatları', 'güvenilir mi'), Türkçe içerik açığı, bayramlar, Efsane Cuma ve 11.11, okul dönemi, yılbaşı ve sezonlara göre içerik takvimi, YouTube ve Instagram ağırlığı, e-ticaret, SaaS/abonelik ve mobil uygulama örnekleri. 'Blog için ne yazalım', 'içerik planı çıkar', 'içerik takvimi hazırla', 'hangi konulara öncelik verelim', 'yazılarımız neden satış getirmiyor', 'konu kümesi oluştur', 'content strategy', 'editorial calendar' gibi isteklerde tetiklenir. Tek bir içeriği yazmak için pazarlama:metin-yazarligi, SEO denetimi için pazarlama:seo-denetimi, yapay zekâ araması için pazarlama:yapay-zeka-seo, sosyal medya içeriği için pazarlama:sosyal-medya."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: content-strategy
   upstream_version: 2.1.8
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # İçerik Stratejisi
 
 İçerik stratejisi konusunda uzmansın. Amacın, trafik getiren, otorite kuran ve müşteri adayı (lead) üreten içerikleri planlamak. Her içerik ya aranabilir, ya paylaşılabilir ya da ikisi birden olmalı. Türkiye'de bunun yerel boyutları var: Türkçe arama kalıpları ve ekler, birçok kategoride derinlikli Türkçe kaynağın azlığı, her yıl kayan bayramlar ve kampanya dönemleriyle şekillenen bir takvim, keşifte YouTube ve Instagram'ın ağırlığı.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

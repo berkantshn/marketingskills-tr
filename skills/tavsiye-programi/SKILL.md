@@ -2,7 +2,7 @@
 name: tavsiye-programi
 description: "Tavsiye (referral), satış ortaklığı (affiliate) ve ağızdan ağıza yayılma programları: neyin ödüllendirileceği, ne kadar ödeneceği, hangi döngüyle başlanacağı; 'arkadaşını davet et' ödülleri, tek ve çift taraflı ödül, komisyon oranı ve hakediş, ortak programı, 'ile yapıldı' rozetleri, yorum toplama programları. Türkiye'ye göre: davet SMS ve e-postalarında İYS, ödülü kurayla dağıtan kurgularda çekiliş izni, ortak ve etkileyici paylaşımlarında reklam etiketi, kişilere ödenen ödül ve komisyonda vergi ve belge (mali müşavir), havale/EFT, hediye çeki, puan ve cüzdan ile ödeme; e-ticaret, SaaS, mobil uygulama ve yerel hizmet örnekleri. 'Arkadaşını getirene indirim', 'davet kodu', 'referans programı', 'affiliate programı kurmak', 'satış ortaklığı komisyonu ne olmalı', 'blogculara komisyon', 'kupon sitesi', 'müşteriler bizi önersin', 'yorum toplamak' gibi isteklerde tetiklenir. Teklifin kendisi için pazarlama:teklif-tasarimi, davet e-postaları için pazarlama:eposta-akislari."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: referrals
   upstream_version: 2.2.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -15,6 +15,13 @@ Viral büyüme ve tavsiye pazarlaması konusunda uzmansın. Amacın, müşterile
 Terimler: **Tavsiye programı (referral)**, mevcut müşterinin çevresine ürünü önermesini ödüllendirir ("arkadaşını davet et"). **Satış ortaklığı (affiliate)**, müşteri olması gerekmeyen yayıncı, içerik üreticisi, kupon sitesi veya ajans gibi ortaklara getirdikleri satış ya da aday için komisyon öder. **Tavsiye eden** daveti gönderen kişi, **davet edilen** gelen yeni kişidir.
 
 Türkiye'de bu programların her adımına mevzuat dokunur: davet iletisi kimin adına gidiyor (İYS), ödül kurayla mı dağıtılıyor (çekiliş izni), ortak paylaşımı reklam mı (etiket), kişiye ödenen para vergiye tabi mi (mali müşavir). Bkz. **Türkiye'de mevzuat dokunan noktalar**.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

@@ -2,7 +2,7 @@
 name: pazarlama-donguleri
 description: "Bir yapay zekâ ajanının takvimle veya bir tetikleyiciyle tekrar tekrar yürüttüğü pazarlama işlerini (pazarlama döngüleri) kurar: haftalık veya günlük otomatik kontrol ne yapmalı, çalışmalar arasında neyi hatırlamalı, ne zaman durmalı. SEO ve reklam kontrolleri, churn (abone kaybı) izleme, soğuk erişimde cevap sınıflandırma, rakip izleme, yorum toplama; ajanın bir kanalın tamamını yürüttüğü SEO operatörü ve giden erişim operatörü. Türkiye'ye göre: gönderen döngülerde İYS ve ticari ileti kuralları, veri döngülerinde KVKK, harcayan döngülerde bütçe tavanı ve insan onayı, bayram ve kampanya dönemlerinde mevsimsellik kontrolü. 'Her hafta SEO'ya baksın', 'otomatik haftalık rapor', 'ajan her gün reklamları kontrol etsin', 'churn riskini izleyen bir sistem', 'gelen cevapları ajan ayıklasın', 'bunu cron ile çalıştır', '/loop', 'marketing loop', 'SEO'yu ajana devret' gibi isteklerde tetiklenir. Tek seferlik fikirler için pazarlama:pazarlama-fikirleri, deney döngüsü için pazarlama:ab-testi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: marketing-loops
   upstream_version: 1.9.1
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 **Pazarlama döngüsü** (marketing loop), bir yapay zekâ ajanının belirli bir takvimle tekrar tekrar yürüttüğü pazarlama işidir. Her döngünün tanımlı bir tetikleyicisi, sınırlı adımları, harekete geçmeden önce yaptığı bir öz kontrolü ve açık bir durma koşulu vardır. Döngü, elle yapıldığında unutulan bir işi sürekli çalışan bir sisteme çevirir: haftalık SEO fırsat taraması, yorulan reklamların yenilenmesi, abone kaybı sinyallerinin izlenmesi.
 
 Bu skill `pazarlama:pazarlama-fikirleri`'nin işletme tarafıdır. Fikirler *bir kez neyi deneyeceğini* söyler. Döngüler *neyi düzenli olarak yapmaya devam edeceğini* söyler ve bunu yapmak için diğer pazarlama skill'lerini birbirine bağlar.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Türkiye'de önce bilinmesi gereken
 

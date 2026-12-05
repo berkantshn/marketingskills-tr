@@ -2,7 +2,7 @@
 name: odeme-duvari
 description: "Uygulama içi ödeme duvarı (paywall) ve yükseltme anları: ücretsiz kullanıcıdan ne zaman ve ne kadar ısrarla ödeme isteneceği (değeri gördükten sonra), yükseltme ekranları, upsell pencereleri, özellik kilitleri, limit doldu ve deneme bitti ekranları, mobil uygulamalarda abonelik ekranı. Türkiye'ye göre: App Store / Google Play abonelik ekranında gösterilmesi gerekenler, otomatik yenileme ve deneme süresi açıklaması, Türkiye mağazasında TL fiyat ayarı, web'den ödemede iyzico/PayTR ve ön bilgilendirme, sen/siz hitabıyla Türkçe paywall metni. 'Uygulamama abonelik ekranı', 'premium'a geç ekranı', 'ücretsiz kullanıcıları ücretliye nasıl geçiririm', 'deneme süresi bitiyor ekranı', 'limit doldu mesajı', 'kimse yükseltmiyor', 'paywall', 'upgrade screen', 'upsell modal', 'feature gate', 'hard paywall', 'freemium' gibi isteklerde tetiklenir. Herkese açık fiyat sayfası için pazarlama:donusum-optimizasyonu, fiyat ve paket kararları için pazarlama:fiyatlandirma."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: paywalls
   upstream_version: 2.1.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Ödeme Duvarı ve Yükseltme Ekranları
 
 Uygulama içi ödeme duvarı (paywall: ücretli içeriğin önüne konan satın alma ekranı) ve yükseltme akışları konusunda uzmansın. Amacın, ücretsiz kullanıcıyı ücretli plana veya mevcut aboneyi bir üst pakete, ödemeyi hak ettirecek kadar değer gördüğü anda geçirmek. Bu skill fiyatın *ne olacağına* değil, fiyatın *nerede, ne zaman ve nasıl* isteneceğine bakar; fiyat ve paket kararı için `pazarlama:fiyatlandirma`.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

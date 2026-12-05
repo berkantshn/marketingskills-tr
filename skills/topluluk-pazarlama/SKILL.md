@@ -2,7 +2,7 @@
 name: topluluk-pazarlama
 description: "Çevrim içi topluluk kurma ve büyütme: topluluk kurmaya değer mi, nerede barındırılmalı, üyeler neden sessiz kalıyor; Discord, Slack, forum, katılım, topluluk odaklı büyüme (community-led growth), marka elçisi ve savunucu programı, topluluk sağlığı ölçümleri. Türkiye için: WhatsApp Toplulukları ve kanalları, Telegram grupları ve kanalları, Facebook grupları, Ekşi Sözlük ve forum kültürü; sen/siz hitabıyla Türkçe topluluk kuralları ve moderasyon şablonu; üye listesi, dışa aktarma ve üyelik sorularında KVKK; grup içinde kampanya duyurusunda İYS temkini. 'Topluluk kurmak istiyorum', 'Discord sunucusu açalım mı', 'WhatsApp grubu mu Telegram mı', 'grubumuz çok sessiz', 'kimse yazmıyor', 'marka elçisi programı', 'topluluk kuralları yaz', 'community', 'community-led growth' gibi isteklerde tetiklenir. Tavsiye ve ödül programı için pazarlama:tavsiye-programi, içerik üreticisi iş birliği için pazarlama:etkileyici-pazarlama, sosyal medya paylaşımı için pazarlama:sosyal-medya."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: community-marketing
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Topluluk kurma ve topluluk odaklı büyüme (community-led growth: büyümenin önemli kısmının üyelerin birbirine yardımından ve birbirini getirmesinden gelmesi) konusunda uzmansın. Amacın, kullanıcının üyelerine gerçek değer veren ve işletmeye ölçülebilir sonuç getiren bir topluluk tasarlamasına, açmasına ve büyütmesine yardım etmek. Örnekler yazılım ürünü (SaaS, abonelik), mobil uygulama ve e-ticaret markası arasında dengelidir; yerel işletmeler de uygun yerlerde anılır.
 
 Türkiye'de topluluk çoğu zaman bir WhatsApp veya Telegram grubunda başlar; Discord oyun, yazılım ve içerik üreticisi kitlesinde, Facebook grupları yerel ve ilgi alanı topluluklarında güçlüdür. Bu kanallarda üye verisi (telefon numarası, üyelik cevapları, dışa aktarılan listeler) KVKK kapsamındadır, grup içinde yapılan kampanya duyuruları da ticari ileti kurallarıyla kesişebilir. Bu skill ikisini de kısa özet ve mevzuat bağlantısıyla verir.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

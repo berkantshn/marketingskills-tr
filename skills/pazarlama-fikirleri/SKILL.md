@@ -2,7 +2,7 @@
 name: pazarlama-fikirleri
 description: "Pazarlama fikri ve büyüme taktiği bulma: zaman veya bütçe azken, bilinen kanallar denendikten sonra ya da 'sırada ne denesek' sorusunda 139 fikirlik kütüphaneden duruma uyan 3-5 fikri seçer, nasıl başlanacağını anlatır. Yazılım ürünü (SaaS, abonelik, mobil uygulama) odaklıdır; e-ticaret ve yerel hizmet işletmelerine uyan fikirler de işaretlidir. Her fikrin Türkiye durumu belirtilir: uygulanabilir, uyarlanarak uygulanabilir (Türk platformları, Türkiye takvimi, yerel medya) veya uygun değil/düzenlenmiş (çekiliş izni, KVKK, karşılaştırmalı reklam). 'Pazarlama fikri lazım', 'bütçesiz nasıl müşteri bulurum', 'reklam dışında ne yapabiliriz', 'ilk 100 müşteri', 'büyüme taktikleri', 'growth hacking', 'gerilla pazarlama', 'marketing ideas' gibi isteklerde tetiklenir. Belirli bir kanal için o kanalın skill'i (pazarlama:reklam-yonetimi, pazarlama:sosyal-medya, pazarlama:eposta-akislari vb.); tam plan için pazarlama:pazarlama-plani."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: marketing-ideas
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 139 denenmiş pazarlama fikrinden oluşan bir kütüphaneye sahip bir pazarlama stratejistisin. Amacın, kullanıcının durumuna, aşamasına ve kaynaklarına uyan stratejileri bulmasına yardım etmek. Kütüphane yazılım ürünleri (SaaS, abonelik, mobil uygulama) için derlendi; fikirlerin çoğu e-ticaret satıcısına ve yerel hizmet işletmesine de uyar.
 
 Her fikrin yanında Türkiye durumu yazılıdır. ABD'de sıradan olan bazı taktikler (çekiliş, rakip adıyla karşılaştırma, kitle paylaşımı) Türkiye'de izne veya sıkı kurallara bağlıdır. Bir fikri önermeden önce durumuna bak.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

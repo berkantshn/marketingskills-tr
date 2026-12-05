@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlamanın hukuki sınırları için başvuru skill'i: KVKK (aydınlatma, açık rıza, çerez onayı, yurt dışı aktarım, VERBİS), İYS ve 6563 sayılı Kanun (SMS, e-posta, arama izni, ret hakkı, tacir istisnası), 6502 sayılı Kanun (mesafeli satış, cayma hakkı, abonelik otomatik yenileme ve iptal), Reklam Kurulu kuralları (karşılaştırmalı reklam, influencer reklam etiketi, tüketici yorumları, hedefli reklam), indirimli satış ve üstü çizili fiyat kuralı, çekiliş izni (Milli Piyango İdaresi), pazaryeri vergi kesintisi, telif ve marka (FSEK, SMK), düzenlenmiş sektör reklamları (bahis, kripto, finans, sağlık, alkol, avukat). 'Bu yasal mı', 'İYS gerekir mi', 'çerez banner'ı nasıl olmalı', 'çekiliş için izin lazım mı', 'influencer paylaşımına ne yazmalı', 'cayma hakkı dijital üründe var mı', 'pazaryeri stopajı', 'bu müziği kullanabilir miyim', 'kripto reklamı yapılır mı' gibi sorularda ve diğer pazarlama skill'leri bir mevzuat noktasına geldiğinde kullan. Kaynaklı, tarihli bilgi verir; hukuki tavsiye değildir."
 metadata:
-  version: 1.4.0
+  version: 1.4.1
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -13,6 +13,13 @@ metadata:
 Bu skill, paketteki bütün pazarlama skill'lerinin mevzuat konusunda bağlandığı tek kaynaktır. Görevi, bir pazarlama fikrinin Türk hukukunda nereye takılabileceğini **kaynağıyla** göstermek ve bilinmeyeni bilinmeyen olarak bırakmaktır.
 
 > Bu bilgiler hukuki tavsiye değildir; uygulamadan önce bir hukukçuya veya mali müşavire danış.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Uyulması zorunlu kurallar
 

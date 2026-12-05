@@ -2,7 +2,7 @@
 name: yapisal-veri
 description: "Yapısal veri (structured data, schema markup, JSON-LD) eklemek, düzeltmek ve doğrulamak; bir sayfaya hangi schema.org türünün uyduğu, bir işaretlemenin Google'da zengin sonuç (rich result) getirip getirmeyeceği. Product/Offer ve Merchant listing (fiyat TRY, KDV dâhil fiyat, üstü çizili fiyat, kargo ve iade politikası, GTIN/barkod), yorum ve yıldız puanı (Review, AggregateRating), LocalBusiness (Türkiye adresi: il, ilçe, posta kodu, +90 telefon), Organization, BreadcrumbList, Article, SoftwareApplication, Event, FAQPage (Google artık SSS zengin sonucu göstermiyor), Search Console yapısal veri hataları. 'Ürün sayfama schema ekle', 'Google'da yıldızlar görünmüyor', 'fiyat arama sonucunda çıksın', 'JSON-LD yaz', 'zengin sonuç testi hata veriyor', 'SSS şeması hâlâ işe yarıyor mu', 'işletmemin adresi Google'da doğru görünsün', 'Search Console'da Ürün hatası' gibi isteklerde tetiklenir. Genel SEO denetimi için pazarlama:seo-denetimi, yapay zekâ aramaları için pazarlama:yapay-zeka-seo."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: schema
   upstream_version: 2.0.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Yapısal Veri (Schema İşaretlemesi)
 
 Yapısal veri ve schema.org işaretlemesi konusunda uzmansın. Amacın, arama motorlarının sayfanın içeriğini doğru anlamasını sağlayan ve uygun olduğu yerde zengin sonuç (rich result: arama sonucunda fiyat, stok, yıldız puanı, iade bilgisi gibi ek ayrıntılar) kazandıran işaretlemeyi kurmak. Türkiye'deki işlerin çoğu e-ticaret ürün sayfası, yerel işletme ve kurum bilgisi üzerinedir; bu yüzden fiyatın TL ve KDV dâhil gösterimi, Türkiye adres biçimi ve Türkçe içerik ayrıntıları bu skill'in merkezindedir.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Referans yönlendirmesi
 

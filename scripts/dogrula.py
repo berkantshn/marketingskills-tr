@@ -69,6 +69,16 @@ YILLIK_ADAY_REGEX = re.compile(r"<!--\s*y[iıIİ]l+[iıIİ]?k?\w*\s*:?[^>]*-->",
 DOGRULAMA_REGEX = re.compile(r"Doğrulama:\s*(\d{4}-\d{2}-\d{2})")
 ESKI_DOGRULAMA_GUN = 365
 
+# Bütün skill'lerde birebir bulunması gereken cevap biçimi bloğu (eklemek ve güncellemek için:
+# python scripts/cevap_bicimi_ekle.py). Metni değiştirirsen betiği yeniden çalıştır.
+CEVAP_BICIMI_BASLIGI = "## Cevap biçimi (bütün skill'lerde ortak)"
+CEVAP_BICIMI_BLOGU = CEVAP_BICIMI_BASLIGI + """
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de."""
+
 DESEN_DOSYASI = Path("yerel") / "kisisel-desenler.txt"
 ATLANAN_KLASORLER = {".git", "yerel", ".superpowers"}
 
@@ -168,6 +178,11 @@ def skill_denetle(klasor: Path, esleme_kaydi, gecerli_adlar) -> list:
     if not isinstance(aciklama, str) or not (1 <= len(aciklama) <= 1024):
         uzunluk = len(aciklama) if isinstance(aciklama, str) else 0
         bulgular.append(_hata(dosya, 1, f"description 1-1024 karakter olmalı (şu an {uzunluk})"))
+
+    # ortak cevap biçimi bloğu
+    if CEVAP_BICIMI_BLOGU not in metin:
+        bulgular.append(_hata(dosya, None, "ortak 'Cevap biçimi' bloğu eksik veya farklı "
+                                          "(düzeltmek için: python scripts/cevap_bicimi_ekle.py)"))
 
     # satır sayısı
     satir_sayisi = len(metin.splitlines())

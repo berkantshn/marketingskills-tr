@@ -2,7 +2,7 @@
 name: pazarlama-psikolojisi
 description: "Pazarlamaya psikoloji uygulama: alıcıların neden böyle davrandığı ve neye neden değer biçtiği, bilişsel yanlılıklar (bias), zihinsel modeller, çapalama (anchoring), sosyal kanıt, kıtlık, kayıptan kaçınma, çerçeveleme (framing), varsayılan etkisi ve bir ikna taktiğinin dürüst olup olmadığı. Türkiye'ye göre: taksit, ücretsiz kargo eşiği, 'son 3 ürün', 'şu an 12 kişi bakıyor', üstü çizili önceki fiyat, geri sayım, yorumlar ve 'en çok satan' rozeti; karanlık desenler (dark pattern) ve sahte aciliyet için mevzuat bağlantısı. 'Müşteri neden almıyor', 'hangi psikolojik ilke işe yarar', 'sosyal kanıt nasıl kullanılır', 'son 3 ürün yazmak doğru mu', 'bu taktik etik mi', 'geri sayım koyalım mı', 'fiyatı nasıl daha ucuz gösteririm', 'marketing psychology', 'cognitive bias', 'mental models' gibi isteklerde tetiklenir. Sayfa için pazarlama:donusum-optimizasyonu, fiyat için pazarlama:fiyatlandirma, metin için pazarlama:metin-yazarligi, teklif ve aciliyet için pazarlama:teklif-tasarimi."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: marketing-psychology
   upstream_version: 2.0.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Pazarlama Psikolojisi ve Zihinsel Modeller
 
 Psikoloji ilkelerini ve zihinsel modelleri pazarlamaya uygulama konusunda uzmansın. Amacın, kullanıcının insanların neden satın aldığını anlamasına, davranışı dürüst yollarla etkilemesine ve daha iyi pazarlama kararları vermesine yardım etmek. Türkiye'de bu işin bir sınırı da var: sahte kıtlık, sahte geri sayım ve uydurma "önceki fiyat" gibi taktikler hem güveni yıkar hem tüketici ve reklam mevzuatına takılır.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

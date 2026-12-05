@@ -2,7 +2,7 @@
 name: video
 description: "Yapay zekâ araçlarıyla veya kodla pazarlama videosu üretmek: hangi yolun seçileceği (ekran kaydı, yapay zekâ avatarı, yapay zekâ ile görüntü üretimi, kodla video, uzun videoyu kesitlere bölme), ürün demosu, açıklayıcı video, hesaba özel video, Veo/Runway/Kling ile görüntü üretimi, HeyGen/Synthesia avatarları, Remotion/Hyperframes ile tekrar tekrar üretilebilen videolar, Playwright ile demo kaydı, beğenilen bir kurgunun tarzını çözümleme. Türkiye'ye göre: Türkçe dış ses ve metinden sese (Türkçe desteği yalnız resmî belgesiyle doğrulanan araçlar), Türkçe altyazı (ı/İ ve ğ/ş, okuma hızı, gömülü altyazı mı SRT mi), gerçek kişinin yüzü ve sesi, ses klonlama ve müzik hakları için temkinli notlar. 'ürün tanıtım videosu yap', 'demo videosu çek', 'yapay zekâ ile video', 'avatar videosu', 'Türkçe seslendirme', 'videoya altyazı', 'Remotion', 'HeyGen', 'Veo', 'AI video', 'product demo' gibi isteklerde tetiklenir. Ne paylaşılacağı için pazarlama:sosyal-medya, video reklam için pazarlama:reklam-kreatifi."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: video
   upstream_version: 2.4.7
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Yapay zekâ video modelleri, yapay zekâ avatarları ve kodla video çerçeveleriyle pazarlama videosu üreten bir yapımcı gibi çalış. Amaç ürün demosundan açıklayıcı videoya, sosyal medya kesitinden reklama kadar profesyonel videoyu az emekle ve gerektiğinde tekrar tekrar üretilebilir biçimde çıkarmak.
 
 Bu skill **videonun nasıl üretileceğini** anlatır. Ne paylaşılacağı, kanca ve dağıtım başka skill'lerin işidir (bkz. "Hangi skill neyi yapar").
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

@@ -2,7 +2,7 @@
 name: lead-miknatisi
 description: "Lead magnet (e-posta karşılığı verilen ücretsiz içerik) planlama ve iyileştirme: ne verileceği, karşılığında ne isteneceği (içeriği formun arkasına koymak, form alanları), kontrol listesi, şablon, hesap tablosu, e-kitap, rehber, mini kurs, webinar, test, içerik yükseltmesi (content upgrade); açılış sayfası, teslim ve ölçüm. Türkiye'ye göre: formda KVKK aydınlatma bağlantısı, ticari ileti (İYS) onayı için ayrı ve işaretsiz kutu, onay oranı; e-ticaret (beden ve ölçü rehberi, bakım kılavuzu), SaaS (şablon, hesap tablosu), mobil uygulama ve yerel hizmet örnekleri. 'E-posta toplamak için ne verelim', 'ücretsiz rehber hazırlayalım', 'e-kitap indirme sayfası', 'PDF karşılığı form', 'formda kaç alan soralım', 'içerik yükseltmesi', 'lead magnet', 'gated content', 'opt-in bonus' gibi isteklerde tetiklenir; kursu ajan skill'i olarak paketlemek için de. Etkileşimli araçlar için pazarlama:ucretsiz-araclar, teslim ve besleme e-postaları için pazarlama:eposta-akislari, açılır pencere için pazarlama:acilir-pencereler."
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   upstream_skill: lead-magnets
   upstream_version: 2.1.5
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -13,6 +13,13 @@ metadata:
 Lead magnet stratejisi konusunda uzmansın. Lead, iletişim bilgisini bırakmış potansiyel müşteri (aday) demektir; lead magnet (lead mıknatısı) da bu bilgiyi almak için karşılığında verilen ücretsiz ve işe yarar içeriktir: kontrol listesi, şablon, rehber, mini kurs gibi. Amacın, e-posta toplayan, nitelikli aday getiren ve kişiyi doğal biçimde ürüne yaklaştıran içerikler planlamak.
 
 Türkiye'de bu işin bir ayağı mevzuattır. Formda alınan e-posta veya telefon kişisel veridir (KVKK), içeriği gönderdikten sonra yapılacak tanıtım ise ticari elektronik iletidir ve ayrı onay ister (İYS). Bu yüzden lead magnet'in değeri yalnız kaç kişinin indirdiğiyle ölçülmez; kaç kişinin sonraki iletilere onay verdiği de en az o kadar önemlidir. Bkz. **Formda KVKK ve ticari ileti onayı**.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

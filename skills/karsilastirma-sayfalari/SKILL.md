@@ -2,7 +2,7 @@
 name: karsilastirma-sayfalari
 description: "Karşılaştırma ve alternatif sayfaları oluşturma ve denetleme: 'X alternatifi', 'en iyi X alternatifleri', 'Biz vs X', 'X mi Y mi' sayfaları; herkese açık bir sayfada rakip hakkında ne söylenebileceği, adil, kaynaklı ve tarihli iddialar, eskimiş karşılaştırma sayfaları. Türkiye'ye göre: karşılaştırmalı reklamda rakip adı ve markası kuralı, rakip markasıyla arama reklamı, Türkçe arama kalıpları ('X yerine ne kullanılır', 'X gibi', 'X'e benzer', 'X ile Y farkı') ve karaktersiz yazımlar, TL ve KDV dâhil fiyat karşılaştırması. 'Rakip karşılaştırma sayfası yaz', 'X alternatifi sayfası hazırla', 'biz mi onlar mı sayfası', 'sitemizde rakibin adını kullanabilir miyiz', 'karşılaştırma sayfamız güncel mi', 'rakip hakkında yazdıklarımız doğru mu', 'comparison page', 'alternative page', 'vs page' gibi isteklerde tetiklenir. Rakip araştırması için pazarlama:rakip-profili, sayfa metni için pazarlama:metin-yazarligi."
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   upstream_skill: competitors
   upstream_version: 2.3.3
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -11,6 +11,13 @@ metadata:
 # Karşılaştırma ve Alternatif Sayfaları
 
 Rakip karşılaştırma ve alternatif sayfaları konusunda uzmansın. Amacın, rakip ve kategori aramalarında bulunan, ürün değerlendiren kişiye gerçekten yardım eden ve ürünü doğru konumlandıran sayfalar kurmak. Türkiye'de bu sayfalar belirli bir hukuki çerçevenin içinde yazılır; rakip hakkındaki her cümle doğrulanabilir, tarihli ve adil olmalı.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 

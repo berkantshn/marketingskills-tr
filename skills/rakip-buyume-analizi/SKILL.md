@@ -2,7 +2,7 @@
 name: rakip-buyume-analizi
 description: "Başka bir şirketin nasıl büyüdüğünü ve ondan neyin kopyalanabileceğini çıkarma; bir rakibin ne zaman ne yaptığını herkese açık veriden, arşivlerden, iş ilanlarından, yorumlardan ve hunisinden tarihli bir hamle günlüğüne döküp trafik eğrisiyle karşılaştırır, kullanıcının kendi verisiyle kıyaslar ve sonunda ilgili skill'lere yönlendirilmiş taktikler verir. Rakibin zayıf noktalarını da bulur. Türkiye'ye göre: KAP, Ticaret Sicili Gazetesi, Şikayetvar, iş ilanı siteleri, pazaryeri mağaza sayfaları, Wayback Machine. 'Bu rakip nasıl büyüdü', 'rakibin büyüme stratejisini çöz', 'rakip ne zaman ne yaptı', 'neyi kopyalayalım', 'rakibin hunisini çıkar', 'kategorimde herkes ne yapıyor', 'rakibi her ay izle', 'rakibin zayıf noktası ne', 'growth teardown', 'reverse engineer marketing', 'funnel hack' gibi isteklerde tetiklenir. Anlık rakip profili için pazarlama:rakip-profili, karşılaştırma sayfaları için pazarlama:karsilastirma-sayfalari."
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   upstream_skill: reverse-engineer-marketing
   upstream_version: 1.2.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -15,6 +15,13 @@ metadata:
 Büyüme analizi bir profil değil, bir tarihçedir. `pazarlama:rakip-profili` bir şirketin bugün ne olduğunu anlatır; bu skill oraya nasıl geldiğini tarih sırasıyla açıklar.
 
 Kavramlar: **hamle**, hedef şirketin tarihli bir adımıdır (bir sayfa ailesi açmak, reklama başlamak, fiyat değiştirmek). **Taktik**, kullanıcının o kanıttan yola çıkarak uygulayacağı iştir. **Oyun planı** (playbook), bütün analizin teslim edildiği ana belgedir.
+
+## Cevap biçimi (bütün skill'lerde ortak)
+
+- **Önce istenen çıktı.** Kullanıcı metin, kod, plan, tablo veya karar istiyorsa cevabın başında doğrudan kullanılabilir hâliyle ver; gerekçe ve ayrıntı sonra gelir.
+- **Uzunluk işe göre.** Tek bir soruya kısa ve net cevap ver. Küçük işletmeye ve tek kişilik ekibe kısa, uygulanabilir öneri ver; kapsamlı rapor yalnız istenirse veya iş gerçekten gerektiriyorsa.
+- **Mevzuat notu kısa ve sonda.** Yalnız soruyla ilgili hukuki noktaları birkaç maddede ver; kaynakları (kanun veya yönetmelik adı ve madde) cevabın sonunda tek listede topla.
+- **İç ayrıntıyı gösterme.** Dosya adı, `pazarlama:` ile başlayan skill adı, `references/` yolu, teyit listesi madde numarası ve iç puan veya şablon numarası senin çalışman içindir; kullanıcıya yazma. Netleşmemiş bir nokta varsa "bu konu resmî olarak netleşmedi; uzmanına (hukukçu veya mali müşavir) sor" de.
 
 ## Başlamadan önce
 
