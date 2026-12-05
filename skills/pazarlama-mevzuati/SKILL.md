@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlama hukuku: KVKK ve çerez, İYS/ticari ileti, tüketici ve abonelik, Reklam Kurulu, indirim, çekiliş izni, telif, sektör reklamları. 'Bu yasal mı', 'çekiliş için izin lazım mı', 'yorum yazana indirim verebilir miyim'."
 metadata:
-  version: 1.5.2
+  version: 1.5.3
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
