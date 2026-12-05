@@ -2,6 +2,20 @@
 
 ### [2026-12-05 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:**
+  - Repo kullanıcı talimatıyla **public** açıldı (public öncesi denetim: git geçmişi secret taraması temiz; ana dal koruması ve Dependabot uyarıları etkin; paket girişsiz erişilebilir).
+  - `v1.1.0` sürümü: CHANGELOG [Unreleased] → [1.1.0] - 2026-12-05, `marketplace.json` metadata.version 1.1.0 (PR #21); etiket ve GitHub Release yayımlandı.
+  - Orijinal repoya, kullanıcı onayıyla, "Show and tell" paylaşımı yapıldı (coreyhaines31/marketingskills Discussion #1115): Türkçe uyarlama ve skill listesi bütçesi bulgusu. Orijinal README'ye link PR'ı önerilmedi (uyarlama listesi bölümü yok).
+- **Son Commit:** 413c210 Merge pull request #21 from berkantshn/chore/release-v1.1.0
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** `CLAUDE_CODE_OAUTH_TOKEN` secret'ını kurmak (`claude setup-token` + `gh secret set`; üyelik limitlerinden düşer, ek ücret yok) ve yıllık tutar iş akışını `deneme=true, bugun=2027-01-15` ile denemek — Ocak 2027'den önce.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Orijinal repodaki Discussion #1115 ve güvenlik bildirimi issue #1094'e gelen cevapları takip et.
+  - GitHub secret scanning (public repoda ücretsiz) kapalı; açılması önerildi, karar kullanıcıda.
+  - Global Python'daki PyYAML'ın kaldırılması kullanıcı kararında.
+  - Önceki bölümdeki bilinen sorunlar geçerli (ertelenen küçük bulgular, 8 açık teyit maddesi, 2026 yıllık tutarları).
+
+### [2026-12-05 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:**
   - Skill'li/skill'siz kör karşılaştırma (25 soru): skill'li 21 kazandı; kaybedilen 4 (çerez bandı, ASO, küçük işletme planı, reklamda müzik) düzeltildi ve yeniden ölçülüp kazanıldı. 10 çelişkili hukuki iddia resmî kaynakla doğrulandı (rakip adı kuralı için 28.12.2018 değişikliği esas).
   - PR #14-#17: yıllık tutar işareti ve doğrulayıcı uyarıları; aylık otomatik yıllık tutar güncellemesi (GitHub Actions + Claude, iki ayrı job, PR otomatik merge edilmez); tetiklenme testi; mali müşavir soruları.
   - PR #18: ortak "Cevap biçimi" bloğu (55 skill); kök neden bulundu: Claude Code skill listesi bütçesi yüzünden 33/55 açıklama görünmüyordu → açıklamalar ≤250 karakter, install.py `skillListingBudgetFraction: 0.03`; tetiklenme 75/80 → 79-80/80.
