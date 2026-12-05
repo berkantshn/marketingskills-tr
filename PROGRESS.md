@@ -1,5 +1,22 @@
 # PROGRESS
 
+### [2026-12-05 - DESKTOP-RONHK6V]
+- **Yapılanlar & Kararlar:**
+  - Skill'li/skill'siz kör karşılaştırma (25 soru): skill'li 21 kazandı; kaybedilen 4 (çerez bandı, ASO, küçük işletme planı, reklamda müzik) düzeltildi ve yeniden ölçülüp kazanıldı. 10 çelişkili hukuki iddia resmî kaynakla doğrulandı (rakip adı kuralı için 28.12.2018 değişikliği esas).
+  - PR #14-#17: yıllık tutar işareti ve doğrulayıcı uyarıları; aylık otomatik yıllık tutar güncellemesi (GitHub Actions + Claude, iki ayrı job, PR otomatik merge edilmez); tetiklenme testi; mali müşavir soruları.
+  - PR #18: ortak "Cevap biçimi" bloğu (55 skill); kök neden bulundu: Claude Code skill listesi bütçesi yüzünden 33/55 açıklama görünmüyordu → açıklamalar ≤250 karakter, install.py `skillListingBudgetFraction: 0.03`; tetiklenme 75/80 → 79-80/80.
+  - PR #19: README public'e hazırlandı (karşılaştırma üstte, 12 kategori, bakım `docs/BAKIM.md`). Public öncesi denetim: git geçmişi secret taraması temiz; yalnız eski bir PROGRESS notunda kullanıcının adını içeren yerel klasör yolu var, kabul edildi.
+  - Kullanıcı kararları: hukukçu/mali müşavir incelemesi yok; repo public açılacak.
+- **Son Commit:** 5846bc8 Merge pull request #19 from berkantshn/docs/public-hazirlik
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** `CLAUDE_CODE_OAUTH_TOKEN` secret'ını kurmak (`claude setup-token` + `gh secret set`), ardından yıllık tutar iş akışını `deneme=true, bugun=2027-01-15` ile Claude'lu denemek. Ocak 2027'den önce yapılmalı.
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Global Python'a onaysız kurulan PyYAML'ın kaldırılıp kaldırılmayacağı kullanıcıda.
+  - Ertelenen küçük bulgular: ekleme betiğinde kod bloğu ve boş dosya kenar durumları, doğrulayıcının bloğun tekliğini denetlememesi, install.py'de bool bütçe değeri, `--kaldir`'ın bütçe ayarını bırakması, abone-kaybi (497) ve eposta-akislari (496) satır sınırına yakın.
+  - Karşılaştırma sonuçları her soru tek çalıştırma ve yapay zekâ değerlendiriciyle; eğilim, kesin sonuç değil.
+  - Tetiklenmede tek kaçak: Claude `pazarlama-donguleri` adını yanlış yazabiliyor.
+  - Yargıtay içtihadı taranmadı; 8 teyit maddesi açık; yıllık tutarlar 2026 için.
+
 ### [2026-12-04 - DESKTOP-RONHK6V]
 - **Yapılanlar & Kararlar:**
   - PR #9 (80 maddelik mevzuat araştırması) kullanıcı onayıyla merge edildi. Kullanıcı kararı: repo **private** kalır; ad ve bilgisayar adının görünmesi sorun değil.
