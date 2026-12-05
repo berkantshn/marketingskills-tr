@@ -18,6 +18,7 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 - `pazarlama-mevzuati`: teyit listesindeki 80 madde resmî kaynaklardan araştırıldı; 17'si çözüldü, 55'i kısmen çözüldü, 8'i açık kaldı. Bulgular (2026 ceza tutarları, Kurul ve Reklam Kurulu kararları, çekiliş bedelleri, e-Fatura eşikleri, kenevir ve elektronik sigara kuralları vb.) referans dosyalarına kaynak ve tarihiyle eklendi.
 
 ### Değiştirilenler
+- README herkese açık yayına hazırlandı: skill'li/skill'siz karşılaştırma sonuçları üstte, skill listesi 12 kategoride, deneme cümleleri açılır bölümde; bakım ayrıntıları `docs/BAKIM.md`'ye taşındı; `pazarlama-donguleri` açıklaması düzeltildi.
 - `pazarlama-mevzuati` kaynakları cevabın sonunda tek listede verir; uygulama da isteyen sorularda ilgili skill'i açar; "kullanabilir miyim" sorularında somut yasal alternatifler sunar. `uygulama-magazasi` alan doldurma isteğinde tam, yapıştırılabilir metin verir.
 - `pazarlama-plani`: küçük işletmede varsayılan, kısa uygulama planı (bütçe tablosu, haftalık işler); kapsamlı plan istenirse veya yatırım almış şirket için.
 - 55 skill açıklaması en çok 250 karaktere indirildi: uzun açıklamalar Claude Code'un skill listesi bütçesini aştığı için 33 skill açıklamasız görünüyordu. Tetiklenme testi 75/80'den 79-80/80'e çıktı.

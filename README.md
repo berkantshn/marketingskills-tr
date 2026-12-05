@@ -1,19 +1,34 @@
 # marketingskills-tr
 
-Claude Code için Türkiye'ye uyarlanmış pazarlama becerileri (skill): e-ticaret, SEO, reklam, abonelik, mobil uygulama ve Türk mevzuatı (KVKK, İYS, Tüketici Kanunu).
+Claude Code için Türkiye'ye uyarlanmış 55 pazarlama becerisi (skill): e-ticaret, SEO, reklam, abonelik, mobil uygulama ve Türk mevzuatı (KVKK, İYS, Tüketici Kanunu, Reklam Kurulu).
 
 Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge dosyasıdır. Siz "fiyatlarımı gözden geçir" dersiniz; Claude ilgili skill'i açar ve o yönergeye göre çalışır.
 
-Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir.
-
-> **Durum:** 55 skill'in tamamı hazır (53'ü orijinalden uyarlandı, 2'si Türkiye'ye özel). Repo şu an özel (private); herkese açılma tarihi henüz kesinleşmedi.
+Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketinin (MIT) Türkiye uyarlamasıdır. Skill'ler yalnızca çevrilmez; ABD'ye özgü yasa, ödeme altyapısı, platform ve örnekler Türkiye karşılıklarıyla değiştirilir: KVKK ve İYS, Tüketici Kanunu, iyzico/PayTR, Trendyol ve Hepsiburada, TL, KDV ve taksit.
 
 ## Kimler için
 
 - Küçük işletme sahipleri ve e-ticaret satıcıları (kendi site, Trendyol, Hepsiburada vb.)
 - SaaS ve abonelik ürünü yapanlar
 - Mobil uygulama geliştiricileri
-- Yazılımcı olmayanlar dahil: komut satırı bilmeniz gerekmez, Claude'a yaptırabilirsiniz.
+- Yazılımcı olmayanlar dahil: komut satırı bilmeniz gerekmez, kurulumu da Claude'a yaptırabilirsiniz.
+
+## Ne kadar işe yarıyor?
+
+Aynı 25 gerçekçi soruyu (çekiliş izni, üstü çizili fiyat, influencer etiketi, Trendyol ürün sayfası, abonelik ekranı, reklam bütçesi, KVKK çerez bandı vb.) Claude'a bir kez bu paketle, bir kez paketsiz sorduk. Cevapları, hangisinin hangisi olduğunu bilmeyen değerlendiricilere puanlattık (2026-12-04).
+
+| | Paketle | Paketsiz |
+|---|---|---|
+| Kazandığı soru | **21** | 4 |
+| Türkiye'ye uygunluk (5 üzerinden) | **4,96** | 3,76 |
+| Doğruluk | **4,08** | 3,04 |
+| Uygulanabilirlik | **4,40** | 4,16 |
+
+Paketsiz Claude'un yaptığı hatalardan bazıları gerçek bir işletmeye ceza ödetebilecek türdendi: indirim öncesi fiyatta artık geçerli olmayan 30 gün kuralı, influencer paylaşımında "#işbirliği" etiketinin yeterli sayılması (doğrusu "Reklam" veya "Tanıtım"), kripto platformuna yasak olan davet programı önerilmesi. İki cevabın çeliştiği en önemli 10 hukuki konu resmî kaynaklardan ayrıca kontrol edildi; 8'inde paketli cevap doğru çıktı, paketsiz cevabın doğru çıktığı konu olmadı.
+
+Paketin kaybettiği 4 soru (çerez bandı kodu, mağaza sayfası metni, küçük işletme planı, reklamda müzik) cevap biçimi düzeltildikten sonra yeniden ölçüldü ve dördü de kazanıldı. Claude'un doğru skill'i açıp açmadığını ölçen 80 cümlelik testte sonuç 80'de 79-80.
+
+Dürüst not: her soru bir kez çalıştırıldı ve yapay zekâ değerlendiricilerle puanlandı; sonuçlar kesin değil, güçlü bir eğilimdir. Paket hukuki tavsiye vermez (bkz. Mevzuat uyarısı).
 
 ## Kurulum
 
@@ -21,7 +36,7 @@ Bu repo, Corey Haines'in [coreyhaines31/marketingskills](https://github.com/core
 
 ### Yöntem 1: Kendiniz kurun
 
-1. Bu repoyu zip olarak indirip açın ya da klonlayın.
+1. Bu repoyu zip olarak indirip açın (yeşil **Code** düğmesi → **Download ZIP**) ya da klonlayın.
 2. Klasörde şunu çalıştırın:
    ```
    python install.py
@@ -98,7 +113,7 @@ Kurulumdan sonra Claude'a şunu söyleyin:
 
 ## Deneme cümleleri
 
-Kurulumdan sonra bunları deneyebilirsiniz:
+Kurulumdan sonra bunları deneyebilirsiniz; parantezde açılması beklenen skill yazılıdır:
 
 - "İşletme bilgilerimi hazırla" (`urun-pazarlama`)
 - "Instagram çekilişi yapmak istiyorum, nelere dikkat etmeliyim?" (`pazarlama-mevzuati`)
@@ -106,6 +121,10 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 - "Uygulamam için aylık/yıllık abonelik paywall ekranı tasarla" (`odeme-duvari`)
 - "App Store ve Google Play sayfamı arama sonuçlarında daha görünür yapmak istiyorum" (`uygulama-magazasi`)
 - "Uygulamama yeni giren kullanıcıların ilk deneyimini nasıl iyileştirebilirim?" (`ilk-kullanim`)
+
+<details>
+<summary>55 skill'in hepsi için deneme cümleleri</summary>
+
 - "Üyelik formum çok uzun, kayıt oranını artırmak için sadeleştirmek istiyorum" (`kayit-akisi`)
 - "Abonelerim çok iptal ediyor, vazgeçirme akışı kurmak istiyorum" (`abone-kaybi`)
 - "Yeni üyeler için 5 e-postalık bir karşılama serisi yaz" (`eposta-akislari`)
@@ -156,69 +175,126 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 - "Satış ekibim için ürün sunumu ve rakip karşılaştırma kartı hazırla" (`satis-destegi`)
 - "Pazarlama ve satış ekiplerinin müşteri adayı devrini nasıl düzenlerim?" (`gelir-operasyonlari`)
 
+</details>
+
 ## Skill listesi
 
-"Orijinal", [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketindeki karşılık adıdır. Tabloyu `esleme.json` dosyası belirler.
+55 skill, işe göre gruplanmıştır. "Orijinal", [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) paketindeki karşılığıdır; "Türkiye'ye özel" olanların orijinalde karşılığı yoktur. Eşleme `esleme.json` dosyasındadır.
 
-- ✅ Hazır: yüklenir ve çalışır. Orijinalde karşılığı olmayan iki skill "Türkiye'ye özel" olarak işaretlidir.
+### Başlangıç ve mevzuat
 
-| Skill | Ne işe yarar | Orijinal | Durum |
-|---|---|---|---|
-| `urun-pazarlama` | İşletme bilgi dosyasını hazırlar: ürün, hedef müşteri, rakipler, marka sesi | `product-marketing` | ✅ Hazır |
-| `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam, çekiliş, telif ve marka (FSEK/SMK) ile sektörel kısıtlara kaynaklı başvuru | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
-| `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` | ✅ Hazır |
-| `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` | ✅ Hazır |
-| `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` | ✅ Hazır |
-| `ilk-kullanim` | Yeni kullanıcının ilk deneyimi ve alışma süreci | `onboarding` | ✅ Hazır |
-| `kayit-akisi` | Kayıt ve üyelik formlarını sadeleştirme | `signup` | ✅ Hazır |
-| `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` | ✅ Hazır |
-| `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` | ✅ Hazır |
-| `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` | ✅ Hazır |
-| `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` | ✅ Hazır |
-| `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` | ✅ Hazır |
-| `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` | ✅ Hazır |
-| `seo-denetimi` | Sitenin arama motoru sorunlarını bulma | `seo-audit` | ✅ Hazır |
-| `yapisal-veri` | Arama sonuçlarında zengin görünüm için yapısal veri | `schema` | ✅ Hazır |
-| `yapay-zeka-seo` | Yapay zeka arama araçlarında görünür olma | `ai-seo` | ✅ Hazır |
-| `site-mimarisi` | Sayfa yapısı, menü ve iç bağlantı planı | `site-architecture` | ✅ Hazır |
-| `analitik` | Ölçüm kurulumu ve rapor okuma | `analytics` | ✅ Hazır |
-| `donusum-takibi` | Satış ve kayıtları reklam/analitik araçlarında izleme | `conversion-tracking` | ✅ Hazır |
-| `reklam-yonetimi` | Ücretli reklam kampanyası kurma ve yönetme | `ads` | ✅ Hazır |
-| `reklam-kreatifi` | Reklam görseli ve metni üretme, deneme | `ad-creative` | ✅ Hazır |
-| `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` | ✅ Hazır |
-| `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` | ✅ Hazır |
-| `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | yok (Türkiye'ye özel) | ✅ Hazır (Türkiye'ye özel) |
-| `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` | ✅ Hazır |
-| `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` | ✅ Hazır |
-| `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` | ✅ Hazır |
-| `sosyal-medya` | Sosyal medya içerik ve paylaşım planı | `social` | ✅ Hazır |
-| `video` | Pazarlama videosu fikri ve senaryosu | `video` | ✅ Hazır |
-| `gorsel` | Pazarlama görselleri üretimi | `image` | ✅ Hazır |
-| `etkileyici-pazarlama` | Influencer işbirlikleri | `influencer-marketing` | ✅ Hazır |
-| `musteri-arastirmasi` | Müşteriyi dinleme ve araştırma | `customer-research` | ✅ Hazır |
-| `rakip-profili` | Rakip profili çıkarma | `competitor-profiling` | ✅ Hazır |
-| `karsilastirma-sayfalari` | Rakiple karşılaştırma ve alternatif sayfaları | `competitors` | ✅ Hazır |
-| `rakip-buyume-analizi` | Rakibin büyüme yöntemlerini çözümleme | `reverse-engineer-marketing` | ✅ Hazır |
-| `pazarlama-psikolojisi` | Satın alma davranışını etkileyen ilkeler | `marketing-psychology` | ✅ Hazır |
-| `ab-testi` | A/B testi tasarlama ve sonuç okuma | `ab-testing` | ✅ Hazır |
-| `atif-modeli` | Satışın hangi kanaldan geldiğini belirleme | `attribution` | ✅ Hazır |
-| `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` | ✅ Hazır |
-| `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` | ✅ Hazır |
-| `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` | ✅ Hazır |
-| `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` | ✅ Hazır |
-| `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` | ✅ Hazır |
-| `pazarlama-donguleri` | Kendini besleyen büyüme döngüleri | `marketing-loops` | ✅ Hazır |
-| `pazarlama-kurulu` | Bir karar için çok açıdan değerlendirme | `marketing-council` | ✅ Hazır |
-| `lansman` | Ürün ve özellik lansmanı | `launch` | ✅ Hazır |
-| `dizin-kayitlari` | Ürün dizinlerine ve listelere kayıt | `directory-submissions` | ✅ Hazır |
-| `halkla-iliskiler` | Basın ve medya ilişkileri | `public-relations` | ✅ Hazır |
-| `etkinlikler` | Etkinlik ve fuar pazarlaması | `events` | ✅ Hazır |
-| `topluluk-pazarlama` | Topluluk kurma ve yönetme | `community-marketing` | ✅ Hazır |
-| `ortak-pazarlama` | Başka markalarla ortak kampanya | `co-marketing` | ✅ Hazır |
-| `soguk-eposta` | Tanışmadığın kişilere satış e-postası | `cold-email` | ✅ Hazır |
-| `musteri-adayi-bulma` | Potansiyel müşteri bulma | `prospecting` | ✅ Hazır |
-| `satis-destegi` | Satış ekibi için sunum ve materyal | `sales-enablement` | ✅ Hazır |
-| `gelir-operasyonlari` | Satış ve pazarlama süreçlerinin düzeni | `revops` | ✅ Hazır |
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `urun-pazarlama` | İşletme bilgi dosyasını hazırlar: ürün, hedef müşteri, rakipler, marka sesi | `product-marketing` |
+| `pazarlama-mevzuati` | KVKK, İYS, Tüketici Kanunu, reklam, çekiliş, telif ve marka (FSEK/SMK) ile sektörel kısıtlara kaynaklı başvuru | Türkiye'ye özel |
+
+### Abonelik ve mobil uygulama
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `fiyatlandirma` | Fiyat, paket ve plan yapısı kararları | `pricing` |
+| `odeme-duvari` | Uygulamada ücretsiz kullanımdan aboneliğe geçiş ekranları | `paywalls` |
+| `uygulama-magazasi` | App Store ve Google Play sayfası optimizasyonu (ASO) | `aso` |
+| `ilk-kullanim` | Yeni kullanıcının ilk deneyimi ve alışma süreci | `onboarding` |
+| `kayit-akisi` | Kayıt ve üyelik formlarını sadeleştirme | `signup` |
+| `abone-kaybi` | Abonelik iptallerini azaltma, vazgeçirme akışları | `churn-prevention` |
+
+### E-posta, SMS ve WhatsApp
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `eposta-akislari` | Otomatik e-posta serileri ve bültenler | `emails` |
+| `sms-ve-whatsapp` | SMS ve WhatsApp ile müşteri iletişimi | `sms` |
+
+### Dönüşüm, metin ve teklif
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `donusum-optimizasyonu` | Sayfa, form ve ekranlardan daha fazla satış/kayıt alma | `cro` |
+| `metin-yazarligi` | Satış ve sayfa metni yazımı | `copywriting` |
+| `metin-duzeltme` | Mevcut metinleri sadeleştirme ve düzeltme | `copy-editing` |
+| `teklif-tasarimi` | Kampanya ve teklif kurgusu | `offers` |
+| `acilir-pencereler` | Açılır pencere ve banner tasarımı | `popups` |
+| `pazarlama-psikolojisi` | Satın alma davranışını etkileyen ilkeler | `marketing-psychology` |
+
+### SEO, içerik ve site
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `seo-denetimi` | Sitenin arama motoru sorunlarını bulma | `seo-audit` |
+| `yapisal-veri` | Arama sonuçlarında zengin görünüm için yapısal veri | `schema` |
+| `site-mimarisi` | Sayfa yapısı, menü ve iç bağlantı planı | `site-architecture` |
+| `yapay-zeka-seo` | Yapay zeka arama araçlarında görünür olma | `ai-seo` |
+| `programatik-seo` | Çok sayıda sayfayı şablonla üretip aramada yer alma | `programmatic-seo` |
+| `baglanti-kazanma` | Başka sitelerden bağlantı alma | `link-building` |
+| `icerik-stratejisi` | Blog ve içerik planı | `content-strategy` |
+
+### Ölçüm ve test
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `analitik` | Ölçüm kurulumu ve rapor okuma | `analytics` |
+| `donusum-takibi` | Satış ve kayıtları reklam/analitik araçlarında izleme | `conversion-tracking` |
+| `atif-modeli` | Satışın hangi kanaldan geldiğini belirleme | `attribution` |
+| `ab-testi` | A/B testi tasarlama ve sonuç okuma | `ab-testing` |
+
+### Reklam ve pazaryeri
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `reklam-yonetimi` | Ücretli reklam kampanyası kurma ve yönetme | `ads` |
+| `reklam-kreatifi` | Reklam görseli ve metni üretme, deneme | `ad-creative` |
+| `pazaryeri-listeleme` | Trendyol, Hepsiburada gibi pazaryerlerinde ürün sayfası | Türkiye'ye özel |
+
+### Sosyal medya, görsel ve müşteri çekme
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `sosyal-medya` | Sosyal medya içerik ve paylaşım planı | `social` |
+| `video` | Pazarlama videosu fikri ve senaryosu | `video` |
+| `gorsel` | Pazarlama görselleri üretimi | `image` |
+| `etkileyici-pazarlama` | Influencer işbirlikleri | `influencer-marketing` |
+| `lead-miknatisi` | E-posta karşılığı ücretsiz içerik hazırlama | `lead-magnets` |
+| `ucretsiz-araclar` | Müşteri çeken ücretsiz hesaplayıcı ve araçlar | `free-tools` |
+
+### Müşteri ve rakip araştırması
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `musteri-arastirmasi` | Müşteriyi dinleme ve araştırma | `customer-research` |
+| `rakip-profili` | Rakip profili çıkarma | `competitor-profiling` |
+| `karsilastirma-sayfalari` | Rakiple karşılaştırma ve alternatif sayfaları | `competitors` |
+| `rakip-buyume-analizi` | Rakibin büyüme yöntemlerini çözümleme | `reverse-engineer-marketing` |
+
+### Plan ve büyüme
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `pazarlama-plani` | Dönemlik pazarlama planı | `marketing-plan` |
+| `pazarlama-fikirleri` | Pazarlama fikri üretme | `marketing-ideas` |
+| `pazarlama-donguleri` | Her hafta veya her gün kendiliğinden çalışan yapay zekâ kontrolleri (rakip fiyatı, reklam, SEO izleme) | `marketing-loops` |
+| `pazarlama-kurulu` | Bir karar için çok açıdan değerlendirme | `marketing-council` |
+| `tavsiye-programi` | Müşteri tavsiye ve ortaklık programları | `referrals` |
+| `lansman` | Ürün ve özellik lansmanı | `launch` |
+| `dizin-kayitlari` | Ürün dizinlerine ve listelere kayıt | `directory-submissions` |
+
+### Halkla ilişkiler, etkinlik ve topluluk
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `halkla-iliskiler` | Basın ve medya ilişkileri | `public-relations` |
+| `etkinlikler` | Etkinlik ve fuar pazarlaması | `events` |
+| `topluluk-pazarlama` | Topluluk kurma ve yönetme | `community-marketing` |
+| `ortak-pazarlama` | Başka markalarla ortak kampanya | `co-marketing` |
+
+### Satış
+
+| Skill | Ne işe yarar | Orijinal |
+|---|---|---|
+| `soguk-eposta` | Tanışmadığın kişilere satış e-postası | `cold-email` |
+| `musteri-adayi-bulma` | Potansiyel müşteri bulma | `prospecting` |
+| `satis-destegi` | Satış ekibi için sunum ve materyal | `sales-enablement` |
+| `gelir-operasyonlari` | Satış ve pazarlama süreçlerinin düzeni | `revops` |
 
 ## Mevzuat uyarısı
 
@@ -235,29 +311,11 @@ Kurulumdan sonra bunları deneyebilirsiniz:
 
 Ayrıca: Yargıtay içtihadı bu araştırmada taranmadı; ceza tutarları, çekiliş bedelleri ve vergi eşikleri gibi rakamlar 2026 için geçerlidir ve her yılbaşında güncellenir.
 
-## Bakım
+## Bakım ve katkı
 
-Orijinal paket sık güncelleniyor. Takip için:
+Paket, orijinal paketteki değişiklikleri ve yıllık değişen tutarları (ceza tutarları, çekiliş bedeli vb.) her ay GitHub Actions ile kendiliğinden kontrol eder. Bakım adımları, doğrulayıcı, testler ve otomatik güncellemenin kurulumu [docs/BAKIM.md](docs/BAKIM.md) dosyasındadır.
 
-1. **Güncellik kontrolü:** `python scripts/guncellik_kontrol.py` orijinalin güncel sürüm listesini GitHub'dan okur ve bizimkiyle karşılaştırır. Orijinalde sürümü yükselen, yeni eklenen veya silinen skill'leri listeler. Hiçbir şeyi değiştirmez; geride kalan varsa çıkış kodu 1 olur. Bu kontrol her ayın 1'inde GitHub Actions ile kendiliğinden çalışır (`.github/workflows/guncellik-kontrolu.yml`); değişiklik bulursa repoda "Orijinal pakette değişen skill'ler (YYYY-AA)" başlıklı bir issue açar. Actions sekmesinden elle de çalıştırılabilir.
-2. **Yeniden uyarlama:** Bir skill geride kaldıysa:
-   - Orijinali geçici bir klasöre klonlayın: `git clone https://github.com/coreyhaines31/marketingskills.git`
-   - İki commit arasındaki farkı görün: `git diff <eski-commit>..<yeni-commit> -- skills/<orijinal-ad>` (eski commit `esleme.json` içinde yazılıdır)
-   - Değişiklikleri Türkçe skill'e Türkiye'ye uyarlayarak işleyin, skill'in `version` değerini artırın, `metadata.upstream_*` alanlarını ve `esleme.json` kaydını güncelleyin.
-3. **Yayın:** Plugin'in `plugin.json` dosyasında bilerek `version` alanı yoktur; böylece sürüm commit numarasından türetilir ve her değişiklik kullanıcılara güncelleme olarak ulaşır (sabit bir `version` yazılırsa kullanıcılar o sürümde kalır ve içerik düzeltmeleri onlara gitmez). `version` alanını eklemeyin. Anlamlı sürüm numarası yalnızca git etiketinde (`v0.1.0` gibi), `CHANGELOG.md` içinde ve `marketplace.json` içindeki `metadata.version` alanında tutulur; yayında bunları birlikte güncelleyin ve `claude plugin validate .` çalıştırın (sürüm alanı yok uyarısı beklenen bir uyarıdır).
-4. **Doğrulama:** `python scripts/dogrula.py` skill biçimini, yönlendirmeleri, `esleme.json` tutarlılığını, ABD kalıntılarını ve kişisel bilgi sızıntısını denetler. Testler için: `python -m unittest discover -s tests`.
-5. **Yıllık tutarlar:** Her yıl yeniden belirlenen tutarlar (KVKK ve Reklam Kurulu cezaları, İYS cezaları, çekiliş başvuru bedeli gibi) satır sonundaki görünmez `<!-- yillik: YYYY -->` işaretiyle hangi yıl için geçerli olduklarını gösterir. Yıl değişince `dogrula.py` bu satırları ve bir yıldan eski `Doğrulama:` tarihlerini **uyarı** olarak listeler (hata sayılmaz). Belirli bir güne göre denemek için: `python scripts/dogrula.py --bugun 2027-01-15`; yalnız eskiyen tutarların listesi için `--eskiyenler-json` ekleyin.
-6. **Yıllık tutarların otomatik güncellenmesi:** `.github/workflows/yillik-tutarlar.yml` her ayın 1'inde yılı geçmiş işaret var mı bakar. Varsa GitHub sunucusunda Claude Code'u çalıştırır: Claude yeni tutarları yalnız resmî kaynaklardan (Resmî Gazete, ilgili kurumun sitesi) araştırır, ikinci bir Claude çağrısı her yeni tutarı kaynağında bağımsız olarak kontrol eder; doğrulayıcı, testler ve secret taraması (gitleaks) geçerse `chore/yillik-tutarlar-YYYY-AA` dalından bir PR açılır. **PR kendiliğinden merge edilmez**; kaynaklara bakıp siz merge edersiniz. Bulunamayan tutarlar değişmez ve sonraki ay yeniden denenir; açık bir güncelleme PR'ı varken yeni araştırma yapılmaz. Bir sorun olursa (token yok, araştırma çalışmadı, testler kırıldı) PR yerine issue açılır. Güvenlik için Claude, yazma yetkisi olmayan ayrı bir işte (job) çalışır: yalnız `skills/pazarlama-mevzuati/` altını düzenleyebilir, `.git` ve sistem dosyalarını okuyamaz, yalnız `.gov.tr` sitelerini açabilir. PR'ı açan ikinci iş Claude çalıştırmaz ve yalnız bu klasördeki, repoda zaten var olan `.md` dosyalarını alır.
-
-   Bir kerelik kurulum:
-   1. Terminalde `claude setup-token` çalıştırın ve çıkan token'ı kopyalayın (Claude Pro/Max aboneliği gerekir).
-   2. `gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo berkantshn/marketingskills-tr` çalıştırıp token'ı yapıştırın. Token'ı hiçbir dosyaya veya sohbete yazmayın.
-   3. GitHub'da Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests" kutusunu açın.
-
-   Deneme: Actions sekmesinde "Yıllık tutar güncellemesi" → "Run workflow", `deneme` işaretli ve `bugun` örneğin `2027-01-15`. Deneme modu PR veya issue açmaz; rapor ve değişiklik farkı çalıştırmanın indirilebilir çıktısında (artifact) kalır.
-7. **Tetiklenme testi:** `python scripts/tetiklenme_testi.py`, `evals/tetiklenme.json`'daki 80 cümlenin (her skill için en az bir) her birinde Claude'un hangi `pazarlama:` skill'ini açtığını ölçer. Yalnız bu plugin yüklüyken ve kullanıcının diğer ayarları kapalıyken çalışır; ilk skill çağrısında durduğu için ucuzdur ama her cümle bir Claude çağrısıdır, bu yüzden elle çalıştırılır. Ne zaman: bir skill'in `description` alanı değiştiğinde ve orijinal paketten güncelleme alındığında. Seçenekler: `--sadece <skill>`, `--model <ad>`, `--paralel N`, `--json <dosya>`. Son sonuç (2026-12-05): varsayılan modelde 80 cümlede 79, Sonnet'te 80'de 80 doğru (önceki 75/80; tek kaçak, Claude'un doğru skill'in adını yanlış yazması). Tetiklenmenin asıl nedeni açıklama uzunluğuydu: Claude Code skill listesini sınırlı bir bütçeyle gösterir ve uzun açıklamalar yüzünden 55 skill'in 33'ü açıklamasız görünüyordu; açıklamalar en çok 250 karakter tutulur (doğrulayıcı denetler).
-8. **Ortak cevap biçimi:** Her `SKILL.md`'de birebir aynı "Cevap biçimi" bloğu bulunur (önce istenen çıktı, uzunluk işe göre, mevzuat notu kısa ve sonda, iç dosya ve skill adları kullanıcıya gösterilmez). Metin `scripts/dogrula.py` içindeki `CEVAP_BICIMI_BLOGU` sabitindedir; değiştirdikten sonra `python scripts/cevap_bicimi_ekle.py` çalıştırın. Doğrulayıcı eksik veya farklı bloğu hata sayar.
-9. **Skill'li ve skill'siz karşılaştırma (2026-12-04/05):** 25 gerçekçi soruda kör değerlendirmede skill'li cevaplar 21 soruda kazandı; kaybedilen 4 soru (çerez bandı, mağaza sayfası, kısa pazarlama planı, reklamda müzik) cevap biçimi düzeltmeleriyle yeniden ölçüldü ve dördü de kazanıldı, kazanılan hukuk ağırlıklı 4 soru korundu. Yeni cevaplarda iç dosya adı sızıntısı yok.
+Hatalı veya eskimiş bir bilgi görürseniz (özellikle mevzuat) lütfen bir [issue](https://github.com/berkantshn/marketingskills-tr/issues) açın; mümkünse resmî kaynağın bağlantısını ekleyin.
 
 ## Lisans ve teşekkür
 
@@ -269,6 +327,6 @@ Bu çalışma, Corey Haines'in açık kaynak paylaştığı emeğe dayanıyor; k
 
 ## English summary
 
-Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT), a pack of marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, iyzico/PayTR, Trendyol and so on). All 55 skills are ready (53 adapted from upstream plus 2 Turkey-only: `pazarlama-mevzuati` and `pazaryeri-listeleme`), covering product marketing, subscription and mobile apps, e-commerce, SEO, ads, content, growth, research, and the sales, planning, PR and community skills added in Phase 4. The legal skill now also covers copyright and trademark (FSEK/SMK) and sector-specific restrictions. The repo is private for now; the date it goes public is not set yet.
+Turkish localization of [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): 55 marketing skills for Claude Code. It is not a plain translation: US-specific law, payment providers, platforms and examples are replaced with Turkish equivalents (KVKK, İYS, Consumer Law No. 6502, Advertising Board rules, iyzico/PayTR, Trendyol and so on). 53 skills are adapted from upstream and 2 are Turkey-only (`pazarlama-mevzuati`, a sourced and dated reference on Turkish marketing law, and `pazaryeri-listeleme`, for Turkish marketplaces). In a blind comparison on 25 realistic questions, answers with the pack won 21 (Turkey fit 4.96 vs 3.76, accuracy 4.08 vs 3.04 out of 5); the 4 losses were fixed and re-measured as wins.
 
-Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. Auto-update is off by default for third-party catalogs and the project/user switches are unverified; to update, re-run `python install.py --proje <path>` (it refreshes the catalog and runs `claude plugin update`) or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.
+Install per project: `python install.py` (requires Claude Code and Python 3.9+), plugin id `pazarlama@marketingskills-tr`. To update, re-run `python install.py --proje <path>` or check `/plugin` > Marketplaces. The legal skill is informational and is not legal advice.
