@@ -2,7 +2,7 @@
 name: pazarlama-mevzuati
 description: "Türkiye'de pazarlama hukuku: KVKK ve çerez, İYS/ticari ileti, tüketici ve abonelik, Reklam Kurulu, indirim, çekiliş izni, telif, sektör reklamları. 'Bu yasal mı', 'çekiliş için izin lazım mı', 'yorum yazana indirim verebilir miyim'."
 metadata:
-  version: 1.5.1
+  version: 1.5.2
   upstream_skill: null
   upstream_version: null
   upstream_commit: null
@@ -82,6 +82,7 @@ Bir mevzuat sorusuna cevap verirken:
 
 1. **Kısa cevap** (1-2 cümle): yapılabilir / koşullu / yapılamaz / doğrulanmadı.
 2. **Ne yapmalı**: kullanıcının işini bitiren somut adımlar, metin veya kurgu (ör. onay kutusu metni, başvuru takvimi, reklam etiketi). Soru hukukun yanında uygulama da istiyorsa (çerez bandı kodu, kampanya metni, ölçüm kurulumu) yalnız hukukta kalma: ilgili skill'i de (ör. `analitik`, `donusum-takibi`, `metin-yazarligi`, `reklam-kreatifi`) açıp uygulanabilir çıktıyı ver.
+   "X'i kullanabilir miyim / yapabilir miyim" sorusunun cevabı "hayır" veya "koşullu" ise somut, yasal alternatifleri adlarıyla ve nasıl kullanılacaklarıyla ver (ör. müzikte platformların ticari müzik kütüphaneleri, lisanslı müzik servisleri, hak sahibinden veya meslek birliğinden izin, sipariş beste); referans dosyasında geçenleri kullan.
 3. **Koşullar**: yalnız soruyla ilgili olanlar, kısa maddeler hâlinde.
 4. **Netleşmeyen noktalar**: `references/teyit-gerekenler.md`'de açık duran konular varsa kullanıcıya dosya veya madde numarası vermeden, sade bir cümleyle ve kime sorulacağıyla söyle.
 5. **Kaynaklar**: kanun veya yönetmelik adı ve madde, tek liste; altında tek satır doğrulama tarihi aralığı.

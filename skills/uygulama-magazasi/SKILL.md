@@ -2,7 +2,7 @@
 name: uygulama-magazasi
 description: "App Store ve Google Play mağaza sayfası optimizasyonu (ASO): ad, alt başlık, anahtar kelime alanı, açıklama, ekran görüntüleri, yorumlar; Türkçe anahtar kelime. 'Uygulamam mağazada çıkmıyor', 'anahtar kelime alanını doldur'."
 metadata:
-  version: 1.0.3
+  version: 1.0.4
   upstream_skill: aso
   upstream_version: 2.1.0
   upstream_commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64
@@ -28,6 +28,15 @@ ASO'nun iki ayağı var: **bulunma** (aramada çıkmak: ad, alt başlık, anahta
 - Uygulama rakiplerle karşılaştırılmak istendiğinde
 - Mağaza sıralaması, görünürlük, indirme dönüşümü veya Türkçe anahtar kelime sorulduğunda
 - Mağaza yorumlarına Türkçe cevap yazılması istendiğinde
+
+## Alanları doldurma isteği (denetim değil)
+
+Kullanıcı mağaza alanlarını nasıl dolduracağını soruyorsa veya yeni bir uygulama için metin istiyorsa puan kartı ve denetim raporu hazırlama. Cevabın başında her alan için **tam, doğrudan yapıştırılabilir metni** karakter sayısıyla ver:
+
+- **App Store:** uygulama adı (en çok 30 karakter), alt başlık (30), anahtar kelime alanı (100 bayt; virgülle ayrılmış, boşluksuz, addaki kelimeleri tekrar etmeden; Türkçe harfler 2 bayt), tanıtım metni (170), açıklamanın tamamı.
+- **Google Play:** uygulama adı (30), kısa açıklama (80), tam açıklamanın tamamı (en çok 4.000 karakter; anahtar kelimeler doğal cümlelerde).
+
+Ardından kısa gerekçe, Türkçe karaktersiz yazım varyantı için test önerisi ve ölçüm notu gelir. Tam açıklamayı "taslak" ya da madde listesi olarak bırakma; kullanıcı kopyalayıp yapıştırabilmeli.
 
 ## Başlamadan önce
 
