@@ -33,6 +33,8 @@ Windows'ta `python` komutu çalışmazsa `py install.py` deneyin. Betiğe çift 
 
 Kurulum, skill'leri yalnızca seçtiğiniz projeye ekler. Başka projelerde plugin "kapalı" görünür ve çalışmaz.
 
+Kurulum ayrıca projenin `.claude/settings.json` dosyasına `skillListingBudgetFraction: 0.03` yazar. Claude Code skill listesini sınırlı bir bütçeyle gösterir; bu pakette 55 skill olduğundan, bütçe yetmezse bazı skill'lerin açıklaması gizlenir ve Claude o skill'leri açmaz. Ayar yalnız kurulan projeyi etkiler; daha yüksek bir değeriniz varsa değiştirilmez.
+
 Kullanabileceğiniz seçenekler:
 
 | Seçenek | Ne yapar |

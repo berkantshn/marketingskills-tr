@@ -182,5 +182,47 @@ class AyarlaraGuncellemeYazTesti(unittest.TestCase):
         self.assertEqual(self.dosya.read_bytes(), b"{bozuk")
 
 
+
+class SkillButcesiTesti(unittest.TestCase):
+    """Skill listesi bütçesi (skillListingBudgetFraction) yalnız kurulan projeye yazılır."""
+
+    def setUp(self):
+        self._gecici = tempfile.TemporaryDirectory()
+        self.addCleanup(self._gecici.cleanup)
+        self.dosya = Path(self._gecici.name) / ".claude" / "settings.json"
+
+    def yaz(self, veri):
+        self.dosya.parent.mkdir(parents=True, exist_ok=True)
+        self.dosya.write_text(json.dumps(veri), encoding="utf-8")
+
+    def oku(self):
+        return json.loads(self.dosya.read_text(encoding="utf-8"))
+
+    def test_butce_eklenir(self):
+        self.assertEqual(install.ayarlara_skill_butcesi_yaz(self.dosya), "eklendi")
+        self.assertEqual(self.oku(), {"skillListingBudgetFraction": 0.03})
+
+    def test_butce_yuksek_deger_korunur(self):
+        self.yaz({"skillListingBudgetFraction": 0.05})
+        self.assertEqual(install.ayarlara_skill_butcesi_yaz(self.dosya), "zaten-var")
+        self.assertEqual(self.oku()["skillListingBudgetFraction"], 0.05)
+
+    def test_butce_dusuk_deger_yukseltilir(self):
+        self.yaz({"skillListingBudgetFraction": 0.01})
+        self.assertEqual(install.ayarlara_skill_butcesi_yaz(self.dosya), "eklendi")
+        self.assertEqual(self.oku()["skillListingBudgetFraction"], 0.03)
+
+    def test_butce_bozuk_json_dokunulmaz(self):
+        self.dosya.parent.mkdir(parents=True)
+        self.dosya.write_bytes(b"{bozuk")
+        with self.assertRaises(ValueError):
+            install.ayarlara_skill_butcesi_yaz(self.dosya)
+        self.assertEqual(self.dosya.read_bytes(), b"{bozuk")
+
+    def test_butce_diger_ayarlar_korunur(self):
+        self.yaz({"permissions": {"allow": ["x"]}})
+        install.ayarlara_skill_butcesi_yaz(self.dosya)
+        self.assertEqual(self.oku(), {"permissions": {"allow": ["x"]}, "skillListingBudgetFraction": 0.03})
+
 if __name__ == "__main__":
     unittest.main()
