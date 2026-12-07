@@ -1,5 +1,9 @@
 # marketingskills-tr
 
+![marketingskills-tr: Claude Code için Türkiye'ye uyarlanmış 55 pazarlama becerisi](docs/gorseller/sosyal-onizleme.png)
+
+*English: Turkish localization of coreyhaines31/marketingskills. See the [English summary](#english-summary).*
+
 Claude Code için Türkiye'ye uyarlanmış 55 pazarlama becerisi (skill): e-ticaret, SEO, reklam, abonelik, mobil uygulama ve Türk mevzuatı (KVKK, İYS, Tüketici Kanunu, Reklam Kurulu).
 
 Skill, Claude'a belli bir işi nasıl yapacağını anlatan hazır bir yönerge dosyasıdır. Siz "fiyatlarımı gözden geçir" dersiniz; Claude ilgili skill'i açar ve o yönergeye göre çalışır.
