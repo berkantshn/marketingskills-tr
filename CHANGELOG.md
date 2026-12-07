@@ -4,6 +4,9 @@ Bu proje [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) formatını ta
 
 ## [Unreleased]
 
+### Eklenenler
+- README'nin başına tanıtım görseli (`docs/gorseller/sosyal-onizleme.png`, GitHub sosyal önizlemesi olarak da kullanılır) ve İngilizce özete giden bağlantı eklendi.
+
 ## [1.1.0] - 2026-12-05
 
 ### Eklenenler
